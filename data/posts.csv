@@ -1,4 +1,305 @@
 id,datetime,source,author,url,text,summary
+2126861223832752571,2026-11-29T11:52:00+09:00,timeline,GOROman,https://x.com/GOROman/status/2126861223832752571,"Switch Science のMCP SeverにMuseのコネクタで繋いでみた
+カスタムコネクタ",GOROmanさんが、スイッチサイエンスの公式「商品情報 MCP」（開発テスト中）を Muse のカスタムコネクタでつないでみた、と報告。スキル URL を読ませる方法と、/mcp に OAuth で直接つなぐ方法がある。OAuth は利用規約への同意のためだけで、会員登録やログインは不要、と公式ページにある。
+2126631855810306494,2026-11-29T11:52:00+09:00,likes,DropMiin,https://x.com/DropMiin/status/2126631855810306494,"おそらく、わたししかやっていないパーソナルAIエージェントの活用法です
+
+いま無料で使えるパーソナルAIエージェントがいくつかあります。私はそれらを鉄砲玉として使っています
+
+使っているのはCue（中国）、ピクル（韓国）、Claude Duetなど。
+
+鉄砲玉エージェントはBAN覚悟です。自分の情報はあまり紐付けず、リサーチや作業をさせます。当然、Museには繋がりません。だから作業の結果はメールで自分に送ってMuseに読み込ませています。
+
+メインのトークンが減らないし、それぞれの国のリサーチ深掘りができて最高なんです✨",miinさん（@DropMiin）。無料のパーソナル AI エージェントにあまり自分の情報を結びつけずリサーチさせ、結果は自分宛てのメールで受け取り、メインの Muse に読み込ませる、BAN 覚悟の「使い捨て」運用。出てくるのは Cue やピクル（Pickle）など。Claude Duet は「詳細は以前お伝えしたとおり」という参照のみ。ここが一番弱いところだと思う（私の見方です）。
+2126814393380053006,2026-11-29T08:57:00+09:00,timeline,MacopeninSUTABA,https://x.com/MacopeninSUTABA/status/2126814393380053006,"「LayerXにおけるAI Agentを支えるデータ基盤のアーキテクチャと設計思想」が有益。
+
+行動指針「Bet AI」が全社に定着し、社内AI利用は月間数千億トークン規模へ。内製MCPサーバ「Shepherd」まで含め、AI Agentが能力を100%発揮するための基盤づくりを学べる。
+
+こちら👉
+[speakerdeck.com/civitaspo/the-…](https://speakerdeck.com/civitaspo/the-architecture-and-design-philosophy-of-the-data-platform-for-ai-agents-at-layerx)",LayerX の「AI Agent を支えるデータ基盤」登壇資料。かずなりさん（@MacopeninSUTABA）。brief に出ていた LayerX のタイムライン投稿と同じ。
+2126799645506478527,2026-11-29T08:57:00+09:00,likes,CodeHagen,https://x.com/CodeHagen/status/2126799645506478527,"This is made with @uisdk and its insane 🤯
+
+I have had two times ""wow"" moments as a developer.
+
+The first was when @shadcn came out.
+The second one was today with @uisdk
+
+The best part: IT JUST WORKS!
+I literally just let the agent rip, and it built this entire table.
+
+No fighting the UI. No endless tweaking.
+
+It. Just. Works.
+
+I'm genuinely blown away 🤯
+
+Video not perfect, im just stocked for this. Enjoy",Vercel 製「UI SDK」で、エージェントが表を一発で作れた、という投稿。CodeHagenさん。
+2126710375156461901,2026-11-29T08:57:00+09:00,likes,Sownjuinho,https://x.com/Sownjuinho/status/2126710375156461901,"This is f*cking insane. Anthropic engineer, Addy Osmani (ex-Google):
+
+""I make AI agents write code that doesn't break, and that's why Google pays me $500K–$1.2M a year""
+
+In a 41-minute workshop, he shows how to build that system from scratch
+
+Prompts → Agent Skills → Harness → Agents That Ship Without You
+
+It starts with a vague idea: the agent interviews you and comes back with 3 directions. Then it locks the spec, success criteria and open questions before writing a single line
+
+Every task is small, with its own acceptance criteria and a list of files it's allowed to touch. The agent builds test-first, so nothing that already works breaks
+
+At the end, it opens the app in a browser, checks security and simplifies its own code
+
+He open-sourced all 24 skills, and the repo is close to 100K stars. Google calls this ""agentic engineering""
+
+Most people spend weeks building this by hand. You don't have to
+
+Bookmark it and watch it tonight
+
+Then read the full Opus 5.5 harness engineering guide below ↓",「Addy Osmani の41分ワークショップ」は実在の講演だが、煽り文句は盛りすぎ。Sownjuさんの投稿。
+2126692843309658478,2026-11-29T08:57:00+09:00,likes,pritamux,https://x.com/pritamux/status/2126692843309658478,"New skill: /ui-perspective-shots
+
+It films your product's UI from dramatic perspective angles, with depth of field, while the interface plays its own interactions.
+
+I love the perspective shots the @linear and @polar_sh teams share, and I wanted a quick way to make shots like that of my own work for X. So I made this skill.
+
+This is what it does:
+- Point to any screen of your product and ask for stills or videos
+- Captures the real page, so the fonts and components are yours
+- Nice depth of field
+- Camera tracking and cinematic gliding across your UI
+- Values change with a soft blur crossfade
+- Hard cuts that land on motion
+
+Feel free to play around and create your own motion sequences. Here are some references.",自分のプロダクト画面を、斜めアングルと被写界深度で撮るスキル。Pritam Paulさん。
+2126672104078868773,2026-11-29T08:57:00+09:00,likes,hsianghui,https://x.com/hsianghui/status/2126672104078868773,"[Orchestrator.inc](https://Orchestrator.inc) is a desktop app for running a fleet of coding agents: each task gets its own agent, git branch and worktree, and a board tracks PRs, CI and reviews. Works with Claude Code, Codex, Cursor, Hermes Agent and more. Apache-2.0.
+
+[github.com/OrchestratorIn…](https://github.com/OrchestratorInc/agent-orchestrator)",コーディングエージェントを「1タスク＝1エージェント＝1ブランチ」で並列運用する OSS「Orchestrator.inc」。HsiangHuiさんの投稿。レビューの負荷がいちばん効いてきそう（私の見方です）。
+2126662403345543333,2026-11-29T08:57:00+09:00,likes,polymarketjapan,https://x.com/polymarketjapan/status/2126662403345543333,"【話題】Google Play、個人開発者の住所・電話番号を全世界に表示へ
+
+2027年3月1日から「事業者」と申告した個人が対象",収益化している Android アプリを出している、またはこれから出すなら、既存アカウントの期限は2027年2月1日で対応が必要。EEA と英国の法律上、「事業者」か「非事業者」かを、配信地域に関係なく有効なすべての開発者アカウントが申告する。申告しないとアップデートのブロックや全世界での削除になることがある。いいねされていた投稿の URL は送信本文にはなく、brief の polymarketjapan のいいねを tweetId に使った。私の見方あり。
+2126652561788952904,2026-11-29T08:57:00+09:00,likes,inoino65536,https://x.com/inoino65536/status/2126652561788952904,"最近Xのリサーチツールを変えたんだけど、xshってやつがかなり良いぞ〜！
+
+AIエージェント向けにMCPとCLIが使えて、スキルも付いてくる。しかも出力形式がコンパクトでコンテキスト消費も抑えられる設計。
+
+タイムライン、検索、ユーザー、ツイート、リスト、ブックマーク、トレンド、DM、求人、コミュニティまで検索できて、Go製だから高速で依存なし。
+
+大量取得も配慮されていて今んとこ安全にXの情報を頂くことができるぜ！
+
+リプにリポジトリのリンク貼っとくからAIに投げて試しに入れてみなさい",X用 CLI「xsh」は便利そうだが、ブラウザのログイン Cookie を使って動く非公式ツール。隔離して使うのが無難（私の見方です）。inoinoさんの投稿。
+2126647794287145399,2026-11-29T08:57:00+09:00,likes,desdivj,https://x.com/desdivj/status/2126647794287145399,My design system has 14 shades of black and zero regrets.,「14段階の黒」を使ったダーク UI のデザイン作品。Divan Rajさん。
+2126603543302066211,2026-11-29T08:57:00+09:00,likes,sora_biz,https://x.com/sora_biz/status/2126603543302066211,えーやんえーやん。さすが推しのHermes Agentだわ。これで全エージェントを１つのアプリで管理できる。Orca Botも悪くはないけど、やっぱHermesなんよ。12/3には、さらにパワーアップするんやろな。マジで楽しみにしてる、@NousResearch,Hermes Agent のモバイルアプリの TestFlight が届いた、という報告。そらさん（@sora_biz）。
+2126567660372803914,2026-11-29T08:57:00+09:00,likes,zenzengood,https://x.com/zenzengood/status/2126567660372803914,"RDRA定義では構造が決まっているので定義の不整合を示すことができる
+SpreadsheetのRDRA定義でも定義の不整合を表示できたが、不整合を起こしている場所を把握することや、何処で直せばいいのかが直感的ではなかった
+そこでこのツールではエラーを表示し、その場所を３D_Viewで表示し、定義を直すEditorを表示するようにした
+
+一通りの機能を確認したので30日に公開します",要件定義手法 RDRA の不整合を、3D で見せて直せるツールの話。神崎善司さん。
+2126550722007237057,2026-11-29T08:57:00+09:00,likes,Jamesmv49,https://x.com/Jamesmv49/status/2126550722007237057,"Anthropic 发福利了！
+
+现在可以免费领 6 个月 Claude Ultra，原价 $200/月，6个月一共 $1,200。
+
+需要满足的条件也很简单，快来看看你是否符合条件？
+
+申请链接：[claude.com/contact-sales/…](https://claude.com/contact-sales/claude-for-oss)",「Claude Ultra を6か月無料」は本物の公式プログラム。ただし「条件は簡単」は言い過ぎ。基準に届かない可能性は高そう（私の見方です）。申し込むなら claude.com から直接。Jamesさんの投稿。
+2126546641872105559,2026-11-29T08:57:00+09:00,likes,tom_doerr,https://x.com/tom_doerr/status/2126546641872105559,"Converts your Android phone into an SMS gateway for sending and receiving messages via a simple HTTP API.
+
+[github.com/NdoleStudio/ht…](https://github.com/NdoleStudio/httpsms)",Android スマホを、HTTP API で SMS を送受信できるゲートウェイにする OSS「httpSMS」。Tom Dörrさん。入口が増えることでもある（私の見方です）。専用の端末と番号にするのが無難。
+2126516650849845722,2026-11-29T08:57:00+09:00,likes,aryanranderiya,https://x.com/aryanranderiya/status/2126516650849845722,"i built a tool to help me understand what my agents are working on at the same time!
+
+• every PR on one timeline: CI, merge queue, build, deploy
+• which Conductor, Claude Code or OpenCode session is on each PR
+• failing PRs with no agent on them
+• ETAs from your own CI history, per job
+• the commit each prod service is running
+• and a lot more!
+
+open source 👇",並行して動くエージェントと PR を、1本のタイムラインで見る「inflight」が公開された。aryanさんの投稿。
+2126433856370638952,2026-11-29T08:57:00+09:00,likes,opencode,https://x.com/opencode/status/2126433856370638952,"you can now try an early version of OpenCode Rune
+
+this is the next version of our desktop app built with our native app framework
+
+no electron so it's quite snappy
+
+[github.com/anomalyco/open…](https://github.com/anomalyco/opencode-rune#try-the-dev-build)",OpenCode が Electron をやめ、自作の Rust 製ネイティブ UI「Rune」でデスクトップ版を作り直している。公式と Camille Rouxさんの投稿。
+2126398969391804606,2026-11-29T08:57:00+09:00,likes,tegnike,https://x.com/tegnike/status/2126398969391804606,これやべえ発明かもしれん,AI エージェントの承認を「Tinder 式スワイプ」でさばく UI が話題。ニケちゃんさん（@tegnike）ら。
+2126711035625431477,2026-11-29T07:54:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2126711035625431477,Hugging FaceのGGUFモデルが汚染されていたというお話。GLM高いから、ローカルで動かしたいけどこういうのあるから怖いんだよなあ。ついに侵害の事例出てきたか。LLMになんかの拍子にキー投げるの埋め込まれても、ちゃんとリスク認識してないと防御策取れないですからね,"connect24hさんが StudioYebisuさんらの投稿を引用。「公開モデル 3,273,389件を11/26にスキャンして、悪性のGGUFが5件見つかった」とのこと。11/27時点のダウンロードは計2,428回（回数であり人数ではない）。確認時点では5件とも無効化されていた。代表例は Mir2k/Huihui-Qwen3.5-9B-abliterated-GGUF。公式の声明文やCVEは見つかっていない。私の見方では、教訓は「モデルファイルは、実行しなくてもテンプレート経由で危険になりうる」。"
+2126617490184876487,2026-11-28T19:54:00+09:00,timeline,SakanaAILabs,https://x.com/SakanaAILabs/status/2126617490184876487,"The Agentic Scientist: Orchestrating Coding Agents for Automated Scientific (Co-)Discovery
+
+Paper walkthrough: [youtu.be/JKcPclh4lEo](https://youtu.be/JKcPclh4lEo)",Sakana AI 公式。以前お伝えした AI Scientist-v2（r11_scientist）の次の世代で、別件。論文の解説動画も案内されている。
+2126586743113781673,2026-11-28T17:50:00+09:00,timeline,kagoya_inc,https://x.com/kagoya_inc/status/2126586743113781673,"【障害情報のお知らせ】
+11月28日15時20分頃より、当社サーバーに接続できない障害が発生しており、復旧対応を進めております。 当社Webページ、サポートサイト、お知らせページにも接続できない状態となっております。 お客様にはご迷惑をおかけしており、誠に申し訳ございません。",カゴヤ・ジャパンで、本日15時20分ごろからサーバーに繋がらない障害。公式サイトやサポート、お知らせページも開けないと公式が書いている。あんぱんみゃんさんや小笠原村観光協会なども反応。
+2126586145819812050,2026-11-28T17:50:00+09:00,timeline,GithubProjects,https://x.com/GithubProjects/status/2126586145819812050,OpenGame turns your local coding agent into a game studio: remix one of 25 playable templates into your own mini-game and publish it.,手元のコーディングエージェントを、ゲーム作りのスタジオとして使うオープンソースの「OpenGame」が紹介されている。GitHub Projects Communityさん。
+2126440485128454338,2026-11-28T13:54:00+09:00,likes,midudev,https://x.com/midudev/status/2126440485128454338,"Google tiene una skill oficial llamada /migrate-to-rust, que te ayuda a pasar sistemas legacy a Rust.
+
+[github.com/google/skills/…](https://github.com/google/skills/tree/main/skills/developers/migrate-to-rust)",Google 公式の Skill「migrate-to-rust」で、古いコードを安全な Rust に移す手順が公開されている。Miguel Ángel Duránさん（@midudev）が紹介。
+2126306188342215156,2026-11-28T13:54:00+09:00,likes,kkkkk2367,https://x.com/kkkkk2367/status/2126306188342215156,"俺も出来た！！！！！
+
+割引率凄いことになったwwwww
+9800X3Dも安いwww
+
+[link.amazon/B0679auPD](https://link.amazon/B0679auPD) #ad",ガジェット太郎さん（@kkkkk2367）が、Amazon のセールで割引が重なった、と報告している。
+2126288175949816278,2026-11-28T13:54:00+09:00,likes,cu30rry_,https://x.com/cu30rry_/status/2126288175949816278,"Skillの改善で、複数のSkillを1つにまとめるのは今すぐやめてください
+
+統合は品質を下げ、コストも上げてしまいます
+必要なのはコンテキストウィンドウを意識したSkillの設計です
+
+実際に、Together AI が、自社の Skill を調査したデータで、これが裏付けられている
+
+・14個の Skill のときは合格 90%、1つにまとめたバージョンは 75%で、コストも2倍になった
+
+品質を下げ、コストを上げた原因はコンテキストウィンドウの圧迫による推論コストが増えたことです
+
+最初の統合では、約1万4千字のSkill（ルーター）を毎回読ませていたために、粗悪なSkillになってしまった、と報告されています
+
+実際に、Skillを6千字未満にして薄い目次を置くだけにしたら、72回中70回の合格という目に見えた改善が示されています
+
+pstack の /poteto-mode が Playbook・Principle を全部読み込まず、一覧と起動条件だけを持っているのも同じ理由と言えます
+
+ここで重要なのは、それくらい、エージェントにとってコンテキストウィンドウの空き容量は推論の質（パフォーマンス）を大きく左右するものだということです
+
+Skill が肥大化しそうなら、コンテキストウィンドウを守ることを意識して、以下をすると良さそうです
+- 決定論的な部分をScript に切り出す
+- Principle のように薄いリファレンスと起動条件を持たセル
+
+また、モデルが更新されたり、繰り返し間違えたり、意図通り動かないことが2回以上続く場合も、Skill を見直す良い機会だと思います
+
+[together.ai/blog/how-we-do…](https://www.together.ai/blog/how-we-do-agent-evals-at-together-ai)",kaitoさん（@cu30rry_）が「複数の Skill を1つにまとめるのは今すぐやめてください」と書いているが、根拠にしている Together AI のデータを読むと、結論はもう少し違う。
+2126515493905527152,2026-11-28T12:55:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2126515493905527152,"辻さんの講演資料が公開
+
+> 利用者がプロンプトを入力する前に、AIコーディングエージェント上で攻撃者のコードが実行される「Agent2Shell」について、CODE BLUE 2026の講演",プロンプトを打つ前に、AIコーディングエージェント上で他人のコードが動きうる、という「Agent2Shell」の講演資料が公開された。connect24hさんが Ikotas Labs の投稿を紹介。
+2126512403848343835,2026-11-28T12:55:00+09:00,timeline,MacopeninSUTABA,https://x.com/MacopeninSUTABA/status/2126512403848343835,"「ワークフローからハーネスへ — Web フレームワークの作者たちが AI エージェントに向かう理由」が有益。
+
+Gatsby、Next.js、Astroの作り手たちが、なぜ今エージェントを作るのか。「Agent = Model + Harness」。
+
+抽象化の重心は処理の流れから、状態・権限・安全性・継続実行を支える足場を学べる。
+
+こちら👉
+[speakerdeck.com/azukiazusa1/sl…](https://speakerdeck.com/azukiazusa1/slide-ca142a4a-9ec4-4750-91c1-07892c44a423)",「ワークフローからハーネスへ」——Web フレームワークの作者たちが、エージェントの実行基盤を作り始めている、という話。かずなりさん（@MacopeninSUTABA）の投稿。
+2126280678740480100,2026-11-28T12:55:00+09:00,likes,shirokuma_jp_,https://x.com/shirokuma_jp_/status/2126280678740480100,"本当に
+ANTHROPIC社から
+2万ドル入ってきました🙏
+
+ちょっとずつ優勝した実感が出てきてます
+
+実はちゃっかりUltraユーザーです🙇🏻‍♂️",Anthropic の日本ハッカソンで優勝した Tatsuさん（@AIしろくまファクトリー、@shirokuma_jp_）が、「2万ドル入ってきた」と報告。
+2126505737388253633,2026-11-28T11:52:00+09:00,timeline,Dstudio_ai,https://x.com/Dstudio_ai/status/2126505737388253633,"きたあああああ
+これを待っていた！！！！
+きゃらくるアプデせねば",3D生成の Tripo が、公式の MCP サーバー「Tripo Studio MCP」を公開。ブラウザの OAuth でつなぎ、APIキーは不要。Dstudio_aiさんと公式 @tripoai の投稿。
+2126497365364478120,2026-11-28T11:52:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2126497365364478120,"なにこれ。Claudeとcodexの中の人、ここまで忖度してくれるのwww
+
+>主がゲームやってたらGPU負荷かけないようにする",とびゃさん（@public_tobya）が、頼んでいないのに Claude や Codex が実行中のプロセスを見に行き、「ゲームをしているから GPU に負荷をかけないように」とエージェント同士でやり取りしているのを見た、と書いていた。connect24hさんが紹介。
+2126430330332803182,2026-11-28T11:52:00+09:00,timeline,saji46665,https://x.com/saji46665/status/2126430330332803182,"Muse charm出るらしいが
+M5stackでいい様な気も...
+音声でmuseにプロンプト打てるし
+他にも自分で電車の時刻表入れたりたまごっちモドキも作れるし
+
+ん、、、
+Musecharm 300ドル
+M5Stack          50ドル
+今のうちに買い占めとけば転売できる説あるか？",さじこさんが、報道されている Muse Charm（300ドル）と、自分で Muse につないだ M5Stack（50ドル）を比べている。
+2126477025942843768,2026-11-28T09:53:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2126477025942843768,これいいな。帰ったら常設の弁当箱PCにAntigravity入れてみよう。agyしか使ってなかっし、そろそろ触ってみても良いかも。,Antigravity の Remote Control は Google 公式の機能。スマホから操作できるということは、同じ Google アカウントが、起動中の手元のパソコンへの入口になる。以前お伝えしたリモートエージェント（r34_1）とは別。connect24hさんと sora_bizさんの投稿。
+2126472624822006175,2026-11-28T09:53:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2126472624822006175,"Grok botと、なにが違うんだ？と見えると思うので整理。
+見た目は確かに「賢いbot＋ハーネス」に見えるけど、中身はかなり違う。
+単体のGrok的なbotや普通のハーネスは、一つの会話の中で順番にツールを叩く形。ログも権限もコンテキストも一箇所に集まるから、CSIRT的にはまだ「監視しやすい」。一方、Gemini 4 Neonの/swarmは名前付きの独立エージェントたちがgit worktreeで隔離されながら並列で動き、共有メッセージボードでやり取りして、Verifierが別でチェックする。コーディネーターは基本コードを書かない。これが公式ドキュメントでも明記されてるポイントだ。
+
+CSIRT目線で言うと、ここが一番効く違い：
+•単体エージェントは「暴走したら即止めやすい」
+•スウォームは「誰が何をどこまでやって、どこでインジェクションが伝播したか」の追跡が急に難しくなる。DeepMind自身の研究でも、エージェントを複数協調させるとプロンプトインジェクションの突破率が上がるケースが報告されてる。
+ 結局「見た目が似てる」のは正しい。でもCSIRTが本当に気にするのは「何体のAIが、どんな権限で、どの範囲のコードに手を入れられるか」。単体は「一人の新人」、スウォームは「新人チーム＋会議＋査読者」。会議が増えると、セキュリティ会議も増えるんだよね。
+
+公式の/swarmドキュメントも合わせて見るのがおすすめ： [antigravity.google/docs/swarm/](https://antigravity.google/docs/swarm/)",複数のエージェントを並列で動かす Antigravity の /swarm は、1体のときより動きの追跡が難しくなる。ただし「Google の17ページPDF」は、Google の資料ではなさそう。connect24hさんが紹介。
+2126425083334070457,2026-11-28T09:53:00+09:00,likes,GithubProjects,https://x.com/GithubProjects/status/2126425083334070457,"phone-harness lets Claude Code or Codex operate a real iPhone or Android, so it can amaze you.
+Explore it here:
+[osp.fyi/phone-harness](https://osp.fyi/phone-harness)",エージェントに本物のスマホを操作させるツール phone-harness（phone-harness/phone-harness、MIT、Python）。GitHub Projects Communityさんが紹介（公式ではなく UNOFFICIAL）。初期設定のままだと、タスクの中身が外部に送られる。
+2126333686866166150,2026-11-28T09:53:00+09:00,likes,aono_masa,https://x.com/aono_masa/status/2126333686866166150,"Copilot ChatはZip出力はできても、入力ができないのが不便だったのですが、拡張子を*.zipから*pyに変更すると入力できる、というのを教えてもらいました。
+（理屈は全くわかりませんが、ちゃんとZip呼び出してくれます）
+
+入力ファイル数制限も相当緩和されるのありがたい！！
+#なんでもCopilot",masahiroさん（@aono_masa）の投稿。Copilot Chat で「.zip を .py に改名すると上げられる」という話。ハッシュタグから見て Microsoft 365 Copilot Chat の話だと思われる（私の見方です）。公式の対応形式に .py はあり、.zip は一覧にない。
+2126306854909472931,2026-11-28T09:53:00+09:00,likes,SOU_BTC,https://x.com/SOU_BTC/status/2126306854909472931,"【速報】🇯🇵 Sakana AI、防衛特化の子会社を設立
+
+・社員を日本国籍保有者に限定
+・AIモデルを国内で運用し、機密情報の国外流出を防止
+・防衛省からの受注獲得を目指す",Sakana AI が防衛に特化した子会社「Sakana Defense」を11/27に設立。日経によると、社員は日本国籍に限り、AI モデルは国内で運用して機密情報が国外に出ないようにし、防衛省からの受注を目指す。社長は伊藤錬さんが兼務。SOU⚡️さんが紹介。
+2125804745386541155,2026-11-28T09:53:00+09:00,likes,ClaudeCode_love,https://x.com/ClaudeCode_love/status/2125804745386541155,"Anthropicのチームは、自分たちのClaude Codeの設定やスキルをGitHubに無料で置いている。
+なのに空のチャットから始める人がまだ多い、と海外の投稿者が指摘し、7つのリポジトリをまとめた投稿が話題に。
+全部、GitHubのanthropicsアカウントで公開されている👇
+
+①claude-code-playground—Anthropicの開発者向けチームが実際に使っているフック・CLAUDE.md・settings.jsonの例
+②skills—Word・PDF・スライド・表計算を作るスキルの中身。スターは20万超え
+③claude-plugins-official—公式のプラグイン一覧。Telegramから自分のClaude Codeに話しかけられる物も
+④launch-your-agent—やりたいことを聞き取り、自分用のエージェントを立ち上げて定期実行まで。APIキーは自分のものを使う
+⑤knowledge-work-plugins—営業・マーケ・財務・法務などの仕事をClaude Coworkに任せるプラグイン
+⑥claude-quickstarts—サポート対応のボットや財務データ分析のアプリを、丸ごとコピーして始められる
+⑦prompt-eng-interactive-tutorial—Anthropic自身が作ったプロンプトの講座
+次のプロジェクトは、空のチャットでなく、この7つのどれかをコピーして始めるのが近道。
+この7つは、Anthropicの中で実際に使われているやり方の一部。社内の運用ルールまで知りたい人は、
+Anthropicのベストプラクティスをまとめたこの記事が参考になる👇",Anthropic の7つの公開リポジトリはどれも実在し、Copilot CLI からもそのスキルを読める。元は Argonaさん、紹介は Claude Code Studioさん。skills（Word・PDF・スライド・表計算向け）など、スター数は確認時点のもの。
+2126416223592473046,2026-11-28T07:56:00+09:00,timeline,rauchg,https://x.com/rauchg/status/2126416223592473046,"[unkernel.dev](https://unkernel.dev) is absolutely unreal. It runs a full Linux kernal and distro in a browser tab. No tricks. The full thing. It can run coding agents, it can even run Chrome inside Chrome 🤯 and it's… fast!?",Vercel CEO の Guillermo Rauchさんが、Linux カーネルそのものを WebAssembly にした「unkernel」を紹介。ブラウザのタブ上で Debian が動き、コーディングエージェントも動いて速い、と動画付きで unkernel.dev を案内。Brendan Eichさんも反応している。
+2126357510768804070,2026-11-28T07:56:00+09:00,timeline,kun432,https://x.com/kun432/status/2126357510768804070,netkeibaもやられたか,"ネットドリーマーズが11/27に発表。11/25に管理システムの一部への不正アクセスを検知し、会員情報などが外部に取得された形跡を確認。会員情報 46,738件（ユーザーID、ログインID、メール、ハッシュ化されたパスワードなど）と、「ウマい馬券」の利用情報 49,361件。うち61件はパスワードがハッシュ化されていなかった。侵入経路は非公表。kun432さんが「netkeibaもやられたか」と反応。"
+2126303826214793459,2026-11-27T22:46:00+09:00,timeline,GHCopilotLog,https://x.com/GHCopilotLog/status/2126303826214793459,"🚀✨ Copilot CLI v1.0.117 released!
+
+43 features & enhancements in this release
+
+Top features:
+• Add [sandbox.userPolicy.network](http://sandbox.userPolicy.network).extraCaCertificates to trust custom CA certificates for sandboxed commands through TLS-intercepting proxies 🔒
+• Introduce explicit tool exposure for custom agents to opt in to tools
+• Approving an MCP server's tools no longer approves Copilot built-in requests, isolating permission scopes
+• Starting in autopilot now asks before launching each extension instead of denying all automatically
+• Restore original binary skill assets when rejecting a Forge draft and preserve subsequent edits
+• /mcp search now explains why a registry server can't be installed instead of an endless spinner
+• Quit local CLI session with /exit or Ctrl+D discards queued prompts ensuring clean exit
+• Copilot CLI starts without plugins if config.json can't be read or parsed, preserving the file
+• Match MCP server names case-insensitively in /mcp commands and --disable-mcp-server with exact match priority
+• Resume shared sessions when model unavailable to choose a different model using /model
+
+Enhancements:
+• Fix Page Down stalling at pinned prompt in 10-row terminals with tabs enabled
+• Copilot voice input uses recognizable CLI name in Windows microphone privacy settings 🎙️
+• Prevent repeated notices about organization-required plugins on session resume or auth refresh
+• Built-in searches tolerate flags and path lists sent as text without failure
+• PowerShell hooks on Windows preserve native program exit codes properly
+• Show error instead of silently switching providers when pinned model is unavailable
+• Announce new session checkpoint only after automatic compaction if checkpoint saved
+• Trusting folder for current session reloads MCP servers once with single reload summary
+• On Linux, accept keyboard input again if interactive shell opened with $ is killed
+• Subagents respect tool list in custom agent file even if no prompt provided
+• Load connected Copilot Connectors on CLI resume while GitHub sign-in finishes
+• Background agents continue conversations after CLI restart and session resume
+• Pressing Enter multiple times on folder trust prompt reloads plugins once, avoiding repeated restarts
+• Subagent details in /tasks show reasoning effort even if requested level unsupported
+• Running tasks in /tasks stay on one line with visible spinners in narrow terminals
+• Successful non-interactive CLI runs exit with code 0 when session write temporarily fails but final save succeeds
+• Keep existing repository settings files read-only for sandboxed commands and agent edits in writable Git worktrees on macOS and Linux
+• Git commits, branch creation, and stashing work again in linked worktrees writable by Copilot CLI sandbox
+
+Bug fixes:
+• Stop child processes of a GITHUB_ASKPASS sign-in helper on timeout on Linux and macOS
+• Fix indexed search results when using regular expressions joining alternative groups
+• Stopping Copilot CLI in ACP mode with Ctrl+C no longer reports false shutdown error or exits with failure
+• Answering a permission prompt keeps composer draft unchanged
+• Remove extra blank lines below completion prompts
+• On Linux, fix keyboard input loss if interactive shell opened with $ killed
+• Fix forked extensions only starting if launch already approved by flags or saved approvals
+
+Misc:
+• copilot help extensions clarifies usage: own extensions not implied, plugin extensions load with -p only if approved
+• Use single line spinner visualization improvements for task runs in terminals
+• Document improved error handling when registry server installation fails
+• Harden repo linked worktree write permissions handling for sandboxed CLI commands
+• Misc cleanups and text clarifications in CLI summaries and prompts
+
+[github.com/github/copilot…](https://github.com/github/copilot-cli/releases/tag/v1.0.117)
+
+#GitHubCopilotCLI",非公式の要約ボット @GHCopilotLog が紹介。中身は公式の Copilot CLI v1.0.117 と Copilot SDK v2.0.4（どちらも11/27）。権限の範囲を細かく分ける更新が目立つ。
+2126301955610034302,2026-11-27T22:46:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2126301955610034302,なんでや！わいのMuseたん、なんで両方とも国内なん。,炎鎮さん（@super_bonochin）によると、Muse のクラウドブラウザには Environment 1 と 2 の2系統があり、片方はデータセンター系、もう片方は家庭向けブロードバンドの出口で、明示すれば選べる。この方の環境では後者は国内の KDDI 回線。Amazon や X は家庭向け回線でも弾かれた、とも。connect24hさんが「なんで両方とも国内なん」と引用。
+2126289403836613070,2026-11-27T21:53:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2126289403836613070,"うむ。大変ですね。(もう、あんまり驚かない
+GMOペパボ「ロリポップ！」にサイバー攻撃、51万6,564件の顧客情報漏洩　Basic認証などのパスワードを平文保存、退会者情報も残存 [rocket-boys.co.jp/security-measu…](https://rocket-boys.co.jp/security-measures-lab/gmo_pepabo_lolipop_data_breach_516564_202611/)","GMOペパボが、ロリポップ！とその関連サービスで不正アクセスがあり、顧客情報 516,564件が漏えいしたと発表。11/24にデータ分析基盤の監査ログで不審なダウンロードを見つけ、内部システム経由で持ち出された。氏名、郵便番号、都道府県、メールアドレス、一部の生年月日が対象。会社が仮に設定した FTP・WebDAV の初期パスワードや、利用者が設定した Basic認証の ID・パスワードは、公式Q&Aで平文保存と認めている。connect24hさんが紹介。"
+2126286672157606245,2026-11-27T21:53:00+09:00,timeline,GithubProjects,https://x.com/GithubProjects/status/2126286672157606245,"An open-source recorder that approves or blocks each AI agent tool call before it runs.
+
+Tracekit signs every action into a log the agent can't alter, so anyone can verify offline what it did.
+
+Explore it here:
+[osp.fyi/tracekit](https://osp.fyi/tracekit)",エージェントのツール呼び出しを、実行前に許可・拒否し、改ざんできない署名付きログに残す OSS「Tracekit」（Cygnux-Labs/Tracekit、MIT、1.8.0）。承認はその引数で1回だけ有効。呼び出しと判断、結果は、エージェントから手が届かない署名者がハッシュチェーンに署名して残す。考え方は Certificate Transparency 方式。osp.fyi と GitHub Projects Community さんが紹介。
+2125966125762752682,2026-11-27T21:53:00+09:00,likes,_3912657840,https://x.com/_3912657840/status/2125966125762752682,"こんなに早くcomputer useできるモデルがあったら欲しいな〜
+カーソル10個くらい出てるじゃん",角煮星丸さんが、映像ディレクターの el.cineさん（@EHuanglu）の「AI just killed my 14yrs video editing experience」などを引用。「こんなに早く computer use できるモデルがあったら欲しい」「カーソル10個くらい出てる」と書いている。本文にツール名やモデル名はなく、サムネイルには「剪映小助手」や Hermes Agent の教材映像が見える。実際の computer use なのか演出なのかは、映像を見ていないので判断できない（私の見方です）。
 2126270564939796622,2026-11-27T20:49:00+09:00,timeline,lumin,https://x.com/lumin/status/2126270564939796622,来週　Satoki 警報かな。,luminさんが Satokiさん（Ikotas Labs）の「もっとヤバい脆弱性が控えているのでご準備を」を引用して紹介。Ikotas Labs の11/27の発表によると、未修正のマルチコア Linux へ外から TCP で通信するだけで、ログインや認証なしにカーネルがパニックを起こしてホスト全体が止まる可能性がある。IPv4 と IPv6 の両方。同じ不具合は先に Hyunwoo Kim さんが「NoisyTCP」として公表済みで、Satokiさんは独立発見と認めている。直し方は安定版なら 6.12.117、6.18.63、7.3.4 以降。Debian Bookworm の 6.1.192-3 は修正済み。インターネットに直接出している VPS やコンテナのホストなら、直った版へ更新して再起動しておくのがよさそう。Satokiさんの「もっとヤバいのが控えている」は、中身はまだ出ていない。
 2126258762705142035,2026-11-27T19:47:00+09:00,timeline,koduki,https://x.com/koduki/status/2126258762705142035,なにこれ、ヤバい！,紅月さんが、光輝さん（株式会社Spacial代表）の投稿を「なにこれ、ヤバい！」と引用。声でモデルの操作やアプリの説明を頼める、という約3分8秒の動画付きデモ。渡していない情報も話しているので、見た目やファイル名からも判断しているようだ、とのこと。Gemini Live API には会話の途中で関数を呼ぶ仕組みがあり、このデモもそれに近い使い方だと思う（私の推測です）。XREAL AURA は Android XR を載せた有線のXRグラスで、日本の予約は11/2から、国内の発売開始予定は11/27。渡していない情報まで手がかりにして話すのは便利な半面、エージェントに見せる情報の範囲は設計の段階で決めておいた方がよさそう（私の見方です）。
 2126168368843784377,2026-11-27T17:52:00+09:00,likes,figurefig,https://x.com/figurefig/status/2126168368843784377,"@bunakino_game 絶対にP2S

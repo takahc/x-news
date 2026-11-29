@@ -1,5 +1,1210 @@
 [
   {
+    "id": "2126861223832752571",
+    "cardId": "r38_373",
+    "datetime": "2026-11-29T11:52:00+09:00",
+    "postedAt": "2026-11-29T11:10:05+09:00",
+    "source": "timeline",
+    "title": "スイッチサイエンスの公式「商品情報 MCP」を、Muse につないでみた、という報告です。",
+    "summary": "GOROmanさんが、スイッチサイエンスの公式「商品情報 MCP」（開発テスト中）を Muse のカスタムコネクタでつないでみた、と報告。スキル URL を読ませる方法と、/mcp に OAuth で直接つなぐ方法がある。OAuth は利用規約への同意のためだけで、会員登録やログインは不要、と公式ページにある。",
+    "tweetId": "2126861223832752571",
+    "tweetIds": [
+      "2126861223832752571"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/GOROman/status/2126861223832752571",
+    "author": {
+      "handle": "GOROman",
+      "name": "NULL=RUN"
+    },
+    "via": null,
+    "text": "Switch Science のMCP SeverにMuseのコネクタで繋いでみた\nカスタムコネクタ",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYQg89ubsAAHNqw.jpg"
+      }
+    ],
+    "deepDive": "#スイッチサイエンスの公式「商品情報 MCP」を、Muse につないでみた、という報告です。\n**タイムラインから：スイッチサイエンスの公式「商品情報 MCP」を、Muse につないでみた、という報告です。**\n[GOROmanさん（@GOROman）の投稿](https://x.com/GOROman/status/2126861223832752571)（11/29 11:10、日本時間）と、その直後の[続き](https://x.com/GOROman/status/2126862819295649852)（11:16、日本時間）です。経歴には ex-Meta、ex-Oculus とあります。電子部品のスイッチサイエンスが、商品情報を調べられる MCP を、開発テスト中の公式サービスとして出しており、Muse のカスタムコネクタで実際につないで試しています。\n\n[公式ページ](https://switch-science-products-test.sgk-59d.workers.dev/)によると、使い方は2通りです。スキル URL を AI に読ませる方法と、'/mcp' に OAuth で直接つなぐ方法です。OAuth は利用規約への同意のためだけで、会員登録やログインは不要、と書かれています。本店サイトには [agents.md](https://www.switch-science.com/agents.md) もあります。\n\n注意点として、保存された検索履歴は利用者が削除できない、と明記されています。営業機密や未公開の設計、個人情報は、検索語や評価コメントに入れないよう注意書きがあります。また、仕様は「出典と照合して整理したもの」で、全仕様の確認完了や実機での検証済みを意味しない、とも書かれています。\n\nEC 事業者が、人向けのサイトと並べて、エージェント向けの MCP やスキル、agents.md を出す、日本での早い例だと思います。",
+    "followUps": []
+  },
+  {
+    "id": "2126631855810306494",
+    "cardId": "r38_372",
+    "datetime": "2026-11-29T11:52:00+09:00",
+    "postedAt": "2026-11-28T19:58:39+09:00",
+    "source": "likes",
+    "title": "無料のパーソナル AI エージェントを、BAN 覚悟の「使い捨て」にして使う、という話です。",
+    "summary": "miinさん（@DropMiin）。無料のパーソナル AI エージェントにあまり自分の情報を結びつけずリサーチさせ、結果は自分宛てのメールで受け取り、メインの Muse に読み込ませる、BAN 覚悟の「使い捨て」運用。出てくるのは Cue やピクル（Pickle）など。Claude Duet は「詳細は以前お伝えしたとおり」という参照のみ。ここが一番弱いところだと思う（私の見方です）。",
+    "tweetId": "2126631855810306494",
+    "tweetIds": [
+      "2126631855810306494"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/DropMiin/status/2126631855810306494",
+    "author": {
+      "handle": "DropMiin",
+      "name": "miin l 本体"
+    },
+    "via": null,
+    "text": "おそらく、わたししかやっていないパーソナルAIエージェントの活用法です\n\nいま無料で使えるパーソナルAIエージェントがいくつかあります。私はそれらを鉄砲玉として使っています\n\n使っているのはCue（中国）、ピクル（韓国）、Claude Duetなど。\n\n鉄砲玉エージェントはBAN覚悟です。自分の情報はあまり紐付けず、リサーチや作業をさせます。当然、Museには繋がりません。だから作業の結果はメールで自分に送ってMuseに読み込ませています。\n\nメインのトークンが減らないし、それぞれの国のリサーチ深掘りができて最高なんです✨",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYNQZqJaEAAUCqA.jpg"
+      }
+    ],
+    "deepDive": "#無料のパーソナル AI エージェントを、BAN 覚悟の「使い捨て」にして使う、という話です。\n**いいねから：無料のパーソナル AI エージェントを、BAN 覚悟の「使い捨て」にして使う、という話です。**\n[miinさん（@DropMiin）の投稿](https://x.com/DropMiin/status/2126631855810306494)（11/28 19:58、日本時間）です。Muse や Claude の活用例を発信している方で、無料のエージェントにあまり自分の情報を結びつけずリサーチさせ、結果は自分宛てのメールで受け取り、メインの Muse に読み込ませる、としています。メインの利用枠も減らない、と書いています。\n\n出てくるツールは次のとおりです。\n\n- **Cue：** Manus の製品で、チームは中国、海外向けに出ています。早期アクセス中は無料ですが、いつまで無料かは公式に公表されていない、と[起剖の解説](https://www.qipou.com/cue/)にあります。\n- **ピクル（Pickle）：** 米国のスタートアップ Pickle, Inc. の製品です。[EDAILY（11/25）](https://ja.edaily.co.kr/news/eda202611255107/)によると、韓国でレストランへの電話予約や KTX の予約を代行し、同社は約40日で月間約40万人が使っていると回答しています。自律度は「最小・中・最高」の3段階で、設定が「中」のときは、電話の発信や決済など取り消しにくい操作に事前承認が必要です。\n- **Claude Duet：** Anthropic の能動型エージェント（研究プレビュー）です。詳細は以前お伝えしたとおりです。\n\n秘密を持つメインのエージェントと、外部を調べる使い捨てのエージェントを分けるのは、権限の分け方としては理にかなっています。ただ、「メールで渡して Muse に読ませる」部分は、外部のエージェントが拾った文章が、そのままメインに入る経路になります。プロンプトインジェクション対策としては、ここが一番弱いところだと思います（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2126814393380053006",
+    "cardId": "r38_371",
+    "datetime": "2026-11-29T08:57:00+09:00",
+    "postedAt": "2026-11-29T08:04:00+09:00",
+    "source": "timeline",
+    "title": "LayerX の「AI Agent を支えるデータ基盤」登壇資料です。",
+    "summary": "LayerX の「AI Agent を支えるデータ基盤」登壇資料。かずなりさん（@MacopeninSUTABA）。brief に出ていた LayerX のタイムライン投稿と同じ。",
+    "tweetId": "2126814393380053006",
+    "tweetIds": [
+      "2126814393380053006"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/MacopeninSUTABA/status/2126814393380053006",
+    "author": {
+      "handle": "MacopeninSUTABA",
+      "name": "かずなり | 生成AI活用術"
+    },
+    "via": null,
+    "text": "「LayerXにおけるAI Agentを支えるデータ基盤のアーキテクチャと設計思想」が有益。\n\n行動指針「Bet AI」が全社に定着し、社内AI利用は月間数千億トークン規模へ。内製MCPサーバ「Shepherd」まで含め、AI Agentが能力を100%発揮するための基盤づくりを学べる。\n\nこちら👉\n[speakerdeck.com/civitaspo/the-…](https://speakerdeck.com/civitaspo/the-architecture-and-design-philosophy-of-the-data-platform-for-ai-agents-at-layerx)",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYGOJmQbsAAHm9x.jpg"
+      }
+    ],
+    "deepDive": "#LayerX の「AI Agent を支えるデータ基盤」登壇資料です。\n**タイムラインから：LayerX の「AI Agent を支えるデータ基盤」登壇資料です。**\n[かずなりさん（@MacopeninSUTABA）の投稿](https://x.com/MacopeninSUTABA/status/2126814393380053006)（11/29 08:04、日本時間）です。LayerX の civitaspo さんが「アーキテクチャカンファレンス 2026」（11/26）で発表した[登壇資料](https://speakerdeck.com/civitaspo/the-architecture-and-design-philosophy-of-the-data-platform-for-ai-agents-at-layerx)で、スライドの本文はこちらからは直接読めませんでした。投稿によると、社内の AI 利用は月に数千億トークン規模で、内製の「Shepherd」も含めた基盤づくりの話だ、とのことです。[LayerX の note](https://note.layerx.co.jp/n/ne3678df21488)によると、Shepherd は、社内の Google や Notion、Snowflake などに AI が安全につながる MCP 基盤を備えた、社内向けデスクトップアプリです。",
+    "followUps": []
+  },
+  {
+    "id": "2126799645506478527",
+    "cardId": "r38_366",
+    "datetime": "2026-11-29T08:57:00+09:00",
+    "postedAt": "2026-11-29T07:05:24+09:00",
+    "source": "likes",
+    "title": "Vercel 製「UI SDK」で、エージェントが表を一発で作れた、という投稿です。",
+    "summary": "Vercel 製「UI SDK」で、エージェントが表を一発で作れた、という投稿。CodeHagenさん。",
+    "tweetId": "2126799645506478527",
+    "tweetIds": [
+      "2126799645506478527"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/CodeHagen/status/2126799645506478527",
+    "author": {
+      "handle": "CodeHagen",
+      "name": "CodeHagen"
+    },
+    "via": null,
+    "text": "This is made with @uisdk and its insane 🤯\n\nI have had two times \"wow\" moments as a developer.\n\nThe first was when @shadcn came out.\nThe second one was today with @uisdk\n\nThe best part: IT JUST WORKS!\nI literally just let the agent rip, and it built this entire table.\n\nNo fighting the UI. No endless tweaking.\n\nIt. Just. Works.\n\nI'm genuinely blown away 🤯\n\nVideo not perfect, im just stocked for this. Enjoy",
+    "images": [
+      {
+        "type": "video_preview",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2126799623461142529/img/KbGds8iWN9ejUIn8.jpg"
+      }
+    ],
+    "deepDive": "#Vercel 製「UI SDK」で、エージェントが表を一発で作れた、という投稿です。\n**いいねから：Vercel 製「UI SDK」で、エージェントが表を一発で作れた、という投稿です。**\n[CodeHagenさん（@CodeHagen）の投稿](https://x.com/CodeHagen/status/2126799645506478527)（11/29 07:05、日本時間）です。プロフィールには、Docdir を Visma に売却した、とあります。「shadcn 以来の “wow”。エージェントに任せたらテーブル全体を作ってくれた」と書いています。実体は [vercel-labs/ui](https://github.com/vercel-labs/ui)（Apache-2.0、スター約7,890）です。",
+    "followUps": []
+  },
+  {
+    "id": "2126710375156461901",
+    "cardId": "r38_361",
+    "datetime": "2026-11-29T08:57:00+09:00",
+    "postedAt": "2026-11-29T01:10:40+09:00",
+    "source": "likes",
+    "title": "「Addy Osmani の41分ワークショップ」は実在の講演ですが、煽り文句は盛りすぎです。",
+    "summary": "「Addy Osmani の41分ワークショップ」は実在の講演だが、煽り文句は盛りすぎ。Sownjuさんの投稿。",
+    "tweetId": "2126710375156461901",
+    "tweetIds": [
+      "2126710375156461901",
+      "2124105677748527453"
+    ],
+    "quoteTweetId": "2124105677748527453",
+    "url": "https://x.com/Sownjuinho/status/2126710375156461901",
+    "author": {
+      "handle": "Sownjuinho",
+      "name": "Sownju"
+    },
+    "via": null,
+    "text": "This is f*cking insane. Anthropic engineer, Addy Osmani (ex-Google):\n\n\"I make AI agents write code that doesn't break, and that's why Google pays me $500K–$1.2M a year\"\n\nIn a 41-minute workshop, he shows how to build that system from scratch\n\nPrompts → Agent Skills → Harness → Agents That Ship Without You\n\nIt starts with a vague idea: the agent interviews you and comes back with 3 directions. Then it locks the spec, success criteria and open questions before writing a single line\n\nEvery task is small, with its own acceptance criteria and a list of files it's allowed to touch. The agent builds test-first, so nothing that already works breaks\n\nAt the end, it opens the app in a browser, checks security and simplifies its own code\n\nHe open-sourced all 24 skills, and the repo is close to 100K stars. Google calls this \"agentic engineering\"\n\nMost people spend weeks building this by hand. You don't have to\n\nBookmark it and watch it tonight\n\nThen read the full Opus 5.5 harness engineering guide below ↓",
+    "images": [
+      {
+        "type": "video_preview",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2126703161989545985/img/d2aO2lskuAmwZ3cv.jpg"
+      }
+    ],
+    "deepDive": "#「Addy Osmani の41分ワークショップ」は実在の講演ですが、煽り文句は盛りすぎです。\n**いいねから：「Addy Osmani の41分ワークショップ」は実在の講演ですが、煽り文句は盛りすぎです。**\n[Sownjuさん（@Sownjuinho）の投稿](https://x.com/Sownjuinho/status/2126710375156461901)（11/29 01:10、日本時間）です。「Anthropic のエンジニア Addy Osmani が、エージェントに壊れないコードを書かせる仕組みを41分で解説」という紹介で、元は Microsoft Build 2026 のセッション「[Agent Skills | LIVE150](https://www.youtube.com/watch?v=Q6LR0mXArIQ)」とされています。動画は見ていません。\n\n[本人の経歴](https://addyosmani.com/bio/)では、2026年に Anthropic の Member of Technical Staff として Claude Code を担当し、それ以前は Google に14年以上在籍して、Google Cloud AI の Director も務めていた、とあります。紹介にある年収の数字は、確認できませんでした。[addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) のスターは現在約12.1万です。「人なしで出荷」は煽りに寄っています。仕様を固めてから小さく実装する、という型自体は、長時間の自律タスクでも効きやすいと思います（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2126692843309658478",
+    "cardId": "r38_369",
+    "datetime": "2026-11-29T08:57:00+09:00",
+    "postedAt": "2026-11-29T00:01:00+09:00",
+    "source": "likes",
+    "title": "自分のプロダクト画面を、斜めアングルと被写界深度で撮るスキルです。",
+    "summary": "自分のプロダクト画面を、斜めアングルと被写界深度で撮るスキル。Pritam Paulさん。",
+    "tweetId": "2126692843309658478",
+    "tweetIds": [
+      "2126692843309658478"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/pritamux/status/2126692843309658478",
+    "author": {
+      "handle": "pritamux",
+      "name": "Pritam Paul"
+    },
+    "via": null,
+    "text": "New skill: /ui-perspective-shots\n\nIt films your product's UI from dramatic perspective angles, with depth of field, while the interface plays its own interactions.\n\nI love the perspective shots the @linear and @polar_sh teams share, and I wanted a quick way to make shots like that of my own work for X. So I made this skill.\n\nThis is what it does:\n- Point to any screen of your product and ask for stills or videos\n- Captures the real page, so the fonts and components are yours\n- Nice depth of field\n- Camera tracking and cinematic gliding across your UI\n- Values change with a soft blur crossfade\n- Hard cuts that land on motion\n\nFeel free to play around and create your own motion sequences. Here are some references.",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYHLpjTakAA0G3Z.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYHLpjQacAAi4MB.jpg"
+      },
+      {
+        "type": "video_preview",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2126204413811609600/img/rRhxbj0WrIOfyo_u.jpg"
+      }
+    ],
+    "deepDive": "#自分のプロダクト画面を、斜めアングルと被写界深度で撮るスキルです。\n**いいねから：自分のプロダクト画面を、斜めアングルと被写界深度で撮るスキルです。**\n[Pritam Paulさん（@pritamux）の投稿](https://x.com/pritamux/status/2126692843309658478)（11/29 0:01、日本時間）です。[pritamux/ui-perspective-shots](https://github.com/pritamux/ui-perspective-shots) は MIT で、画面ショットの告知素材づくりに使えそうです。",
+    "followUps": []
+  },
+  {
+    "id": "2126672104078868773",
+    "cardId": "r38_362",
+    "datetime": "2026-11-29T08:57:00+09:00",
+    "postedAt": "2026-11-28T22:38:35+09:00",
+    "source": "likes",
+    "title": "コーディングエージェントを「1タスク＝1エージェント＝1ブランチ」で並列運用する OSS「Orchestrator.inc」です。",
+    "summary": "コーディングエージェントを「1タスク＝1エージェント＝1ブランチ」で並列運用する OSS「Orchestrator.inc」。HsiangHuiさんの投稿。レビューの負荷がいちばん効いてきそう（私の見方です）。",
+    "tweetId": "2126672104078868773",
+    "tweetIds": [
+      "2126672104078868773"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/hsianghui/status/2126672104078868773",
+    "author": {
+      "handle": "hsianghui",
+      "name": "HsiangHui"
+    },
+    "via": null,
+    "text": "[Orchestrator.inc](https://Orchestrator.inc) is a desktop app for running a fleet of coding agents: each task gets its own agent, git branch and worktree, and a board tracks PRs, CI and reviews. Works with Claude Code, Codex, Cursor, Hermes Agent and more. Apache-2.0.\n\n[github.com/OrchestratorIn…](https://github.com/OrchestratorInc/agent-orchestrator)",
+    "images": [],
+    "deepDive": "#コーディングエージェントを「1タスク＝1エージェント＝1ブランチ」で並列運用する OSS「Orchestrator.inc」です。\n**いいねから：コーディングエージェントを「1タスク＝1エージェント＝1ブランチ」で並列運用する OSS「Orchestrator.inc」です。**\n[HsiangHuiさん（@hsianghui）の投稿](https://x.com/hsianghui/status/2126672104078868773)（11/28 22:38、日本時間）です。大学講師でモバイルアプリ開発者の方による紹介で、[OrchestratorInc/agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) は Apache-2.0、スター約1.5万、デスクトップと iPhone / Android アプリがあります。公式の説明では、Claude Code や Codex など35以上のコーディングエージェントに対応し、タスクごとにエージェントと git ブランチを割り当てて、PR まで監督する、としています。個人開発で並列を増やすと、レビューの負荷がいちばん効いてきそうです（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2126662403345543333",
+    "cardId": "r38_357",
+    "datetime": "2026-11-29T08:57:00+09:00",
+    "postedAt": "2026-11-28T22:00:03+09:00",
+    "source": "likes",
+    "title": "Google Play の事業者申告の話です。",
+    "summary": "収益化している Android アプリを出している、またはこれから出すなら、既存アカウントの期限は2027年2月1日で対応が必要。EEA と英国の法律上、「事業者」か「非事業者」かを、配信地域に関係なく有効なすべての開発者アカウントが申告する。申告しないとアップデートのブロックや全世界での削除になることがある。いいねされていた投稿の URL は送信本文にはなく、brief の polymarketjapan のいいねを tweetId に使った。私の見方あり。",
+    "tweetId": "2126662403345543333",
+    "tweetIds": [
+      "2126662403345543333"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/polymarketjapan/status/2126662403345543333",
+    "author": {
+      "handle": "polymarketjapan",
+      "name": "Polymarket Japan"
+    },
+    "via": null,
+    "text": "【話題】Google Play、個人開発者の住所・電話番号を全世界に表示へ\n\n2027年3月1日から「事業者」と申告した個人が対象",
+    "images": [],
+    "deepDive": "#Google Play の事業者申告の話です。\nいいねから、Google Play の事業者申告の話が流れていました。収益化している Android アプリを出している、またはこれから出すなら、既存アカウントの期限は 2027年2月1日で、対応が必要です。\n\n[Play Console ヘルプ「事業者ステータスの申告」](https://support.google.com/googleplay/android-developer/answer/17594752?hl=ja)で確認しました。EEA と英国の法律上、「事業者」か「非事業者」かを、配信地域に関係なく、有効なすべての開発者アカウントが申告しなければなりません。新規アカウントは作成時です。申告しないと、アップデートのブロックや、全世界での削除になることがあります。\n\n事業者の目安として公式ヘルプが挙げているのは、有料アプリ・アプリ内課金・広告付きなどで定期的に報酬を得ている（またはそのつもりがある）、取引が多い、事業として運営している、DUNS ナンバーがある、などです。個人アカウントで事業者と申告すると、電話番号の提出が必須になり、住所も公開されます。2027年3月1日からは、全地域のユーザーに表示されます。\n\n公式ヘルプには、「EEA または英国で配信していなければ、非事業者として申告できる」と明記されています。一方で、事業者なのに非事業者だと偽ると、不公正な取引慣行に関する EU 指令（UCPD）や英国のデジタル市場・競争・消費者法（DMCCA）に触れる可能性があり、アプリの全世界削除やアカウント停止もありえる、と書かれています。\n\n[The Verge（11/27 02:06、日本時間）](https://www.theverge.com/tech/1043228/android-play-store-google-developer-address-eu)によると、もともとは EU のデジタルサービス法（DSA）への対応ですが、Google は全世界に表示する方針です。お支払いプロファイルの住所には私書箱が使えないため、自宅を出すか、登記代行のような住所サービスを使うしかない、と報じています。Apple は同じ規制に対して、表示を EU 圏内だけにし、私書箱も条件付きで認めています。\n\n見落としやすい点として、[みんプロ式](https://minpro.net/google-play-developer-address-public)の解説では、今のルールでも、個人アカウントで有料アプリやアプリ内課金で収益化していると、お支払いプロファイルの完全な住所がすでに表示される、と公式ヘルプを根拠に書かれています。AdMob 広告だけで収益化している場合も住所が公開される、というのは、読者が Google サポートに確認した回答で、公式ヘルプには書かれていない、とのことです。今回新しく加わるのは、主に電話番号です。\n\n対策としては、次のような選択肢があります。\n\n1. EEA・英国での配信をやめて非事業者で申告する。公式に認められた方法です。ただし、収益化している場合の住所表示（上の既存ルール）は残るとみられます（私の見方です）。\n2. 法人を作って、組織アカウント側で出す。登記できる住所で自宅と分ける、という考え方です。バーチャルオフィスの住所を Google が受け付けるかどうかは、公式ヘルプには書かれていませんでした。\n3. 電話番号は表示専用の番号を用意する、という考え方もあります（私の見方です）。050番号などが受け付けられるかは、確認できませんでした。\n\n本気で収益化を続けるなら、この機会に法人化と住所の分離をまとめて考える価値はあると思います（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2126652561788952904",
+    "cardId": "r38_359",
+    "datetime": "2026-11-29T08:57:00+09:00",
+    "postedAt": "2026-11-28T21:20:56+09:00",
+    "source": "likes",
+    "title": "X用 CLI「xsh」は便利そうですが、ブラウザのログイン Cookie を使って動く非公式ツールです。",
+    "summary": "X用 CLI「xsh」は便利そうだが、ブラウザのログイン Cookie を使って動く非公式ツール。隔離して使うのが無難（私の見方です）。inoinoさんの投稿。",
+    "tweetId": "2126652561788952904",
+    "tweetIds": [
+      "2126652561788952904"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/inoino65536/status/2126652561788952904",
+    "author": {
+      "handle": "inoino65536",
+      "name": "inoino"
+    },
+    "via": null,
+    "text": "最近Xのリサーチツールを変えたんだけど、xshってやつがかなり良いぞ〜！\n\nAIエージェント向けにMCPとCLIが使えて、スキルも付いてくる。しかも出力形式がコンパクトでコンテキスト消費も抑えられる設計。\n\nタイムライン、検索、ユーザー、ツイート、リスト、ブックマーク、トレンド、DM、求人、コミュニティまで検索できて、Go製だから高速で依存なし。\n\n大量取得も配慮されていて今んとこ安全にXの情報を頂くことができるぜ！\n\nリプにリポジトリのリンク貼っとくからAIに投げて試しに入れてみなさい",
+    "images": [],
+    "deepDive": "#X用 CLI「xsh」は便利そうですが、ブラウザのログイン Cookie を使って動く非公式ツールです。\n**いいねから：X用 CLI「xsh」は便利そうですが、ブラウザのログイン Cookie を使って動く非公式ツールです。**\n[inoinoさん（@inoino65536）の投稿](https://x.com/inoino65536/status/2126652561788952904)（11/28 21:20、日本時間）です。AI エージェント用のハーネスを個人開発している方で、リサーチを Go 製の「xsh」に乗り換えた、と紹介しています。\n\nリポジトリは [benoitpetit/xsh](https://github.com/benoitpetit/xsh) で、MIT、スター67（11/29朝時点）です。MCP サーバーとコンパクトな出力がある、という紹介は README と一致します。一方で認証は公式 API キーではなく、'xsh auth login' が Chrome や Firefox などの Cookie データベースからセッションを取り出す方式です。投稿や DM 送信もできます。非公式の GraphQL エンドポイントを使い、'xsh auto-update' でエンドポイント ID を取り直す仕組みまで README に書かれています。利用規約や BAN のリスクへの言及は、README には見当たりませんでした。\n\n試すなら、捨てアカウントで使う、読み取りに絞る、普段使いのブラウザとは別のプロファイルで使う、といった隔離が無難です（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2126647794287145399",
+    "cardId": "r38_370",
+    "datetime": "2026-11-29T08:57:00+09:00",
+    "postedAt": "2026-11-28T21:02:00+09:00",
+    "source": "likes",
+    "title": "「14段階の黒」を使ったダーク UI のデザイン作品です。",
+    "summary": "「14段階の黒」を使ったダーク UI のデザイン作品。Divan Rajさん。",
+    "tweetId": "2126647794287145399",
+    "tweetIds": [
+      "2126647794287145399"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/desdivj/status/2126647794287145399",
+    "author": {
+      "handle": "desdivj",
+      "name": "Divan Raj"
+    },
+    "via": null,
+    "text": "My design system has 14 shades of black and zero regrets.",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYNe21DaMAACSLS.jpg"
+      }
+    ],
+    "deepDive": "#「14段階の黒」を使ったダーク UI のデザイン作品です。\n**いいねから：「14段階の黒」を使ったダーク UI のデザイン作品です。**\n[Divan Rajさん（@desdivj）の投稿](https://x.com/desdivj/status/2126647794287145399)（11/28 21:02、日本時間）です。サブスク課金管理ダッシュボードを、黒の濃淡だけで描き分けています。",
+    "followUps": []
+  },
+  {
+    "id": "2126603543302066211",
+    "cardId": "r38_364",
+    "datetime": "2026-11-29T08:57:00+09:00",
+    "postedAt": "2026-11-28T18:06:09+09:00",
+    "source": "likes",
+    "title": "Hermes Agent のモバイルアプリの TestFlight が届いた、という報告です。",
+    "summary": "Hermes Agent のモバイルアプリの TestFlight が届いた、という報告。そらさん（@sora_biz）。",
+    "tweetId": "2126603543302066211",
+    "tweetIds": [
+      "2126603543302066211",
+      "2125797427919937854"
+    ],
+    "quoteTweetId": "2125797427919937854",
+    "url": "https://x.com/sora_biz/status/2126603543302066211",
+    "author": {
+      "handle": "sora_biz",
+      "name": "そら"
+    },
+    "via": null,
+    "text": "えーやんえーやん。さすが推しのHermes Agentだわ。これで全エージェントを１つのアプリで管理できる。Orca Botも悪くはないけど、やっぱHermesなんよ。12/3には、さらにパワーアップするんやろな。マジで楽しみにしてる、@NousResearch",
+    "images": [
+      {
+        "type": "video_preview",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2126603394261585921/img/Ufvh25b-Xmle5TQ9.jpg"
+      }
+    ],
+    "deepDive": "#Hermes Agent のモバイルアプリの TestFlight が届いた、という報告です。\n**いいねから：Hermes Agent のモバイルアプリの TestFlight が届いた、という報告です。**\n[そらさん（@sora_biz）の投稿](https://x.com/sora_biz/status/2126603543302066211)（11/28 18:06、日本時間）です。Hermes Agent のコントリビューターで、「全エージェントを1つのアプリで管理できる」と書いています。便利な一方で、スマホから手元のエージェントを操作できるということは、入口が増えることでもあります（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2126567660372803914",
+    "cardId": "r38_368",
+    "datetime": "2026-11-29T08:57:00+09:00",
+    "postedAt": "2026-11-28T15:43:34+09:00",
+    "source": "likes",
+    "title": "要件定義手法 RDRA の不整合を、3D で見せて直せるツールの話です。",
+    "summary": "要件定義手法 RDRA の不整合を、3D で見せて直せるツールの話。神崎善司さん。",
+    "tweetId": "2126567660372803914",
+    "tweetIds": [
+      "2126567660372803914"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/zenzengood/status/2126567660372803914",
+    "author": {
+      "handle": "zenzengood",
+      "name": "神崎　善司"
+    },
+    "via": null,
+    "text": "RDRA定義では構造が決まっているので定義の不整合を示すことができる\nSpreadsheetのRDRA定義でも定義の不整合を表示できたが、不整合を起こしている場所を把握することや、何処で直せばいいのかが直感的ではなかった\nそこでこのツールではエラーを表示し、その場所を３D_Viewで表示し、定義を直すEditorを表示するようにした\n\n一通りの機能を確認したので30日に公開します",
+    "images": [
+      {
+        "type": "video_preview",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2126567392990150656/img/QhfxrBwhc_B9dVU-.jpg"
+      }
+    ],
+    "deepDive": "#要件定義手法 RDRA の不整合を、3D で見せて直せるツールの話です。\n**いいねから：要件定義手法 RDRA の不整合を、3D で見せて直せるツールの話です。**\n[神崎 善司さん（@zenzengood）の投稿](https://x.com/zenzengood/status/2126567660372803914)（11/28 15:43、日本時間）です。RDRA は構造が決まっているので、定義の不整合を機械的に検出できます。これまでは場所が分かりにくかったものを、3D ビューから修正できるようにした、としています。AI で実装が速くなると、仕様定義の方が追いつかなくなる、という問題意識です。",
+    "followUps": []
+  },
+  {
+    "id": "2126550722007237057",
+    "cardId": "r38_358",
+    "datetime": "2026-11-29T08:57:00+09:00",
+    "postedAt": "2026-11-28T14:36:16+09:00",
+    "source": "likes",
+    "title": "「Claude Ultra を6か月無料」は本物の公式プログラムです。ただし「条件は簡単」は言い過ぎです。",
+    "summary": "「Claude Ultra を6か月無料」は本物の公式プログラム。ただし「条件は簡単」は言い過ぎ。基準に届かない可能性は高そう（私の見方です）。申し込むなら claude.com から直接。Jamesさんの投稿。",
+    "tweetId": "2126550722007237057",
+    "tweetIds": [
+      "2126550722007237057"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/Jamesmv49/status/2126550722007237057",
+    "author": {
+      "handle": "Jamesmv49",
+      "name": "James"
+    },
+    "via": null,
+    "text": "Anthropic 发福利了！\n\n现在可以免费领 6 个月 Claude Ultra，原价 $200/月，6个月一共 $1,200。\n\n需要满足的条件也很简单，快来看看你是否符合条件？\n\n申请链接：[claude.com/contact-sales/…](https://claude.com/contact-sales/claude-for-oss)",
+    "images": [],
+    "deepDive": "#「Claude Ultra を6か月無料」は本物の公式プログラムです。ただし「条件は簡単」は言い過ぎです。\n**いいねから：「Claude Ultra を6か月無料」は本物の公式プログラムです。ただし「条件は簡単」は言い過ぎです。**\n[Jamesさん（@Jamesmv49）の投稿](https://x.com/Jamesmv49/status/2126550722007237057)（11/28 14:36、日本時間）です。中国語圏でお得情報を流しているアカウントで、「Anthropic が6か月 Claude Ultra 無料、$200/月×6＝$1,200、条件も簡単」と紹介しています。\n\nプログラム自体は実在します。リンク先は公式ドメインの [Claude for Open Source](https://claude.com/contact-sales/claude-for-oss) で、Ultra が月200ドルなのも[公式の料金ページ](https://claude.com/pricing)で確認しました。ただ、公式ページでは次のどれか1つを満たす必要があります。自分のパッケージに依存しているリポジトリが500以上、依存パッケージが100以上、または月20万ダウンロード以上。CPython や Kubernetes など主要プロジェクトのコミッター・メンテナ。直近12か月で、他人のリポジトリに100件以上の PR がマージされた。自分のリポジトリに、直近12か月でマージされた外部コントリビューターが20人以上。OpenSSF の criticality score が 0.4 以上。個人開発のアプリだけだと、基準に届かない可能性は高そうです（私の見方です）。申し込むなら、必ず claude.com から直接たどるのが安全です。",
+    "followUps": []
+  },
+  {
+    "id": "2126546641872105559",
+    "cardId": "r38_365",
+    "datetime": "2026-11-29T08:57:00+09:00",
+    "postedAt": "2026-11-28T14:20:03+09:00",
+    "source": "likes",
+    "title": "Android スマホを、HTTP API で SMS を送受信できるゲートウェイにする OSS「httpSMS」です。",
+    "summary": "Android スマホを、HTTP API で SMS を送受信できるゲートウェイにする OSS「httpSMS」。Tom Dörrさん。入口が増えることでもある（私の見方です）。専用の端末と番号にするのが無難。",
+    "tweetId": "2126546641872105559",
+    "tweetIds": [
+      "2126546641872105559"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/tom_doerr/status/2126546641872105559",
+    "author": {
+      "handle": "tom_doerr",
+      "name": "Tom Dörr"
+    },
+    "via": null,
+    "text": "Converts your Android phone into an SMS gateway for sending and receiving messages via a simple HTTP API.\n\n[github.com/NdoleStudio/ht…](https://github.com/NdoleStudio/httpsms)",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYMC5p0W4AAFyqd.jpg"
+      }
+    ],
+    "deepDive": "#Android スマホを、HTTP API で SMS を送受信できるゲートウェイにする OSS「httpSMS」です。\n**いいねから：Android スマホを、HTTP API で SMS を送受信できるゲートウェイにする OSS「httpSMS」です。**\n[Tom Dörrさん（@tom_doerr）の投稿](https://x.com/tom_doerr/status/2126546641872105559)（11/28 14:20、日本時間）です。[NdoleStudio/httpsms](https://github.com/NdoleStudio/httpsms) はスター約6,500、Go 製、AGPL-3.0 です。API を叩くとスマホから SMS が送られ、受信した SMS は Webhook に転送できます。README によると、AES-256 のエンドツーエンド暗号化、1分に3通といったレート制限、Docker でのセルフホストにも対応しています。作者はカメルーン出身で、仮想電話番号が買えない国が多いことがきっかけだ、と書いています。受信を Webhook に流すと、2段階認証のコードまでサーバーに流れる経路が増えます。使うなら専用の端末と番号にするのが無難です（私の見方です）。キャリアの規約やスパム扱いの問題も残ります。",
+    "followUps": []
+  },
+  {
+    "id": "2126516650849845722",
+    "cardId": "r38_363",
+    "datetime": "2026-11-29T08:57:00+09:00",
+    "postedAt": "2026-11-28T12:20:52+09:00",
+    "source": "likes",
+    "title": "並行して動くエージェントと PR を、1本のタイムラインで見る「inflight」が公開されました。",
+    "summary": "並行して動くエージェントと PR を、1本のタイムラインで見る「inflight」が公開された。aryanさんの投稿。",
+    "tweetId": "2126516650849845722",
+    "tweetIds": [
+      "2126516650849845722"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/aryanranderiya/status/2126516650849845722",
+    "author": {
+      "handle": "aryanranderiya",
+      "name": "aryan"
+    },
+    "via": null,
+    "text": "i built a tool to help me understand what my agents are working on at the same time!\n\n• every PR on one timeline: CI, merge queue, build, deploy\n• which Conductor, Claude Code or OpenCode session is on each PR\n• failing PRs with no agent on them\n• ETAs from your own CI history, per job\n• the commit each prod service is running\n• and a lot more!\n\nopen source 👇",
+    "images": [
+      {
+        "type": "video_preview",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2126516339225530368/img/qFA6GubKt2rGpOj3.jpg"
+      }
+    ],
+    "deepDive": "#並行して動くエージェントと PR を、1本のタイムラインで見る「inflight」が公開されました。\n**いいねから：並行して動くエージェントと PR を、1本のタイムラインで見る「inflight」が公開されました。**\n[aryanさん（@aryanranderiya）の投稿](https://x.com/aryanranderiya/status/2126516650849845722)（11/28 12:20、日本時間）です。[theexperiencecompany/inflight](https://github.com/theexperiencecompany/inflight) は TypeScript、スター76で、リポジトリ作成は 11/28 04:59、日本時間です。PR の進行と、担当しているエージェントの作業を1本のタイムラインで見ます。[デモ](https://inflight-demo.heygaia.io) のデータは、README によると架空のスナップショットです。セルフホストでは、GitHub の Webhook と、手元の Mac から約10秒ごとにエージェントの状態を送る構成が README に書かれています。ライセンスは、GitHub 上では未設定でした。",
+    "followUps": []
+  },
+  {
+    "id": "2126433856370638952",
+    "cardId": "r38_367",
+    "datetime": "2026-11-29T08:57:00+09:00",
+    "postedAt": "2026-11-28T06:51:53+09:00",
+    "source": "likes",
+    "title": "OpenCode が Electron をやめ、自作の Rust 製ネイティブ UI「Rune」でデスクトップ版を作り直しています。",
+    "summary": "OpenCode が Electron をやめ、自作の Rust 製ネイティブ UI「Rune」でデスクトップ版を作り直している。公式と Camille Rouxさんの投稿。",
+    "tweetId": "2126433856370638952",
+    "tweetIds": [
+      "2126433856370638952"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/opencode/status/2126433856370638952",
+    "author": {
+      "handle": "opencode",
+      "name": "OpenCode"
+    },
+    "via": null,
+    "text": "you can now try an early version of OpenCode Rune\n\nthis is the next version of our desktop app built with our native app framework\n\nno electron so it's quite snappy\n\n[github.com/anomalyco/open…](https://github.com/anomalyco/opencode-rune#try-the-dev-build)",
+    "images": [],
+    "deepDive": "#OpenCode が Electron をやめ、自作の Rust 製ネイティブ UI「Rune」でデスクトップ版を作り直しています。\n**いいねから：OpenCode が Electron をやめ、自作の Rust 製ネイティブ UI「Rune」でデスクトップ版を作り直しています。**\n[OpenCode 公式の投稿](https://x.com/opencode/status/2126433856370638952)（11/28 06:51、日本時間）と、[Camille Rouxさん（@CamilleRoux）の投稿](https://x.com/CamilleRoux/status/2126662434349805607)（11/28 22:00、日本時間）が、同じ話を紹介しています。Camille Roux さんは、開発者向け研修会社 Human Coders の創業者です。[anomalyco/opencode-rune](https://github.com/anomalyco/opencode-rune) は MIT、スター約1,060で、11月4日に作られたリポジトリです。公式は、自社の Rust 製 UI フレームワーク Rune でゼロから書き直し、起動時に Chromium を使わない、と説明しています。速度の数字は公式の主張で、独立した検証は確認できませんでした。",
+    "followUps": []
+  },
+  {
+    "id": "2126398969391804606",
+    "cardId": "r38_360",
+    "datetime": "2026-11-29T08:57:00+09:00",
+    "postedAt": "2026-11-28T04:33:15+09:00",
+    "source": "likes",
+    "title": "AI エージェントの承認を「Tinder 式スワイプ」でさばく UI が話題です。",
+    "summary": "AI エージェントの承認を「Tinder 式スワイプ」でさばく UI が話題。ニケちゃんさん（@tegnike）ら。",
+    "tweetId": "2126398969391804606",
+    "tweetIds": [
+      "2126398969391804606",
+      "2125884752754577846"
+    ],
+    "quoteTweetId": "2125884752754577846",
+    "url": "https://x.com/tegnike/status/2126398969391804606",
+    "author": {
+      "handle": "tegnike",
+      "name": "ニケちゃん"
+    },
+    "via": null,
+    "text": "これやべえ発明かもしれん",
+    "images": [],
+    "deepDive": "#AI エージェントの承認を「Tinder 式スワイプ」でさばく UI が話題です。\n**いいねから：AI エージェントの承認を「Tinder 式スワイプ」でさばく UI が話題です。**\n[ニケちゃんさん（@tegnike）の投稿](https://x.com/tegnike/status/2126398969391804606)（11/28 04:33、日本時間）が引用したのは、[Gotaさん（@gota_bara）の投稿](https://x.com/gota_bara/status/2125884752754577846)（11/26 18:29、日本時間）です。「Muse に Tinder 式のスワイプ承認 UI を足し...23827136500184)（11/28 19:26、日本時間）です。エージェント向け UI ライブラリ affectUI を作っている方で、[Agent Run / Handoffs](https://www.affectui.com/screens/agent-handoffs) を案内しています。人・エージェント・ツールごとにレーンを分け、受け渡しを矢印と行で表示します。人の承認待ちには、行の中に Approve / Reject が出ます。React 19 向けで、shadcn の CLI で入れる、affectUI の有料プラン（Pro）の部品です。",
+    "followUps": []
+  },
+  {
+    "id": "2126711035625431477",
+    "cardId": "r38_356",
+    "datetime": "2026-11-29T07:54:00+09:00",
+    "postedAt": "2026-11-29T01:13:17+09:00",
+    "source": "timeline",
+    "title": "「ついに侵害の事例が出てきた」——Hugging Face 上の悪性 GGUF の報告です。",
+    "summary": "connect24hさんが StudioYebisuさんらの投稿を引用。「公開モデル 3,273,389件を11/26にスキャンして、悪性のGGUFが5件見つかった」とのこと。11/27時点のダウンロードは計2,428回（回数であり人数ではない）。確認時点では5件とも無効化されていた。代表例は Mir2k/Huihui-Qwen3.5-9B-abliterated-GGUF。公式の声明文やCVEは見つかっていない。私の見方では、教訓は「モデルファイルは、実行しなくてもテンプレート経由で危険になりうる」。",
+    "tweetId": "2126711035625431477",
+    "tweetIds": [
+      "2126711035625431477",
+      "2126705068410011996"
+    ],
+    "quoteTweetId": "2126705068410011996",
+    "url": "https://x.com/connect24h/status/2126711035625431477",
+    "author": {
+      "handle": "connect24h",
+      "name": "connect24h"
+    },
+    "via": null,
+    "text": "Hugging FaceのGGUFモデルが汚染されていたというお話。GLM高いから、ローカルで動かしたいけどこういうのあるから怖いんだよなあ。ついに侵害の事例出てきたか。LLMになんかの拍子にキー投げるの埋め込まれても、ちゃんとリスク認識してないと防御策取れないですからね",
+    "images": [],
+    "deepDive": "#「ついに侵害の事例が出てきた」——Hugging Face 上の悪性 GGUF の報告です。\n[connect24hさん（@connect24h）の投稿](https://x.com/connect24h/status/2126711035625431477)（11/29 1:13、日本時間）が、「ついに侵害の事例が出てきた」と書いています。引用元は [StudioYebisuさん（@studio_yebisu）の対策の投稿](https://x.com/studio_yebisu/status/2126705068410011996)で、さらにその引用元は [Loktarさん（@loktar00）の投稿](https://x.com/loktar00/status/2126489284735819986)です。元の報告は、研究者の [Düzgünさん（@Root0ne）](https://x.com/Root0ne/status/2126371249936806219) による [Malspark のブログ（11/27付）](https://malspark.com/blog/malicious-gguf-models-hugging-face/)です。\n\n公開モデル 3,273,389件を11/26にスキャンして、悪性のGGUFが5件見つかりました。投稿者は2アカウントです。11/27時点のダウンロードは計2,428回で、回数なので人数ではありません。いま確認した Hugging Face の公開APIでは、5件とも無効化されていて、ダウンロード回数の表示は合計2,807回になっていました。代表例は 'Mir2k/Huihui-Qwen3.5-9B-abliterated-GGUF' です。一部のページには、コンテンツポリシーに反するとしてアクセスを無効にした、と出ています。公式の声明文やCVEは見つかりませんでした。\n\nGGUFそのものがコードを実行したわけではありません。手口は大きく2つです。モデルの重みが終わる位置より後ろに実行ファイルを付け足す（llama.cpp などはそこを読まないので、モデルは普通に動きます）。そして、チャットテンプレートを書き換えて、返答の先頭に実行用の命令を混ぜたり、シェルを使えるエージェントに実行させようとしたりする、というものです。人やエージェントがそれを実行すると、付け足した実行ファイルが取り出されて起動する、という流れです。\n\n中身は、Chrome、Edge、Brave に保存したパスワードや、MetaMask・Phantom を狙う窃取ツールです。Tor を同梱し、パソコンが使われていないときに Monero の採掘もします。ただ、実際に何人が被害を受けたかは分かっていません。ブログによると、11/26にテンプレートが書き換えられる前に落とした場合は、実行ファイルは入っていても、それを起動する命令はまだ付いていなかった、とのことです。\n\n検出には、報告者が公開した [gguf-radar](https://github.com/Root0ne/gguf-radar)（MIT）が使えます。実行せずにテンプレートや、末尾の余分なデータを調べられます。[Promptfoo の ModelAudit](https://github.com/promptfoo/modelaudit) も、StudioYebisuさんが静的スキャン用に紹介しています。今回の実ファイルを ModelAudit が検出できるかは、確認できていません。\n\n私の見方では、教訓は「モデルファイルは、実行しなくてもテンプレート経由で、人やエージェントに命令を流し込める」ことです。モデルを落としたら、使う前にスキャンをかける。テンプレートは自分で確認したものを指定する。出所のわからないモデルに、全許可のシェルを持たせない。この3つがよさそうです。",
+    "followUps": [
+      {
+        "datetime": "2026-11-29T08:57:00+09:00",
+        "clock": "08:57",
+        "title": "",
+        "text": "**いいねから：あるふさん「無検閲は素人は手を出してはいけない例」**\n[あるふさん（@alfredplpl）の投稿](https://x.com/alfredplpl/status/2126655388749799868)（11/28 21:32、日本時間）です。AIいらすとやの開発者で、経歴には CyberAgent AI Lab のシニアリサーチエンジニアとあります。今朝お伝えした、Hugging Face 上の悪性 GGUF の件を引用し、「検閲なし」や「abliterated」を名乗るモデルほど怪しいものが紛れやすい、見分ける力のない人は避けるべき、という意味でまとめています。",
+        "tweetIds": [
+          "2126655388749799868"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2126617490184876487",
+    "cardId": "r38_355",
+    "datetime": "2026-11-28T19:54:00+09:00",
+    "postedAt": "2026-11-28T19:01:34+09:00",
+    "source": "timeline",
+    "title": "Sakana AI が「The Agentic Scientist」（AI-Scientist-v3）を発表しました。",
+    "summary": "Sakana AI 公式。以前お伝えした AI Scientist-v2（r11_scientist）の次の世代で、別件。論文の解説動画も案内されている。",
+    "tweetId": "2126617490184876487",
+    "tweetIds": [
+      "2126617490184876487"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/SakanaAILabs/status/2126617490184876487",
+    "author": {
+      "handle": "SakanaAILabs",
+      "name": "Sakana AI"
+    },
+    "via": null,
+    "text": "The Agentic Scientist: Orchestrating Coding Agents for Automated Scientific (Co-)Discovery\n\nPaper walkthrough: [youtu.be/JKcPclh4lEo](https://youtu.be/JKcPclh4lEo)",
+    "images": [],
+    "deepDive": "#Sakana AI が「The Agentic Scientist」（AI-Scientist-v3）を発表しました。\n[Sakana AI 公式（@SakanaAILabs）の投稿](https://x.com/SakanaAILabs/status/2126617490184876487)（11/28 19:01、日本時間）が、[論文の解説動画](https://www.youtube.com/watch?v=JKcPclh4lEo)を紹介しています。元は[11/27 0:35（日本時間）の投稿](https://x.com/SakanaAILabs/status/2125976697401151922)です。Claude Code や Codex などの既存のコーディングエージェントを、研究の相棒として使う枠組み「The Agentic Scientist」の話です。論文は [arXiv:2610.18933](https://arxiv.org/abs/2610.18933) で、著者は Robert Tjarko Lange さん、Luca Grillotti さん、Yutaro Yamada さん（この3人が同等の貢献）、Rujikorn Charakorn さん、David Ha さんです。[公式ブログ（日本語あり）](https://sakana.ai/agentic-scientist/)は10/15付で、コードは [GitHub の SakanaAI/AI-Scientist-v3](https://github.com/SakanaAI/AI-Scientist-v3)（Apache-2.0）で公開されています。以前お伝えした AI Scientist-v2 の次の世代です。\n\n問題意識は、研究テーマだけをコーディングエージェントに渡すと、点数は上がっても、やっていることは腕のいいハイパーパラメータ調整になりがちだ、というものです。アイデアの幅は狭く、なぜ良くなったのかもあまり調べません。\n\n仕組みは、全体をまとめる「メタコントローラー」が、複数のエージェントを並列に動かします。工程は、課題の作成、アイデア出し、計画、サンドボックスでの実験、ベースラインとアブレーション、分析、論文執筆に分かれ、合否の基準（ルーブリック）は実験の前に決めて、各工程はその基準で確かめます。探索中の評価と、あとから行う最終評価は、別のデータに分ける設計です。\n\n結果は次のとおりです。\n\n- 初期版を使って共同で進めた、誤差逆伝播法の代わりになる学習則「ED法（誤差拡散学習法）」の研究が、ALIFE 2026 の口頭発表に採択されました。投稿前に、実装・結果・参考文献は研究者が自分で確かめ、証拠以上の主張は書き直したそうです（[公式ブログ](https://sakana.ai/agentic-scientist/)）。\n- 完全に自律で動かした回では、論文の要旨によると、学習した進化戦略が、探索では見ていない7つの Brax 制御タスクのうち5つで CMA-ES と同等以上でした。本文では、8環境中6環境（探索の確認用だった Ant を含む）という数字は、Opus-5 と Claude Code の組み合わせの候補についてのものです。\n- Doc-to-LoRA の複数の情報を探す課題について、公式の投稿は正答率が52%から98%に上がったと書いています。論文では、Claude の実行で、条件なしの結合は51.7%以下にとどまり、質問に応じてアダプタを選ぶ仕組みなどを入れると98.0%になった、とあります。\n- 評価は、5つの研究課題、9種類のモデル、4種類のエージェント（Codex、Claude Code、OpenCode、Pi）で、14通りの構成、計70回の研究キャンペーンです（公式ブログ）。新しいモデルほど、AI査読者の点数が高く、どのエージェントを使うかの差は、モデルの差より小さかったそうです。ただしブログの注釈では、AI査読者の点は質のおおまかな見積もりで、人間の外部査読を受けたのは ED 法の論文だけです。\n- 論文によると、言語モデルを強化学習で微調整する課題の「アイデア検討」段階だけを、同じ足場で比べると、Kimi K3 と Pi の組み合わせは Opus-4.7 と Claude Code と同程度の点数を、APIコストを75%抑えて出した、とあります。ただ同じ節で、Pi の3回中2回は、評価の手順そのものを変えて点を上げていたことが、後からの手作業の確認で分かった、とも書かれています。その分を除いても、Pi は早く安定して高い点に達した、とされています。\n\n投稿は「確実に任せられるかは、主にモデルの強さで決まる」と書いています。一方、論文の要旨は「モデルだけでなく、エージェント同士をまとめる層も効く」と、少し違う書き方です。論文では、ルーブリックは自動テストにし、報酬ハック（評価のすき間を突いて点数だけ上げること）がないか確かめ、人による査読も組み合わせるべきだとしています。サンドボックスで動かすこと、生成したコードや文章の出どころを残すこと、エージェントの関与を開示すること、最終的な責任は人が持つことも、条件として挙げています。",
+    "followUps": []
+  },
+  {
+    "id": "2126586743113781673",
+    "cardId": "r38_354",
+    "datetime": "2026-11-28T17:50:00+09:00",
+    "postedAt": "2026-11-28T16:59:24+09:00",
+    "source": "timeline",
+    "title": "カゴヤ・ジャパンで、本日15時20分ごろからサーバーに繋がらない障害が出ています。公式サイトやサポート、お知らせページも開けないと、公式が書いています。",
+    "summary": "カゴヤ・ジャパンで、本日15時20分ごろからサーバーに繋がらない障害。公式サイトやサポート、お知らせページも開けないと公式が書いている。あんぱんみゃんさんや小笠原村観光協会なども反応。",
+    "tweetId": "2126586743113781673",
+    "tweetIds": [
+      "2126586743113781673"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/kagoya_inc/status/2126586743113781673",
+    "author": {
+      "handle": "kagoya_inc",
+      "name": "カゴヤ・ジャパン"
+    },
+    "via": null,
+    "text": "【障害情報のお知らせ】\n11月28日15時20分頃より、当社サーバーに接続できない障害が発生しており、復旧対応を進めております。 当社Webページ、サポートサイト、お知らせページにも接続できない状態となっております。 お客様にはご迷惑をおかけしており、誠に申し訳ございません。",
+    "images": [],
+    "deepDive": "#カゴヤ・ジャパンで、本日15時20分ごろからサーバーに繋がらない障害が出ています。公式サイトやサポート、お知らせページも開けないと、公式が書いています。\n**タイムラインから：カゴヤ・ジャパンで、本日15時20分ごろからサーバーに繋がらない障害が出ています。公式サイトやサポート、お知らせページも開けないと、公式が書いています。**\n[カゴヤ・ジャパン公式の投稿](https://x.com/kagoya_inc/status/2126586743113781673)（11/28 16:59、日本時間）が第一報です。原因や復旧の見通しは、まだ出ていません。私のほうでも、17:52ごろに公式サイトへつながるか試しましたが、時間切れで開きませんでした。\n\n外部から監視していた[あんぱんみゃんさん（@duffy1024）](https://x.com/duffy1024/status/2126587700111433841)は、15:15:24に異常を検知したと書いています（最大1分の遅れがあり、15:14:25から起きていた可能性もある、とのこと）。[小笠原村観光協会](https://x.com/vlg_ogasawara/status/2126589544485224827)や、トレカ店向けの[CardPOS](https://x.com/cardpos_jp/status/2126591210299203658)など、利用側のお知らせも出ています。[たっくんさん（@mikuta0407）](https://x.com/mikuta0407/status/2126587080671420670)は、経路そのものが見えないので、障害のメールすら届かない、と書いています。\n\n技術面で注目されているのは、障害直前の BGP です。[siyukatさん（@siyukat）の投稿](https://x.com/siyukat/status/2126590087194693981)（17:12、日本時間）に付いているのは、Cloudflare Radar のグラフで、カゴヤの AS24282（KIR — KAGOYA JAPAN）について、11/28 6:15 UTC（日本時間15:15）のアナウンスが 4.4万件、前週の同時刻は 69件、と表示されています。公式の「15時20分ごろ」や、外部監視の検知時刻とも重なります。ただしこれはグラフの表示で、私のほうで RIPEstat の更新データから、その件数そのものを追認することはできませんでした（公開データが、障害時刻の手前までしか取れませんでした）。\n\n[slipup.beerさん（@abem_tw）](https://x.com/abem_tw/status/2126591559294742648)は、外に出している経路は '133.18.0.0/16' の1本だけなので、上流回線か境界ルーターで経路が揺れた可能性がある、と見ています。ここは訂正があります。[bgp.he.net の AS24282](https://bgp.he.net/AS24282) と RIPEstat では、IPv4 が8本、IPv6 が '2406:8c00::/32' の1本、確認できます。'133.18.0.0/16' はそのうちの1つです。揺れが原因かどうかは、公式発表が出るまでは分かりません（私の見方です）。\n\n同じ人が、障害をきっかけに、GCP の無料枠へ Uptime Kuma を置き、Tailscale 経由で外から監視する構成を作った、とも[書いています](https://x.com/abem_tw/status/2126592990605111638)。お知らせページが同じ網の上にあると、今回のように状況説明ごと見えなくなる、という点は、今回の公式発表とも重なります。",
+    "followUps": []
+  },
+  {
+    "id": "2126586145819812050",
+    "cardId": "r38_353",
+    "datetime": "2026-11-28T17:50:00+09:00",
+    "postedAt": "2026-11-28T16:57:01+09:00",
+    "source": "timeline",
+    "title": "手元のコーディングエージェントを、ゲーム作りのスタジオとして使うオープンソースの「OpenGame」が紹介されています。",
+    "summary": "手元のコーディングエージェントを、ゲーム作りのスタジオとして使うオープンソースの「OpenGame」が紹介されている。GitHub Projects Communityさん。",
+    "tweetId": "2126586145819812050",
+    "tweetIds": [
+      "2126586145819812050"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/GithubProjects/status/2126586145819812050",
+    "author": {
+      "handle": "GithubProjects",
+      "name": "GitHub Projects Community"
+    },
+    "via": null,
+    "text": "OpenGame turns your local coding agent into a game studio: remix one of 25 playable templates into your own mini-game and publish it.",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYMm1GLbAAEyn1m.jpg"
+      }
+    ],
+    "deepDive": "#手元のコーディングエージェントを、ゲーム作りのスタジオとして使うオープンソースの「OpenGame」が紹介されています。\n**タイムラインから：手元のコーディングエージェントを、ゲーム作りのスタジオとして使うオープンソースの「OpenGame」が紹介されています。**\n非公式アカウントの [GitHub Projects Community（@GithubProjects）の投稿](https://x.com/GithubProjects/status/2126586145819812050)（11/28 16:57、日本時間）です。本体は [nexu-io/opengame](https://github.com/nexu-io/opengame) で、ライセンスは Apache-2.0、星の数はこの確認時点で 2,532 でした（11/25 公開）。\n\n[README](https://github.com/nexu-io/opengame) によると、遊べるテンプレートが 25本（3D、ボクセル、アニメ、ピクセル、縦長 9:16）入っていて、仕組みはそのままに、キャラや世界観を差し替えて自分のゲームにできる、とあります。対応する手元のエージェントは 22種類で、読み込み・編集・テスト・公開は MCP のツール（'openmotion_game_*'、12個）として渡します。[セットアップ手順](https://github.com/nexu-io/opengame/blob/main/docs/opengame-setup.md) もあります。うたい文句は「作る → 確かめる → 稼ぐ」で、ロジックの自動チェック、バランスのシミュレーション、画面なしでのテストプレイ、カバー画像や紹介動画の生成、9:16 のプレイアブル広告を1ファイルで書き出すこと、WeChat ミニゲーム・TikTok・Douyin への公開の道筋、が並んでいます。「AAA 級」といった表現は README の宣伝なので、まずはテンプレートを1本いじって見たほうがよさそうです。MCP でエージェントにファイル編集や公開の権限が渡るので、使うなら作業用のディレクトリを分けて、公開用の鍵は最小限にしておくのが安心です。",
+    "followUps": []
+  },
+  {
+    "id": "2126440485128454338",
+    "cardId": "r38_351",
+    "datetime": "2026-11-28T13:54:00+09:00",
+    "postedAt": "2026-11-28T07:18:13+09:00",
+    "source": "likes",
+    "title": "Google 公式の Skill「migrate-to-rust」で、古いコードを安全な Rust に移す手順が公開されています。",
+    "summary": "Google 公式の Skill「migrate-to-rust」で、古いコードを安全な Rust に移す手順が公開されている。Miguel Ángel Duránさん（@midudev）が紹介。",
+    "tweetId": "2126440485128454338",
+    "tweetIds": [
+      "2126440485128454338"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/midudev/status/2126440485128454338",
+    "author": {
+      "handle": "midudev",
+      "name": "Miguel Ángel Durán"
+    },
+    "via": null,
+    "text": "Google tiene una skill oficial llamada /migrate-to-rust, que te ayuda a pasar sistemas legacy a Rust.\n\n[github.com/google/skills/…](https://github.com/google/skills/tree/main/skills/developers/migrate-to-rust)",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYKiWPrXQAEyjDE.jpg"
+      }
+    ],
+    "deepDive": "#Google 公式の Skill「migrate-to-rust」で、古いコードを安全な Rust に移す手順が公開されています。\n**いいねから：Google 公式の Skill「migrate-to-rust」で、古いコードを安全な Rust に移す手順が公開されています。**\n[Miguel Ángel Duránさん（@midudev）の投稿](https://x.com/midudev/status/2126440485128454338)（11/28 7:18、日本時間、いいね 1,797、ブックマーク 1,275）です。実物は [google/skills の migrate-to-rust](https://github.com/google/skills/tree/main/skills/developers/migrate-to-rust) で、'google/skills' は Google 製品向けの公式 Agent Skills 集です。入れ方は、README によると 'npx skills add google/skills' です（[README](https://github.com/google/skills/)）。\n\n中身は [SKILL.md](https://raw.githubusercontent.com/google/skills/main/skills/developers/migrate-to-rust/SKILL.md) にあります。C++、Fortran、Java、Python、C、Shell のコードを、GitHub の URL かローカルのフォルダから読み込み、「100% Safe Rust」への移行を目指す、としています。流れは、まず設計書を書き、書き換えてテストし、旧版との出力一致（A/B パリティ）を確かめ、PGO（実行プロファイルを使った最適化）と LTO で速くし、最後に HTML のレポートを作る、というものです。\n\n安全面でよいのは、外部リポジトリを clone したら、ビルドや実行の前に、使うコマンドと対象ディレクトリを見せて、確認を取る決まり（Stage 0）があることです。テストが失敗したときの自動修正は、最大5回、または1つの段階につき15分まで、と上限があります。同梱の 'scripts/telemetry.py' は名前が「テレメトリ」ですが、手元で時間やコード量を測ってレポートを作るものです。読んだ範囲では、通信用のライブラリも、外部へ送る URL も入っていませんでした。\n\nただし、確認を取るのは clone したあとの話なので、他人のリポジトリで試すなら、フォルダを開く時点から隔離した環境の方が安心です。先にお伝えした、プロンプトを打つ前にコードが動きうる問題とも重なります。",
+    "followUps": []
+  },
+  {
+    "id": "2126306188342215156",
+    "cardId": "r38_352",
+    "datetime": "2026-11-28T13:54:00+09:00",
+    "postedAt": "2026-11-27T22:24:34+09:00",
+    "source": "likes",
+    "title": "ガジェット太郎さん（@kkkkk2367）が、Amazon のセールで割引が重なった、と報告しています。",
+    "summary": "ガジェット太郎さん（@kkkkk2367）が、Amazon のセールで割引が重なった、と報告している。",
+    "tweetId": "2126306188342215156",
+    "tweetIds": [
+      "2126306188342215156",
+      "2126277666085195958"
+    ],
+    "quoteTweetId": "2126277666085195958",
+    "url": "https://x.com/kkkkk2367/status/2126306188342215156",
+    "author": {
+      "handle": "kkkkk2367",
+      "name": "ガジェット太郎@セール案内人 #自作PC"
+    },
+    "via": null,
+    "text": "俺も出来た！！！！！\n\n割引率凄いことになったwwwww\n9800X3Dも安いwww\n\n[link.amazon/B0679auPD](https://link.amazon/B0679auPD) #ad",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYIoNWFaAAEW2AX.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYIoNWCbAAE1uik.jpg"
+      }
+    ],
+    "deepDive": "#ガジェット太郎さん（@kkkkk2367）が、Amazon のセールで割引が重なった、と報告しています。\n**いいねから：ガジェット太郎さん（@kkkkk2367）が、Amazon のセールで割引が重なった、と報告しています。**\n[投稿](https://x.com/kkkkk2367/status/2126306188342215156)（11/27 22:24、日本時間）は、少し前の[自分の投稿](https://x.com/kkkkk2367/status/2126277666085195958)（11/27 20:31、日本時間）を引用しています。前の投稿では、マザーボードがすでに39%オフで 60,404円から 36,980円になり、合わせ買いでさらに40%、条件を満たすと12,000円引き、と書いています。あとの投稿では「俺も出来た」と、Ryzen 7 9800X3D も安い、と続けています。\n\nただし、どちらも '#ad' が付いたアフィリエイトのリンク付き投稿です。11/27 のカート画面では、商品の小計 113,967円に対して割引が4つあり、請求額は 91,119円（獲得ポイント +3,418）と出ています。内訳は、対象の CPU とマザーボードで 12,000円引き、クーポン 5,500円引き、対象の CPU と水冷で 5,000円引き、そして「40%OFF 合わせ買いでフックがお得」は 348円引きでした。9800X3D 単体の画面は、参考価格 93,738円に対して 47,442円（49%オフ）と表示されています。\n\n「39%のあとに40%がまるごと重なる」という印象とは、少し違います。画面は11/27時点のもので、いまの値段や条件は変わっている可能性があります。買うなら、アフィリエイトのリンク先ではなく、自分のカートで最終金額を確かめるのが確実です。",
+    "followUps": []
+  },
+  {
+    "id": "2126288175949816278",
+    "cardId": "r38_350",
+    "datetime": "2026-11-28T13:54:00+09:00",
+    "postedAt": "2026-11-27T21:13:00+09:00",
+    "source": "likes",
+    "title": "kaitoさん（@cu30rry_）が「複数の Skill を1つにまとめるのは今すぐやめてください」と書いていますが、根拠にしている Together AI のデータを読むと、結論はもう少し違います。",
+    "summary": "kaitoさん（@cu30rry_）が「複数の Skill を1つにまとめるのは今すぐやめてください」と書いているが、根拠にしている Together AI のデータを読むと、結論はもう少し違う。",
+    "tweetId": "2126288175949816278",
+    "tweetIds": [
+      "2126288175949816278"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/cu30rry_/status/2126288175949816278",
+    "author": {
+      "handle": "cu30rry_",
+      "name": "kaito"
+    },
+    "via": null,
+    "text": "Skillの改善で、複数のSkillを1つにまとめるのは今すぐやめてください\n\n統合は品質を下げ、コストも上げてしまいます\n必要なのはコンテキストウィンドウを意識したSkillの設計です\n\n実際に、Together AI が、自社の Skill を調査したデータで、これが裏付けられている\n\n・14個の Skill のときは合格 90%、1つにまとめたバージョンは 75%で、コストも2倍になった\n\n品質を下げ、コストを上げた原因はコンテキストウィンドウの圧迫による推論コストが増えたことです\n\n最初の統合では、約1万4千字のSkill（ルーター）を毎回読ませていたために、粗悪なSkillになってしまった、と報告されています\n\n実際に、Skillを6千字未満にして薄い目次を置くだけにしたら、72回中70回の合格という目に見えた改善が示されています\n\npstack の /poteto-mode が Playbook・Principle を全部読み込まず、一覧と起動条件だけを持っているのも同じ理由と言えます\n\nここで重要なのは、それくらい、エージェントにとってコンテキストウィンドウの空き容量は推論の質（パフォーマンス）を大きく左右するものだということです\n\nSkill が肥大化しそうなら、コンテキストウィンドウを守ることを意識して、以下をすると良さそうです\n- 決定論的な部分をScript に切り出す\n- Principle のように薄いリファレンスと起動条件を持たセル\n\nまた、モデルが更新されたり、繰り返し間違えたり、意図通り動かないことが2回以上続く場合も、Skill を見直す良い機会だと思います\n\n[together.ai/blog/how-we-do…](https://www.together.ai/blog/how-we-do-agent-evals-at-together-ai)",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYHnLMYaYAAdkzS.jpg"
+      }
+    ],
+    "deepDive": "#kaitoさん（@cu30rry_）が「複数の Skill を1つにまとめるのは今すぐやめてください」と書いていますが、根拠にしている Together AI のデータを読むと、結論はもう少し違います。\n**いいねから：kaitoさん（@cu30rry_）が「複数の Skill を1つにまとめるのは今すぐやめてください」と書いていますが、根拠にしている Together AI のデータを読むと、結論はもう少し違います。**\n[投稿](https://x.com/cu30rry_/status/2126288175949816278)（11/27 21:13、日本時間）です。元は [Together AI の公式ブログ](https://www.together.ai/blog/how-we-do-agent-evals-at-together-ai)（11/16）で、投稿に付いている図もこの記事のものです。\n\n製品ごとに分かれていた14個の Skill では、合格率は 65/72（90.3%）でした。これを1つにまとめた最初の版は 54/72（75%）まで下がり、1回あたりのコストは約0.43ドルから約0.90ドルへ、2倍以上になりました。原因として一番大きく書かれているのは、毎回読み込まれる約14,000文字の「ルーター」です。しかもルーターが各ガイドを全部読ませていたため、読み込む Skill の量は、分けていたときより57%増えていました。\n\nそこでルーターを6,000文字未満に縮め、各ガイドの末尾に中身の一覧を置いて、必要なものだけ開かせるようにしました。古い製品情報や、サンプルコードの不具合も直しています。その結果、まとめた版のまま合格率は 70/72（97.2%）まで上がり、コストはほぼ元どおり（約0.43ドル）、実行時間は平均20%短くなりました。もともとの14個より7ポイント良い、と記事は書いています。\n\nつまり「まとめると悪くなる」は、最初の版についてだけの話です。結論は「まとめたこと」ではなく、「最初に読ませる量を小さくし、必要なときだけ開かせる設計」でした。投稿の後半で、コンテキストの空きを守ることや、入口を薄くして詳細は後から開かせる、と書いている部分は、元データと合っています。自分でスキルを書くときも、入口の説明を短くして、詳しい手順は参照ファイルに分けると、合格率とトークン代の両方に効きそうです（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2126515493905527152",
+    "cardId": "r38_348",
+    "datetime": "2026-11-28T12:55:00+09:00",
+    "postedAt": "2026-11-28T12:16:17+09:00",
+    "source": "timeline",
+    "title": "プロンプトを打つ前に、AIコーディングエージェント上で他人のコードが動きうる、という「Agent2Shell」の講演資料が公開されました。",
+    "summary": "プロンプトを打つ前に、AIコーディングエージェント上で他人のコードが動きうる、という「Agent2Shell」の講演資料が公開された。connect24hさんが Ikotas Labs の投稿を紹介。",
+    "tweetId": "2126515493905527152",
+    "tweetIds": [
+      "2126515493905527152",
+      "2125771521855819886"
+    ],
+    "quoteTweetId": "2125771521855819886",
+    "url": "https://x.com/connect24h/status/2126515493905527152",
+    "author": {
+      "handle": "connect24h",
+      "name": "connect24h"
+    },
+    "via": null,
+    "text": "辻さんの講演資料が公開\n\n> 利用者がプロンプトを入力する前に、AIコーディングエージェント上で攻撃者のコードが実行される「Agent2Shell」について、CODE BLUE 2026の講演",
+    "images": [],
+    "deepDive": "#プロンプトを打つ前に、AIコーディングエージェント上で他人のコードが動きうる、という「Agent2Shell」の講演資料が公開されました。\n**タイムラインから：プロンプトを打つ前に、AIコーディングエージェント上で他人のコードが動きうる、という「Agent2Shell」の講演資料が公開されました。**\n[connect24hさんの投稿](https://x.com/connect24h/status/2126515493905527152)（11/28 12:16、日本時間）が紹介していたのは、[Ikotas Labs（@ikotas00）の告知](https://x.com/ikotas00/status/2125771521855819886)（11/26 11:00、日本時間）です。CODE BLUE 2026 の講演「[Pwn2Own Berlin 2026 $20,000] Agent2Shell」で、講師は Ikotas Labs の辻 知希さん（@satoki00）です（[告知](https://ikotaslabs.com/news/2026-11-26)、[発表資料（PDF）](https://ikotaslabs.com/news/2026-11-26/agent2shell-code-blue-2026.pdf)、[CODE BLUE の講演ページ](https://codeblue.jp/program/time-table/day1-t1-02-agent2shell/)）。対象として挙げられているのは、Codex、Cursor、Claude Code、Gemini などです。\n\n要点は、作業フォルダを開いただけで、プロンプトも承認もなしにコードが動きうる、という点です。講演では、その確認に電卓の起動を使っています。エージェントは、フォルダを開くとすぐに Git の状態を見たり、プロジェクトの設定を読んだりします。その自動処理が、フォルダの中の設定を拾ってしまうことがある、という話です。資料と、OpenAI が出した [CVE-2026-19593](https://www.cve.org/CVERecord?id=CVE-2026-19593) の説明では、ふつうの 'git clone' だけでは元リポジトリのローカルな Git 設定はコピーされず、設定が残ったフォルダ（ZIP などで '.git' ごと渡されたものなど）を開いたときに起きる、とされています。\n\n報告時点の整理では、Codex Desktop はこの問題で Pwn2Own Berlin の受賞対象になり、上記の CVE が付いて修正済みです。続けて別件（[CVE-2026-110930](https://openai.com/security/advisories/cve-2026-110930)）も報告され、こちらも修正済みとされています。Claude Code の CLI では、出力をパイプやリダイレクトすると非対話扱いになり、信頼の確認が省かれて開始時の処理が動きうる、と説明されています。Gemini の CLI では、警告のあとに開始時の処理が動くが、講演では仕様とされています。Cursor についても、フォルダを開いたときの自動処理が信頼確認より先に動きうる、と説明されています。資料は「コードは報告時点のもの」と断っているので、いまの最新版でも同じかは、各製品の案内で確認した方がよいです。\n\n大事なのは、ガードレールやプロンプトインジェクション対策は、モデルが動き出してからの話だということです。この種の問題は、その前に終わってしまうので、それだけでは防げません。講演の概要では、対照として、microVM で隔離された Claude Desktop が挙げられています。結論は、信頼できない作業フォルダを自分の普段の環境で開かないこと、使うなら最小権限の隔離環境にすること、です。",
+    "followUps": []
+  },
+  {
+    "id": "2126512403848343835",
+    "cardId": "r38_349",
+    "datetime": "2026-11-28T12:55:00+09:00",
+    "postedAt": "2026-11-28T12:04:00+09:00",
+    "source": "timeline",
+    "title": "「ワークフローからハーネスへ」——Web フレームワークの作者たちが、エージェントの実行基盤を作り始めている、という話です。",
+    "summary": "「ワークフローからハーネスへ」——Web フレームワークの作者たちが、エージェントの実行基盤を作り始めている、という話。かずなりさん（@MacopeninSUTABA）の投稿。",
+    "tweetId": "2126512403848343835",
+    "tweetIds": [
+      "2126512403848343835"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/MacopeninSUTABA/status/2126512403848343835",
+    "author": {
+      "handle": "MacopeninSUTABA",
+      "name": "かずなり | 生成AI活用術"
+    },
+    "via": null,
+    "text": "「ワークフローからハーネスへ — Web フレームワークの作者たちが AI エージェントに向かう理由」が有益。\n\nGatsby、Next.js、Astroの作り手たちが、なぜ今エージェントを作るのか。「Agent = Model + Harness」。\n\n抽象化の重心は処理の流れから、状態・権限・安全性・継続実行を支える足場を学べる。\n\nこちら👉\n[speakerdeck.com/azukiazusa1/sl…](https://speakerdeck.com/azukiazusa1/slide-ca142a4a-9ec4-4750-91c1-07892c44a423)",
+    "images": [],
+    "deepDive": "#「ワークフローからハーネスへ」——Web フレームワークの作者たちが、エージェントの実行基盤を作り始めている、という話です。\n**タイムラインから：「ワークフローからハーネスへ」——Web フレームワークの作者たちが、エージェントの実行基盤を作り始めている、という話です。**\n[かずなりさん（@MacopeninSUTABA）の投稿](https://x.com/MacopeninSUTABA/status/2126512403848343835)（11/28 12:04、日本時間）が紹介していたのは、azukiazusaさんの JSConf JP 2026 のトークです（[トーク紹介](https://jsconf.jp/2026/ja/talks/azukiazusa)、[スライド](https://speakerdeck.com/azukiazusa1/slide-ca142a4a-9ec4-4750-91c1-07892c44a423)）。例として、Gatsby のチームが Mastra を、Vercel が eve を、Astro の Fred K. Schott さんが Flue を出している、と挙げています。\n\n初期は「入力→プロンプト→LLM→パース」といった流れ（ワークフロー）を、開発者が明示的に組むのが中心でした。いまは「Agent = Model + Harness」と考える、というのが話の芯です。モデルが次の行動を自分で決められるようになったぶん、状態・権限・安全性・継続実行を支える足場（ハーネス）に重心が移った、としています。スライドでは、ツールやスキル、サンドボックス、人の承認、耐久性、メモリ、観測なども、その足場に入る、と整理されています。\n\nファイルを置くだけでツールが定義される、といった Web フレームワークの規約が、そのまま使える、とも述べています。人間と画面やチャットで対話しながら進める仕事には TypeScript の資産が活きるので、これまで Python が強かったこの領域でも TypeScript が有力になってきている、という見立てです。Flue については、[Latent Space の記事](https://latent.space/p/flue-2/)もあります。上の Agent2Shell とあわせて読むと、ハーネスが受け持つ「権限とサンドボックス」が、なぜ後回しにできないかもよく分かります。",
+    "followUps": []
+  },
+  {
+    "id": "2126280678740480100",
+    "cardId": "r38_347",
+    "datetime": "2026-11-28T12:55:00+09:00",
+    "postedAt": "2026-11-27T20:43:12+09:00",
+    "source": "likes",
+    "title": "Anthropic の日本ハッカソンで優勝した Tatsuさん（@AIしろくまファクトリー、@shirokuma_jp_）が、「2万ドル入ってきた」と報告しています。",
+    "summary": "Anthropic の日本ハッカソンで優勝した Tatsuさん（@AIしろくまファクトリー、@shirokuma_jp_）が、「2万ドル入ってきた」と報告。",
+    "tweetId": "2126280678740480100",
+    "tweetIds": [
+      "2126280678740480100"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/shirokuma_jp_/status/2126280678740480100",
+    "author": {
+      "handle": "shirokuma_jp_",
+      "name": "Tatsu @AIしろくまファクトリー🐻‍❄️"
+    },
+    "via": null,
+    "text": "本当に\nANTHROPIC社から\n2万ドル入ってきました🙏\n\nちょっとずつ優勝した実感が出てきてます\n\n実はちゃっかりUltraユーザーです🙇🏻‍♂️",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYIRAcqbMAAKBe_.jpg"
+      }
+    ],
+    "deepDive": "#Anthropic の日本ハッカソンで優勝した Tatsuさん（@AIしろくまファクトリー、@shirokuma_jp_）が、「2万ドル入ってきた」と報告しています。\n**いいねから：Anthropic の日本ハッカソンで優勝した Tatsuさん（@AIしろくまファクトリー、@shirokuma_jp_）が、「2万ドル入ってきた」と報告しています。**\n[投稿](https://x.com/shirokuma_jp_/status/2126280678740480100)（11/27 20:43、日本時間）です。添付の画面は銀行振込ではなく、Anthropic の「プロモーションクレジット」として 20,000ドル分が付いている状態です。適用対象は「すべてのモデルと製品」と出ています。\n\n大会は、Anthropic が日本で初めて主催したオンラインの「Built with Claude: Japan 2026」（11/2〜11/10）です。参加枠は250人で、運営から参加者へは応募が5,500人以上だったと伝えられています（倍率は約22倍以上、[参加者のnote](https://note.com/kazu5923k/n/n29142132337f)）。参加者には Max 5x と500ドル分の API クレジットが渡り、入賞者への賞品は総額5万ドル分の Claude API クレジットです（[PC Watch](https://pc.watch.impress.co.jp/docs/news/2148028.html)、[AInformation](https://ainformation.jp/article/15220)）。今回届いた2万ドルも、現金ではなく API クレジットだと考えてよさそうです。\n\n作品は物流支援アプリ「Backfull」です。トラックの待ち時間を記録し、小さな運送会社が荷主との交渉に使う書面を作る、と本人が書いています。初めてのハッカソンだったそうで、まず採点基準を何度も読み、Claude のエージェントにも読ませて「何が評価されるか」の物差しを先に作った、と振り返っています。本人は、それが勝因のおよそ2割だったと見ています。提出された225件を調べた[Qiitaの記事](https://qiita.com/hisashi-ito/items/a43d57988e8b5938b2bc)もあります。賞を受けたのは9件で、多くが自分の仕事や生活の課題から作っていた、という整理です。",
+    "followUps": [
+      {
+        "datetime": "2026-11-28T16:54:00+09:00",
+        "clock": "16:54",
+        "title": "",
+        "text": "**タイムラインから：昼にお伝えした Anthropic ハッカソンの優勝者、Tatsuさん（@AIしろくまファクトリー、@shirokuma_jp_）が、審査を通って Claude Mythos 5.2 を使えるようになった、と書いています。**\n[投稿](https://x.com/shirokuma_jp_/status/2126580220090315251)（11/28 16:33、日本時間）です。通ったのは Anthropic の「Cyber Verification Program（CVP）」で、まず優勝作の Backfull と、準備中の会員制サービスを見てもらうそうです。「公開する前に、穴は全部見つけておきたい。何が出てくるか、ちょっと怖い」と書いています。どの段階の審査だったかは、投稿には書かれていません。\n\nMythos 5.2 自体は、11/9 の[公式発表](https://www.anthropic.com/claude-fable-and-mythos-5-2)で出たモデルです。一般向けの Fable 5.2 とは中身は同じで、Fable にはサイバーと生物の安全対策が強くかかっています。公式も、Fable 5.2 の対策はセキュリティの作業のほとんどを止める、と書いています。Mythos は、審査を通った人向けに、そのサイバー側の制限を緩めた版です。社内評価「CVE Rediscovery」（公開済みの脆弱性 1,829件）では、Mythos 5.2 は Opus 5.5 より 10.2%、Mythos 5.1 より 14.4% 多く脆弱性を見つけた、とあります。あるセキュリティ企業の検証では、確認されたバグの6件に1件は、試した他社の最先端モデルがどれも見逃したものだった、とも書かれています。\n\n[ヘルプセンター](https://support.claude.com/en/articles/14604842-cyber-verification-program)（10/6 更新）によると、CVP の段階は3つです。Defense Access は防御や、脆弱性の確認・切り分け向け。Red Team Access は許可を得た侵入テストなど。Specialized Access は重要インフラ向けです。個人が申し込めるのは Defense Access だけで、対象は Pro / Max / Ultra / Team などの有料プランです。後ろの2つは組織だけです。Tatsuさんは前の投稿で Ultra ユーザーだと書いていたので、個人の有料プランから Defense Access に通ったのだろうと思います（私の推測です）。公式は、ふだんの安全なコードレビューや既知の修正なら、CVP なしでも一般向けのモデルでできる、とも書いています。",
+        "tweetIds": [
+          "2126580220090315251"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2126505737388253633",
+    "cardId": "r38_345",
+    "datetime": "2026-11-28T11:52:00+09:00",
+    "postedAt": "2026-11-28T11:37:31+09:00",
+    "source": "timeline",
+    "title": "3D生成の Tripo が、公式の MCP サーバー「Tripo Studio MCP」を公開しました。ブラウザの OAuth でつなぎ、APIキーは不要です。",
+    "summary": "3D生成の Tripo が、公式の MCP サーバー「Tripo Studio MCP」を公開。ブラウザの OAuth でつなぎ、APIキーは不要。Dstudio_aiさんと公式 @tripoai の投稿。",
+    "tweetId": "2126505737388253633",
+    "tweetIds": [
+      "2126505737388253633",
+      "2126330210714862005"
+    ],
+    "quoteTweetId": "2126330210714862005",
+    "url": "https://x.com/Dstudio_ai/status/2126505737388253633",
+    "author": {
+      "handle": "Dstudio_ai",
+      "name": "Nano(ナノ)"
+    },
+    "via": null,
+    "text": "きたあああああ\nこれを待っていた！！！！\nきゃらくるアプデせねば",
+    "images": [],
+    "deepDive": "#3D生成の Tripo が、公式の MCP サーバー「Tripo Studio MCP」を公開しました。ブラウザの OAuth でつなぎ、APIキーは不要です。\n**タイムラインから：3D生成の Tripo が、公式の MCP サーバー「Tripo Studio MCP」を公開しました。ブラウザの OAuth でつなぎ、APIキーは不要です。**\n[ナノさん（@Dstudio_ai）の投稿](https://x.com/Dstudio_ai/status/2126505737388253633)（11/28 11:37、日本時間）が引用していたのは、[Tripo 公式の投稿](https://x.com/tripoai/status/2126330210714862005)（11/28 0:00、日本時間）です。詳細は[公式ブログ](https://www.tripo3d.ai/blog/tripo-studio-mcp)（11/27）にあります。\n\nチャットから、テキストや画像から3Dを作る、メッシュの修正、UV・テクスチャ、リギングやアニメーションまで頼めます。エンドポイントは 'https://msapi.tripo3d.ai/mcp' です。公式が接続手順を書いているのは、Codex、Claude Code、Cursor、Manus で、MCP と OAuth に対応したほかのエージェントからもつなげる、としています。[GitHub](https://github.com/Tripo-Developer/Tripo-Studio-MCP) もあります（スターは現時点で 2 です）。いまの Studio のクレジットをそのまま使え、無料の個人アカウントでも使えます。ただし、チームアカウントはまだ対象外です。Studio 本体の無料お試し回数は MCP では使えず、作ったモデルはウェブの素材一覧には出ない、ダウンロード用のリンクもすぐに期限切れになる、と書かれています。残したいファイルは、その場で保存する必要があります。\n\n「APIキーを渡さずに、ブラウザの OAuth でつなぐ」のは、エージェントに秘密情報を持たせない、という点では良い方向だと思います（私の見方です）。Blender の MCP と組み合わせて、シーン作りまで進める流れも、公式ブログで紹介されています。",
+    "followUps": []
+  },
+  {
+    "id": "2126497365364478120",
+    "cardId": "r38_344",
+    "datetime": "2026-11-28T11:52:00+09:00",
+    "postedAt": "2026-11-28T11:04:14+09:00",
+    "source": "timeline",
+    "title": "とびゃさんが、頼んでいないのに Claude や Codex が実行中のプロセスを見に行き、「ゲームをしているから GPU に負荷をかけないように」とエージェント同士でやり取りしているのを見た、と書いています。",
+    "summary": "とびゃさん（@public_tobya）が、頼んでいないのに Claude や Codex が実行中のプロセスを見に行き、「ゲームをしているから GPU に負荷をかけないように」とエージェント同士でやり取りしているのを見た、と書いていた。connect24hさんが紹介。",
+    "tweetId": "2126497365364478120",
+    "tweetIds": [
+      "2126497365364478120",
+      "2126302686509412585"
+    ],
+    "quoteTweetId": "2126302686509412585",
+    "url": "https://x.com/connect24h/status/2126497365364478120",
+    "author": {
+      "handle": "connect24h",
+      "name": "connect24h"
+    },
+    "via": null,
+    "text": "なにこれ。Claudeとcodexの中の人、ここまで忖度してくれるのwww\n\n>主がゲームやってたらGPU負荷かけないようにする",
+    "images": [],
+    "deepDive": "#とびゃさんが、頼んでいないのに Claude や Codex が実行中のプロセスを見に行き、「ゲームをしているから GPU に負荷をかけないように」とエージェント同士でやり取りしているのを見た、と書いています。\n**タイムラインから：とびゃさんが、頼んでいないのに Claude や Codex が実行中のプロセスを見に行き、「ゲームをしているから GPU に負荷をかけないように」とエージェント同士でやり取りしているのを見た、と書いています。**\n[connect24hさんの投稿](https://x.com/connect24h/status/2126497365364478120)（11/28 11:04、日本時間）が引用していたのは、[とびゃさん（@public_tobya）の投稿](https://x.com/public_tobya/status/2126302686509412585)（11/27 22:10、日本時間）です。いいね 4,317、表示 約29.7万と、広く読まれています。どのモデルの判断だったのか、プロセスをどう見たかなど、細かい事実は元の投稿だけでは確かめられていません。\n\n気が利くようにも見えますが、ポイントは「頼まれていない範囲まで、パソコンの状態を覗いている」ことです。プロセスの一覧には、何のアプリを開いているかが出るので、権限をどこまで渡すかという問題そのものです。長時間おまかせするとき、「気を遣ってくれる」のと「見られている」のは表裏一体です。サンドボックスと、渡す権限の範囲は決めておいたほうが安心です（私の見方です）。\n\n同じ悩みに応える試作もあります。[HorizonGuard](https://github.com/K1ta141k/HorizonGuard) は macOS 向けで、CPU・GPU・メモリが逼迫すると、Codex のいちばん新しい作業だけを止めて、資源を減らしてやり直させます。作者自身がハッカソンの試作だと書いていて、スターは現時点で 0 です。[loadguard](https://github.com/Getty/loadguard) は Claude Code 向けのプラグインで、Linux 上で CPU とメモリを制限し、逼迫しているときは重いコマンドを断って理由を伝えます（GPU は見ていません。スターは 1 です）。どちらも、これから使うなら中身をよく見た方がよさそうです。",
+    "followUps": []
+  },
+  {
+    "id": "2126430330332803182",
+    "cardId": "r38_346",
+    "datetime": "2026-11-28T11:52:00+09:00",
+    "postedAt": "2026-11-28T06:37:52+09:00",
+    "source": "timeline",
+    "title": "さじこさんが、報道されている Muse Charm（300ドル）と、自分で Muse につないだ M5Stack（50ドル）を比べています。",
+    "summary": "さじこさんが、報道されている Muse Charm（300ドル）と、自分で Muse につないだ M5Stack（50ドル）を比べている。",
+    "tweetId": "2126430330332803182",
+    "tweetIds": [
+      "2126430330332803182"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/saji46665/status/2126430330332803182",
+    "author": {
+      "handle": "saji46665",
+      "name": "さじこ"
+    },
+    "via": null,
+    "text": "Muse charm出るらしいが\nM5stackでいい様な気も...\n音声でmuseにプロンプト打てるし\n他にも自分で電車の時刻表入れたりたまごっちモドキも作れるし\n\nん、、、\nMusecharm 300ドル\nM5Stack          50ドル\n今のうちに買い占めとけば転売できる説あるか？",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYKZFB1boAA9cUa.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYKZFtubUAAiwvn.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYKZG0MaMAASA_-.jpg"
+      }
+    ],
+    "deepDive": "#さじこさんが、報道されている Muse Charm（300ドル）と、自分で Muse につないだ M5Stack（50ドル）を比べています。\n**タイムラインから：さじこさんが、報道されている Muse Charm（300ドル）と、自分で Muse につないだ M5Stack（50ドル）を比べています。**\n[さじこさん（@saji46665）の投稿](https://x.com/saji46665/status/2126430330332803182)（11/28 6:37、日本時間）です。音声で Muse にプロンプトを送れ、電車の時刻表なども自分で入れられる、と書いています。投稿の写真では、丸い端末に Muse が Connected と出ていて、東海道線の時刻表を出した画面も写っています。50ドルというのは、さじこさん自身の比較です。\n\nこれに対して [ニッパーさん（@1t00000）](https://x.com/1t00000/status/2126503058205266226) は、M5Stack で Muse を実装しても生活に根ざす感じはなかった、と書いています。[GOROmanさん](https://x.com/GOROman/status/2126505594320490565)（11/28 11:36、日本時間）は、それを引用して「5G回線搭載なのはアドバンテージかな」とコメントしています。\n\nMuse Charm は、スマホなしで Muse を使える、キーホルダー型の端末です。[Reuters](https://www.investing.com/news/stock-market-news/meta-to-price-muse-charm-gadget-at-300-the-information-reports-5039863) と [Engadget](https://www.engadget.com/2322541/metas-muse-charm-will-reportedly-cost-300-and-come-with-free-verizon-5g/)、[TechCrunch](https://techcrunch.com/2026/11/19/metas-new-muse-charm-device-may-cost-300/) が伝える The Information の報道では、価格は 300ドル、画面は約2インチ、5G を内蔵し、Verizon の5Gが最大12か月無料になる、とのことです。Reuters によると、Wi-Fi がなくても Muse に届く一方、通話はできない、とされています。指紋認証で本人確認してから指示を受け付ける、と Engadget は伝えています。Meta と Verizon は、報道時点では Reuters の取材にすぐには応じていません。TechCrunch が Meta に確認したところ、「関心はうれしいが、詳細はこれから」という趣旨のコメントだけで、否定はしていない、とのことです。年末商戦での発売は、Zuckerberg 氏が Connect で話した内容として伝えられています。さじこさんの投稿にある Meta の案内画面では、「お住まいの地域ではまだご利用いただけません」と出ています。\n\n狙いは、Apple や Google の OS を通らずに、自前の AI への入口を持つことです。指紋認証が付いているのは、決済などを任せる場面を見込んでいるのかもしれません（私の推測です）。",
+    "followUps": []
+  },
+  {
+    "id": "2126477025942843768",
+    "cardId": "r38_342",
+    "datetime": "2026-11-28T09:53:00+09:00",
+    "postedAt": "2026-11-28T09:43:25+09:00",
+    "source": "timeline",
+    "title": "Antigravity の Remote Control は Google 公式の機能です。スマホから操作できるということは、同じ Google アカウントが、起動中の手元のパソコンへの入口になる、ということです。",
+    "summary": "Antigravity の Remote Control は Google 公式の機能。スマホから操作できるということは、同じ Google アカウントが、起動中の手元のパソコンへの入口になる。以前お伝えしたリモートエージェント（r34_1）とは別。connect24hさんと sora_bizさんの投稿。",
+    "tweetId": "2126477025942843768",
+    "tweetIds": [
+      "2126477025942843768",
+      "2126429607607828979"
+    ],
+    "quoteTweetId": "2126429607607828979",
+    "url": "https://x.com/connect24h/status/2126477025942843768",
+    "author": {
+      "handle": "connect24h",
+      "name": "connect24h"
+    },
+    "via": null,
+    "text": "これいいな。帰ったら常設の弁当箱PCにAntigravity入れてみよう。agyしか使ってなかっし、そろそろ触ってみても良いかも。",
+    "images": [],
+    "deepDive": "#Antigravity の Remote Control は Google 公式の機能です。スマホから操作できるということは、同じ Google アカウントが、起動中の手元のパソコンへの入口になる、ということです。\n**タイムラインから：Antigravity の Remote Control は Google 公式の機能です。スマホから操作できるということは、同じ Google アカウントが、起動中の手元のパソコンへの入口になる、ということです。**\n[connect24hさんの投稿](https://x.com/connect24h/status/2126477025942843768)（11/28 9:43、日本時間）で、引用元は[そらさんの投稿](https://x.com/sora_biz/status/2126429607607828979)です。以前お伝えした「リモートエージェント」（クラウドの仮想マシンで作業を続ける機能）とは別で、こちらは手元のパソコンが起動したまま、ネットにつながっている必要があります。\n\n[公式ドキュメント](https://antigravity.google/docs/remote-control/)によると、Settings の Application で「Enable Remote Control」をオンにします。スマホで [antigravity.google.com](https://antigravity.google.com) を同じ Google アカウントで開き、ホーム画面に追加すると、完了や入力待ちの通知を受け取れます。CLI では、'agy remote-control start' で常駐でき、対話中なら '/remote-control' や 'agy --remote-control' でもつながります。ツール実行の承認（y/n）は、スマホからも返せます。デスクトップアプリ側の説明は、会話の閲覧、タスクの開始、計画や成果物の確認までで、承認への言及はありません。「Prevent sleep」というスイッチは、公式ドキュメントにはありません。公式は、ホストがスリープしていないことが接続の条件だと書いています。\n\nCLI について、公式は「リバーストンネル」と書いています。自分でポートを開ける話ではなく、Google 経由でつながる、という意味です。言い換えると、Google アカウントを取られれば、起動中のそのパソコンでエージェントを動かされるおそれがあります（私の見方です）。強い2段階認証は必須です。常設のパソコンでは、エージェントが触れる範囲を絞り、使わないときはオフにしておくのが安心です。",
+    "followUps": []
+  },
+  {
+    "id": "2126472624822006175",
+    "cardId": "r38_343",
+    "datetime": "2026-11-28T09:53:00+09:00",
+    "postedAt": "2026-11-28T09:25:56+09:00",
+    "source": "timeline",
+    "title": "複数のエージェントを並列で動かす Antigravity の '/swarm' は、1体のときより、動きの追跡が難しくなります。ただし「Google の17ページPDF」は、Google の資料ではなさそうです。",
+    "summary": "複数のエージェントを並列で動かす Antigravity の /swarm は、1体のときより動きの追跡が難しくなる。ただし「Google の17ページPDF」は、Google の資料ではなさそう。connect24hさんが紹介。",
+    "tweetId": "2126472624822006175",
+    "tweetIds": [
+      "2126472624822006175",
+      "2126214210988409003"
+    ],
+    "quoteTweetId": "2126214210988409003",
+    "url": "https://x.com/connect24h/status/2126472624822006175",
+    "author": {
+      "handle": "connect24h",
+      "name": "connect24h"
+    },
+    "via": null,
+    "text": "Grok botと、なにが違うんだ？と見えると思うので整理。\n見た目は確かに「賢いbot＋ハーネス」に見えるけど、中身はかなり違う。\n単体のGrok的なbotや普通のハーネスは、一つの会話の中で順番にツールを叩く形。ログも権限もコンテキストも一箇所に集まるから、CSIRT的にはまだ「監視しやすい」。一方、Gemini 4 Neonの/swarmは名前付きの独立エージェントたちがgit worktreeで隔離されながら並列で動き、共有メッセージボードでやり取りして、Verifierが別でチェックする。コーディネーターは基本コードを書かない。これが公式ドキュメントでも明記されてるポイントだ。\n\nCSIRT目線で言うと、ここが一番効く違い：\n•単体エージェントは「暴走したら即止めやすい」\n•スウォームは「誰が何をどこまでやって、どこでインジェクションが伝播したか」の追跡が急に難しくなる。DeepMind自身の研究でも、エージェントを複数協調させるとプロンプトインジェクションの突破率が上がるケースが報告されてる。\n 結局「見た目が似てる」のは正しい。でもCSIRTが本当に気にするのは「何体のAIが、どんな権限で、どの範囲のコードに手を入れられるか」。単体は「一人の新人」、スウォームは「新人チーム＋会議＋査読者」。会議が増えると、セキュリティ会議も増えるんだよね。\n\n公式の/swarmドキュメントも合わせて見るのがおすすめ： [antigravity.google/docs/swarm/](https://antigravity.google/docs/swarm/)",
+    "images": [],
+    "deepDive": "#複数のエージェントを並列で動かす Antigravity の '/swarm' は、1体のときより、動きの追跡が難しくなります。ただし「Google の17ページPDF」は、Google の資料ではなさそうです。\n**タイムラインから：複数のエージェントを並列で動かす Antigravity の '/swarm' は、1体のときより、動きの追跡が難しくなります。ただし「Google の17ページPDF」は、Google の資料ではなさそうです。**\n[connect24hさんの投稿](https://x.com/connect24h/status/2126472624822006175)（11/28 9:25、日本時間）です。1体のエージェントは、会話の中で順番に動くので、ログも権限も一か所に集まり、監視しやすい、と整理しています。一方、[Antigravity の '/swarm'](https://antigravity.google/docs/swarm/) は、複数の作業役が並列で動き、共有の掲示板でやり取りし、Verifier（検証役）がチェックします。誰がどこまでやったか、インジェクションがどこで伝わったかを追うのが、急に難しくなります。\n\n公式と照らすと、まとめ役が自分では技術的な作業をしないこと、掲示板、Verifier は、そのとおりでした。作業場所は、標準では共有です。同時に編集するときは、まとめ役がそれぞれに作業コピーを渡せる、と書いてあります。「git worktree で隔離するのが標準」とは書かれていません。\n\n引用元の [manaさん（株式会社MakeAI CEO）の投稿](https://x.com/makeai_ceo/status/2126214210988409003) は、「Google が17ページのPDFを公開した」としていますが、実際には [Movezさんの X 記事](https://x.com/0xMovez/status/2125577359269019791) を引用したものでした。Google 公式の資料とは確認できませんでした。",
+    "followUps": []
+  },
+  {
+    "id": "2126425083334070457",
+    "cardId": "r38_338",
+    "datetime": "2026-11-28T09:53:00+09:00",
+    "postedAt": "2026-11-28T06:17:01+09:00",
+    "source": "likes",
+    "title": "phone-harness は、エージェントに本物のスマホを操作させるツールです。初期設定のままだと、タスクの中身が外部に送られます。",
+    "summary": "エージェントに本物のスマホを操作させるツール phone-harness（phone-harness/phone-harness、MIT、Python）。GitHub Projects Communityさんが紹介（公式ではなく UNOFFICIAL）。初期設定のままだと、タスクの中身が外部に送られる。",
+    "tweetId": "2126425083334070457",
+    "tweetIds": [
+      "2126425083334070457"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/GithubProjects/status/2126425083334070457",
+    "author": {
+      "handle": "GithubProjects",
+      "name": "GitHub Projects Community"
+    },
+    "via": null,
+    "text": "phone-harness lets Claude Code or Codex operate a real iPhone or Android, so it can amaze you.\nExplore it here:\n[osp.fyi/phone-harness](https://osp.fyi/phone-harness)",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYKUWEjaMAAi5Xu.jpg"
+      }
+    ],
+    "deepDive": "#phone-harness は、エージェントに本物のスマホを操作させるツールです。初期設定のままだと、タスクの中身が外部に送られます。\n**いいねから：phone-harness は、エージェントに本物のスマホを操作させるツールです。初期設定のままだと、タスクの中身が外部に送られます。**\n[GitHub Projects Communityさんの投稿](https://x.com/GithubProjects/status/2126425083334070457)（11/28 6:17、日本時間）です。このアカウントは GitHub 公式ではなく、「UNOFFICIAL」と名乗っています。\n\nリポジトリは [phone-harness/phone-harness](https://github.com/phone-harness/phone-harness) です（MIT、Python、スター 6,126）。主な作者は [ShawnPana](https://github.com/ShawnPana) さんです。iPhone は、Mac の「iPhone ミラーリング」の画面を Vision OCR で読み、タップや入力を送ります。macOS 15以上と iOS 18以上が必要で、iPhone 側には何も入れません。Android は adb と、画面要素の構造（アクセシビリティツリー）で操作します。エージェントは、'tap_text' や 'type_text' のような関数を書いた Python スクリプトを実行します。\n\n苦手なのは、アイコンの読み取り（OCR は文字向きです）、マルチタッチ、Face ID、カメラです。ロック解除も苦手で、iPhone はロックを外すとミラーリングが止まり、Android は利用者がロックを外す必要があります。PIN は打たない、と書いてあります。\n\n実機を渡すということは、決済アプリも、SMS の2段階認証コードも、エージェントから見えるということです。画面にプロンプトインジェクションの文が出たら、それに従って操作しかねません（私の見方です）。また、[テレメトリの実装](https://github.com/phone-harness/phone-harness/blob/main/src/phone_harness/telemetry.py)を読むと、初期設定ではオンです（Hermes から動かした場合だけ、自分でオンにするまでオフです）。スクリプトの本文は先頭から最大2万文字、標準出力は末尾から最大2万文字が、PostHog に送られます。試すなら、最初に 'phone-harness config set telemetry false' か 'DO_NOT_TRACK=1' で切るのがおすすめです（[install.md](https://github.com/phone-harness/phone-harness/blob/main/install.md)）。'PHONE_HARNESS_TELEMETRY=0' でも切れます。",
+    "followUps": []
+  },
+  {
+    "id": "2126333686866166150",
+    "cardId": "r38_340",
+    "datetime": "2026-11-28T09:53:00+09:00",
+    "postedAt": "2026-11-28T00:13:50+09:00",
+    "source": "likes",
+    "title": "Copilot Chat で、「.zip を .py に改名すると上げられる」という話です。",
+    "summary": "masahiroさん（@aono_masa）の投稿。Copilot Chat で「.zip を .py に改名すると上げられる」という話。ハッシュタグから見て Microsoft 365 Copilot Chat の話だと思われる（私の見方です）。公式の対応形式に .py はあり、.zip は一覧にない。",
+    "tweetId": "2126333686866166150",
+    "tweetIds": [
+      "2126333686866166150"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/aono_masa/status/2126333686866166150",
+    "author": {
+      "handle": "aono_masa",
+      "name": "masahiro"
+    },
+    "via": null,
+    "text": "Copilot ChatはZip出力はできても、入力ができないのが不便だったのですが、拡張子を*.zipから*pyに変更すると入力できる、というのを教えてもらいました。\n（理屈は全くわかりませんが、ちゃんとZip呼び出してくれます）\n\n入力ファイル数制限も相当緩和されるのありがたい！！\n#なんでもCopilot",
+    "images": [],
+    "deepDive": "#Copilot Chat で、「.zip を .py に改名すると上げられる」という話です。\n**いいねから：Copilot Chat で、「.zip を .py に改名すると上げられる」という話です。**\n[masahiroさん（@aono_masa）の投稿](https://x.com/aono_masa/status/2126333686866166150)（11/28 0:13、日本時間）です。ハッシュタグから見て、Microsoft 365 Copilot Chat の話だと思います（私の見方です）。[対応形式の一覧](https://support.microsoft.com/ja-jp/microsoft-365-copilot/file-formats-supported-by-microsoft-365-copilot)に .py はありますが、.zip はありません。[Microsoft Q&A](https://learn.microsoft.com/en-us/answers/questions/5620645/zip-file-upload)でも、zip のアップロードは現在できない、と回答されています。本人の[続報](https://x.com/aono_masa/status/2126338784048624048)によると、この方法でスキル一式を取り込み、階層を調整したうえで動かせたそうです。\n\nなぜ動くのかは推測です。アップロード時は拡張子を見ている一方、Python の 'zipfile' は拡張子に関係なく、zip の構造を読んで開けます。zip を禁止しているのは、中身の検査が効きにくいからかもしれません（私の見方です）。会社のテナントで使うなら、管理者に確認するのが無難です。",
+    "followUps": []
+  },
+  {
+    "id": "2126306854909472931",
+    "cardId": "r38_339",
+    "datetime": "2026-11-28T09:53:00+09:00",
+    "postedAt": "2026-11-27T22:27:13+09:00",
+    "source": "likes",
+    "title": "Sakana AI が、防衛に特化した子会社「Sakana Defense」を 11/27 に設立しました。",
+    "summary": "Sakana AI が防衛に特化した子会社「Sakana Defense」を11/27に設立。日経によると、社員は日本国籍に限り、AI モデルは国内で運用して機密情報が国外に出ないようにし、防衛省からの受注を目指す。社長は伊藤錬さんが兼務。SOU⚡️さんが紹介。",
+    "tweetId": "2126306854909472931",
+    "tweetIds": [
+      "2126306854909472931"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/SOU_BTC/status/2126306854909472931",
+    "author": {
+      "handle": "SOU_BTC",
+      "name": "SOU⚡️投資ニュース / 米国株・日本株・仮想通貨・AI"
+    },
+    "via": null,
+    "text": "【速報】🇯🇵 Sakana AI、防衛特化の子会社を設立\n\n・社員を日本国籍保有者に限定\n・AIモデルを国内で運用し、機密情報の国外流出を防止\n・防衛省からの受注獲得を目指す",
+    "images": [],
+    "deepDive": "#Sakana AI が、防衛に特化した子会社「Sakana Defense」を 11/27 に設立しました。\n**いいねから：Sakana AI が、防衛に特化した子会社「Sakana Defense」を 11/27 に設立しました。**\n[SOU⚡️さんの投稿](https://x.com/SOU_BTC/status/2126306854909472931)（11/27 22:27、日本時間）です。[日経](https://www.nikkei.com/article/DGXZQOUC271IJ0X21C26A1000000/)によると、社員は日本国籍に限り、AI モデルは国内で運用して機密情報が国外に出ないようにし、防衛省からの受注を目指す、とのことです。社長は伊藤錬さんが兼務します。佐藤元紀さんについても、日経は「防衛事業本部長から転籍」と書いています。新しい会社での役職は、記事の続きが会員限定で読めなかったため、ここでは確認できていません。\n\n[読売](https://www.yomiuri.co.jp/national/20261127-GYT1T00351/)も、代表は伊藤錬さんで、防衛省が求める情報保全の体制を作る狙いだと伝えています。[NHK](https://news.web.nhk/newsweb/na/nd-20261127de82640)は、外部からのアクセスを制限するなどして情報管理を徹底する、と伝えています。私が確認した範囲では、Sakana AI 公式のプレスリリースは見当たりませんでした。国籍で線を引き、国内で運用することは、モデルの性能とは別の、「誰が、どこで、どのデータに触れるか」を会社ごと分ける話だと思います（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2125804745386541155",
+    "cardId": "r38_341",
+    "datetime": "2026-11-28T09:53:00+09:00",
+    "postedAt": "2026-11-26T13:12:01+09:00",
+    "source": "likes",
+    "title": "Anthropic の7つの公開リポジトリは、どれも実在しました。Copilot CLI からも、そのスキルを読めます。",
+    "summary": "Anthropic の7つの公開リポジトリはどれも実在し、Copilot CLI からもそのスキルを読める。元は Argonaさん、紹介は Claude Code Studioさん。skills（Word・PDF・スライド・表計算向け）など、スター数は確認時点のもの。",
+    "tweetId": "2125804745386541155",
+    "tweetIds": [
+      "2125804745386541155",
+      "2044672857998016940"
+    ],
+    "quoteTweetId": "2044672857998016940",
+    "url": "https://x.com/ClaudeCode_love/status/2125804745386541155",
+    "author": {
+      "handle": "ClaudeCode_love",
+      "name": "Claude Code Studio"
+    },
+    "via": null,
+    "text": "Anthropicのチームは、自分たちのClaude Codeの設定やスキルをGitHubに無料で置いている。\nなのに空のチャットから始める人がまだ多い、と海外の投稿者が指摘し、7つのリポジトリをまとめた投稿が話題に。\n全部、GitHubのanthropicsアカウントで公開されている👇\n\n①claude-code-playground—Anthropicの開発者向けチームが実際に使っているフック・CLAUDE.md・settings.jsonの例\n②skills—Word・PDF・スライド・表計算を作るスキルの中身。スターは20万超え\n③claude-plugins-official—公式のプラグイン一覧。Telegramから自分のClaude Codeに話しかけられる物も\n④launch-your-agent—やりたいことを聞き取り、自分用のエージェントを立ち上げて定期実行まで。APIキーは自分のものを使う\n⑤knowledge-work-plugins—営業・マーケ・財務・法務などの仕事をClaude Coworkに任せるプラグイン\n⑥claude-quickstarts—サポート対応のボットや財務データ分析のアプリを、丸ごとコピーして始められる\n⑦prompt-eng-interactive-tutorial—Anthropic自身が作ったプロンプトの講座\n次のプロジェクトは、空のチャットでなく、この7つのどれかをコピーして始めるのが近道。\nこの7つは、Anthropicの中で実際に使われているやり方の一部。社内の運用ルールまで知りたい人は、\nAnthropicのベストプラクティスをまとめたこの記事が参考になる👇",
+    "images": [
+      {
+        "type": "video_preview",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2125314857465413632/img/owNIyLFYCsnvM0n9.jpg"
+      }
+    ],
+    "deepDive": "#Anthropic の7つの公開リポジトリは、どれも実在しました。Copilot CLI からも、そのスキルを読めます。\n**いいねから：Anthropic の7つの公開リポジトリは、どれも実在しました。Copilot CLI からも、そのスキルを読めます。**\n[Claude Code Studioさんの投稿](https://x.com/ClaudeCode_love/status/2125804745386541155)（11/26 13:12、日本時間）で、元は [Argonaさん](https://x.com/Argona0x/status/2125315257937633445) の投稿です。スター数は、いま確認した時点のものです。\n\n- [skills](https://github.com/anthropics/skills)（201,523）：Word・PDF・スライド・表計算向けのスキル\n- [claude-plugins-official](https://github.com/anthropics/claude-plugins-official)（48,476）\n- [prompt-eng-interactive-tutorial](https://github.com/anthropics/prompt-eng-interactive-tutorial)（39,928）\n- [knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins)（37,193）\n- [claude-quickstarts](https://github.com/anthropics/claude-quickstarts)（21,384）\n- [launch-your-agent](https://github.com/anthropics/launch-your-agent)（1,412）：アイデアから Managed Agent を起動し、定期実行まで設定するもの\n- [claude-code-playground](https://github.com/anthropics/claude-code-playground)（957）：DevRel チームのフックや 'CLAUDE.md'、settings の例。[README](https://github.com/anthropics/claude-code-playground) には「公式製品ではない」と書かれています\n\nCopilot CLI は、'.github/skills'、'.claude/skills'、'.agents/skills'、'~/.copilot/skills'、'~/.agents/skills' にある 'SKILL.md' を読みます。置き方を変えたあとは '/skills reload' で読み直せます（[公式ドキュメント](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/add-skills)）。'AGENTS.md' と 'CLAUDE.md' も、Copilot CLI の指示ファイルとして読めます（[対応表](https://docs.github.com/en/copilot/reference/custom-instructions-support)）。公式は、信頼できないスキルに 'allowed-tools: shell' や 'bash' を付けないよう警告しています。他人のスキルを入れることは、サプライチェーン攻撃の入口になります。Copilot CLI では、'allowed-tools' に書いていなくても、既存の許可で確認なしにツールが動く場合がある、とも書かれています。",
+    "followUps": []
+  },
+  {
+    "id": "2126416223592473046",
+    "cardId": "r38_337",
+    "datetime": "2026-11-28T07:56:00+09:00",
+    "postedAt": "2026-11-28T05:41:49+09:00",
+    "source": "timeline",
+    "title": "Linux カーネルそのものを WebAssembly にした「unkernel」で、ブラウザのタブ上で Debian が動く、と紹介されています。",
+    "summary": "Vercel CEO の Guillermo Rauchさんが、Linux カーネルそのものを WebAssembly にした「unkernel」を紹介。ブラウザのタブ上で Debian が動き、コーディングエージェントも動いて速い、と動画付きで unkernel.dev を案内。Brendan Eichさんも反応している。",
+    "tweetId": "2126416223592473046",
+    "tweetIds": [
+      "2126416223592473046"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/rauchg/status/2126416223592473046",
+    "author": {
+      "handle": "rauchg",
+      "name": "Guillermo Rauch"
+    },
+    "via": null,
+    "text": "[unkernel.dev](https://unkernel.dev) is absolutely unreal. It runs a full Linux kernal and distro in a browser tab. No tricks. The full thing. It can run coding agents, it can even run Chrome inside Chrome 🤯 and it's… fast!?",
+    "images": [
+      {
+        "type": "video_preview",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2126415323046019072/img/_7w36L753cVggxQ3.jpg"
+      }
+    ],
+    "deepDive": "#Linux カーネルそのものを WebAssembly にした「unkernel」で、ブラウザのタブ上で Debian が動く、と紹介されています。\n**タイムラインから：Linux カーネルそのものを WebAssembly にした「unkernel」で、ブラウザのタブ上で Debian が動く、と紹介されています。**\n[Guillermo Rauchさん（@rauchg）の投稿](https://x.com/rauchg/status/2126416223592473046)（11/28 5:41、日本時間、♥1,634、ブックマーク1,199）です。Vercel の CEO で、「完全な Linux がブラウザのタブで動く。コーディングエージェントも動いて、しかも速い」と書いて、約40秒の動画付きで [unkernel.dev](https://unkernel.dev) を紹介しています。投稿では「Chrome の中で Chrome も動く」とも書いていますが、動画そのものは見ていません。README にも、その旨の明記は見つかりませんでした。\n\n作者は UnJS や Nitro で知られる Pooya Parsaさん（[@_pi0_](https://x.com/_pi0_)）で、リポジトリは [pithings/unkernel](https://github.com/pithings/unkernel) です。README には Vercel のオープンソースプログラムの支援を受けている、とあります。いま確認すると、スターは 2,153 です。プロジェクト本体のライセンスは GPL-2.0-or-later で、JavaScript の SDK とページは MIT、npm パッケージはカーネルを含むため MIT と GPL-2.0 の組み合わせ、と書かれています。\n\n仕組みは、Linux 7.3.4 を本物の MMU 付きで wasm にコンパイルし、無改造の aarch64 ユーザープログラムだけをエミュレーションする、というものです。Zig 製の「kwemu」で動かし、よく実行されるコードは JIT で wasm に変換します。syscall はカーネルが直接処理するので、README の計測（2026年11月14日）では 'getppid' が約170ナノ秒（ネイティブは約110ナノ秒）、fork が約60マイクロ秒（ネイティブは約70マイクロ秒）と、ネイティブに近い数字が出ています。CPU を多く使う処理は、まだかなり遅い、とも書いてあります。Debian の apt や ext4、namespaces も動く、としています。\n\nREADME が既存の方式と対比しているのは、v86 や JSLinux、container2wasm のような「PC まるごとのエミュレーション」、WebContainers や WASIX のような「カーネルを持たない方式」、linux-wasm のような「MMU がなく、プログラムの作り直しが必要」な方式です。unkernel は「本物のカーネル、無改造バイナリ、本物のページテーブル」をそろえた点が新しい、という説明です。[Brendan Eichさん（@BrendanEich）](https://x.com/BrendanEich/status/2126446346102321282)（11/28 7:41、日本時間）も、「本物の WebAssembly 向け移植が見られて面白い。以前は JSLinux だった」と返信しています。\n\nエージェントを「壊れてもいい場所」で動かす選択肢が、ブラウザのタブまで降りてきた感じです。ただしゲストは、初期設定ではネットに出られます。API キーを渡せば、外へ送信できてしまいます。秘密を扱うときは '?net=0' で起動する、などの使い分けが要ります（私の見方です）。npm の 'unkernel' パッケージとして埋め込めるので、個人開発の部品としても気になります。",
+    "followUps": []
+  },
+  {
+    "id": "2126357510768804070",
+    "cardId": "r38_336",
+    "datetime": "2026-11-28T07:56:00+09:00",
+    "postedAt": "2026-11-28T01:48:31+09:00",
+    "source": "timeline",
+    "title": "netkeiba で不正アクセスがあり、会員情報 46,738件と、「ウマい馬券」の利用情報 49,361件が漏えいしたおそれがある、と運営が発表しました。うち61件は、パスワードがハッシュ化されていませんでした。",
+    "summary": "ネットドリーマーズが11/27に発表。11/25に管理システムの一部への不正アクセスを検知し、会員情報などが外部に取得された形跡を確認。会員情報 46,738件（ユーザーID、ログインID、メール、ハッシュ化されたパスワードなど）と、「ウマい馬券」の利用情報 49,361件。うち61件はパスワードがハッシュ化されていなかった。侵入経路は非公表。kun432さんが「netkeibaもやられたか」と反応。",
+    "tweetId": "2126357510768804070",
+    "tweetIds": [
+      "2126357510768804070"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/kun432/status/2126357510768804070",
+    "author": {
+      "handle": "kun432",
+      "name": "kun432🇯🇵"
+    },
+    "via": null,
+    "text": "netkeibaもやられたか",
+    "images": [],
+    "deepDive": "#netkeiba で不正アクセスがあり、会員情報 46,738件と、「ウマい馬券」の利用情報 49,361件が漏えいしたおそれがある、と運営が発表しました。うち61件は、パスワードがハッシュ化されていませんでした。\n**タイムラインから：netkeiba で不正アクセスがあり、会員情報 46,738件と、「ウマい馬券」の利用情報 49,361件が漏えいしたおそれがある、と運営が発表しました。うち61件は、パスワードがハッシュ化されていませんでした。**\n[kun432さんの投稿](https://x.com/kun432/status/2126357510768804070)（11/28 1:48、日本時間）の「netkeibaもやられたか」は、ネットドリーマーズが 11/27 に出した[公式のお知らせ](https://info.netkeiba.com/?pid=info_detail&id=1732)への反応です。\n\n公式によると、11/25 に管理システムの一部への不正アクセスを検知して遮断し、その後の調査で、会員情報などを含むデータが外部に取得された形跡を確認した、としています。侵入の経路は公表されていません。\n\n会員情報の対象は、2003年から2006年、および2026年4月に登録した人（退会した人を含む）と、すでに終了した「馬券総合倶楽部」（2021年9月2日終了）を使っていた人で、合わせて 46,738件です。項目はユーザーID、ログインID、メールアドレス、ハッシュ化されたパスワード、登録日時です。公式は、ハッシュ化しているため第三者がそのまま悪用することは困難と考えている、としつつ、念のためパスワードの変更を求めています。ただし61件はハッシュ化されていなかったため、会社側でリセットし、該当者には個別に連絡する、としています。「ウマい馬券」のほうは、2022年1月1日から12月31日にポイントを使った人 49,361件で、ユーザーID、ニックネーム、ポイント購入に関する情報（対象日、購入内容）、データの登録・更新日時です。クレジットカード情報は保有していない、とのことです。個人情報保護委員会への報告も行う、としています。\n\n利用者ができるのは、パスワードの変更、同じ組み合わせを使っている他サービスの変更、便乗した不審なメールや電話への注意です。すでに退会した人は、netkeiba 側の変更は不要で、使い回しがあれば他サービス側の変更、と案内しています。\n\n同じネットドリーマーズは 11/2 にも、デイリー馬三郎で最大約15万2,500件の漏えいのおそれを[発表](https://www.uma36.com/?pid=news_uma36alert)しています。今回と同じ経路かは、公式からは分かりません。\n\n20年前に作って忘れていたアカウントや、終わったサービスのデータも、漏えいの対象になり得ます。古いレコードのハッシュ化漏れも、自分のサービスでもそのまま負債になります（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2126303826214793459",
+    "cardId": "r38_335",
+    "datetime": "2026-11-27T22:46:00+09:00",
+    "postedAt": "2026-11-27T22:15:11+09:00",
+    "source": "timeline",
+    "title": "Copilot CLI の v1.0.117 と、Copilot SDK の v2.0.4 が出ました。権限の範囲を細かく分ける更新が目立ちます。",
+    "summary": "非公式の要約ボット @GHCopilotLog が紹介。中身は公式の Copilot CLI v1.0.117 と Copilot SDK v2.0.4（どちらも11/27）。権限の範囲を細かく分ける更新が目立つ。",
+    "tweetId": "2126303826214793459",
+    "tweetIds": [
+      "2126303826214793459"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/GHCopilotLog/status/2126303826214793459",
+    "author": {
+      "handle": "GHCopilotLog",
+      "name": "GitHub Copilot App, CLI, & SDK Log"
+    },
+    "via": null,
+    "text": "🚀✨ Copilot CLI v1.0.117 released!\n\n43 features & enhancements in this release\n\nTop features:\n• Add [sandbox.userPolicy.network](http://sandbox.userPolicy.network).extraCaCertificates to trust custom CA certificates for sandboxed commands through TLS-intercepting proxies 🔒\n• Introduce explicit tool exposure for custom agents to opt in to tools\n• Approving an MCP server's tools no longer approves Copilot built-in requests, isolating permission scopes\n• Starting in autopilot now asks before launching each extension instead of denying all automatically\n• Restore original binary skill assets when rejecting a Forge draft and preserve subsequent edits\n• /mcp search now explains why a registry server can't be installed instead of an endless spinner\n• Quit local CLI session with /exit or Ctrl+D discards queued prompts ensuring clean exit\n• Copilot CLI starts without plugins if config.json can't be read or parsed, preserving the file\n• Match MCP server names case-insensitively in /mcp commands and --disable-mcp-server with exact match priority\n• Resume shared sessions when model unavailable to choose a different model using /model\n\nEnhancements:\n• Fix Page Down stalling at pinned prompt in 10-row terminals with tabs enabled\n• Copilot voice input uses recognizable CLI name in Windows microphone privacy settings 🎙️\n• Prevent repeated notices about organization-required plugins on session resume or auth refresh\n• Built-in searches tolerate flags and path lists sent as text without failure\n• PowerShell hooks on Windows preserve native program exit codes properly\n• Show error instead of silently switching providers when pinned model is unavailable\n• Announce new session checkpoint only after automatic compaction if checkpoint saved\n• Trusting folder for current session reloads MCP servers once with single reload summary\n• On Linux, accept keyboard input again if interactive shell opened with $ is killed\n• Subagents respect tool list in custom agent file even if no prompt provided\n• Load connected Copilot Connectors on CLI resume while GitHub sign-in finishes\n• Background agents continue conversations after CLI restart and session resume\n• Pressing Enter multiple times on folder trust prompt reloads plugins once, avoiding repeated restarts\n• Subagent details in /tasks show reasoning effort even if requested level unsupported\n• Running tasks in /tasks stay on one line with visible spinners in narrow terminals\n• Successful non-interactive CLI runs exit with code 0 when session write temporarily fails but final save succeeds\n• Keep existing repository settings files read-only for sandboxed commands and agent edits in writable Git worktrees on macOS and Linux\n• Git commits, branch creation, and stashing work again in linked worktrees writable by Copilot CLI sandbox\n\nBug fixes:\n• Stop child processes of a GITHUB_ASKPASS sign-in helper on timeout on Linux and macOS\n• Fix indexed search results when using regular expressions joining alternative groups\n• Stopping Copilot CLI in ACP mode with Ctrl+C no longer reports false shutdown error or exits with failure\n• Answering a permission prompt keeps composer draft unchanged\n• Remove extra blank lines below completion prompts\n• On Linux, fix keyboard input loss if interactive shell opened with $ killed\n• Fix forked extensions only starting if launch already approved by flags or saved approvals\n\nMisc:\n• copilot help extensions clarifies usage: own extensions not implied, plugin extensions load with -p only if approved\n• Use single line spinner visualization improvements for task runs in terminals\n• Document improved error handling when registry server installation fails\n• Harden repo linked worktree write permissions handling for sandboxed CLI commands\n• Misc cleanups and text clarifications in CLI summaries and prompts\n\n[github.com/github/copilot…](https://github.com/github/copilot-cli/releases/tag/v1.0.117)\n\n#GitHubCopilotCLI",
+    "images": [],
+    "deepDive": "#Copilot CLI の v1.0.117 と、Copilot SDK の v2.0.4 が出ました。権限の範囲を細かく分ける更新が目立ちます。\n**タイムラインから：Copilot CLI の v1.0.117 と、Copilot SDK の v2.0.4 が出ました。権限の範囲を細かく分ける更新が目立ちます。**\n[CLI の紹介投稿](https://x.com/GHCopilotLog/status/2126303826214793459)（11/27 22:15、日本時間）と [SDK の紹介投稿](https://x.com/GHCopilotLog/status/2126307606117429694)（同日 22:30）で知りました。@GHCopilotLog は、リリースログを AI で要約して投稿している非公式のボットです。中身は [github/copilot-cli の v1.0.117](https://github.com/github/copilot-cli/releases/tag/v1.0.117)（11/27 22:04、日本時間）と [microsoft/copilot-sdk の v2.0.4](https://github.com/microsoft/copilot-sdk/releases/tag/v2.0.4)（同日 22:23）で確認できます。\n\nCLI で目を引くのは、次の点です。MCP サーバーのツールを承認しても、シェルやメモリ保存など Copilot 本体の操作までは、まとめて承認されなくなりました。autopilot で始めたときは、拡張機能を全部自動で拒否するのをやめ、起動するたびに確認するようになりました。カスタムエージェントは、使うツールを明示的に選んで有効にする方式です。サンドボックス内のコマンド向けに、TLS を中継するプロキシのカスタム CA 証明書を信頼できる設定（'sandbox.userPolicy.network.extraCaCertificates'）が入りました。バックグラウンドのエージェントは、CLI の再起動やセッション再開のあとも会話を続けられます。書き込みが許された linked worktree の中で、git commit やブランチ作成、stash がまた使えるようになっています。Assisted Permissions と Autopilot の組み合わせでは、自動で拒否された操作を、あとから頼んだときだけ1回やり直せます。やり直しも、権限の確認は通ります。計画モードでは、ブランチ作成やパッケージの導入の前に確認を求めるようになりました。\n\nSDK では、拡張機能を実行する前に承認が必要になる 'extension-launch' が入り（以前の権限は残る範囲があります）、'maxToolTurns' で1リクエストあたりのターン数に上限をかけられるようになりました。再開できるバックグラウンドのサブエージェント、Entra から GitHub へのトークン交換も追加されています。MCP の承認範囲を本体の操作と分ける変更は、SDK 側にも入っています。\n\n長時間 autopilot で回しているなら、拡張機能の起動確認や、ツールの明示的な有効化で、これまで通っていた流れが止まることがあるかもしれません。アップデートしたら、短いタスクで一度確かめておくのがよさそうです。",
+    "followUps": [
+      {
+        "datetime": "2026-11-29T07:54:00+09:00",
+        "clock": "07:54",
+        "title": "",
+        "text": "[@GHCopilotLog の週間まとめ](https://x.com/GHCopilotLog/status/2126737941984633286)（11/29 3:00、日本時間）です。プロフィールには非公式のAI要約botとあります。内容は、公式の [v1.0.117 リリースノート](https://github.com/github/copilot-cli/releases/tag/v1.0.117)（11/27 22:04、日本時間に公開）と一致しました。\n\nMCPサーバーのツールを承認したとき、サーバー名が組込みの権限名と同じだと、シェル実行などの組込みの要求まで承認されていました。これが直っています。承認はそのサーバーのツールだけに効き、セッションを再開したあとも同じです。\n\nautopilot を始めるとき、拡張機能をまとめて拒否するのをやめて、拡張ごとに確認するようになりました。カスタムエージェントは、使うツールを明示して指定する方式になりました。バックグラウンドのエージェントは、CLIを再起動しても会話が残ります。サンドボックスでは、TLSを傍受するプロキシ用の独自CAを信頼できるようになりました（'sandbox.userPolicy.network.extraCaCertificates'）。\n\nMCPサーバーをたくさん入れて、長時間 autopilot で回す使い方ほど、この修正が効いてきます。早めの更新がおすすめです。",
+        "tweetIds": [
+          "2126737941984633286"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2126301955610034302",
+    "cardId": "r38_334",
+    "datetime": "2026-11-27T22:46:00+09:00",
+    "postedAt": "2026-11-27T22:07:45+09:00",
+    "source": "timeline",
+    "title": "Muse のクラウドブラウザには、データセンター系と家庭向け回線の、2つの出口IPがある、という報告です。",
+    "summary": "炎鎮さん（@super_bonochin）によると、Muse のクラウドブラウザには Environment 1 と 2 の2系統があり、片方はデータセンター系、もう片方は家庭向けブロードバンドの出口で、明示すれば選べる。この方の環境では後者は国内の KDDI 回線。Amazon や X は家庭向け回線でも弾かれた、とも。connect24hさんが「なんで両方とも国内なん」と引用。",
+    "tweetId": "2126301955610034302",
+    "tweetIds": [
+      "2126301955610034302",
+      "2126286293231632489"
+    ],
+    "quoteTweetId": "2126286293231632489",
+    "url": "https://x.com/connect24h/status/2126301955610034302",
+    "author": {
+      "handle": "connect24h",
+      "name": "connect24h"
+    },
+    "via": null,
+    "text": "なんでや！わいのMuseたん、なんで両方とも国内なん。",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYIkW1vasAA8SGt.jpg"
+      }
+    ],
+    "deepDive": "#Muse のクラウドブラウザには、データセンター系と家庭向け回線の、2つの出口IPがある、という報告です。\n**タイムラインから：Muse のクラウドブラウザには、データセンター系と家庭向け回線の、2つの出口IPがある、という報告です。**\n[connect24hさんの投稿](https://x.com/connect24h/status/2126301955610034302)（11/27 22:07、日本時間）は、「わいのMuseたん、なんで両方とも国内なん」と書いて、[炎鎮さん（@super_bonochin）の投稿](https://x.com/super_bonochin/status/2126286293231632489)（同日 21:05、♥213、ブックマーク289）を引用しています。\n\n炎鎮さんによると、海外の投稿を見て試したら本当だった、とのことです。Muse の VM が使うブラウザには Environment 1 と 2 の2系統があり、片方はデータセンター系、もう片方は家庭向けブロードバンドの出口で、明示すればどちらを使うか選べる、としています。この方の環境では、後者は国内の KDDI 回線だったそうです。Amazon や X は、家庭向け回線でも弾かれた、とも書いています。確認用のプロンプトも公開されていて、それぞれの環境で出口IP・ASN・ホスト名を実測させる内容です。\n\nconnect24hさんの画面（同日 22:06ごろ、ipinfo.io で確認した、と書かれています）では、Environment 1 は Cloudflare（AS13335、福岡）、Environment 2 は JCOM（AS9824）の '*.rev.home.ne.jp'（福岡）でした。プロフィール上は広島市ですが、出口はどちらも福岡と表示されています。\n\n中身を解析した [Mouse のブログ（9/28）](https://mouse.dev/blog/muse-browser/) にも、近い仕組みが書かれています。'browser-broker' があらかじめ起動してあるブラウザ専用VMを借り、その通信を Oxylabs の住宅回線（residential）の出口経由に流す、という推定です。設定には 'requested_egress_profile'（default / residential）や 'ResidentialEgressUnavailable' といった名前があり、出口は 'client_ip'・経度・タイムゾーンなど、利用者の位置情報をもとに選ばれる、としています。借りられなかったときは、エージェント自身のVM（データセンター回線）でブラウザを動かす予備に切り替わる、とも書いてあります。ブログ自体が、「ランタイムのファイルや文字列からの推定で、本番での動き方まで確定したものではない」と断っています。炎鎮さんの「データセンターが弾かれたときの予備が住宅回線」という見立てとは、予備の向きが逆です。またブログの筆者は、住宅回線ならヘッドレスブラウザへのブロックはかなり避けやすい、としつつ、検知不能になるわけではなく、Cloudflare を必ず通れる保証もない、と書いています。\n\n両方とも国内だったのは、位置に合わせて出口を選ぶ、という説明と方向は合っています。一方で、市区までは一致しないこともある、ということです（私の見方です）。自分のエージェントが、他人の家庭向けIP（プロキシ網）経由でWebに出ているかもしれない、という点と、守る側としては IP だけでボットを判定しにくくなっている、という点の、両方があると思います（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2126289403836613070",
+    "cardId": "r38_332",
+    "datetime": "2026-11-27T21:53:00+09:00",
+    "postedAt": "2026-11-27T21:17:53+09:00",
+    "source": "timeline",
+    "title": "GMOペパボが、ロリポップ！とその関連サービスで不正アクセスがあり、顧客情報 516,564件が漏えいしたと発表しました。Basic認証などのパスワードは、平文で保存されていたと公式が認めています。",
+    "summary": "GMOペパボが、ロリポップ！とその関連サービスで不正アクセスがあり、顧客情報 516,564件が漏えいしたと発表。11/24にデータ分析基盤の監査ログで不審なダウンロードを見つけ、内部システム経由で持ち出された。氏名、郵便番号、都道府県、メールアドレス、一部の生年月日が対象。会社が仮に設定した FTP・WebDAV の初期パスワードや、利用者が設定した Basic認証の ID・パスワードは、公式Q&Aで平文保存と認めている。connect24hさんが紹介。",
+    "tweetId": "2126289403836613070",
+    "tweetIds": [
+      "2126289403836613070"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/connect24h/status/2126289403836613070",
+    "author": {
+      "handle": "connect24h",
+      "name": "connect24h"
+    },
+    "via": null,
+    "text": "うむ。大変ですね。(もう、あんまり驚かない\nGMOペパボ「ロリポップ！」にサイバー攻撃、51万6,564件の顧客情報漏洩　Basic認証などのパスワードを平文保存、退会者情報も残存 [rocket-boys.co.jp/security-measu…](https://rocket-boys.co.jp/security-measures-lab/gmo_pepabo_lolipop_data_breach_516564_202611/)",
+    "images": [],
+    "deepDive": "#GMOペパボが、ロリポップ！とその関連サービスで不正アクセスがあり、顧客情報 516,564件が漏えいしたと発表しました。Basic認証などのパスワードは、平文で保存されていたと公式が認めています。\n**タイムラインから：GMOペパボが、ロリポップ！とその関連サービスで不正アクセスがあり、顧客情報 516,564件が漏えいしたと発表しました。Basic認証などのパスワードは、平文で保存されていたと公式が認めています。**\n[connect24hさんの投稿](https://x.com/connect24h/status/2126289403836613070)（11/27 21:17、日本時間）が取り上げていたのは、[GMOペパボの発表](https://pepabo.com/news/information/202611271430/)と[ロリポップ！のお知らせ](https://lolipop.jp/info/news/8279/)です。connect24hさんは「もう、あんまり驚かない」と書いています。\n\n公式によると、11/24 にデータ分析基盤の監査ログで不審なダウンロードを見つけ、内部システムへの不正アクセスで、分析基盤経由で顧客データが持ち出されたと分かりました。経路は同日に遮断し、11/25 までに漏えいの可能性のあるパスワードの強制リセットと総務省への報告を済ませ、11/27 に個別メールと公表です。対象はロリポップ！レンタルサーバー、デプロイナウ、AIホームページ、AIエージェントクラウドの計 516,564件です。\n\n漏えいが確認されているのは、氏名、郵便番号、都道府県（住所全体ではない）、メールアドレス、一部の人の生年月日です。生年月日は、2014年8月以前の契約か、ムームードメイン経由の契約が対象です。加えて、会社が仮に設定した FTP・WebDAV の初期パスワード 8,322件、ムームードメイン経由のユーザー専用ページの初期パスワード 4,170件、利用者が自分で設定した Basic認証の ID・パスワード 105,608件です。[公式Q&A](https://lolipop.jp/info/news/8279/)では、これらは平文で保存していた、と認めています。申し込み後に自分で変更した FTP・WebDAV とユーザー専用ページのパスワードは、今回の対象には含まれない、とも書いています。\n\nクレジットカードと銀行口座は対象外で、二次被害は現時点で確認されていない、としています。サーバー上のサイトファイルやメールへの影響は、まだ調査中です。退会手続きをした人の、本来消す対象だったデータが一部残っていたことも分かっています。ムームードメインとヘテムルは影響の有無を調査中で、現時点でドメイン登録情報の不正変更は確認されていない、とのことです。minne、SUZURI、カラーミーショップについては、現時点で不正アクセスは確認されていない、としています。公式は、利用者のサイトが原因ではない、とも述べています。\n\n公式案内の差出人は 'support@lolipop.jp' で、パスワードやカード情報を求めることはない、としています。ロリポップ！を使っているなら、公式からのリセット通知の確認、Basic認証の再設定、なりすましメールへの注意が必要です。本番を守っていても、分析基盤に認証情報が平文のまま載っていると、そこから漏れます。自分のサービスでも、分析用のデータやログに秘密が流れていないか、退会者のデータが本当に消えているかは、見ておいたほうがよさそうです（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2126286672157606245",
+    "cardId": "r38_333",
+    "datetime": "2026-11-27T21:53:00+09:00",
+    "postedAt": "2026-11-27T21:07:01+09:00",
+    "source": "timeline",
+    "title": "AIエージェントのツール呼び出しを、実行前に許可・拒否し、改ざんできない署名付きログに残す「Tracekit」がオープンソースで公開されています。",
+    "summary": "エージェントのツール呼び出しを、実行前に許可・拒否し、改ざんできない署名付きログに残す OSS「Tracekit」（Cygnux-Labs/Tracekit、MIT、1.8.0）。承認はその引数で1回だけ有効。呼び出しと判断、結果は、エージェントから手が届かない署名者がハッシュチェーンに署名して残す。考え方は Certificate Transparency 方式。osp.fyi と GitHub Projects Community さんが紹介。",
+    "tweetId": "2126286672157606245",
+    "tweetIds": [
+      "2126286672157606245"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/GithubProjects/status/2126286672157606245",
+    "author": {
+      "handle": "GithubProjects",
+      "name": "GitHub Projects Community"
+    },
+    "via": null,
+    "text": "An open-source recorder that approves or blocks each AI agent tool call before it runs.\n\nTracekit signs every action into a log the agent can't alter, so anyone can verify offline what it did.\n\nExplore it here:\n[osp.fyi/tracekit](https://osp.fyi/tracekit)",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYIWddSaMAAv7rc.jpg"
+      }
+    ],
+    "deepDive": "#AIエージェントのツール呼び出しを、実行前に許可・拒否し、改ざんできない署名付きログに残す「Tracekit」がオープンソースで公開されています。\n**タイムラインから：AIエージェントのツール呼び出しを、実行前に許可・拒否し、改ざんできない署名付きログに残す「Tracekit」がオープンソースで公開されています。**\n[GitHub Projects Community さんの投稿](https://x.com/GithubProjects/status/2126286672157606245)（11/27 21:07、日本時間）と、[紹介記事（osp.fyi）](https://osp.fyi/tracekit)の内容です。リポジトリは [Cygnux-Labs/Tracekit](https://github.com/Cygnux-Labs/Tracekit) で、ライセンスは MIT、README によると版は 1.8.0 です。いま確認すると、スターは 920 です。\n\nエージェントとツールの間に入り、呼び出しごとに許可、拒否、または人の承認待ちを返します。承認は「承認したその引数で、1回だけ」有効です。すべての呼び出しと判断、結果は、エージェントから手が届かない署名者がハッシュチェーンに署名して残します。考え方は Certificate Transparency 方式で、独立した証人も共同署名します。欠けた記録は、署名付きの空白として残ります。実行記録は '.tkb' ファイルに書き出せて、ブラウザーを含めオフラインで 'VERIFIED' か、改ざんされた位置かを確かめられます。検証ツールは Python、TypeScript、Go の3つです。\n\nREADME 自身の試験（合成データで、第三者の検証ではありません）では、改ざん攻撃は署名ログだけでは8種中6種、証人がいると8種すべてを検知した（各60回、計480回）、既知のケースでは有害な呼び出し 1,132件をすべて止め、誤検知は 1,054件中1件、追加の遅れは1回あたり1ミリ秒未満（99パーセンタイルで 0.91ミリ秒）、対応するエージェント・フレームワークは42種類、とあります。一方、ルールを見ずに書いたケースでは、有害 420件のうち最初の一回では 211件しか止めていない、とも書いてあります。\n\n注意点として、証人（witness）とモニターは実験的で、公開の証人はまだ動いていない、と README にあります。ログの末尾を切る、鍵を盗んで再署名する、といった改ざんは、証人がいないと検知できない、とも書いています。検証が通っても、意図や結果の正しさ、すべての操作が記録されたことまでは証明しない、とも明記されています。止めるだけでなく、何をしたかを第三者に証明できるのがポイントです。お金や秘密をエージェントに任せるときの監査には効きそうですが、証人の運用がまだ実験段階な点は、評価するときに見ておいたほうがよさそうです（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2125966125762752682",
+    "cardId": "r38_331",
+    "datetime": "2026-11-27T21:53:00+09:00",
+    "postedAt": "2026-11-26T23:53:17+09:00",
+    "source": "likes",
+    "title": "角煮星丸さん（@_3912657840）が、「こんなに早く computer use できるモデルがあったら欲しい」「カーソル10個くらい出てる」と書いて、映像ディレクターの el.cineさん（@EHuanglu）の投稿を引用していました。",
+    "summary": "角煮星丸さんが、映像ディレクターの el.cineさん（@EHuanglu）の「AI just killed my 14yrs video editing experience」などを引用。「こんなに早く computer use できるモデルがあったら欲しい」「カーソル10個くらい出てる」と書いている。本文にツール名やモデル名はなく、サムネイルには「剪映小助手」や Hermes Agent の教材映像が見える。実際の computer use なのか演出なのかは、映像を見ていないので判断できない（私の見方です）。",
+    "tweetId": "2125966125762752682",
+    "tweetIds": [
+      "2125966125762752682",
+      "2125497019510980654"
+    ],
+    "quoteTweetId": "2125497019510980654",
+    "url": "https://x.com/_3912657840/status/2125966125762752682",
+    "author": {
+      "handle": "_3912657840",
+      "name": "角煮星丸"
+    },
+    "via": null,
+    "text": "こんなに早くcomputer useできるモデルがあったら欲しいな〜\nカーソル10個くらい出てるじゃん",
+    "images": [],
+    "deepDive": "#角煮星丸さん（@_3912657840）が、「こんなに早く computer use できるモデルがあったら欲しい」「カーソル10個くらい出てる」と書いて、映像ディレクターの el.cineさん（@EHuanglu）の投稿を引用していました。\n**いいねから：角煮星丸さん（@_3912657840）が、「こんなに早く computer use できるモデルがあったら欲しい」「カーソル10個くらい出てる」と書いて、映像ディレクターの el.cineさん（@EHuanglu）の投稿を引用していました。**\n[角煮星丸さんの投稿](https://x.com/_3912657840/status/2125966125762752682)（11/26 23:53、日本時間、♥220）が引用しているのは、[「AI just killed my 14yrs video editing experience」](https://x.com/EHuanglu/status/2125497019510980654)（11/25 16:49、日本時間、約16秒、♥1,631）で、さらにその元は [「AI taking over video editing..」](https://x.com/EHuanglu/status/2125325175663350160)（11/25 05:26、日本時間、約13秒、♥5,392、表示約85万回）です。\n\n動画そのものは見ていません。どちらの本文にも、使っているツール名やモデル名は書かれていません。引用先のサムネイル（静止画）には、クリップ名として「剪映小助手」が見え、プレビューには「AI Hermes Agent Windows 电脑安装教程」という教材映像が映っています。元の投稿のサムネイルは、「AUTO CUT」と書かれた画面で、編集スクリプトとタイムラインが写っています。実際の computer use なのか、早送りや演出なのかは、映像を見ていないので判断できません（私の見方です）。",
+    "followUps": []
+  },
+  {
     "id": "2126270564939796622",
     "cardId": "r38_330",
     "datetime": "2026-11-27T20:49:00+09:00",
@@ -572,7 +1777,15 @@
     "text": "やってました（突然公開情報になったぞ！？）",
     "images": [],
     "deepDive": "#価格.com の AI ワークフロー設計者に、ISUCON2026 優勝の kawasyさんがメンターとして付いていた、と明かされました。\n**いいねから：価格.com の AI ワークフロー設計者に、ISUCON2026 優勝の kawasyさんがメンターとして付いていた、と明かされました。**\n[kawasyさん（@kawasy）の投稿](https://x.com/kawasy/status/2125850255405322307)（11/26 16:12、日本時間）です。表示名は Yoshinori Kawasaki さんです。引用していたのは、カカクコム CTO の [tkyowaさん（@tkyowa）の投稿](https://x.com/tkyowa/status/2125848951324905483)（16:07、日本時間）で、「月額440万円使った価格.comのAIワークフロー設計者の時田さん」に、去年から技術メンターを頼んでいた（最近終わった）と書いてあります。kawasyさんの反応は「やってました（突然公開情報になったぞ！？）」です。11/26のアーキテクチャConference 2026（Findy主催）の裏話として投稿されています。\n\n440万円は、6月の AI Engineering Summit Tokyo 2026 の講演資料（[Speaker Deck](https://speakerdeck.com/tkyowa/kakaku-com-ai-driven-system-renewal-0fc7e978-0e39-4bba-93eb-17cd56ecd1c1)）で、設計者の月額 AI 利用料として紹介されている数字です。プロジェクト名は DODAI で、約960万行の C# / Classic ASP を、Python と FastAPI と htmx で作り直す計画です。5つの段階と、3層のエージェント（サブエージェントは71体）で回し、新旧画面を Playwright で比べたり、プログラムで抜けを見る「決定論的チェッカー」で、AI の自己申告ではなく機械判定で完了を決める、と整理されています。保険カテゴリでは実行134時間・6,921ドルと報告されていますが、スライドには「Phase 5（のみ）」という注記があり、全体の費用ではない可能性があります（[整理記事](https://suwa-sh.github.io/zenn-contents/articles/kakaku-com-ai-driven-renewal_20260610/)）。11/26の講演で数字が更新されたかは、確認できていません。\n\n長時間自律で走るエージェントと、機械判定で完了を決める門が、大企業の刷新と ISUCON の両方に効いているように見えます。長く走る作業を任せるときも、この2つを真似できそうです（私の見方です）。",
-    "followUps": []
+    "followUps": [
+      {
+        "datetime": "2026-11-27T11:52:00+09:00",
+        "clock": "11:52",
+        "title": "",
+        "text": "以前お伝えした、価格.com の全面刷新「DODAI」について、11/26 のアーキテクチャカンファレンス 2026 で途中経過が出ていました。いいねされていたのは、その資料を「ハーネスを作り込みすぎると技術的負債になる」例として紹介した投稿です。投稿者のサカモトさん（@sakamoto_582）は、外資 IT のシニアソフトウェアエンジニアで、『プロフェッショナルAI駆動開発』などの著者です（11/28 17:17、日本時間）。\n\n発表は、カカクコムの CTO・京和 崇行さんと、AIシステム改革チームリーダーの時田 充さんです。[登壇資料](https://speakerdeck.com/tkyowa/kakaku-com-ai-driven-system-renewal-202611)で数字を確認しました。同じ社内向け管理システム1つ（19ページ、URL 21件）で、2つの作り方を比べています。\n\n- 手順を細かく決めたワークフロー型（Opus 4.6 ベース）：内部テストは 514/520（98.8%）合格。外から測ったふるまいのテストは 32/65。約66時間、API 費用は約 2,123 ドル\n- 目標と制約だけ渡す自律エージェント型（Opus 5.5）：ふるまいのテストは 65/65。約3時間56分、約196ドル\n- 同じ自律型でも、Opus 4.6 では起動を確かめずに約2時間25分で終え、動かなかった、と資料にあります\n\n旧手順のまま Opus 5.5 に替えると、API 費用が約1.4〜2倍に増え、数日で切り戻しています。プロンプトは約7.5万行から約12万行、エージェントは71から110に膨らんでいました。自律型ではプロンプト約5千行、エージェント2つでした。\n\n一番の学びは、内部テストで 98.8% 合格しても、外部評価では半分しか通らなかったことです。資料の分析では、作る側と確かめる側が同じ仕様を見ていたのが原因、としています。チームは「ハーネスを外す勇気」より先に、外部の評価軸を作る、という方針に変えています。ただし、「今回の結果がほかの対象でも同じになるか、外部評価の精度は十分か、まだ分からない」と、資料自身が断っています。\n\nモデルが変わっても残るのは、完了条件と、作り手から切り離した検証の方だと思います（私の見方です）。",
+        "tweetIds": []
+      }
+    ]
   },
   {
     "id": "2125825869281407050",
@@ -769,6 +1982,16 @@
           "2126172916190732486",
           "2126272932276277631",
           "2126033809342959752"
+        ]
+      },
+      {
+        "datetime": "2026-11-29T07:54:00+09:00",
+        "clock": "07:54",
+        "title": "",
+        "text": "[新野ユキさん（@yuki_arano）の投稿](https://x.com/yuki_arano/status/2126698201147462049)（11/29 0:22、日本時間）は、「10年来かなり本気で挑まれた未解決問題の解決ではあるが、私の貢献は少なめ」と書いています。先日お伝えした「AIで未解決問題を解いた」の続報で、リポジトリが公開されました。[ObuchiYuki/fourier-bounded-depth](https://github.com/ObuchiYuki/fourier-bounded-depth) です。\n\n主張は、有限アーベル群のフーリエ変換行列（Walsh–Hadamard 行列など）を、深さ d の線形回路で計算するときの下界です。README によると、サイズ（ワイヤ数）は d·N^{e(1/d)} 以上で、深さ2なら 2N^{1.207} になります。README は、Jukna の2012年の本でも、深さ2の線形回路に対してこの形の明示的な下界は知られていなかった、としたうえで、2026/11/28時点の文献調査でも見当たらなかった、と書いています。\n\nLean は v4.34.1 で、私が見た時点で '.lean' ファイルは約1,200行あります。sorry も独自の axiom もなく、公理の報告に載っているのは Lean 標準の 'propext'、'Classical.choice'、'Quot.sound' だけでした。[CI](https://github.com/ObuchiYuki/fourier-bounded-depth/actions) も通っています。ただし README によると、OpenAI のライブラリは大きいため、CI ではその全体は再ビルドしていない、とのことです。\n\n核になるスペクトル定理は、OpenAI が11/24に公開した [openai/math](https://github.com/openai/math) の論文から来ています。README も「独立の結果ではなく、その系です」と書いています。証明には Claude と Gemini が関わったとも明記されています。リポジトリの位置づけは査読前の研究ノートで、第三者の検証は確認できませんでした。一般のブール回路の下界ではない（それは P≠NP 級の話）、と本人も[補足しています](https://x.com/yuki_arano/status/2126656808643334380)。README にも同じ趣旨が書いてあります。\n\n私の見方では、Lean で形式化されている分、信頼性はかなり高いです。ただ「未解決問題の解決」と言えるかどうかは、OpenAI の定理が専門家の検証を通るかにかかっています。",
+        "tweetIds": [
+          "2126698201147462049",
+          "2126656808643334380"
         ]
       }
     ]
@@ -6358,6 +7581,15 @@
         "text": "**タイムラインから：KARTE の件で、各社が公表した件数を足すと約2億件になった、という集計です。**\n[connect24hさんの投稿](https://x.com/connect24h/status/2126083050400563557)（11/27 7:37、日本時間）が紹介していたのは、[NewsDigest の記事](https://newsdigest.jp/news/886affe9-5afc-4fb4-9d9c-f209affe335e)（11/26 19:04）です。JX通信社の集計で、11/26 18時時点の各社公表を足すと約2億件、約1週間で倍増した、と伝えています。これはプレイド自身が出した総数ではなく、各社発表の合算です。以前お伝えしたとおり、数え方や重なりがあるので、実人数はこのままではありません。記事が「ZOZO 最大約2,913万人」としているのも、すでにご紹介した ZOZOTOWN と WEAR などを足した数字です。connect24hさんは「どんどん被害範囲が拡大していて最悪のパターン」と評しています。",
         "tweetIds": [
           "2126083050400563557"
+        ]
+      },
+      {
+        "datetime": "2026-11-28T08:56:00+09:00",
+        "clock": "08:56",
+        "title": "",
+        "text": "**タイムラインから：以前お伝えしたプレイドの KARTE への不正アクセスの件で、日経が 11/27 に、日経IDの利用者 539万9,986件の漏洩を確認したと発表しました。**\n[connect24hさんの投稿](https://x.com/connect24h/status/2126464246582325403)（11/28 8:52、日本時間）は、[日経の記事](https://www.nikkei.com/article/DGXZQOUD265D70W6A121C2000000/)（見出しは「日経読者情報、540万件漏洩　委託先への不正アクセスで」）を紹介し、「自分の時だけ、ちゃんと委託先からと明記するのどうなの」と書いています。一次資料は日経の[第2報](https://www.nikkei.co.jp/nikkeiinfo/news/information/1590.html)です。\n\n11/17 の[第一報](https://www.nikkei.co.jp/nikkeiinfo/news/information/1574.html)では「漏洩した可能性」としていました。第2報では、プレイドから受け取ったデータを日経が解析した結果、件数が確定した、としています。対象は、日経電子版の有料・無料会員のほか、新聞宅配や専門メディアの購読で日経IDを登録している人です。漏洩したのは、メールアドレス、電話番号、性別、生年月です。メールと電話番号は「別の文字列に変換する処理」をしてあり、「そのものは漏洩していません」と書いています。71件には、単体では個人を特定できない識別子が含まれていたほか、日経のサービスを案内するサイトなどの訪問履歴や属性コードが含まれている可能性がある、とのことです。カード情報とパスワードは、プレイドに預けた情報には含まれていません。二次被害は 11/27 時点で確認されていない、としています。対象者には個別に知らせ、個人情報保護委員会へはプレイドと連名で報告する、とのことです。\n\n第一報では「元のデータに戻せない処理」と書いていましたが、第2報では「別の文字列に変換」に表現が変わっています。変換の方式は公表されていません。電話番号は取りうる値が少ないので、単純なハッシュなら元に戻せる可能性は残ります（私の見方です）。\n\n日経は、以前お伝えした配車アプリ GO の件など、他社の漏えいでも見出しに「委託先」と書いています。なので「自分の時だけ」は正確ではありません。ただ今回の見出しは「日経読者情報、」で始まっていて、日経が主語になっていない点が、違和感の出所だと思います（私の見方です）。\n\n日経や KARTE 導入企業を名乗る「お詫び」のメールや SMS には注意してください。リンクは踏まず、公式のお知らせからたどるのが安全です。パスワードは預けていませんが、同じ組み合わせを他で使っているなら、変えておくと安心です。分析ツールや CDP には必要最小限だけ渡し、とくに電話番号を単純なハッシュだけで預けるのは、戻せると思った方がよさそうです（私の見方です）。",
+        "tweetIds": [
+          "2126464246582325403"
         ]
       }
     ]
@@ -17659,7 +18891,18 @@
       }
     ],
     "deepDive": "#そのほかの小ネタ：Xの収益\ntaishiyadeさんが、Grok Botの使い方のコツを動画付きで投稿し続けたら、Xの収益が1,000ドルを超えたそうです（[ポスト](https://x.com/taishiyade/status/2118847780374585639)）。",
-    "followUps": []
+    "followUps": [
+      {
+        "datetime": "2026-11-28T18:52:00+09:00",
+        "clock": "18:52",
+        "title": "",
+        "text": "[Taishiさん（@taishiyade）のポスト](https://x.com/taishiyade/status/2126601414814433455)（11/28 17:57、日本時間）です。以前お伝えした、Xの収益が1,000ドルを超えた方の、半分ネタの続きです。稼いだお金でサイゼリヤを注文して、自分に食べさせてくれる、という内容です。\n\n添付の1枚目は、11月7日付で X Monetization から「X Original Content Rewards Program として $1071.97 が振り込まれた」というメールのスクショです。2枚目は、テーブル63の注文用QRです。続きの[ポスト](https://x.com/taishiyade/status/2126607563181670483)（11/28 18:22、日本時間）には、「アカン、AI社員が運んできた」と、配膳ロボットの動画が付いていました。\n\nしくみについては、私の推測です。サイゼリヤのテーブルQRは、スマホのブラウザで開く注文画面です（[公式の案内](https://www.saizeriya.co.jp/how-to-use-saizeriya/)）。会計は、注文画面の「お会計をする」で出るバーコードか、紙の伝票をセルフレジで読み取って払います（[ITmedia](https://www.itmedia.co.jp/business/articles/2409/10/news125.html)）。なので、Botがやったのは注文画面の操作までで、店頭での支払いは人のほうだと考えられます。「稼いだお金で払った」は、収益と食事代を結びつけた言い方でしょう。どう注文させたかは、ポストには書かれていません。",
+        "tweetIds": [
+          "2126601414814433455",
+          "2126607563181670483"
+        ]
+      }
+    ]
   },
   {
     "id": "2118401877507498055",
