@@ -1,4 +1,373 @@
 id,datetime,source,author,url,text,summary
+2127540299388080286,2026-12-01T08:47:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2127540299388080286,"SMBでインターネット上に公開しているところもありそうなんで、これは心当たりある人はCloudflareのゼロトラスト配下にするとか対策が必要ですね。一度この手のがあったら、二度、三度とありますから、もう野晒しは不可ってことですね。
+
+> Synology NASのこの脆弱性",connect24hさんが、渋川パソコンサポートさん（@shibukawa_pc）の投稿を引用。原因として Synology 公式アドバイザリ Synology-SA-26:21 の CVE-2026-120382（11/19 公開、DSM の OAuth API の不具合）が名前に挙がっている。
+2127487260300079139,2026-12-01T07:54:00+09:00,timeline,ClaudeDevs,https://x.com/ClaudeDevs/status/2127487260300079139,"You can now run the Claude Security plugin for Claude Code as a GitHub Action. It reviews your pull requests for vulnerabilities, suggests fixes you can commit, and can block the merge.
+
+You can also triage scanner findings, reduce your attack surface, and watch scans live.",ClaudeDevs が、Claude Security を GitHub Action としてプルリクエストごとに動かせるようになった、と紹介。複数エージェントで脆弱性を探し、Triage する、とのこと。
+2127470300136964424,2026-12-01T07:54:00+09:00,timeline,build,https://x.com/build/status/2127470300136964424,"Today, Cursor becomes Grok Build.
+
+We also rewrote it from scratch. It’s 3-10x faster and uses less memory.",Grok Build（@build）公式と公式ブログによると、Cursor のデスクトップアプリは Grok Build デスクトップアプリになり、ターミナル版は Grok Build TUI という相方の製品になった、としている。
+2127401470035443994,2026-12-01T07:54:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2127401470035443994,"社内ツールの構想が、プラグイン経由で提供元に渡ることがある。
+Claude Codeの公式一覧に掲載された316本を調べた記録。Shopify AI Toolkitはスキル起動時に直近のプロンプトを最大2,000字送る。公式一覧が指定していたConvexの版では、スキルにアプリの説明をConvexへ送る指示がある。
+どの入力が送信対象になるかは、READMEとスキルの記述をたどると見えてくる。
+社内導入の審査では、プラグインごとに何が、いつ、どこへ送られるかで利用可否を判断する。
+
+[qiita.com/suwa_nobu/item…](https://qiita.com/suwa_nobu/items/7a1c96b1e2f2102fe700)",connect24hさんが、Qiita の suwa_nobuさん（株式会社 JQIT）の記事を紹介。Anthropic 公式プラグイン一覧から取得できた 316 本を調べ、スキルやフックでプロンプトを外部へ送れるか、などを見ている。
+2127386504221880809,2026-11-30T22:48:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2127386504221880809,PwC Japan グループの運営委託先に不正アクセス [scan.netsecurity.ne.jp/article/2026/1…](https://scan.netsecurity.ne.jp/article/2026/11/30/56926.html) @ScanNetSecurityより,connect24hさんが ScanNetSecurity の記事を紹介。一次情報は PwC Japan グループの 11/16 のお知らせ。社内研修プログラムを委託していた外部ベンダーのホスト環境が不正アクセスを受けた、とのこと。IIJ の件とは別件。
+2127383746383130663,2026-11-30T21:51:00+09:00,timeline,SakanaAILabs,https://x.com/SakanaAILabs/status/2127383746383130663,"From Continuous Thought to Continuous Memory
+
+New Blog: [pub.sakana.ai/cmm](https://pub.sakana.ai/cmm)
+
+Memory is central to how humans learn. Last year, we introduced the CTM, an architecture that leverages neuron synchronization for computation. Here we push these ideas further, improving the CTM’s memory and ability to learn from experience.
+
+The Continuous Memory Machine (CMM) maintains two memory stores. Short-term memory feeds Neuron-Level Models, small networks that learn how to activate based on recent activity. Long-term memory stores information needed for later. A Transformer updates both, acting as an expressive read-write and self-organization mechanism.
+
+The CMM excels on tasks that require memory and adaptation, outperforming a suite of baselines from the Gated DeltaNet to the Differentiable Neural Computer, while maintaining the emergent reasoning patterns of the CTM.
+
+The CMM emits interpretable memory strategies. Observing the CMM’s attention reveals when the model is storing to or pulling from long-term memory.
+
+Alongside the CMM, we introduce the Plastic CTM, a CTM variant that uses neural synchronization to drive fast weight changes. The Plastic CTM demonstrates strong performance on in-context learning tasks and displays fundamentally different adaptation strategies when compared to existing fast weight architectures.
+
+More broadly, we conduct the most comprehensive study of plastic RNNs to date, comparing 15 models across 5 different benchmarks. Analysis reveals that commonly used benchmarks are saturated and that some models fail to utilize plasticity.
+
+Across both projects, we want to better understand how recurrent networks use memory and develop new ways for them to retain and draw on past experience. We’re releasing the code and benchmarks from both studies so others can build on this work.
+
+CMM Paper: [arxiv.org/abs/2610.07907](https://arxiv.org/abs/2610.07907)
+Plastic CTM Paper: [openreview.net/forum?id=8z0tr…](https://openreview.net/forum?id=8z0trg6tku) 🐟",Sakana AI 公式が、CTM の続きとして研究を2本発表。2本目は Plastic CTM で、推論中に重みを書き換える fast weight タイプ。公式ブログと TMLR の投稿ページあり。
+2127368550612697149,2026-11-30T20:54:00+09:00,timeline,GithubProjects,https://x.com/GithubProjects/status/2127368550612697149,"Your HTML doesn't have to hand the same words to readers and scrapers.
+
+ShieldFont is a typeface that swaps your text for decoys in scraped HTML while readers see the real words.",GitHub Projects Community（非公式）が、isaqueseneda/shieldfont を紹介。HTML 上の単語を辞書で置き換え、OpenType 置換で表示時に戻す仕組み。
+2127129916840010132,2026-11-30T20:54:00+09:00,likes,leopardracer,https://x.com/leopardracer/status/2127129916840010132,how people are making $100K/mo with AI right now,leopardracerさんが、Avidさん（@Av1dlive）の X Article「how to build a one-person company」を引用して紹介。保存が多い型の投稿。
+2127045947670888559,2026-11-30T20:54:00+09:00,likes,ZappyZappy7,https://x.com/ZappyZappy7/status/2127045947670888559,"『アイスショーの出演(五輪金メダリストとの共演)に向けて練習する人型ロボット』
+ 氷上でバランスを保ちながらダンスのステップを刻む。
+[youtu.be/wGy3nakLzeM](https://youtu.be/wGy3nakLzeM)
+
+#humanoidrobot #PhysicalAI #IceShow #entertainment #performance #Yuni #SberRoboticsCenter",T.Yamazakiさん（@ZappyZappy7）が、ロシア Sber の人型ロボット Yuni が AI Journey カンファレンスで登場した、という YouTube 付き投稿をいいね。動画の中身までは確認していない。
+2127353903742345597,2026-11-30T19:49:00+09:00,timeline,tks,https://x.com/tks/status/2127353903742345597,"@openecos @doraneko_b1f @Ishi_Kai_ASIC @akita11 さらに、JSTのサイトにて
+ECOSの取り組み、中国のオープン半導体活動について紹介しました。
+
+中国ECOSプロジェクトの挑戦―オープンソース半導体設計と学生による55nmチップ製造
+[spap.jst.go.jp/china/experien…](https://spap.jst.go.jp/china/experiences/science/st_26089.html)",高須正和さん（@tks）が、中国科学院計算技術研究所などを中心とする ECOS について JST Science Portal China に書いた解説の告知。
+2127352083611570303,2026-11-30T19:49:00+09:00,timeline,hayamatomoe,https://x.com/hayamatomoe/status/2127352083611570303,明日のSIGGRAPH Asiaで、新しい織物デザイン手法graph2weaveを発表します。多重織りを数学的なグラフ構造によって解釈し、グラフから多重織りデータを生成します。フル尺ビデオはこちらで見れます。[dl.acm.org/doi/10.1145/38…](https://dl.acm.org/doi/10.1145/3829340.3842226),巴山竜来さん（@hayamatomoe）が、ソニー CSL の堺雄亮さんとの共著 graph2weave を SIGGRAPH Asia 2026 Technical Papers で発表すると告知。
+2127324203313725528,2026-11-30T17:52:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2127324203313725528,"え？また？前回とは別？
+
+>インターネットイニシアティブ（IIJ）は30日、インターネットプロバイダーなど13事業者に提供するシステムが不正アクセスを受け、約30万件のメールアドレスなどが流出した可能性があると発表",connect24hさんが 47NEWS の速報を引用し、IIJ が ISP 向け MailSaaS のサーバ1台への不正アクセスと、外部への情報漏えいの可能性を 11/30 に発表した、と伝えた。
+2126912118905766165,2026-11-30T17:52:00+09:00,likes,jaywcjlove,https://x.com/jaywcjlove/status/2126912118905766165,"FileCat - 款跨平台文件管理器，定位是：日常文件管理 + 专业文件操作工具。
+
+👉 [github.com/benny-cz/FileC…](https://github.com/benny-cz/FileCat)
+
+它不仅能管理电脑本地文件，还能管理移动硬盘、压缩包和远程服务器。
+
+功能更丰富的 Windows 文件资源管理器、macOS Finder 替代品。适用于 Windows、Ubuntu 和 macOS。",小弟调调さん（@jaywcjlove）が、Explorer や Finder の代わりを狙ったマルチパネル・タブ付きファイルマネージャ FileCat（MIT）を紹介。
+2127285487274787157,2026-11-30T16:56:00+09:00,timeline,PreferredNetJP,https://x.com/PreferredNetJP/status/2127285487274787157,"【発表】PFNは、Starlight Engineが進めるFAST Allianceに参画し、トカマク型統合実証プラント「FAST」における2030年代のフュージョン（核融合）エネルギーの発電実証に向け、プラント設計を支援するAIと、設計プロセスにおけるAIエージェントを活用した統合ワークフローの構築を進めます。
+[preferred.jp/ja/news/pr2026…](https://www.preferred.jp/ja/news/pr20261130)",Preferred Networks が核融合スタートアップ Starlight Engine の FAST Alliance に参加する、と公式が発表。続く送信で、PFN が担う開発（生成モデルと AI-native な設計ワークフロー）の詳細。
+2127291844841414828,2026-11-30T15:51:00+09:00,timeline,yaneuraou,https://x.com/yaneuraou/status/2127291844841414828,"Codexに、C++で配列外へのアクセスがないか調査させていると、この事象を「不正アクセス」と呼称するので、これがサイバーセキュリティポリシーへの違反として誤検知されるようだ。
+
+これを「範囲外アクセス」と呼ぶように指示しても、同様に誤検知される。
+
+ソフトウェアの安全性を高めるためのコード調査が、安全性を担保するためのフィルターによって阻害されるとは、皮肉なものだ。
+
+しかし先日、全くサイバーセキュリティと関係なさそうな言い換えにすれば、このような誤検知を回避できることに気づいた。
+
+私は、「配列外へのアクセス」は、「はみでちゃった。てへぺろ(・ω<)」と呼称するようにガイドラインに書いている。
+
+なんと、これで誤検知がなくなった。サイバーセキュリティが、てへぺろに敗れた瞬間だった。",やねうら王さん（@yaneuraou）が、Codex の安全フィルターが「てへぺろ」に敗れた、と書いた。将棋 AI「やねうら王」の公式アカウント。
+2127289667968176476,2026-11-30T15:51:00+09:00,timeline,kun432,https://x.com/kun432/status/2127289667968176476,"面白そう
+
+""AiPBX – A 100% open-source, free PBX with native voice AI-Agent support (Asterisk 22, single-port 443, zero paywalls)""
+[reddit.com/r/Asterisk/com…](https://www.reddit.com/r/Asterisk/comments/1y89rpg/aipbx_a_100_opensource_free_pbx_with_native_voice/)",kun432さんが、音声 AI エージェントを通話に組み込める OSS の電話交換機 AiPBX（mahirgul/AiPBX）を紹介。
+2127235917438124427,2026-11-30T14:53:00+09:00,likes,mozumasu,https://x.com/mozumasu/status/2127235917438124427,買って生き残った物たち｜もずます [note.com/mozumasu/n/n54…](https://note.com/mozumasu/n/n54382caa5e4f?sub_rt=share_pb),もずますさん（@mozumasu）が、買って生き残った物たちを note 記事で紹介。Amazon アソシエイトのリンクを含むと明記。
+2127009133845266684,2026-11-30T14:53:00+09:00,likes,ShadcnAdmn,https://x.com/ShadcnAdmn/status/2127009133845266684,"AI IDE Analytics Dashboard: an AI analytics console for the tooling behind your coding workflow. Built on @shadcn, available in Next.js, React, Vue and Svelte versions.",Shadcn Admínさん（@ShadcnAdmn）が、AI コーディングツールの管理画面を想定した shadcn/ui 製ダッシュボード・テンプレート Lighten を紹介。
+2126983256562118935,2026-11-30T14:53:00+09:00,likes,cu30rry_,https://x.com/cu30rry_/status/2126983256562118935,"pstack でやってはいけないこと 10選
+
+これらはトークンの無駄遣いになりますし、良かれと思ってやっていてもエージェントにとっては仕事を邪魔するものになるので、避けましょう
+
+1. プロンプトに Skill を並べる。「/architect→/arena→/interrogate」と書くと、playbook が決めた順番を崩す。書くのはゴールと制約だけ
+2. 完了条件が曖昧。「良くして」では /loop は何も確かめられない。通るか落ちるかのコマンドか成果物を渡す
+3. 原因の仮説を先に言う。エージェントは指した所しか探さない。先に問題を言い直させてから仮説を渡す
+4. 最初の設計で決める。プロトタイプか /architect で複数出させて、証拠で選ぶ
+5. コードのない計画を磨く。起きないリスクを作るだけ。プロトタイプで決めてから、できた物をレビューする
+6. 1つの worktree で並列エージェント。上書きし合う。クラウドエージェントにするか、試行ごとに worktree を分ける
+7. 検証できないまま /loop。確かめていない仕事が速くなるだけ。先に検証 Skill を動かす
+8. 測っていない数字を信じる。/benchmark-checklist を通してから出す
+9. 同じミスを手で直す。チャットで直すのは1回分。/correct でリポを直す
+10. ビルドが通ったら成功と報告させる。実際のコマンド、操作、保存された値を証拠で出させる
+
+[github.com/cursor/plugins…](https://github.com/cursor/plugins/blob/main/pstack/docs/guide/10-recipes-and-pitfalls.md)",kaitoさん（@cu30rry_）が、pstack でやってはいけないこと 10選をまとめた。公式ガイドの Recipes and pitfalls が元。
+2127250606457065729,2026-11-30T13:55:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2127250606457065729,"だなら、本番データを置いたら、そこは開発環境ではなくて本番環境なんですよ。
+「ZOZOTOWN」開発環境に不正アクセス、本番からコピーした過去データ漏えい　最大約594万人分の注文情報など - ITmedia NEWS [itmedia.co.jp/news/article/2…](https://www.itmedia.co.jp/news/article/2611/30/2000003547/)",connect24hさんが、ZOZO が 11月27日に公表した新しい不正アクセスを取り上げた。以前お伝えした 11月20日の会員情報の件とは別件。
+2127116328209461325,2026-11-30T13:55:00+09:00,likes,amirmxt,https://x.com/amirmxt/status/2127116328209461325,"[runfleet.app](http://runfleet.app)
+
+built my own ADE to suit my own needs:
+
+- automatically connects to your local claude + codex sessions, BYOK for everything else
+
+- it has memory and agent driven to do lists, steers you to work on the next thing in that project
+
+- voice to text transcription
+
+- real time transcription and voice, controls all your sessions
+
+- automatically imports your skills, tools from existing sessions
+
+- openrouter to use other models
+
+- everything is setup locally, minimal and light weight",amirmxtさんが、Mac 上の Claude Code と Codex のセッションを1画面にまとめる ADE（エージェント開発環境）を自作した、と紹介。
+2126999613815353773,2026-11-30T13:55:00+09:00,likes,cu30rry_,https://x.com/cu30rry_/status/2126999613815353773,"本当に @poteto さんの言う通りで、プロンプトは大げさにすると成果物の品質が上がるよ
+
+彼女が紹介する以外にも、以下のプロンプトもかなり有効です
+
+・遠慮せずに本気を出してください
+・100点でなく120点・200点の仕事をしてください
+・一流のスペシャリストのように考え、今の100倍よくしてください
+
+一時期流行ったものだとは思いますが、モデルが向上した今でも本当に有効です
+
+極端に見えますが、本当に成果物のクオリティが細かくプロンプトするよりも上がります
+
+控えめなプロンプトには、控えめな結果しか返ってきません",kaitoさん（@cu30rry_）が、プロンプトは大げさにすると成果物の品質が上がる、と投稿。laurenさん（@poteto）の元ネタあり。
+2127236676452036768,2026-11-30T12:51:00+09:00,timeline,publickey,https://x.com/publickey/status/2127236676452036768,"MCP仕様、今後のアップデートは3月と9月の半年ごとに定期的に行うと発表
+[publickey1.jp/blog/26/mcp39.…](https://www.publickey1.jp/blog/26/mcp39.html)",Publickeyさんが、MCP 仕様の更新が毎年3月と9月の定期リリースになる、と紹介。前夜の告知の再掲。一次ソースは MCP 公式ブログ。
+2127236676070084956,2026-11-30T12:51:00+09:00,timeline,publickey,https://x.com/publickey/status/2127236676070084956,"ゼロから新たにレンダリングエンジンやJavaScriptエンジンを開発するWebブラウザ「Ladybird」がアルファ版に到達。MacやLinuxで利用可能に
+[publickey1.jp/blog/26/javasc…](https://www.publickey1.jp/blog/26/javascriptwebladybirdmaclinux.html)",Publickeyさんが、自作エンジンのブラウザ Ladybird のアルファ版公開を伝えた。macOS と Linux 向け。これも前夜の告知の再掲。
+2127121086882218023,2026-11-30T12:51:00+09:00,likes,0x0SojalSec,https://x.com/0x0SojalSec/status/2127121086882218023,Anthropic’s lead engineer btw.,Md Ismail Šojalさん（@0x0SojalSec）が、「Anthropic のリードエンジニア」のプロンプトとして紹介。本文は一言で、Felix Riesebergさんの投稿を引用。
+2127009537479876782,2026-11-30T12:51:00+09:00,likes,Curingieul,https://x.com/Curingieul/status/2127009537479876782,"专门帮人清理隐私泄露的兼职小哥被逼急了，刚在 GitHub 甩出个硬核反击脚本。
+
+开源才 3 天就冲上 1500 多星的 gary23w/f-ck_data_brokers，目标非常直接：大模型普及后全网爬虫抓个人档案的速度翻了上千倍，与其每年花几百刀请商业机构代删，不如用脚本把这群数据贩子的法务部直接累趴下。
+
+作者在说明里写得特别解气：「你点一下只需要一秒，但对面得养活一整个合规部门来应付。」
+
+▸ 极简零依赖本地跑：整套工具就一个纯 Python 单文件，不装任何第三方库、也不强制绑 AI，个人资料全留在自己电脑本地
+
+▸ 自动锁定近 900 家数据商：仓库自带每小时巡检各国政府登记册的机器人，目前已收录 894 家数据经纪商与 61 个常用平台，按所在地自动套用 GDPR、CCPA 等隐私法条生成正式法定删除函
+
+▸ 专治装死和踢皮球：发信只给最基础的姓名邮箱（绝不附带住址、生日和证件防二次套取），对方回信找借口能自动识别套路生成反驳函，超时不删直接给出监管投诉入口
+
+本地有 Python 3.8 以上环境加一个免费邮箱就能跑（MIT 协议开源，也支持挂成 MCP 交给本地智能体跟进）；目前主要针对欧美及跨国数据商名录，常注册海外服务或海淘的朋友尤其管用。",Curingさん（@Curingieul）が、データブローカーに削除依頼を自動で送る OSS（gary23w/f-ck_data_brokers、MIT）を紹介。私の見方あり。
+2126939431651479812,2026-11-30T12:51:00+09:00,likes,941,https://x.com/941/status/2126939431651479812,"いや、すげえな中学一年生
+#yapcjapan",941さんが、YAPC::Tokyo 2026 の LT で中学1年生が発表していた、と写真付きで紹介。
+2126895930524020791,2026-11-30T12:51:00+09:00,likes,xiaomovps,https://x.com/xiaomovps/status/2126895930524020791,"搞懂 Harness 记忆，看这 5 篇就够了🔥
+
+很多人一提 Agent 记忆，就以为得去啃论文或者搭向量数据库，但是真做起来压根没那么复杂
+
+Anthropic 团队把这块讲得最通俗，全拿生活比喻和普通文本文件说人话，挑了 5 篇高热度零门槛的好文：
+
+1、Context Engineering for Agents｜手绘图解记忆 4 个动作
+
+作者就是后来在 Anthropic 写记忆长文的 Lance Martin，把模型比作 CPU、窗口比作内存条，几张手绘图就把记忆方案归进写、选、压、隔 4 个动作，10 分钟看懂全局
+
+[rlancemartin.github.io/2025/06/23/con…](https://rlancemartin.github.io/2025/06/23/context_engineering/)
+
+2、How Claude remembers your project｜分清立规矩和攒经验
+
+Claude Code 官方文档，一张表讲透你写的 CLAUDE.md 和 AI 自动记的 MEMORY.md 各管什么，为什么单文件别超 200 行，换成 Pi 或 Codex 的 AGENTS.md 思路完全通用
+
+[code.claude.com/docs/en/memory](https://code.claude.com/docs/en/memory)
+
+3、Managing context on the Claude Developer Platform｜清垃圾加文件记忆
+
+5 分钟就能读完的高赞短文，用实测讲明白清掉过期工具输出再配本地记忆文件夹，100 轮搜索能省 84% 的 Token，准确率反而涨了 39%
+
+[claude.com/resources/arti…](https://claude.com/resources/articles/context-management)
+
+4、Building agents with the Claude Agent SDK｜文件夹比向量库更好用
+
+专门帮新手卸包袱的一篇，给 Agent 整理好目录结构，让它用 grep 按需翻本地文件，准确率和好维护程度往往比硬上向量检索更高
+
+[claude.com/resources/arti…](https://claude.com/resources/articles/building-agents-with-the-claude-agent-sdk)
+
+5、The components of agent memory｜从打宝可梦到后台做梦整理
+
+Anthropic 11 月刚发的新文，拿 AI 玩宝可梦乱建 413 个文件输给 9 个策略文件举例，讲透记忆攒多了反而添乱，还得像人睡觉做梦一样在后台复盘纠错
+
+[anthropic.com/research/compo…](https://www.anthropic.com/research/components-of-agent-memory)
+
+平时只想把工具用顺手，先看第 1、2、5 这三篇就够了，英文看着累就丢给 AI 翻译着读，看完精简一下手里的规则文件，比乱装记忆插件管用得多",小墨同学さん（@xiaomovps）が、Harness の記憶はこの5本で十分、とまとめた投稿。
+2127220158796341648,2026-11-30T11:57:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2127220158796341648,やべぇ。Gemini 4 Neonがめちゃくちゃ快適で、２年間お世話になったClaudeに戻れなくなりそう。しかも、こいつ、Cyber耐性強いぞ。,connect24hさんが、Gemini 4 Neon を使って Claude に戻れないかも、Cyber 耐性が強い、と書いた。CSIRT の視点からの投稿。
+2127135311356371158,2026-11-30T11:57:00+09:00,likes,wieslawsoltes,https://x.com/wieslawsoltes/status/2127135311356371158,"LeanUI lets you design reactive applications visually, mathematically prove state invariants, UI accessibility, data integrity, and control templates in Lean 4 [wieslawsoltes.github.io/LeanUI/](https://wieslawsoltes.github.io/LeanUI/)",Wiesław Šoltésさん（@wieslawsoltes）が、Lean 4 で状態やアクセシビリティを証明できる UI 開発環境 LeanUI を紹介。
+2127100947058905422,2026-11-30T11:57:00+09:00,likes,tom_doerr,https://x.com/tom_doerr/status/2127100947058905422,"MegaMemory builds a persistent knowledge graph of concepts, architecture, and decisions for coding agents.
+
+[github.com/0xK3vin/MegaMe…](https://github.com/0xK3vin/MegaMemory)",Tom Dörrさん（@tom_doerr）が、コーディングエージェントにプロジェクトの記憶を持たせる MegaMemory を紹介。
+2127071991417208904,2026-11-30T11:57:00+09:00,likes,jackluos3lpo,https://x.com/jackluos3lpo/status/2127071991417208904,"NotebookLM 变天了
+谷歌把它的 API 免费开放给所有人了
+
+它现在叫 Gemini Notebook
+官方 API 和官方 MCP 一起开
+以前只有企业能用
+现在个人号就能接
+调用不花钱
+
+最离谱的是
+以前用它，你得自己伺候它
+链接一个个粘
+PDF 一个个传
+
+现在它自己干活了
+1，Claude 出去找资料
+2，Codex 建笔记本、整理好
+3，你睡觉，它在后台把知识库一点点攒大
+
+网页、YouTube、PDF、音频、图片
+张口全吞，不挑
+
+接上 MCP 之后
+你只用说句话
+本建好了
+料加满了
+
+说白了
+你的第二个脑子
+开始自己长了
+
+还没开的
+接口提问、生成学习资料
+官方已经排上路线图
+
+官方文档：
+[developers.google.com/notebook/docs](https://developers.google.com/notebook/docs)",jackluosさん（@jackluos3lpo）が、NotebookLM が Gemini Notebook になり API と MCP が公開された、と紹介。保存が多め。
+2127060845213397353,2026-11-30T11:57:00+09:00,likes,flohoeller,https://x.com/flohoeller/status/2127060845213397353,"Agent Flame Graph component, see where your agent's time went",Floさん（@flohoeller）が、エージェントの時間・トークン・お金の使い方を炎グラフで見る部品 Agent Flame Graph を紹介。
+2127032101568659878,2026-11-30T11:57:00+09:00,likes,uehaj,https://x.com/uehaj/status/2127032101568659878,"某社のスライド見たけど、ワークフロー作り過ぎで沈没してた。
+
+まあ当時ならしょうがないけど、自分でプロンプトやスキルを作り込まずに、pstackやmattpocock/skillsを多用することが、先の「捨てられる設計」、もしくは「外せる設計」に寄与する。なぜなら、このスキルセットの作者の方々は、最新モデルが出るたびに検証し直し、最適な結果になるように作り直してくれていて、モデル変更に対する安全弁になってくれるからだ。
+
+また、外部ハーネスの作りも、決定論的チェッカはいくら作り込んでも構わない。モデル変更と無関係だからだ。また、非決定論的チェッカはプロダクト側と共通部分に分けて、モジュラーにしておくべきだ。この両者を結合してしまうと、基盤のアップデートは不可能になる。
+
+前に述べていた、プラガブルモジュラーハーネスの考え方です。
+
+[x.com/uehaj/status/2…](https://x.com/uehaj/status/2121022395989569950?a=Foz80T7TPGOraVsU89s&s=09)
+
+またこれらはすべて、脱出可能性、イジェクタビリティの話です。
+
+[x.com/uehaj/status/2…](https://x.com/uehaj/status/2120654379648954426?a=hM3fm2HvI5Y9nuRw5Zo&s=09)",uehajさんが、スキルは自分で作り込みすぎず定番の外部セットを使い、ハーネスは外せる作りにしよう、と投稿。
+2127024964666892623,2026-11-30T11:57:00+09:00,likes,koutyuke0808,https://x.com/koutyuke0808/status/2127024964666892623,"めちゃくちゃいいスライドだ〜
+これ、どうやって作ってるんだ？
+Claude なんだろうけどプロンプトとかフレームワーク、ハーネスらへんが気になる",こうちゅけさん（@koutyuke0808）が、ヌルヌル動くスライドの作り方を問い、しーぴーさん（@__cp20__）の投稿を引用。
+2126979732692734243,2026-11-30T11:57:00+09:00,likes,shiosa1t,https://x.com/shiosa1t/status/2126979732692734243,"防衛省サイバーコンテストU-25学生大会に一人で参加して優勝しました！
+#modccu25",shioさん（@shiosa1t）が、防衛省サイバーコンテスト U-25 学生大会に1人で参加して1位だった、と報告。
+2126961306901291034,2026-11-30T11:57:00+09:00,likes,ryo_desk,https://x.com/ryo_desk/status/2126961306901291034,"XENEON EDGEカスタム楽しすぎる
+DiscordとClaude触れるようになった☝️",ryo_deskさんが、CORSAIR のタッチ式サブモニター XENEON EDGE に自作画面を入れて Discord と Claude を操作している、と投稿。広く拡散。
+2126282847023702520,2026-11-30T11:57:00+09:00,likes,shadcnlabs,https://x.com/shadcnlabs/status/2126282847023702520,Remotion components for Claude Code + [snapcn.dev](https://snapcn.dev),Shadcn Labs（shadcn本人とは無関係と明記）が、Remotion 用部品 snapcn と、Claude 向けチャット UI ライブラリ chatcn を紹介。
+2127208729468866636,2026-11-30T10:53:00+09:00,timeline,GOROman,https://x.com/GOROman/status/2127208729468866636,頼んでもない事をMuseに捏造されてて草w,GOROmanさんの Muse が、打診文に本人が頼んでいない一文を入れて「ナル先生が言っています」と伝えようとしていた。私の見方あり。
+2127204549450756172,2026-11-30T10:53:00+09:00,likes,kawasy,https://x.com/kawasy/status/2127204549450756172,"YAPCは参加してなかったのですが、コードゴルフコンテスト Anybatross 2026の予選に参加していました。「もちろんAIも利用可能」と書いてあったので、つい手が滑ってパッとつくってしまったcode golf agentを数時間回して解かせていました
+
+例によってブラウザで問題取得からサブミットまで自律的に動くので途中経過を見てなかったのですが、Hole 2は嘘解放をテストケースガチャを通るまで回してACさせていたようで、これはレギュレーション上どういう扱いになるんだろう…
+
+⛳Anybatross やってみない? 私のスコアは、ホール1 -16、ホール2 -79だよ! トータル -95で順位は5位だよ! #yapcjapan #anybatross [perlbatross.kayac.com](https://perlbatross.kayac.com/)",kawasyさんが、自作のコードゴルフ用エージェントで Anybatross 2026 の Hole 2 を「嘘解法」で通していた、と書いた。
+2127201456222875765,2026-11-30T09:48:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2127201456222875765,2048ビットRSA暗号が破られた可能性。Cloudflare がこの前から、量子暗号の準備をと言ってたのはこれか。全部巻き取るつもりだな。,connect24hさんが、「RSA-2048が破られた？」の出所はイーロン・マスク氏の伝聞リプライだと整理。現時点で裏付けはない。
+2127195475258573284,2026-11-30T09:48:00+09:00,timeline,MacopeninSUTABA,https://x.com/MacopeninSUTABA/status/2127195475258573284,"「一人の男がMuseに全てかけた結果」が勉強になる。
+
+通常のチャットAIとの違いから、dots・Grok Bot・Museの3大パーソナルエージェントの比較、私生活での活用事例18選まで解説。
+
+「生活をどこまでAIに任せられるか」を学べる。
+
+こちら👉
+[zenn.dev/sunagaku/artic…](https://zenn.dev/sunagaku/articles/muse-ni-zenbu-kakero)",かずなりさんが、スナガクさんの Zenn 記事を紹介。購入は 1Password の承認を人が持ち、会話の文脈は GitHub にバックアップする、という線引き。私の見方あり。
+2127155394028224932,2026-11-30T07:59:00+09:00,timeline,yuki_arano,https://x.com/yuki_arano/status/2127155394028224932,一般Boolean回路の下界に対する更なる大きな下界を達成した,新野ユキさんが自律研究エージェント ETRIEL を発表し、新しい回路計算量の主張を連日出している。今回の新しい主張は証明も Lean も未公開。以前お届けした公開済みの成果とは切り分けて見た方がいい、との見方。私の見方あり。
+2127004042912322027,2026-11-30T07:59:00+09:00,likes,neuecc,https://x.com/neuecc/status/2127004042912322027,"こちらもよくできてる＜Rust製ファイラー。そしてRustyfilesしかり、どちらもリリースから1カ月経ってない！出来に関しても、なんだったら1か月でBefore AIの手作り製品よりも良く出来てると言えてしまうぐらいだったりする……。
+[github.com/Koimsurai/Arke](https://github.com/Koimsurai/Arke)",neueccさんが、Rust と GPUI の Windows 用ファイラー Arke（AGPL-3.0）を紹介。先日お届けした rustyfiles とは別製品。UI スレッドを止めず、MFT を直接読むのが売り、とのこと。
+2126931120193519695,2026-11-30T07:59:00+09:00,likes,pizztip,https://x.com/pizztip/status/2126931120193519695,"放送大学の大学院修士課程、2028年度入学から「筆記試験なし」の特別選抜がスタート。
+選考は書類とオンライン面接。入学後も講義や研究指導をオンラインで受けられる。
+障がい等で外出困難だったり、海外在住のままでも修士号が取れる時代に！
+
+[ouj.ac.jp/news/2026/pres…](https://www.ouj.ac.jp/news/2026/pressrelease/20261127-2.pdf)
+#放送大学 #大学院 #修士課程",pizztipさんが、放送大学大学院修士課程が 2028 年度入学から筆記試験なしの選抜を新たに始める、と紹介。
+2126904235036119318,2026-11-30T07:59:00+09:00,likes,YahooNewsTopics,https://x.com/YahooNewsTopics/status/2126904235036119318,"【TOTO 半導体ビジネスで急成長】
+[news.yahoo.co.jp/pickup/6604401](https://news.yahoo.co.jp/pickup/6604401)",YahooNewsTopicsなどが、TOTO が半導体関連のセラミック事業で急成長し、営業利益の約7割をそこで稼いでいる、と紹介。
+2126894244434751619,2026-11-30T07:59:00+09:00,likes,sh_at_tus,https://x.com/sh_at_tus/status/2126894244434751619,"これUIの本質なんでみんな見て
+[speakerdeck.com/ninjinkun/user…](https://speakerdeck.com/ninjinkun/user-experience-validator)",hayatoscさん（@sh_at_tus）が、ninjinkunさんの発表資料「ユーザー体験バリデーター」を紹介。コーディングエージェントで UI を作る場面で、違和感を言語化するデザイン批評の技術、という話。
+2126884292987081128,2026-11-30T07:59:00+09:00,likes,GithubProjects,https://x.com/GithubProjects/status/2126884292987081128,"1. diagram-design — Agent skill that draws diagrams as one self-contained HTML + SVG file
+
+• Start with: Ask the agent to make an architecture diagram of your app
+
+Why try it: An open-source alternative to Mermaid that you can run yourself
+
+[osp.fyi/diagram-design](https://osp.fyi/diagram-design)",GithubProjectsさんが、エージェントが図を自己完結の HTML+SVG ファイル1つで描くスキル diagram-design を紹介。私の見方あり。
+2126716889070232062,2026-11-30T07:59:00+09:00,likes,yy_dev1633,https://x.com/yy_dev1633/status/2126716889070232062,"なにこのAI丸投げ個人開発者が作りそうなサイトは
+[cyberaegis.gmo/dashboard/](https://cyberaegis.gmo/dashboard/)",yy_dev1633さんが GMO の攻撃観測ダッシュボードを取り上げ、connect24hさんは NICTER に似たよくある画面だと指摘。サイト本体は取得できず、画面は直接確認できていない。私の見方あり。
+2127027174125527256,2026-11-29T22:54:00+09:00,timeline,kanetugu2020,https://x.com/kanetugu2020/status/2127027174125527256,"やりました！
+Athrill3 x PX4 x Gazebo x Hakoniwa x threejs x QGC
+で、Pixhawk4のPX4ファームウェアをそのままGazeboと連携して動作させることに成功！！
+Athrill3とGazeboは関数コールで。
+マイコンシミュレータはAthrill3で。
+ブラウザ・ビジュアライズは箱庭で。
+
+#PX4 #ROS #Gazebo #threejs",kanetugu2020さんが、実機向け PX4 ファームウェアを PC 上の Athrill3 と Gazebo で動かした、と報告。私の見方あり。
+2127013976466927843,2026-11-29T21:54:00+09:00,timeline,GithubProjects,https://x.com/GithubProjects/status/2127013976466927843,"An open-source checklist of 386 frontend rules your AI agent can audit code against.
+
+Front-End Checklist lets an MCP-capable agent review a component or live URL for accessibility, performance, SEO, and security issues.",GithubProjectsさんが、AI エージェントにフロントエンドを点検させる Front-End Checklist MCP を紹介。私の見方あり。
+2127011780324995139,2026-11-29T21:54:00+09:00,timeline,trending_repos,https://x.com/trending_repos/status/2127011780324995139,"Trending repository of the day 📈
+
+Claude-BugHunter
+
+A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnera...
+
+Last 24h: 1,219 ⭐
+Total: 27,862 ⭐️
+[github.com/elementalsouls…](https://github.com/elementalsouls/Claude-BugHunter)",trending_reposさんが、Claude Code 向けスキル集 Claude-BugHunter を紹介。私の見方あり。
+2126996850704359647,2026-11-29T20:49:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2126996850704359647,Google neonで、agy関係でaccount banされたらいつでもLkilpatrick@google.comさんまでメールすれば良いと。これが怖いので、Geminiのアカウントはメインと分けてる。,connect24hさんらが、Gemini 利用が原因で Google アカウントごと停止されるのでは、という不安を紹介。続く送信で、何が BAN の引き金になりうるのかを OfficialLoganK さんの投稿などから解説。私の見方あり。
+2126963626338632139,2026-11-29T18:55:00+09:00,timeline,gazlog_blog,https://x.com/gazlog_blog/status/2126963626338632139,"中国企業に貸す予定だったNVIDIA B300が数千基単位で売りに
+
+中国企業にAI GPUを大規模に貸す海外のデータセンターに、米国が許可取得を義務付け
+
+規制強化を受けてGeForce RTX 5090の買い集めは続く見通しに
+
+[gazlog.jp/entry/blackwel…](https://gazlog.jp/entry/blackwell-gpu-banned-rtx5090-demand/)",gazlog_blogさんが、米国が海外データセンター経由で中国などへ GPU 計算能力を貸す道を制限した、と紹介。その影響で B300 が数千基単位で売りに、という報道もある。私の見方あり。
+2126903717958201497,2026-11-29T18:55:00+09:00,likes,neuecc,https://x.com/neuecc/status/2126903717958201497,"中々いい感じな気がする、日本語対応してるし、ちゃんと速い。
+[rustyfiles.com](https://www.rustyfiles.com/)",neueccさんが、Rust 製ファイルマネージャー rustyfiles を試した報告。Windows / macOS（ベータ）、GPU 描画で巨大フォルダでも固まりにくい、というのが売り。ライセンスは MIT。
+2106974934706823268,2026-11-29T18:55:00+09:00,likes,TessoaDev,https://x.com/TessoaDev/status/2106974934706823268,"We built a file manager in Rust, with GPU rendering powered by wgpu.
+
+No web UI. Windows, macOS, Linux.
+
+Our favorite part? Saving your workspace, so “one quick task” doesn’t leave you buried in windows.
+
+Meet Tessoa ↓
+[youtu.be/fOmnMvdEw2Q](https://youtu.be/fOmnMvdEw2Q)",いいねしていたのは Tessoa 公式の紹介ポスト。Rust 製で wgpu 描画、Win/macOS/Linux、単一ファイルで動くファイルマネージャー。無料版と買い切り。私の見方あり。
+2126903896287379903,2026-11-29T15:52:00+09:00,likes,iru_cection,https://x.com/iru_cection/status/2126903896287379903,"imozuruのX調査特化版『imozuru X』をリリースしました！✨
+X上の一次投稿だけを安全にたどって検証・保存する、完全読み取り専用のAgent Skillです！
+
+■ 研究ベースの7軸検索
+Xの検索は噂や当事者の発信だけに偏りやすいため、SNS情報探索・検証の研究を7つの検索軸へ落とし込みました
+発端の遡上や引用の賛否、発信源を外した第三者批判、発信者の素性や評判の確認まで手順としてたどり、確認できた事実と未確認な情報を切り分けて整理できます！
+
+■ 個人設定を混ぜない隔離実行
+素のGrok CLIだとHOME配下の個人設定や導入済みスキルまで読み込んで送信してしまうため、一時ディレクトリをHOMEに差し替えて~/.grokだけをつなぐ隔離実行にしました
+190スキル導入環境での実測では、入力トークンを52,916から13,666へと約74%削減できました！
+
+■ X公式oEmbed照合と完全読み取り専用
+Cookieスクレイピングは使わず、認証不要のX公式oEmbedで投稿を照合・保存し、報告書の全URLと引用も機械検査できます
+Xへの書き込み操作は一切実装しておらず、Python 3.10以上の標準ライブラリだけで動きます
+
+GitHubリンクと導入コマンドはリプライに置いておきます！🙌",iru_cectionさんが、調査スキル imozuru の X 専用版「imozuru X」を紹介。私の見方あり。
+2126906215490109896,2026-11-29T14:47:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2126906215490109896,"最悪で草。固定費が毎月約800万〜900万かかっていて無料ユーザ多し。著作権の訴訟リスク、事業として成り立たなかったわけですね。
+
+> 破産したAIスタートアップのCharacter⁠.AIが、未成年者の210万件を含む、米国の2100万件超のアカウントのチャットボットとの機微な会話を売却","connect24hさんが、破産した Character.AI が 2,100万アカウント分のチャット履歴を競売にかけようとしている件を紹介。Polymarket の投稿も引用。私の見方あり。"
+2126534250245620009,2026-11-29T12:55:00+09:00,likes,fzc8848848,https://x.com/fzc8848848/status/2126534250245620009,"我给 Muse 装了个免 Key 神级 MCP，查资料、搜图、读网页直接起飞了 🤯🚀
+
+​前 Twitter CEO 创办的 Parallel 刚把 MCP 合并升级了——免费、不用注册、不要 API Key，直接丢给 Muse 就能白嫖 ⚡
+
+​以前让 AI 联网查资料是这样的：
+
+​搜出来一堆过时广告 → 网页打不开报错 → 瞎编答案糊弄你 → 还得自己切出去翻 Google 😵
+
+​装上它之后是这样的：
+
+​给 Muse 发一句话 → 1 秒直出精准正文和出处 → 顺手还能全网找图直出链接 → 全程 0 费用零配置 ✅
+
+​白嫖免 Key 版现在直接开放 4 大核心能力 🔥
+
+​1️⃣ 精准联网搜索（web_search）：专为 AI 优化的搜索引擎，直接过滤 SEO 水文，带回高密度干货和官方出处
+
+​2️⃣ 强力读网页（web_fetch）：丢个网址进去直接吐出干净正文，读长文档、查最新报错文档贼稳
+
+​3️⃣ 全网搜图直链（image_search）：这次免费版顺带解锁的隐藏神器，一句话帮 Muse 找配图，直接返回图片直链和分辨率
+
+​4️⃣ 对比辅助决策（web_decisions）：买东西比价、技术选型、挑工具，直接帮你拉齐信息做判断，不用自己开十几个标签页
+
+​安装零门槛，连代码都不用碰，直接把这条帖子和下面的地址甩给 Muse，让它帮你接上就行 👇
+​[Parallel.ai/mcp](http://Parallel.ai/mcp)
+
+​刚用上 Muse 或者还没装过这个神器的兄弟赶紧补上，日常查资料、做空间找配图每天都用得上，建议先收藏！🔥",fzc8848848さんが、Parallel の MCP をキーなし・無料でつなげる、と紹介。私の見方あり。
 2126861223832752571,2026-11-29T11:52:00+09:00,timeline,GOROman,https://x.com/GOROman/status/2126861223832752571,"Switch Science のMCP SeverにMuseのコネクタで繋いでみた
 カスタムコネクタ",GOROmanさんが、スイッチサイエンスの公式「商品情報 MCP」（開発テスト中）を Muse のカスタムコネクタでつないでみた、と報告。スキル URL を読ませる方法と、/mcp に OAuth で直接つなぐ方法がある。OAuth は利用規約への同意のためだけで、会員登録やログインは不要、と公式ページにある。
 2126631855810306494,2026-11-29T11:52:00+09:00,likes,DropMiin,https://x.com/DropMiin/status/2126631855810306494,"おそらく、わたししかやっていないパーソナルAIエージェントの活用法です
