@@ -1,4 +1,44 @@
 id,datetime,source,author,url,text,summary
+2127722637371806125,2026-12-01T20:51:00+09:00,timeline,koduki,https://x.com/koduki/status/2127722637371806125,groqがあるのに？,紅月さん（@koduki）が「groqがあるのに？」と添えて公式投稿を引用。prefill を NVIDIA、decode を Cerebras が受け持つ。背景として、NVIDIA は2025年12月に Groq の推論技術を非独占でライセンスしている。私の見方あり。
+2127707785479737693,2026-12-01T19:47:00+09:00,timeline,GithubProjects,https://x.com/GithubProjects/status/2127707785479737693,"Switch Claude Code, Codex and Gemini CLI between relay providers with one click.
+
+Folkbench ranks AI API relay services, monitors for silent model downgrades, and swaps your client config without editing files.
+
+Explore it here:
+[osp.fyi/folkbench](https://osp.fyi/folkbench)",GitHub Projects Communityさんが紹介。公開ランキングと定期テスト、接続先を切り替えるクライアント「Switch」がある。中継先にはプロンプトが全部通る。私の見方あり。
+2127592883498954819,2026-12-01T19:47:00+09:00,likes,PRTIMES_LIFE,https://x.com/PRTIMES_LIFE/status/2127592883498954819,ティアフォー、エージェント型AIによる自動運転の新たな開発手法を発表 [prtimes.jp/main/html/rd/p…](https://prtimes.jp/main/html/rd/p/000000154.000040119.html),PR TIMESライフスタイルさんが紹介した12/1のプレスリリース。Co-MLOps にエージェントを組み、NVIDIA Cosmos とGPUで工程を自動化する。最終承認は人に残すと明記。速さの数字は未公表。私の見方あり。
+2127416976800903312,2026-12-01T19:47:00+09:00,likes,moriyorihayash1,https://x.com/moriyorihayash1/status/2127416976800903312,"DJI本社は、夜11時にガンガン人でてくるし窓ガンガン光ってるし22歳のエンジニアがBMWのM4ぶーーーん！ならしてかえっていった。
+衝撃",林拓海さん（@moriyorihayash1）の投稿。本社は深圳の「天空之城」。2025年2月から21時退社ルールがあったと報じられているが、夜11時に人が出ている。部署差か形だけか（私の推測です）。
+2127692192194208038,2026-12-01T18:51:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2127692192194208038,"UTF-8のアルゴリズム高速化。エモい。
+
+> わずか30行ほどのCコードで、UTF-8の検証を従来実装の約9倍に高速化。しかも、その秘密はSIMDではなく、数学的な制約をソルバーに与え、状態機械の巧妙なビット配置を発見させることにあった。",connect24hさんが、柴田淳さん（@ats）の解説を引用。Orson Petersさんによる shift-DFA の設計で、状態の配置は Z3 に解かせている。SIMDは未使用。私の見方あり。
+2127691238644318338,2026-12-01T18:51:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2127691238644318338,"自社でクレジットカード扱いたくないからAmazon payを採用したのにEC-CUBE用Amazon Payプラグインに脆弱性と。
+
+「決済していないから対象外」とは限らない。カード情報を入力した途中の画面も、漏えい調査の対象になる。
+
+原田産業「ビールの縁側」の最終報告。8月11〜14日に注文確認画面へアクセスし、カード情報を入力した14名について、情報が漏えいした可能性を公表した。決済未完了の利用者も含み、カード番号・名義・有効期限・セキュリティコードなどが対象。
+
+別途、過去の注文者最大400名についても、氏名や配送・注文情報が漏えいしたおそれがある。
+
+同社は、EC-CUBE用Amazon Payプラグインの脆弱性が悪用され、不正な管理者アカウントの作成、管理画面への不正アクセス、注文確認画面で動く不正プログラムの設置が行われたと説明している。
+
+CSIRTとして持ち帰りたいのは、影響範囲の調べ方。
+
+・注文完了者だけで対象者を抽出していないか
+・画面に入力された情報と、管理画面から参照できた情報を両方調べているか
+・パッチ適用に加え、不正アカウントや設置済みプログラムまで確認しているか
+
+公表された対応には、不正アカウントと不正プログラムの削除、管理者パスワード変更、修正パッチ適用が並ぶ。
+
+「カード情報は保存していない」で確認を終えず、入力から送信まで、どの画面で誰のコードが動いているかを見直したい。
+
+[haradacorp.co.jp/admin/temp/%E3…](https://www.haradacorp.co.jp/admin/temp/%E3%80%8E%E3%83%93%E3%83%BC%E3%83%AB%E3%81%AE%E7%B8%81%E5%81%B4%E3%80%8F%E6%83%85%E5%A0%B1%E6%BC%8F%E6%B4%A9%E5%A0%B1%E5%91%8A%EF%BC%88%E6%9C%80%E7%B5%82%E5%A0%B1%EF%BC%89.pdf)",connect24hさんが紹介した、原田産業「ビールの縁側」の最終報告。原因は Amazon Pay プラグインの脆弱性（JVN#43511918）。カード情報は14名、氏名等は最大400名分の可能性。私の見方あり。
+2127687028062273654,2026-12-01T18:51:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2127687028062273654,"フロンディアAiで脆弱性がたくさん見つかったから、捨てて再開発、元の開発元に費用の返還って頭悪すぎでは。後出しジャンケンの仕様追加で勝てるとは思わないけど
+
+>　新システムの開発の委託先は今後選定する。脆弱性が見つかったシステムの開発を委託していた「三菱総研ＤＣＳ」（東京）に対しては、開発費約５０億円の返還を求めることなども検討する。
+
+「日本版ＤＢＳ」に脆弱性、新たにシステム作り直しへ…運用開始は事実上先送り・２８年４月の稼働目指す
+[yomiuri.co.jp/national/20261…](https://www.yomiuri.co.jp/national/20261201-GYT1T00117/)",connect24hさんが紹介。AI検査で深刻な脆弱性が多数見つかり、改修では難しいとして2028年度初めの稼働を目指して新たに開発する。報道では開発は三菱総研DCS、開発費約50億円。私の見方・私の推測あり。
 2127679448887808339,2026-12-01T17:47:00+09:00,timeline,helloyuki_,https://x.com/helloyuki_/status/2127679448887808339,"すごい！Lean Lean音が鳴ってる！そんなことより「娘2人の佐渡ヶ島ブーム」が気になりすぎ😂
 
 Lean、Lean、形式検証の音がする - エムスリーテックブログ [m3tech.blog/entry/LeanLean…](https://www.m3tech.blog/entry/LeanLeanLiin)",yukiさん（@helloyuki_）が紹介した、河合さん（@vaaaaanquish）のアドベントカレンダー記事。Lean にはポインタが無く、工夫して Audio Queue Services を呼び出している。私の見方あり。
