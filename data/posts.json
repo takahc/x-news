@@ -1,5 +1,126 @@
 [
   {
+    "id": "2127599149214564790",
+    "cardId": "r38_437",
+    "datetime": "2026-12-01T12:47:00+09:00",
+    "postedAt": "2026-12-01T12:02:20+09:00",
+    "source": "timeline",
+    "title": "AWS Quick に、Quick Docs / Sheets / Slides が加わります。",
+    "summary": "Publickeyさんが、企業向け AI エージェント AWS Quick の新機能（Quick Docs / Sheets / Slides）を紹介。Docs は12月からプレビュー（東京リージョンは発表文に含まれず）。私の見方あり。",
+    "tweetId": "2127599149214564790",
+    "tweetIds": [
+      "2127599149214564790"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/publickey/status/2127599149214564790",
+    "author": {
+      "handle": "publickey",
+      "name": "Publickey"
+    },
+    "via": null,
+    "text": "［速報］AWSがAIネイティブなOffice製品群「Quick Docs」「Quick Sheets」「Quick Slides」発表\n[publickey1.jp/blog/26/awsaio…](https://www.publickey1.jp/blog/26/awsaiofficequick_docsquick_sheetsquick_slides.html)",
+    "images": [],
+    "deepDive": "#AWS Quick に、Quick Docs / Sheets / Slides が加わります。\nもう一件は、Publickey（@publickey）の[ポスト](https://x.com/publickey/status/2127599149214564790)です（12/1 12:02、日本時間）。記事は[こちら](https://www.publickey1.jp/blog/26/awsaiofficequick_docsquick_sheetsquick_slides.html)で、一次情報は11/30付の[AWS公式の説明](https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work)と、11/29付の[What's New](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-docs-preview/)です。\n\n企業向けAIエージェント「AWS Quick」の新機能として、ブラウザとデスクトップで使えるワープロ「Quick Docs」、表計算「Quick Sheets」、スライド「Quick Slides」が出ます。公式の説明では、メールやチャット、CRMなど仕事の情報源を参照して、文書を最新の内容に更新する提案ができます。更新は情報源つきの提案として出るので、人が確認してから反映する、とあります。エージェントには専用のカーソルがあり、いまどこを編集しているか見える、とも書いています。Publickeyの記事は紹介動画の画面として、AIが下書きした数字と情報源を示して人間の承認を待つ様子や、Sheets上で人間とAIが同時に作業する様子を紹介しています。私はその動画自体は見ていません。\n\n時期は、公式ではQuick Docsが12月からプレビュー、SheetsとSlidesは2027年1月にプレビュー予定です。What's Newによると、DocsのプレビューはWebとデスクトップで、リージョンは米国東部（バージニア北部）、米国西部（オレゴン）、欧州（アイルランド）、欧州（ロンドン）、アジアパシフィック（シドニー）です。管理者が申し込んで承認されると、12月から使える、とのことです。東京リージョンは、この発表文には含まれていません。Docsの技術は、すでにAmazon社内で毎月15万人以上が使っている、と公式は書いています。\n\n私の見方ですが、文書をエージェントと一緒に編集する方向に、AWSも乗り出した、ということです。メールやチャットを読ませる前提なので、エージェントにどこまでのデータ権限を渡すか、提案の承認が実際に機能するかが、これからのチェックポイントだと思います。",
+    "followUps": []
+  },
+  {
+    "id": "2127598516994482239",
+    "cardId": "r38_436",
+    "datetime": "2026-12-01T12:47:00+09:00",
+    "postedAt": "2026-12-01T11:59:49+09:00",
+    "source": "timeline",
+    "title": "NGINX公式のワンライナーインストーラー：裏テーマは「AIで脆弱性の発見が急増」",
+    "summary": "健康さん（@catatsuy）が、NGINX公式のワンライナーインストーラーを紹介。本筋は AI による脆弱性発見の急増と、ディストリごとのパッチ遅れの実測。インストーラー自体はまだサポート外。私の見方あり。",
+    "tweetId": "2127598516994482239",
+    "tweetIds": [
+      "2127598516994482239"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/catatsuy/status/2127598516994482239",
+    "author": {
+      "handle": "catatsuy",
+      "name": "健康"
+    },
+    "via": null,
+    "text": "NGINX公式インストーラーの紹介記事かと思いきや、AIによる脆弱性発見の急増、Linuxディストリビューションごとのセキュリティパッチ提供の遅延の実測調査、安全な curl | sh の設計など、技術的な話が詰まっていた。それぞれ独立した記事にして欲しい。\n[blog.nginx.org/blog/get-nginx…](https://blog.nginx.org/blog/get-nginx-security-fixes-the-day-they-ship-a-one-line-installer-for-nginx-open-source)",
+    "images": [],
+    "deepDive": "#NGINX公式のワンライナーインストーラー：裏テーマは「AIで脆弱性の発見が急増」\nタイムラインから、健康さん（@catatsuy）の[ポスト](https://x.com/catatsuy/status/2127598516994482239)です（12/1 11:59、日本時間）。表向きはNGINX公式のワンライナーインストーラーですが、本人が書いているとおり、中身は「AIによる脆弱性発見の急増」と、ディストリごとのパッチ遅れの実測が本筋です。一次情報は11/30付の[NGINX公式ブログ](https://blog.nginx.org/blog/get-nginx-security-fixes-the-day-they-ship-a-one-line-installer-for-nginx-open-source)（Alessandro Fael Garciaさん）です。\n\n紹介されているのは、nginx.orgのパッケージリポジトリを追加してNGINXを入れるスクリプトです。対応はRHEL系（CentOS Stream、Rocky、Alma、Oracle Linuxを含む）、Debian、Ubuntu、SLES、openSUSE Leap、Alpine、Amazon Linuxで、x86_64とaarch64です。ただし、まだ開発中で公式サポート外なので、'--dry-run'のあとテスト機で試すよう案内されています。コマンドは 'curl --proto '=https' --tlsv1.2 -fsSL … | sh' という形で、HTTPSとTLS 1.2以上に限定し、失敗したら止まるように書かれています。\n\n本題の数字はブログの整理です。nginx.orgのセキュリティ告知では、2026年に修正されたCVEが37件、2025年は2件だった、とあります。ブログは、フロンティアモデルで脆弱性探しが当たり前になったことが背景だとしていて、F5自身も自社の1億4800万行以上のコードにAIスキャンをかけている、と書いています。AnthropicのProject Glasswing（2026年5月の更新）から、「かつての制約は新しい脆弱性を見つける速さだったが、いまはAIが見つけた大量のものを検証・公開・パッチする速さだ」という一文を引用しています。\n\n7/15〜11/23に公表された20件のCVEについて、19のディストリのリリースでいつ修正が届いたかを、各ディストリのセキュリティ告知で調べています（集計は11/30時点）。日付が取れたもののうち、約半数が3日以内、3分の2が1週間以内です。一方で、最大64日かかったケースもありました（CVE-2026-42533。nginx.org側の修正は7/15）。あるディストリでは、修正を古い版に移植したら他社モジュールが壊れて一度取り消され、確定は9/14だった、とあります。nginx.org自身は、2026年の37件すべてをCVE公表と同じ日に修正版として出した、としています。パッケージは公表の数時間前から置いてある、とも書いています。\n\n自動更新の注意もあります。nginx.orgのリポジトリにはセキュリティ告知のメタデータがないため、Debian/Ubuntuの「セキュリティ更新だけ」、RHEL系の 'dnf upgrade --security'、SLESの 'zypper patch' は、NGINXを飛ばします。ブログは、通常の更新（RHEL系なら 'upgrade_type = default'、SLESなら 'zypper update'）にするよう案内しています。KubernetesのIngress ControllerやGateway Fabricは、このインストーラーではなく、公式イメージのタグ更新で追う、とのことです。\n\n私の見方ですが、AIが脆弱性を見つける速さより、検証とパッチ配布の速さが弱点になりつつある、という実例です。ディストリ版のまま待つか、公式リポジトリに切り替えるかは、この遅れをどこまで許容するかの判断になります。ただし、インストーラー自体はまだサポート外です。",
+    "followUps": []
+  },
+  {
+    "id": "2127587378290364796",
+    "cardId": "r38_435",
+    "datetime": "2026-12-01T11:52:00+09:00",
+    "postedAt": "2026-12-01T11:15:34+09:00",
+    "source": "timeline",
+    "title": "Qwen-Audio-Jev：音声の判定を、文章を生成せずに返すモデルです。",
+    "summary": "kun432さんが紹介した Qwen-Audio-Jev（MIT）。音声と質問、答えの候補を渡すと、専用の判定ヘッドが1回の計算で確率や点数を返す。Tiny はストリーミング判定に対応。",
+    "tweetId": "2127587378290364796",
+    "tweetIds": [
+      "2127587378290364796"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/kun432/status/2127587378290364796",
+    "author": {
+      "handle": "kun432",
+      "name": "kun432🇯🇵"
+    },
+    "via": null,
+    "text": "Qwen-Audio-Jev\n[github.com/QwenAudio/Qwen…](https://github.com/QwenAudio/Qwen-Audio-Jev)",
+    "images": [],
+    "deepDive": "#Qwen-Audio-Jev：音声の判定を、文章を生成せずに返すモデルです。\nもう一件は、kun432さん（@kun432）の[ポスト](https://x.com/kun432/status/2127587378290364796)です（12/1 11:15、日本時間）。[続き](https://x.com/kun432/status/2127588069461414304)では「0.9Bと35B。0.9Bはストリーミングに対応してるっぽい」と書いています。\n\n紹介されているのは[Qwen-Audio-Jev](https://github.com/QwenAudio/Qwen-Audio-Jev)です（MITライセンス）。音声と自然文の質問、そして答えの候補を渡すと、文章を生成せずに、専用の判定ヘッドが1回の計算で確率や点数を返します。返し方は3つあります。Choice（候補から選ぶ。2〜64個）、Noul（「同じ話者か」のような命題が正しい確率を0〜1で返す）、Score（音質などを段階で評価する）。\n\n本体のQwen-Audio-3.1-Jevは、言語部分がQwen3.5-35B-A3B（MoE、1トークンあたり約3Bが動く）で、音声エンコーダは約636M、録音を最後まで受け取ってから判定します（[Hugging Face](https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev)）。小型のTinyは言語部分がQwen3.5-0.8Bで、音声エンコーダは約160Mです（[Hugging Face Tiny](https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny)）。kun432さんの「0.9B」は、公式の0.8Bに寄せた概数だと思います。ストリーミング判定（160msごと）に対応しているのはTinyだけで、音声の有無やSNRの追跡が例に挙がっています。\n\n公式が挙げている使いどころは、話し終わりの検出、話者の照合、音質の自動評価などです。答えが決まった形で返るので、文章の解析が要らない、というのが売りです。",
+    "followUps": []
+  },
+  {
+    "id": "2127580803614056898",
+    "cardId": "r38_434",
+    "datetime": "2026-12-01T11:52:00+09:00",
+    "postedAt": "2026-12-01T10:49:26+09:00",
+    "source": "timeline",
+    "title": "Muse風botで公式 gwscli の「承認」をDiscordのボタンで押せるようにした話",
+    "summary": "からあげさん（@karaage0703）が引用していた、Kazunori Satoさん（@kazunori_279）の体験談。公式 gwscli の承認を、Discord のボタン経由で Form Elicitation につないだ。私の見方あり。",
+    "tweetId": "2127580803614056898",
+    "tweetIds": [
+      "2127580803614056898",
+      "2127550663379054741"
+    ],
+    "quoteTweetId": "2127550663379054741",
+    "url": "https://x.com/karaage0703/status/2127580803614056898",
+    "author": {
+      "handle": "karaage0703",
+      "name": "からあげ"
+    },
+    "via": null,
+    "text": "メモ",
+    "images": [],
+    "deepDive": "#Muse風botで公式 gwscli の「承認」をDiscordのボタンで押せるようにした話\nタイムラインから、からあげさん（@karaage0703）が引用していた、Kazunori Satoさん（@kazunori_279）の[投稿](https://x.com/kazunori_279/status/2127550663379054741)です（12/1 08:49、日本時間）。ご本人はGoogleのDeveloper Advocateで、意見は所属組織のものではない、とプロフィールにあります。\n\n自作の「Muse風」Discord botが、Google Workspaceとの接続を、非公式の 'gws' から公式のWorkspace CLI（'gwscli'）に替えた、という体験談です。新しいgwscliでは、メールやファイルを読むときなどに、プロンプトインジェクション対策の承認（Form Elicitation）が入ります。ただ、対話できないパイプ実行だと「Always allow this tool」が使えないので、botからは自動承認できない、と書いています。\n\nそこで、Google Workspace MCPの公式のStateless Form Elicitation（仕様2026-07-28）を、Discordのボタン（Allow once / Always allow this tool / Don't allow）につないでいます。流れは、botが承認要求を検知してDiscordにボタンを出し、スマホで1タップするとMCPへ返して実行し、待っているエージェントを起こして回答する、というものです。同じPersonal modeのOAuthトークンを共有しているので、Discordで一度「Always allow this tool」を押せば、次回以降はgwscli側からも確認なしで通る、とのことです。投稿者自身も、対話型ならこの方法で足せるが、スケジュール実行のエージェントは設定時に事前承認しておく必要がある、と書いています。\n\n[公式のCLI案内](https://developers.google.com/workspace/guides/workspace-cli)でも、承認の質問のあと、標準入力から 'ALLOW_ONCE' / 'ALLOW_TOOL_ALWAYS' / 'DENY_ONCE' を受け取る、とあります。「常に許可」系は、対話できるターミナルで、かつポリシーが許す場合にしか出ません。エージェントが使うときは、利用者に明示的に確認する必要があります。管理者は、Adminコンソールの「Agents > Settings > User review for external agents」で、外部エージェント向けの承認ルールを変えられます。\n\n[Form Elicitationのガイド](https://developers.google.com/workspace/guides/mcp-elicitation)によると、ゴミ箱への移動や完全削除は毎回確認が必須で、永続許可はできません。組織外への送信や、共有ファイルの編集も、確認が基本です。仕組みとしては、サーバーが入力要求を返し、クライアントは利用者の答えを付けて同じ呼び出しをやり直します。\n\n私の見方ですが、危ない操作の判断を、モデルではなくサーバー側のルールと人間の確認に置く、という設計です。対話のない定期実行では事前承認が必要で、しかもゴミ箱への移動のように、そもそも「常に許可」できない操作もある、という点が大事だと思います。",
+    "followUps": []
+  },
+  {
+    "id": "2127221186904109429",
+    "cardId": "r38_433",
+    "datetime": "2026-12-01T09:47:00+09:00",
+    "postedAt": "2026-11-30T11:00:27+09:00",
+    "source": "likes",
+    "title": "「AIエージェントのためのオントロジーとFDEの現在地」——「作ってから固める」というスライドです。",
+    "summary": "Kazuhito Goさん（@kazuneet）が、日立ITユーザ会で公開したスライドの紹介。オントロジーは推論に強いが書くのが大変なので、動くものを先に作り、価値が見えた部分だけ構造を固める、という順番。私の見方あり。",
+    "tweetId": "2127221186904109429",
+    "tweetIds": [
+      "2127221186904109429"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/kazuneet/status/2127221186904109429",
+    "author": {
+      "handle": "kazuneet",
+      "name": "Kazuhito Go 🌗 😇"
+    },
+    "via": null,
+    "text": "初手に「オントロジーを…」という輩に往復ビンタするための資料で登壇しました。ちなみに場所が高知だったので、カツオを題材にしたカツオントロジーのデモをやったのですが、\nちなみに僕の FDE は Freestyle Designer & Engineer です。（資料でも明記）\n[speakerdeck.com/kazuhitogo/hit…](https://speakerdeck.com/kazuhitogo/hitachi-it-yuzakai-to-fde-no-genzaichi-upcjpaa00050899)",
+    "images": [],
+    "deepDive": "#「AIエージェントのためのオントロジーとFDEの現在地」——「作ってから固める」というスライドです。\nいいねから、Kazuhito Goさん（@kazuneet）の[ポスト](https://x.com/kazuneet/status/2127221186904109429)です（11/30 11:00、日本時間）。日立製作所アプリケーションサービス事業部の主管技師、呉和仁さんが、「初手に『オントロジーを…』という輩に往復ビンタするための資料」として公開したスライドです。いいねは約1,900、ブックマークは約2,250あります。登壇は[日立ITユーザ会 2026四国シンポジウム](https://www.it-user.hitachi.co.jp/HTML/symposium/symposium2026/)で、11/19（木）17:15からのエキスパートセッション「AIエージェント」です。会場はANAクラウンプラザホテル高知でした。ご本人はポストで、自分のFDEはForward Deployed Engineerであると同時に「Freestyle Designer & Engineer」でもある、と書いています（[資料](https://speakerdeck.com/kazuhitogo/hitachi-it-yuzakai-to-fde-no-genzaichi-upcjpaa00050899)の自己紹介にも並記されています）。\n\n資料の題は「AIエージェントのためのオントロジーとFDEの現在地」で、副題は「作ってから固める」です。主張はシンプルです。オントロジーの強みは、「カツオはサバ科の一種である」「サバ科は魚類である」という事実から、「カツオは魚類である」を自動で導けることです。弱点は、書くのが大変なことです。作る途中で「カツオはクラスかインスタンスか」は用途次第でぶれますし、種族の階層に落とすと、初鰹や戻り鰹、藁焼きのような情報は抜け落ちます。\n\nそこで勧めている順番は次の3段階です。\n\n1. 動くものを小さく作り、どこに価値があるかを見極める（探索）\n2. 見極めた部分だけを、オントロジーとして育てる（投資）\n3. 共通の知識として使い回し、育て続ける（回収）\n\n1をFDEが担う、という整理です。締めは「いきなり魚類図鑑を作らない。まずはタタキを一皿」でした。資料にはJupyter上のデモ画面もあり、rdflibでクラスとインスタンスを定義し、推論で「カツオは魚類」を自動生成し、SPARQLで意味検索し、LLMにSPARQLを書かせて知識グラフを叩くGraphRAG、という4段階が説明されています。当日その場でどう動いたかまでは、こちらでは確認していません。\n\n反応では、Takeshi Hiratsukaさん（@marreta27_jp）が「オントロジーやFDEといった言葉に踊らされる前に読みたい」、シルスタさん（@Ryota）が「こんなウケるプレゼンを用意できる余裕のある人がいる大企業がすごい」と書いています。\n\n私の見方ですが、副題の「作ってから固める」がそのまま本筋だと思います。設計を最初から完璧にするより、動くものを先に出し、価値が見えた部分だけ構造を固める、という順番の話です。",
+    "followUps": []
+  },
+  {
     "id": "2127540299388080286",
     "cardId": "r38_432",
     "datetime": "2026-12-01T08:47:00+09:00",
@@ -29047,7 +29168,18 @@
       }
     ],
     "deepDive": "[公式ページ](https://sakana.ai/api-platform-earlyaccess/)\n\nSakana AIのモデルを、会社として管理しながらAPIで使えるようにするものです。最初に使えるのはFuguとFugu Ultraで、日本語に特化したNamazuとFugu Maxはこれから追加されます。管理の機能は次のとおりです。\n- メンバー、APIキー、利用量をまとめて管理する画面があります。\n- メンバーの役割ごとに権限を分けられます。\n- 監査ログをCSVでダウンロードできます。\n- 予算の上限を設定できます。\n- 請求書払いと、データの取り扱い契約に対応しています。\n\n入力したデータを学習に使わないことも明記されています。APIはOpenAIと同じ形式なので、既存のアプリは接続先を変えるだけで使えます。料金は申し込んだ会社に個別に案内される形で、まだ公開されていません。\n\nFuguは4月にβ版が出ていて、個人向けにはすでに月20〜200ドルのサブスクがあります（[Fuguのページ](https://sakana.ai/fugu/)）。今回の発表は、それを企業が安心して社内に入れられる形に整えたものです。\n\n気になる点が二つあります。一つ目は学習の扱いです。今の[APIのプライバシーポリシー](https://console.sakana.ai/privacy-policy)には、オプトアウトしなければ学習に使うことがあると書かれています。なので「学習に使わない」は、この企業向けプラットフォームの契約での話だと思います（私の推測です）。二つ目は、データがどこまで届くかです。Fuguは裏側でOpenAI、Anthropic、Googleなど他社のモデルに処理を振り分けます。標準のFuguは特定のモデルを外せますが、UltraとMaxは組み合わせが固定だと公式FAQに書かれています。",
-    "followUps": [],
+    "followUps": [
+      {
+        "datetime": "2026-12-01T11:52:00+09:00",
+        "clock": "11:52",
+        "title": "",
+        "text": "もう一件は、Sakana AI公式（@SakanaAILabs）の[ポスト](https://x.com/SakanaAILabs/status/2127584963998711869)です（12/1 11:05、日本時間）。以前お伝えした企業向け「Sakana API Platform」が、エンタープライズ向けに正式提供を始めた、という発表です（[公式ページ](https://sakana.ai/api-platform/)）。\n\n先行導入として、日立製作所と富士ソフトの名前が出ています。[続きの投稿](https://x.com/SakanaAILabs/status/2127585607451078699)では、日立のAI推進部門が「既存のAIエージェントが、接続先を切り替えるだけで動いた」、富士ソフトが社内の標準生成AIとAI駆動開発のベースとしてFuguとNamazuを使い始めた、と紹介されています。\n\n今回の公式ページで新たに確認できた点もあります。提供モデルはFugu、Fugu Ultra、Fugu Maxと、日本語特化のNamazuです。NamazuはWeb検索とコード実行を内蔵している、とあります。管理面では、以前お伝えした予算上限や監査ログに加え、管理コンソールとAPIそれぞれで接続元IPの範囲を制限できる、と書かれています。EU・EEA、英国、スイスでは、GDPRなどへの対応中のため、現時点では使えません。学習については、入力と生成結果をSakanaや第三者のモデルの学習・改良・評価に使わない、と公式FAQに明記されています。料金は利用規模に応じた案内で、円建ての請求書払いです。法人向けの申し込み制です。\n\n私の見方ですが、予算上限を超えたら止める設定や、接続元の制限が最初から付いているので、エージェントに渡すキーの使いすぎを抑える用途には向いていそうです。ただし、いまは法人の申し込み制です。",
+        "tweetIds": [
+          "2127584963998711869",
+          "2127585607451078699"
+        ]
+      }
+    ],
     "link": "https://sakana.ai/api-platform-earlyaccess/"
   },
   {

@@ -1,4 +1,14 @@
 id,datetime,source,author,url,text,summary
+2127599149214564790,2026-12-01T12:47:00+09:00,timeline,publickey,https://x.com/publickey/status/2127599149214564790,"［速報］AWSがAIネイティブなOffice製品群「Quick Docs」「Quick Sheets」「Quick Slides」発表
+[publickey1.jp/blog/26/awsaio…](https://www.publickey1.jp/blog/26/awsaiofficequick_docsquick_sheetsquick_slides.html)",Publickeyさんが、企業向け AI エージェント AWS Quick の新機能（Quick Docs / Sheets / Slides）を紹介。Docs は12月からプレビュー（東京リージョンは発表文に含まれず）。私の見方あり。
+2127598516994482239,2026-12-01T12:47:00+09:00,timeline,catatsuy,https://x.com/catatsuy/status/2127598516994482239,"NGINX公式インストーラーの紹介記事かと思いきや、AIによる脆弱性発見の急増、Linuxディストリビューションごとのセキュリティパッチ提供の遅延の実測調査、安全な curl | sh の設計など、技術的な話が詰まっていた。それぞれ独立した記事にして欲しい。
+[blog.nginx.org/blog/get-nginx…](https://blog.nginx.org/blog/get-nginx-security-fixes-the-day-they-ship-a-one-line-installer-for-nginx-open-source)",健康さん（@catatsuy）が、NGINX公式のワンライナーインストーラーを紹介。本筋は AI による脆弱性発見の急増と、ディストリごとのパッチ遅れの実測。インストーラー自体はまだサポート外。私の見方あり。
+2127587378290364796,2026-12-01T11:52:00+09:00,timeline,kun432,https://x.com/kun432/status/2127587378290364796,"Qwen-Audio-Jev
+[github.com/QwenAudio/Qwen…](https://github.com/QwenAudio/Qwen-Audio-Jev)",kun432さんが紹介した Qwen-Audio-Jev（MIT）。音声と質問、答えの候補を渡すと、専用の判定ヘッドが1回の計算で確率や点数を返す。Tiny はストリーミング判定に対応。
+2127580803614056898,2026-12-01T11:52:00+09:00,timeline,karaage0703,https://x.com/karaage0703/status/2127580803614056898,メモ,からあげさん（@karaage0703）が引用していた、Kazunori Satoさん（@kazunori_279）の体験談。公式 gwscli の承認を、Discord のボタン経由で Form Elicitation につないだ。私の見方あり。
+2127221186904109429,2026-12-01T09:47:00+09:00,likes,kazuneet,https://x.com/kazuneet/status/2127221186904109429,"初手に「オントロジーを…」という輩に往復ビンタするための資料で登壇しました。ちなみに場所が高知だったので、カツオを題材にしたカツオントロジーのデモをやったのですが、
+ちなみに僕の FDE は Freestyle Designer & Engineer です。（資料でも明記）
+[speakerdeck.com/kazuhitogo/hit…](https://speakerdeck.com/kazuhitogo/hitachi-it-yuzakai-to-fde-no-genzaichi-upcjpaa00050899)",Kazuhito Goさん（@kazuneet）が、日立ITユーザ会で公開したスライドの紹介。オントロジーは推論に強いが書くのが大変なので、動くものを先に作り、価値が見えた部分だけ構造を固める、という順番。私の見方あり。
 2127540299388080286,2026-12-01T08:47:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2127540299388080286,"SMBでインターネット上に公開しているところもありそうなんで、これは心当たりある人はCloudflareのゼロトラスト配下にするとか対策が必要ですね。一度この手のがあったら、二度、三度とありますから、もう野晒しは不可ってことですね。
 
 > Synology NASのこの脆弱性",connect24hさんが、渋川パソコンサポートさん（@shibukawa_pc）の投稿を引用。原因として Synology 公式アドバイザリ Synology-SA-26:21 の CVE-2026-120382（11/19 公開、DSM の OAuth API の不具合）が名前に挙がっている。
