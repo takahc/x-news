@@ -1,4 +1,39 @@
 id,datetime,source,author,url,text,summary
+2127679448887808339,2026-12-01T17:47:00+09:00,timeline,helloyuki_,https://x.com/helloyuki_/status/2127679448887808339,"すごい！Lean Lean音が鳴ってる！そんなことより「娘2人の佐渡ヶ島ブーム」が気になりすぎ😂
+
+Lean、Lean、形式検証の音がする - エムスリーテックブログ [m3tech.blog/entry/LeanLean…](https://www.m3tech.blog/entry/LeanLeanLiin)",yukiさん（@helloyuki_）が紹介した、河合さん（@vaaaaanquish）のアドベントカレンダー記事。Lean にはポインタが無く、工夫して Audio Queue Services を呼び出している。私の見方あり。
+2127674632086167882,2026-12-01T17:47:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2127674632086167882,"Burp Suiteでお世話になっているのでこのリストラにはびっくり。PortSwiggerが発表した45人（約4分の1）の退職は、売上減少や資金不足が理由じゃないようです。
+
+公式ブログでは「持続的なパフォーマンス」を基準に判断したとされ、CEOは経営陣としてこれまで問題を放置してきた責任を認めています。AIが人員を直接置き換えたわけではなく、AIによって市場や製品の変化速度が上がった結果、従来からあった水準とのギャップを放置できなくなった、という説明。
+
+財務面の履歴
+2020年頃：約£17.7M
+2021年：約£21.5M
+2022年：約£29.7M
+2023年：約£35.9〜36M
+2024年：約£38.5M
+2025年（12月期）：£43.1M（前年比+12%）⁠Insidermedia
+ドル換算だと2025年で約$56.8M規模。利益も黒字を維持しており、税引前利益は2025年で約£9.5M（前年からやや減少）。キャッシュも豊富で、過去には配当も出していますね。
+
+CSIRTとしてこの事例から学べるのは、「黒字で成長中の会社がAIを理由に組織をリセットする」動きが、今後他のセキュリティベンダーでも起こり得るということです。
+
+正直、前向きなリストラに感じます。Webセキュリティ技術者からAI技術者、SaaS技術者への採用などが予想されますから、今後の新機能のserviceリリースに期待しましょう。",connect24hさんが、yousukezanさんのまとめを引用。公式ブログは現在404だが、Internet Archive に本文がある。成績の差が以前からあり、AI が手を打つことを急がせた、と説明。人を AI に置き換えたわけではないとしている。私の見方あり。
+2127261391908413637,2026-12-01T16:54:00+09:00,likes,GOROman,https://x.com/GOROman/status/2127261391908413637,A1 mini 完全に理解した👍,いいねから。11/30に分解・理解・ペンプロットまで進み、12/1にはハンダ送りとコテの固定まで報告。開発者モードで認証制御が外れる点と、改造ファームは Secure Boot で難しい点に触れる。私の見方あり。
+2127655076231778550,2026-12-01T15:49:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2127655076231778550,"これいいな。>Ratchet
+ルールを書いても無視される。
+ARTEXとか、平気で決めたルールをいつ立つ思想何で、こういうのでがちがちにしなきゃ。
+
+>スキルを型チェックし、1.8msのフックでルールを強制できます。主要なハーネスすべてで動作します。  Rust製の5MBバイナリ。アカウントもAPIキーも不要です。",connect24hさんが、nickさん（@thecsguy）の投稿を引用。Rust 製の単体バイナリで、LLM を使わない検査をフックにかける。独立した短い試験ではすり抜ける経路も報告されている。私の見方あり。
+2127647388865376528,2026-12-01T15:49:00+09:00,timeline,publickey,https://x.com/publickey/status/2127647388865376528,"ブログ書きました： ［速報］AWS、数学的に厳密なデバッグを行える「Project C2」発表。AIエージェントに仕様とコードからLeanコードを生成させて論理的に検証
+[publickey1.jp/blog/26/awspro…](https://www.publickey1.jp/blog/26/awsproject_c2ailean.html)",Publickeyさんが紹介。コードやドキュメントから意図を読み、Lean などで実装が意図どおりかを証明しようとする。公式は OSS 22件で800件超のバグを見つけたと説明。私の見方あり。
+2127646701867737209,2026-12-01T15:49:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2127646701867737209,"SmartNewsの情報漏洩。規模ちっちゃいなぁ。これはOutlookの1アカウントメールボックスが漏れた程度？
+不正アクセスによる個人情報漏えいに関するお詫びとお知らせ（第2報） [about.smartnews.com/ja/news/2629.h…](https://about.smartnews.com/ja/news/2629.html)",connect24hさんが紹介した、11/30付の公式お知らせ。10/31発生・11/6第1報の続き。パスワードとクレジットカードは含まれず、二次被害は現時点で確認されていない。私の見方あり。
+2127359437723816046,2026-12-01T15:49:00+09:00,likes,saladdays,https://x.com/saladdays/status/2127359437723816046,"Amap（中国アリババの地図アプリ）のカーナビめちゃくちゃいい！！
+
+立体的に見えるから分岐を間違えないし、車線変更の必要があるルートを示してくれる
+
+目的地の駐車場の空き状況から信号の待ち時間までわかる（なぜ",Yu Unoさん（@saladdays）が、Amap のカーナビを紹介。立体表示や車線変更、駐車場の空き、信号の待ち時間まで分かるという感想。信号待ちはインフラや走行データとの連携ではないか（私の推測です）。私の見方あり。
+2127284269597036713,2026-12-01T15:49:00+09:00,likes,SkNayeem06,https://x.com/SkNayeem06/status/2127284269597036713,Flowly — AI Workflow Automation Dashboard,Sk Nayeemさん（@SkNayeem06）による画面案。投稿はタイトルとスクリーンショットのみで、Dribbble 上にもこの「Flowly」自体は見つからず、公開製品というよりダッシュボード構想。
 2127599149214564790,2026-12-01T12:47:00+09:00,timeline,publickey,https://x.com/publickey/status/2127599149214564790,"［速報］AWSがAIネイティブなOffice製品群「Quick Docs」「Quick Sheets」「Quick Slides」発表
 [publickey1.jp/blog/26/awsaio…](https://www.publickey1.jp/blog/26/awsaiofficequick_docsquick_sheetsquick_slides.html)",Publickeyさんが、企業向け AI エージェント AWS Quick の新機能（Quick Docs / Sheets / Slides）を紹介。Docs は12月からプレビュー（東京リージョンは発表文に含まれず）。私の見方あり。
 2127598516994482239,2026-12-01T12:47:00+09:00,timeline,catatsuy,https://x.com/catatsuy/status/2127598516994482239,"NGINX公式インストーラーの紹介記事かと思いきや、AIによる脆弱性発見の急増、Linuxディストリビューションごとのセキュリティパッチ提供の遅延の実測調査、安全な curl | sh の設計など、技術的な話が詰まっていた。それぞれ独立した記事にして欲しい。
