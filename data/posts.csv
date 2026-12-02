@@ -1,4 +1,67 @@
 id,datetime,source,author,url,text,summary
+2127961534412579048,2026-12-02T12:47:00+09:00,timeline,nrslib,https://x.com/nrslib/status/2127961534412579048,"本日の『変化するLLM、壊れるハーネス』の資料です
+よろしくお願いします！
+
+[speakerdeck.com/nrslib/llms-ev…](https://speakerdeck.com/nrslib/llms-evolve-harnesses-break)
+
+#ai_harness_findy",nrsさん（@nrslib）。約9万行の TypeScript CLI「TAKT」での比較。強いモデルでも圧縮後の完了報告が抜ける、といった失敗を整理。私の見方あり。
+2127953419788865985,2026-12-02T11:48:00+09:00,timeline,rauchg,https://x.com/rauchg/status/2127953419788865985,"PSA: You should run this in your code bases. You will most likely be shocked about what it reveals, and you will immediately make security the top priority for your company",Guillermo Rauchさんが、Vercel Developers のお知らせを引用して推奨。区画ごとにエージェントが並列で調べ、コードは実行しない。私の見方あり。
+2127950374627873022,2026-12-02T11:48:00+09:00,timeline,lumin,https://x.com/lumin/status/2127950374627873022,"今度はUSB2shell LinuxでUSBが露出しているキオスク端末とか、セキュリティの弱いDCやサーバールームのサーバで対策が必要
+
+[thehackernews.com/2026/12/usb2sh…](https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html)",luminさんが The Hacker News の記事を紹介。細工した USB 機器で root 権限のコマンドが実行されうる。最初の報告は Google の AI コードレビュー「Sashiko」。
+2127946114154602516,2026-12-02T11:48:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2127946114154602516,"薬屋のチケット取る時までに治るか？
+
+「109シネマズ」不正アクセスのおそれ、チケットオンライン販売停止　劇場での当日販売のみに - ITmedia NEWS [itmedia.co.jp/news/article/2…](https://www.itmedia.co.jp/news/article/2612/02/2000003613/)",connect24hさんが ITmedia の報道を紹介。運営の東急レクリエーションが12/1に発表。個人情報への影響は確認中。
+2127938097375838212,2026-12-02T11:48:00+09:00,likes,kirtandopamine,https://x.com/kirtandopamine/status/2127938097375838212,"added a sleek workspace switcher & agent inbox to gx
+
+a workspace can have multiple agents, terminals, worktrees, extensions running
+
+you can have many workspaces
+
+all workspaces are persistent and come up exactly how you left them while closing the app",goviさん（@kirtandopamine）。複数のエージェントやターミナルを同時に置け、報告を1か所で見られる。いまは順番待ちリスト。私の見方あり。
+2127941897696186429,2026-12-02T10:55:00+09:00,timeline,taishiyade,https://x.com/taishiyade/status/2127941897696186429,"Museが裏側で使ってるVMのスペックが低いから重いタスクを投げると変な挙動になる模様
+動画の編集とか3DモデリングとかはMac Studio買ってMuseにStudio操作させてやる方が良い
+あとGPU使うように設定したらクソ早くなった",Taishiさん。報道ではサンドボックスが2コア・8GB程度と観測されている。同じ投稿者はチャットが消える不具合も報告。「GPU を使う設定で速くなった」は手元マシン側の話かもしれない（私の推測です）。
+2127936313638977588,2026-12-02T10:55:00+09:00,timeline,koduki,https://x.com/koduki/status/2127936313638977588,[github.com/koduki/kucode](https://github.com/koduki/kucode) みんながXREAL AURAでいい感じのXRアプリを作っているなか、AURA上で直接開発するためにVSCodeとACPベースの2Dアプリなエディタを作っているｗ ようやくいい感じに使えるようになってきた,紅月さん（@koduki）。Android XR 向けの VS Code ベース。ACP 経由で Antigravity CLI を使える。実機の受け入れテストは未完了。私の見方あり。
+2127931504290599076,2026-12-02T10:55:00+09:00,timeline,MacopeninSUTABA,https://x.com/MacopeninSUTABA/status/2127931504290599076,"MIXIが公開した「新卒向けセキュリティ研修」の資料。
+
+情報セキュリティの3要素から、フィッシングの見分け方、XSSやSQLインジェクションなどOWASP Top 10の脆弱性まで解説。単なる座学ではなく、実際に攻撃を再現する演習で「なぜ危ないか」が身につく構成。
+
+こちら👉
+[speakerdeck.com/mixi_engineers…](https://speakerdeck.com/mixi_engineers/2026_new_grad_training_security)",かずなりさん（@MacopeninSUTABA）が Speaker Deck の資料を紹介。勉強会や社内研修には自由に使える。私の見方あり。
+2127890722980602177,2026-12-02T10:55:00+09:00,likes,JournalApple,https://x.com/JournalApple/status/2127890722980602177,"【速報】AnthropicがClaudeの公式Apple Watchアプリをリリース
+
+・音声でそのまま会話可能
+・コンプリケーションから即起動
+・過去のチャットを引き継ぎ可能（ただし音声会話のみなので会話のログ閲覧はできない）
+・Watch上でモデル切り替え対応（今の所Fableは選べないっぽい…？）
+・Freeプランでも利用可能
+・一度サインインすればiPhoneが近くになくてもOK（Wi-Fi/セルラー時）
+
+watchOS 26以降 + 最新版Claude iOSアプリが必要です
+
+手首でAIと話す時代が本格的にやってきている感！
+個人的には日常的に使うのはChatGPTなので、チャッピーもwatch対応して欲しいー🙏",Apple Watch Journalさんの紹介。音声で会話を始めたり、最近のチャットを続けたりできる。Free を含む全プランが対象。私の見方あり。
+2127763693710754166,2026-12-02T10:55:00+09:00,likes,zerebom_3,https://x.com/zerebom_3/status/2127763693710754166,"pstackのスキルの依存関係を可視化して見た
+思ったより小さいスキルが相互に参照しあってそう",ひぐさん（@zerebom_3）。pstack は Lauren Tanさん（@poteto）の Cursor 向けスキル集。私の見方あり。
+2127707276479783095,2026-12-02T10:55:00+09:00,likes,miles_mazy,https://x.com/miles_mazy/status/2127707276479783095,"这篇文章的作者认为，软件工程已经彻彻底底完蛋了！！
+
+本来还想质疑，但是看完之后我竟无法反驳......",Miles Maさんが中国語で紹介した、Wilkinsonさん本人の X 記事。ソフトウェアの量は増えても、利益率や堀は消えていく、という主張。記事の例は今回個別に裏取りしていない。私の見方あり。
+2127928209354445249,2026-12-02T09:53:00+09:00,timeline,SakanaAILabs,https://x.com/SakanaAILabs/status/2127928209354445249,"🐟 Sakana AIアプリ、公開 🐟
+
+当社初のモバイルアプリ（iOS・Android）の配信を開始しました。日本・米国を含む複数の国や地域で、無料でご利用いただけます。
+
+ダウンロード：[sakana.go.link/5CVE4](https://sakana.go.link/5CVE4)
+詳細ブログ：[sakana.ai/sakana-ai-app/](https://sakana.ai/sakana-ai-app/)",公式。Web 版 Sakana Chat と同じ機能をアプリにしたもので、ダウンロードと今の機能は無料。対応は日本、米国など8の国・地域。私の見方あり。
+2127923202923860274,2026-12-02T09:53:00+09:00,timeline,OpenAI,https://x.com/OpenAI/status/2127923202923860274,"GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities and more efficient token use.
+
+To help security teams put those capabilities to work, we're funding up to $25 million in AWS credits for cyber use cases in essential-services sectors, as part of our expanded partnership with @AWS. Our teams will also work directly with customers through a joint forward-deployed engineering offering.
+
+Eligible customers will get early access to GPT-6.2 Cyber through the OpenAI API, Codex, and Amazon Bedrock. On Bedrock, that early access builds on what eligible AWS customers can already use today, with GPT-6 Cyber through Daybreak Red and GPT-6 Sol and GPT-6 Luna through Daybreak Blue.
+
+Learn more about our partnership: [openai.com/index/openai-a…](https://openai.com/index/openai-aws-reinvent-2026/)
+
+Apply for cyber credits for essential services: [openai.com/business/partn…](https://openai.com/business/partners/aws/#daybreak-credit-interest)","OpenAI公式。経路は API、Codex、Amazon Bedrock。社会インフラ企業向けに AWS クレジットを最大2,500万ドル分負担。Bedrock 側は「近日提供」。私の見方あり。"
 2127907781605011842,2026-12-02T08:48:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2127907781605011842,"サーバーにパッチを当てても、流出した鍵の権限は残る。
 CloudSEKの集計では、React2Shell（CVE-2025-55182）を悪用したReact2Keysで、400超の組織から5万件超の認証情報が盗まれた。
 厄介なのは窃取の後。攻撃者は盗んだ鍵をAIサービスで検証し、まだ使えるものを選別していた。鍵を持ち出した後の動きまで見える事案だ。

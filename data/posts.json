@@ -1,5 +1,363 @@
 [
   {
+    "id": "2127961534412579048",
+    "cardId": "r38_476",
+    "datetime": "2026-12-02T12:47:00+09:00",
+    "postedAt": "2026-12-02T12:02:20+09:00",
+    "source": "timeline",
+    "title": "成瀬允宣さんが、Findy のイベント資料「変化するLLM、壊れるハーネス」を公開しました。",
+    "summary": "nrsさん（@nrslib）。約9万行の TypeScript CLI「TAKT」での比較。強いモデルでも圧縮後の完了報告が抜ける、といった失敗を整理。私の見方あり。",
+    "tweetId": "2127961534412579048",
+    "tweetIds": [
+      "2127961534412579048"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/nrslib/status/2127961534412579048",
+    "author": {
+      "handle": "nrslib",
+      "name": "nrs"
+    },
+    "via": null,
+    "text": "本日の『変化するLLM、壊れるハーネス』の資料です\nよろしくお願いします！\n\n[speakerdeck.com/nrslib/llms-ev…](https://speakerdeck.com/nrslib/llms-evolve-harnesses-break)\n\n#ai_harness_findy",
+    "images": [],
+    "deepDive": "#成瀬允宣さんが、Findy のイベント資料「変化するLLM、壊れるハーネス」を公開しました。\n成瀬允宣さん（nrsさん、@nrslib）が12/2 12:02、日本時間に、Findy のオンラインイベント「事例で学ぶAI駆動開発のハーネス設計」で話した資料『[変化するLLM、壊れるハーネス — 品質を守るための評価と構造化](https://speakerdeck.com/nrslib/llms-evolve-harnesses-break)』を[公開していました](https://x.com/nrslib/status/2127961534412579048)。イベントは本日 12:00〜13:00、日本時間です（[案内](https://findy.connpass.com/event/410444/)）。成瀬さんは株式会社ドットロフトの代表で、エージェント同士の連携を YAML で定義するオーケストレーター「TAKT」の作者です。\n\n資料では、約9万行の TypeScript CLI「TAKT」への機能追加で比べると、実装・レビュー・判定を分担した「Sol編成」は74.3点で、同じモデルの単体（62.6点）より高く、レビュー役にローカル LLM を足すと11.7点上がった、としています。一方で、強いモデルでは、脅威モデルの範囲外の防御まで求め続けたり、指摘された箇所だけ直して同じ種類の問題を残したり、コンテキスト圧縮で指示が抜けたまま「完了」にしたりする、と整理しています。弱いモデルでは、「listを使うな」と書くと、存在しない list ツールをかえって呼ぶ、壊れた JSON で約50分の処理が止まる、といった失敗が挙がっています。\n\n対策として資料が挙げているのは、範囲外の指摘を仕分けて理由を記録し、修正ループから外すこと。関連する箇所を表にして、全部直して確かめるまで完了にしないこと。圧縮が起きたら、その回のレポートは捨てて新しいセッションでやり直すこと。プロンプトは promptfoo で、失敗を再現してから直して合格を確認する、というやり方です。\n\n私の見方では、長時間のエージェント作業では、「圧縮後の完了報告は信用しない」「範囲外の指摘は理由を残して修正ループから外す」の2つは、今日からでも試せる考え方です。",
+    "followUps": []
+  },
+  {
+    "id": "2127953419788865985",
+    "cardId": "r38_473",
+    "datetime": "2026-12-02T11:48:00+09:00",
+    "postedAt": "2026-12-02T11:30:05+09:00",
+    "source": "timeline",
+    "title": "Vercel の Security Review が、コードベース全体の Deep Scan に対応しました。",
+    "summary": "Guillermo Rauchさんが、Vercel Developers のお知らせを引用して推奨。区画ごとにエージェントが並列で調べ、コードは実行しない。私の見方あり。",
+    "tweetId": "2127953419788865985",
+    "tweetIds": [
+      "2127953419788865985",
+      "2127881504772817312"
+    ],
+    "quoteTweetId": "2127881504772817312",
+    "url": "https://x.com/rauchg/status/2127953419788865985",
+    "author": {
+      "handle": "rauchg",
+      "name": "Guillermo Rauch"
+    },
+    "via": null,
+    "text": "PSA: You should run this in your code bases. You will most likely be shocked about what it reveals, and you will immediately make security the top priority for your company",
+    "images": [],
+    "deepDive": "#Vercel の Security Review が、コードベース全体の Deep Scan に対応しました。\nGuillermo Rauchさん（@rauchg）が12/2 11:30、日本時間に、Vercel の Security Review がコードベース全体の Deep Scan に対応した、と[勧めていました](https://x.com/rauchg/status/2127953419788865985)。引用しているのは、Vercel Developers（@vercel_dev）の12/2 6:44、日本時間の[お知らせ](https://x.com/vercel_dev/status/2127881504772817312)です。「自分のコードで回してみて。結果にきっと驚いて、すぐセキュリティを会社の最優先にするはず」と書いています。\n\n[Changelog](https://vercel.com/changelog/vercel-security-deep-scans)によると、デフォルトブランチのスナップショットを取り、実行しうるコードを区画に分け、区画ごとに専用の Security Review エージェントが並列で調べます。各ファイルのコミット履歴も読むので、「認可チェックが消された」といった変更も見つけられる、としています。ソースを読むだけで、コードは実行しません。準備の段階で費用の見積もりが出て、請求は開始してからです。2回目以降は、変わっていない区画を飛ばします。他のブランチや、その後のコミットは対象ではなく、それらは Diff Scans の担当です。CLI は 'vercel security scan' で準備し、見積もりを確認してから 'vercel security scan start' で始めます。料金は、コミット履歴の長さと、それらのコミットが触れたコード量で決まります。実行できるのは、Security Review が有効なチームの Owner または Member です。\n\n私の見方では、リポジトリをまとめて調べる手段としては使えますが、料金は履歴とコード量で変わるので、まず見積もりだけ取って判断するのが安全です。",
+    "followUps": []
+  },
+  {
+    "id": "2127950374627873022",
+    "cardId": "r38_474",
+    "datetime": "2026-12-02T11:48:00+09:00",
+    "postedAt": "2026-12-02T11:17:59+09:00",
+    "source": "timeline",
+    "title": "Linux の USB 関連の脆弱性「USB2Shell」（CVE-2026-98232）が報じられています。",
+    "summary": "luminさんが The Hacker News の記事を紹介。細工した USB 機器で root 権限のコマンドが実行されうる。最初の報告は Google の AI コードレビュー「Sashiko」。",
+    "tweetId": "2127950374627873022",
+    "tweetIds": [
+      "2127950374627873022"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/lumin/status/2127950374627873022",
+    "author": {
+      "handle": "lumin",
+      "name": "lumin"
+    },
+    "via": null,
+    "text": "今度はUSB2shell LinuxでUSBが露出しているキオスク端末とか、セキュリティの弱いDCやサーバールームのサーバで対策が必要\n\n[thehackernews.com/2026/12/usb2sh…](https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html)",
+    "images": [],
+    "deepDive": "#Linux の USB 関連の脆弱性「USB2Shell」（CVE-2026-98232）が報じられています。\nluminさん（@lumin）が12/2 11:17、日本時間に、Linux の USB 関連の脆弱性「USB2Shell」を報じた[The Hacker News の記事](https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html)を[紹介していました](https://x.com/lumin/status/2127950374627873022)。\n\n記事によると、細工した USB 機器を挿すと、誰もログインしていなくても、カーネルが USB ストレージを自動で調べる過程で、root 権限のコマンドが実行されうる、というものです。原因は SCSI の Command Duration Limits 処理で、機器が申告した長さを、緩衝領域の大きさに照らさずにコピーしていたことです。CVE-2026-98232 として公開され、カーネル側では9月に修正済み、CVE の公表は10月です。更新を入れていなければ、まだ対象になり得ます。\n\n影響があるのは Linux 6.5 以降（修正が入るまで）で、usb-storage または uas が有効、かつ人が触れる USB ポートがある機械です。ディストリビューションによって状況は違い、記事が Debian のセキュリティトラッカーを引いたところでは、Debian 12 の標準カーネルには問題のコードが入っていない、とのことです。自分の環境は、ディストリビューション側の案内で確認した方がよいです。研究者の実証は、いつも成功するわけではなく、実際の悪用は確認されていません。\n\n対策は、修正入りのカーネルへ更新することです。すぐ更新できない場合は、USB ストレージが不要な機械では usb-storage と uas を読み込まないようにするか、USBGuard などで機器を許可制にします。\n\nなお、最初にこの欠陥を報告したのは、Google が Linux カーネル向けに作り、Linux Foundation に提供した AI コードレビュー「Sashiko」だった、と記事は伝えています。研究者の Drivesec は、同じ欠陥を独自にも見つけ、修正を書き、動作確認まで行ったが、AI は攻撃手法を書いていない、としています。",
+    "followUps": []
+  },
+  {
+    "id": "2127946114154602516",
+    "cardId": "r38_475",
+    "datetime": "2026-12-02T11:48:00+09:00",
+    "postedAt": "2026-12-02T11:01:03+09:00",
+    "source": "timeline",
+    "title": "109シネマズへの不正アクセスの可能性が発表され、オンラインのチケット販売が止まっています。",
+    "summary": "connect24hさんが ITmedia の報道を紹介。運営の東急レクリエーションが12/1に発表。個人情報への影響は確認中。",
+    "tweetId": "2127946114154602516",
+    "tweetIds": [
+      "2127946114154602516"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/connect24h/status/2127946114154602516",
+    "author": {
+      "handle": "connect24h",
+      "name": "connect24h"
+    },
+    "via": null,
+    "text": "薬屋のチケット取る時までに治るか？\n\n「109シネマズ」不正アクセスのおそれ、チケットオンライン販売停止　劇場での当日販売のみに - ITmedia NEWS [itmedia.co.jp/news/article/2…](https://www.itmedia.co.jp/news/article/2612/02/2000003613/)",
+    "images": [],
+    "deepDive": "#109シネマズへの不正アクセスの可能性が発表され、オンラインのチケット販売が止まっています。\nconnect24hさん（@connect24h）が12/2 11:01、日本時間に、109シネマズへの不正アクセスの可能性を伝えた[ITmedia の報道](https://www.itmedia.co.jp/news/article/2612/02/2000003613/)を[紹介していました](https://x.com/connect24h/status/2127946114154602516)。\n\n運営の東急レクリエーションは12/1、[公式のお知らせ](https://www.tokyu-rec.co.jp/news/6051/)で、109シネマズのシステムが第三者による不正アクセスを受けた可能性がある、と発表しました。外部の調査会社と事実関係と影響範囲を調べていて、お客様の個人情報への影響の有無を含め、詳細は確認中だとしています。確認後、システムの一部停止などの対策を取った、とも書いています。\n\n[公式サイト側の追記](https://109cinemas.net/)（12/1 23:52、日本時間）では、調査と対応のため、当面オンラインのチケット販売を停止する、12/2 午前0時に始める予定だった12月4日上映分のオンライン販売も見送る、今後の販売は進捗があり次第報告する、としています。12/2 1:20、日本時間の追記では、12/2の営業開始時は、劇場窓口と自動券売機で当日のチケットのみ売る、と案内しています。シネマポイント会員の会員料金は、劇場スタッフに声をかける必要があります。同じパスワードを他のサービスでも使っている場合は、見直しておくと安心です。",
+    "followUps": []
+  },
+  {
+    "id": "2127938097375838212",
+    "cardId": "r38_472",
+    "datetime": "2026-12-02T11:48:00+09:00",
+    "postedAt": "2026-12-02T10:29:12+09:00",
+    "source": "likes",
+    "title": "開発用ワークスペース「gx」に、ワークスペース切り替えと agent inbox が付きました。",
+    "summary": "goviさん（@kirtandopamine）。複数のエージェントやターミナルを同時に置け、報告を1か所で見られる。いまは順番待ちリスト。私の見方あり。",
+    "tweetId": "2127938097375838212",
+    "tweetIds": [
+      "2127938097375838212"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/kirtandopamine/status/2127938097375838212",
+    "author": {
+      "handle": "kirtandopamine",
+      "name": "govi"
+    },
+    "via": null,
+    "text": "added a sleek workspace switcher & agent inbox to gx\n\na workspace can have multiple agents, terminals, worktrees, extensions running\n\nyou can have many workspaces\n\nall workspaces are persistent and come up exactly how you left them while closing the app",
+    "images": [
+      {
+        "type": "video_preview",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2127932853988274176/img/R-SPMqrRO0-Q5ed8.jpg"
+      }
+    ],
+    "deepDive": "#開発用ワークスペース「gx」に、ワークスペース切り替えと agent inbox が付きました。\ngoviさん（@kirtandopamine）が12/2 10:29、日本時間に、開発用ワークスペース「gx」へワークスペース切り替えと agent inbox を追加した、と[投稿していました](https://x.com/kirtandopamine/status/2127938097375838212)。1つのワークスペースに、複数のエージェント、ターミナル、worktree、拡張を同時に置けて、アプリを閉じても、次回は同じ状態で開きます。各エージェントからの報告をまとめて見られる「agent inbox」も追加された、と本人は書いています。\n\n[公式サイト](https://gx.govvi.fun/)によると、gx はエディタ、ターミナル、Git、エージェントとの会話、ブラウザでのテスト、iOS と Android のシミュレータ、SSH を1つのアプリにまとめた、小型のクロスプラットフォーム開発環境です。Rust で書かれ、GPU で描画し、Electron ではなく、大きさは約20MBとうたっています。会話ごとに fx、OpenCode、Claude Code、Codex を選べ、Agent Client Protocol で同じツールを使える、とも書かれています。いま公開サイトからできるのは順番待ちリストへの登録で、招待の準備ができたらメールが届く、という案内です。\n\n私の見方では、「複数エージェントの出力を、1か所の受信箱で受ける」という発想は、今の開発の進め方に合いそうです。",
+    "followUps": []
+  },
+  {
+    "id": "2127941897696186429",
+    "cardId": "r38_470",
+    "datetime": "2026-12-02T10:55:00+09:00",
+    "postedAt": "2026-12-02T10:44:18+09:00",
+    "source": "timeline",
+    "title": "Muse の裏側 VM のスペックが低いので、重い作業は手元の Mac Studio を操作させた方がよい、という経験談です。",
+    "summary": "Taishiさん。報道ではサンドボックスが2コア・8GB程度と観測されている。同じ投稿者はチャットが消える不具合も報告。「GPU を使う設定で速くなった」は手元マシン側の話かもしれない（私の推測です）。",
+    "tweetId": "2127941897696186429",
+    "tweetIds": [
+      "2127941897696186429",
+      "2127764708740772043"
+    ],
+    "quoteTweetId": "2127764708740772043",
+    "url": "https://x.com/taishiyade/status/2127941897696186429",
+    "author": {
+      "handle": "taishiyade",
+      "name": "Taishi | AI Language Learning App 🧞‍♂️"
+    },
+    "via": null,
+    "text": "Museが裏側で使ってるVMのスペックが低いから重いタスクを投げると変な挙動になる模様\n動画の編集とか3DモデリングとかはMac Studio買ってMuseにStudio操作させてやる方が良い\nあとGPU使うように設定したらクソ早くなった",
+    "images": [],
+    "deepDive": "#Muse の裏側 VM のスペックが低いので、重い作業は手元の Mac Studio を操作させた方がよい、という経験談です。\nTaishiさん（@taishiyade）が12/2 10:44、日本時間に、Muse の裏側 VM のスペックが低いので、重いタスクを投げると挙動がおかしくなる、動画編集や3Dモデリングは Mac Studio を買って Muse に操作させた方がよい、GPU を使う設定にしたら速くなった、と[書いていました](https://x.com/taishiyade/status/2127941897696186429)。\n\n裏を取ると、[Tom's Hardware](https://www.tomshardware.com/pc-components/cpus/meta-muse-runs-agents-on-amd-epyc-turin-hosts-with-two-cores-and-8gb-of-memory-ai-agent-can-pass-terminal-commands-to-ubuntu-host-system)は、観測として各サンドボックスが2コア・8GBで、ホスト側に GPU はなく、推論は別の GPU サーバーだと報じています。[XenoSpectrum](https://xenospectrum.com/meta-muse-cloud-runtime-observed-resources/)はより慎重で、複数の利用環境で 2 vCPU、約7.7GiB、保存領域約100GBが観測されたが、これは Meta が保証する正式仕様ではない、調査環境では VM 内に GPU デバイスを確認できなかったが、推論に GPU を使っていない意味ではない、と書いています。なので「GPU を使う設定で速くなった」は、クラウドの利用者 VM というより、手元マシン側の話かもしれません。これは私の推測です。\n\n同じ投稿者は直前の12/1 23:00、日本時間に、「自分が送ったチャットメッセージが勝手に消える」不具合も[報告しています](https://x.com/taishiyade/status/2127764708740772043)。私の見方では、「クラウドの頭脳に、手元の高性能マシンを操作させる」構成は便利ですが、自分の PC の操作権限まで渡すことになるので、任せる範囲の線引きが大事です。",
+    "followUps": []
+  },
+  {
+    "id": "2127936313638977588",
+    "cardId": "r38_471",
+    "datetime": "2026-12-02T10:55:00+09:00",
+    "postedAt": "2026-12-02T10:22:06+09:00",
+    "source": "timeline",
+    "title": "XREAL AURA の上で直接開発するためのエディタ「KuCode」です。",
+    "summary": "紅月さん（@koduki）。Android XR 向けの VS Code ベース。ACP 経由で Antigravity CLI を使える。実機の受け入れテストは未完了。私の見方あり。",
+    "tweetId": "2127936313638977588",
+    "tweetIds": [
+      "2127936313638977588"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/koduki/status/2127936313638977588",
+    "author": {
+      "handle": "koduki",
+      "name": "紅月さん@技術書典19出すよ！"
+    },
+    "via": null,
+    "text": "[github.com/koduki/kucode](https://github.com/koduki/kucode) みんながXREAL AURAでいい感じのXRアプリを作っているなか、AURA上で直接開発するためにVSCodeとACPベースの2Dアプリなエディタを作っているｗ ようやくいい感じに使えるようになってきた",
+    "images": [],
+    "deepDive": "#XREAL AURA の上で直接開発するためのエディタ「KuCode」です。\n紅月さん（@koduki）が12/2 10:22、日本時間に、XREAL AURA の上で直接開発するためのエディタ「KuCode」を[紹介していました](https://x.com/koduki/status/2127936313638977588)。[koduki/kucode](https://github.com/koduki/kucode)は、Android XR（XREAL AURA 向け）で動く VS Code ベースのエディタです。README によると、PRoot、Debian 12（arm64）、openvscode-server を約109MiBの APK 1本に同梱していて、Termux なしで起動します。\n\n[続きのポスト](https://x.com/koduki/status/2127936842645590155)では、ACP（Agent Client Protocol）経由で Antigravity CLI の 'agy' を、GitHub Copilot のような UI で使える、Debian ベースでターミナルも叩ける、オフラインで動くことも大事だ、と書いています。[公式ドキュメント](https://antigravity.google/docs/cli/acp/)によると、'agy acp' は ACP サーバーを起動し、対応エディタが標準入力と標準出力の JSON-RPC で話します。README では、AURA 実機での受け入れテストは「未完了」で、実機上の E2E は未検証だと明記されています。\n\n私の見方では、ACP を使えば、エディタにエージェントを差し込める、という実例として面白いです。",
+    "followUps": []
+  },
+  {
+    "id": "2127931504290599076",
+    "cardId": "r38_469",
+    "datetime": "2026-12-02T10:55:00+09:00",
+    "postedAt": "2026-12-02T10:03:00+09:00",
+    "source": "timeline",
+    "title": "MIXI が、新卒向けセキュリティ研修の資料（312枚）を公開しました。",
+    "summary": "かずなりさん（@MacopeninSUTABA）が Speaker Deck の資料を紹介。勉強会や社内研修には自由に使える。私の見方あり。",
+    "tweetId": "2127931504290599076",
+    "tweetIds": [
+      "2127931504290599076"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/MacopeninSUTABA/status/2127931504290599076",
+    "author": {
+      "handle": "MacopeninSUTABA",
+      "name": "かずなり | 生成AI活用術"
+    },
+    "via": null,
+    "text": "MIXIが公開した「新卒向けセキュリティ研修」の資料。\n\n情報セキュリティの3要素から、フィッシングの見分け方、XSSやSQLインジェクションなどOWASP Top 10の脆弱性まで解説。単なる座学ではなく、実際に攻撃を再現する演習で「なぜ危ないか」が身につく構成。\n\nこちら👉\n[speakerdeck.com/mixi_engineers…](https://speakerdeck.com/mixi_engineers/2026_new_grad_training_security)",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYVODfwbUAAnDj8.jpg"
+      }
+    ],
+    "deepDive": "#MIXI が、新卒向けセキュリティ研修の資料（312枚）を公開しました。\nかずなりさん（@MacopeninSUTABA）が12/2 10:03、日本時間に、MIXI が公開した新卒向けセキュリティ研修の資料を[紹介していました](https://x.com/MacopeninSUTABA/status/2127931504290599076)。[Speaker Deck の資料](https://speakerdeck.com/mixi_engineers/2026_new_grad_training_security)は312枚で、タイトルは「セキュリティ研修【MIXI 26新卒技術研修】」です。PDF によると、2026年4月30日の1日目スライドをもとに、社外公開用に一部を削除・追記・調整したものです。\n\n内容は、情報セキュリティの3要素（機密性、完全性、可用性）、MIXI 社内の対策、主要な脆弱性、外部ライブラリなどの脆弱性情報の読み方、クライアント側のリスク、管理画面や開発環境のアクセス制御までを扱っています。2日目は KENRO を使った演習です。勉強会や社内研修には自由に使えます。ただし、参加費を取る場での利用と、出典の削除や改変は禁止されています。\n\n私の見方では、とくに「外部ライブラリの脆弱性の見方」と「管理画面のアクセス制御」の章は、個人でアプリを作るときにも参考になります。",
+    "followUps": []
+  },
+  {
+    "id": "2127890722980602177",
+    "cardId": "r38_466",
+    "datetime": "2026-12-02T10:55:00+09:00",
+    "postedAt": "2026-12-02T07:20:57+09:00",
+    "source": "likes",
+    "title": "Anthropic の公式 Claude Apple Watch アプリが公開されています。",
+    "summary": "Apple Watch Journalさんの紹介。音声で会話を始めたり、最近のチャットを続けたりできる。Free を含む全プランが対象。私の見方あり。",
+    "tweetId": "2127890722980602177",
+    "tweetIds": [
+      "2127890722980602177"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/JournalApple/status/2127890722980602177",
+    "author": {
+      "handle": "JournalApple",
+      "name": "Apple Watch Journal"
+    },
+    "via": null,
+    "text": "【速報】AnthropicがClaudeの公式Apple Watchアプリをリリース\n\n・音声でそのまま会話可能\n・コンプリケーションから即起動\n・過去のチャットを引き継ぎ可能（ただし音声会話のみなので会話のログ閲覧はできない）\n・Watch上でモデル切り替え対応（今の所Fableは選べないっぽい…？）\n・Freeプランでも利用可能\n・一度サインインすればiPhoneが近くになくてもOK（Wi-Fi/セルラー時）\n\nwatchOS 26以降 + 最新版Claude iOSアプリが必要です\n\n手首でAIと話す時代が本格的にやってきている感！\n個人的には日常的に使うのはChatGPTなので、チャッピーもwatch対応して欲しいー🙏",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYfIGcXaUAA2lad.jpg"
+      },
+      {
+        "type": "video_preview",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2127889402626256896/img/lBp7v9eUWBs-Z39V.jpg"
+      },
+      {
+        "type": "video_preview",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2127889422960250880/img/-8u1a4vu5Hr5CnJH.jpg"
+      }
+    ],
+    "deepDive": "#Anthropic の公式 Claude Apple Watch アプリが公開されています。\nApple Watch Journal（@JournalApple）が12/2 7:20、日本時間に、Anthropicの公式 Claude Apple Watch アプリを[紹介していました](https://x.com/JournalApple/status/2127890722980602177)。[公式ヘルプ](https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch)によると、音声で新しい会話を始めたり、最近のチャットを続けたりでき、設定で声、言語、速度、モデルを変えられます。Free を含む全プラン（Free、Pro、Max、Ultra、Team、Enterprise）で使えます。Enterprise は最初オフで、オーナーがオンにします。Intune 向けや、HIPAA、顧客管理の暗号鍵（CMEK）、FERPA の組織では使えません。watchOS 26以降と、ペアの iPhone 上の最新 Claude iOS アプリが必要です。Wi-Fi かセルラーにつながっていれば、iPhone が近くになくても使えます。ただし、およそ14日ごとに、再サインインのため iPhone を近くに置く必要があります。新しい Watch を追加すると、メールで通知が来ます。\n\nヘルプには、Watch からツール利用を承認できる、と書かれています。Claude がメッセージ送信などのツールを使う許可を求めると、Watch にカードが出て、「詳細を見る」「一度だけ許可」「常に許可」「拒否」を選べます。「常に許可」を選ぶと、その接続ツールについては Claude を使う他の場所にも効きます。チャットが Auto のときは、一部の操作は承認なしで進むことがあります。[9to5Mac](https://9to5mac.com/2026/12/01/anthropic-just-released-the-first-claude-app-for-apple-watch/)と[TechCrunch](https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/)も、このアプリの公開を伝えています。\n\n私の見方では、エージェントへの承認が手首まで来た、ということです。手軽になる一方、小さい画面で中身をよく見ずに承認してしまう心配は残ります。とくに「常に許可」が他の場所にも効く点は、任せる範囲を考えるときの見どころです。",
+    "followUps": []
+  },
+  {
+    "id": "2127763693710754166",
+    "cardId": "r38_468",
+    "datetime": "2026-12-02T10:55:00+09:00",
+    "postedAt": "2026-12-01T22:56:11+09:00",
+    "source": "likes",
+    "title": "pstack のスキル同士の参照関係をグラフにすると、小さなスキルが互いに参照し合う網目になっていた、という報告です。",
+    "summary": "ひぐさん（@zerebom_3）。pstack は Lauren Tanさん（@poteto）の Cursor 向けスキル集。私の見方あり。",
+    "tweetId": "2127763693710754166",
+    "tweetIds": [
+      "2127763693710754166"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/zerebom_3/status/2127763693710754166",
+    "author": {
+      "handle": "zerebom_3",
+      "name": "ひぐ"
+    },
+    "via": null,
+    "text": "pstackのスキルの依存関係を可視化して見た\n思ったより小さいスキルが相互に参照しあってそう",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYdVwT1bUAER0Vb.jpg"
+      }
+    ],
+    "deepDive": "#pstack のスキル同士の参照関係をグラフにすると、小さなスキルが互いに参照し合う網目になっていた、という報告です。\nひぐさん（@zerebom_3）が12/1 22:56、日本時間に、pstack のスキル同士の参照関係をグラフにしたら、小さなスキルが互いに参照し合う網目状の構造になっていた、と[書いていました](https://x.com/zerebom_3/status/2127763693710754166)。確認時点で、いいね108、ブックマーク88です。\n\npstack は、Lauren Tanさん（@poteto）が作った Cursor 向けのスキル集で、ご本人が「日々、質の高いコードを出すために使っているもの」と[説明しています](https://github.com/cursor/plugins/tree/main/pstack)。入口の 'poteto-mode' が、作業内容に合うプレイブックへ振り分けます。同じリポジトリに Claude Code 向けのアダプタもあり、確認時点の 'skills' フォルダには、公開スキルが35個、原則リファレンスが24個ありました。\n\n私の見方では、自分でスキルを組むときも、大きな1枚にせず小さく分けて相互参照させる、という今よく見る設計の一例です。",
+    "followUps": []
+  },
+  {
+    "id": "2127707276479783095",
+    "cardId": "r38_467",
+    "datetime": "2026-12-02T10:55:00+09:00",
+    "postedAt": "2026-12-01T19:12:00+09:00",
+    "source": "likes",
+    "title": "Tiny の共同創業者 Andrew Wilkinsonさん、「ソフトウェアは世界を食べた。いまは飢え死にしつつある」という記事です。",
+    "summary": "Miles Maさんが中国語で紹介した、Wilkinsonさん本人の X 記事。ソフトウェアの量は増えても、利益率や堀は消えていく、という主張。記事の例は今回個別に裏取りしていない。私の見方あり。",
+    "tweetId": "2127707276479783095",
+    "tweetIds": [
+      "2127707276479783095",
+      "2127434438682542350"
+    ],
+    "quoteTweetId": "2127434438682542350",
+    "url": "https://x.com/miles_mazy/status/2127707276479783095",
+    "author": {
+      "handle": "miles_mazy",
+      "name": "Miles Ma"
+    },
+    "via": null,
+    "text": "这篇文章的作者认为，软件工程已经彻彻底底完蛋了！！\n\n本来还想质疑，但是看完之后我竟无法反驳......",
+    "images": [],
+    "deepDive": "#Tiny の共同創業者 Andrew Wilkinsonさん、「ソフトウェアは世界を食べた。いまは飢え死にしつつある」という記事です。\nMiles Maさん（@miles_mazy）が12/1 19:12、日本時間に、中国語で紹介していたのが、Tiny（Letterboxd や AeroPress など35社以上を保有）の共同創業者 Andrew Wilkinsonさん（@awilkinson）の X 記事「[Software Ate the World. Now It’s Starving to Death.](https://x.com/awilkinson/status/2127434438682542350)」です。元記事は12/1 1:07、日本時間の投稿で、確認時点で約142万表示、8,589ブックマークと、大きく読まれています。\n\n主張は、ソフトウェアの量はむしろ増えるが、利益率、参入障壁（moat）、作り手の財産は消えていく、というものです。SaaS の本当の堀はコードではなく乗り換えコストと囲い込みで、AI が自動で作り直しやデータ移行までやると、その堀がなくなる。さらに AI 企業が「プロンプト入力欄」を握るので、客が探しに来る前に取られる。行き着く先は EC 並みの薄利競争だ、と書いています。\n\n記事が挙げる例は、Stack Overflow の質問がピーク比で99%減った、Chegg や Character.ai の凋落、Claude Cowork の発表で SaaS の時価総額が48時間で2,850億ドル消えた、1人が Claude で Adobe 7製品の Rust 版クローン「ArtCraft」を10日で作った、などです。どれも記事の主張で、今回は個別に裏取りしていません。\n\n記事が示す生き残り方は、投資家 Brad Gerstner さんの「モデルが賢くなるほど良くなる事業」という見方と、現実の資産、独自のネットワーク、AI を経由しない流通です。私の見方では、小さなアプリはすぐ真似されうるので、コード以外の強み（データ、コミュニティ、流通）をどう作るか、という論として読むとよい話です。",
+    "followUps": []
+  },
+  {
+    "id": "2127928209354445249",
+    "cardId": "r38_465",
+    "datetime": "2026-12-02T09:53:00+09:00",
+    "postedAt": "2026-12-02T09:49:54+09:00",
+    "source": "timeline",
+    "title": "Sakana AI が、自社初のモバイルアプリ「Sakana AIアプリ」（iOS・Android）を公開しました。",
+    "summary": "公式。Web 版 Sakana Chat と同じ機能をアプリにしたもので、ダウンロードと今の機能は無料。対応は日本、米国など8の国・地域。私の見方あり。",
+    "tweetId": "2127928209354445249",
+    "tweetIds": [
+      "2127928209354445249"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/SakanaAILabs/status/2127928209354445249",
+    "author": {
+      "handle": "SakanaAILabs",
+      "name": "Sakana AI"
+    },
+    "via": null,
+    "text": "🐟 Sakana AIアプリ、公開 🐟\n\n当社初のモバイルアプリ（iOS・Android）の配信を開始しました。日本・米国を含む複数の国や地域で、無料でご利用いただけます。\n\nダウンロード：[sakana.go.link/5CVE4](https://sakana.go.link/5CVE4)\n詳細ブログ：[sakana.ai/sakana-ai-app/](https://sakana.ai/sakana-ai-app/)",
+    "images": [
+      {
+        "type": "video_preview",
+        "url": "https://pbs.twimg.com/tweet_video_thumb/HYfrVPBbwAAtECY.jpg"
+      }
+    ],
+    "deepDive": "#Sakana AI が、自社初のモバイルアプリ「Sakana AIアプリ」（iOS・Android）を公開しました。\nSakana AI（@SakanaAILabs）が12/2 9:49、日本時間に、自社初のモバイルアプリ「Sakana AIアプリ」（iOS・Android）の公開を[告知しました](https://x.com/SakanaAILabs/status/2127928209354445249)。[公式ブログ](https://sakana.ai/sakana-ai-app/)によると、3月から提供している Web 版 AI チャット「Sakana Chat」と同じ機能を、そのままアプリにしたもので、Web 版と同じアカウントで使えます。[App Store](https://apps.apple.com/app/id6822979677)と[Google Play](https://play.google.com/store/apps/details?id=ai.sakana.app)からダウンロードでき、ダウンロードと今の機能は無料です。対応地域は日本、米国、カナダ、オーストラリア、ニュージーランド、台湾、韓国、シンガポールです。サインインは Google、Apple、メールアドレスのいずれかでできます。今後は有料プランを予定しています。\n\nできることは、Sakana Chat の[FAQ](https://chat.sakana.ai/faq)によると次のとおりです。\n- モデル：日常向けの「Namazu」と、複雑な作業向けに複数のモデルを使い分ける「Fugu Max」を切り替えて使う。Namazu はログインなしでも使え、Fugu Max はログインが必要\n- 機能：Web 検索、ファイル読み込み（1回10ファイル、1ファイル20MBまで。ただし DOCX・XLSX・PPTX は10MBまで）、コード実行、会話をまたいで好みを覚えるメモリ機能「My Fish」（ログインユーザーのみ）\n- 利用上限：回数ではなく利用量で計算され、具体的な量は非公開。Namazu は各利用から24時間で順に戻り、Fugu Max は毎週月曜9:00（日本時間）にリセット\n- アカウントなしでも使えるが、上限に早く達し、一部機能は制限される\n\n以前お伝えした Sakana Namazu 系のモデルが入っているのは確かです。[Namazuの公式ページ](https://sakana.ai/namazu/)によると、Namazu は公開モデルの Kimi K2.6 をベースに、日本語と日本の業務向けに追加学習した自社モデルです。ブログでは、今後「Sakana Sawara」という新モデルも搭載すると予告しています。\n\nデータの扱いは注意が必要です。[プライバシーポリシー](https://chat.sakana.ai/privacy)（2026年11月18日制定。アプリも対象）と FAQ によると、こうなっています。\n- 学習利用：入力と回答は、デフォルトで学習に使われることがある。設定の「Sakana AIのモデル改善に協力する」を「許可しない」にすれば止められるが、止める前に学習済みのモデルやデータからさかのぼって削除されるとは限らない\n- 人による確認：安全性や品質のために、担当者が内容を見ることがある\n- 広告・計測：アプリでは広告ID（iOS の IDFA はトラッキングを許可した場合のみ）とインストール経路を取得し、Google、Meta、X、Adjust に送ることがある\n- 保存期間：FAQ によると、会話履歴はアカウントを削除するまで保管\n\nChatGPT や Gemini のアプリと比べると、日本語に寄せた自社モデル（Namazu）と、複数モデルを束ねる方式（Fugu）が選べる点、ログインなしでも使い始められる点が違います。発表の中心は、Web 版と同じチャット機能をそのまま手元に持ってくることです。反応は、確認した時点ではまだ多くありませんでした。\n\nこれは私の見方です。「Web で需要を確かめてから、同じ機能をアプリで出す」「無料で入口を作り、有料プランは後から」という順番は、小さく始める方法として参考になります。上限を回数ではなく利用量で数え、モデルごとに回復の周期を変える設計も、API 代を抑えながら無料枠を出す工夫として使えます。プライバシーポリシーの書き方も、学習のオプトアウト、人による確認、広告 SDK の送信先、国外移転先を具体的な会社名まで並べていて、参考になりそうです。仕事の秘密や API キーを入れるなら、先に学習利用を「許可しない」にしておくのがよさそうです。これも私の見方です。",
+    "followUps": [
+      {
+        "datetime": "2026-12-02T11:48:00+09:00",
+        "clock": "11:48",
+        "title": "",
+        "text": "先ほどお伝えした Sakana AI のモバイルアプリについて、Sakana AI のリサーチサイエンティスト、Takuya Akibaさん（@iwiwi）が12/2 11:46、日本時間に、Namazu と Fugu を日常的に使えるようになった、Sakana Chat で便利な HTML アーティファクトはアプリでも使える、と[書いていました](https://x.com/iwiwi/status/2127957425886257509)。",
+        "tweetIds": [
+          "2127957425886257509"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2127923202923860274",
+    "cardId": "r38_464",
+    "datetime": "2026-12-02T09:53:00+09:00",
+    "postedAt": "2026-12-02T09:30:01+09:00",
+    "source": "timeline",
+    "title": "OpenAI が、サイバーセキュリティ特化の新モデル「GPT-6.2 Cyber」を発表しました。",
+    "summary": "OpenAI公式。経路は API、Codex、Amazon Bedrock。社会インフラ企業向けに AWS クレジットを最大2,500万ドル分負担。Bedrock 側は「近日提供」。私の見方あり。",
+    "tweetId": "2127923202923860274",
+    "tweetIds": [
+      "2127923202923860274"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/OpenAI/status/2127923202923860274",
+    "author": {
+      "handle": "OpenAI",
+      "name": "OpenAI"
+    },
+    "via": null,
+    "text": "GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities and more efficient token use.\n\nTo help security teams put those capabilities to work, we're funding up to $25 million in AWS credits for cyber use cases in essential-services sectors, as part of our expanded partnership with @AWS. Our teams will also work directly with customers through a joint forward-deployed engineering offering.\n\nEligible customers will get early access to GPT-6.2 Cyber through the OpenAI API, Codex, and Amazon Bedrock. On Bedrock, that early access builds on what eligible AWS customers can already use today, with GPT-6 Cyber through Daybreak Red and GPT-6 Sol and GPT-6 Luna through Daybreak Blue.\n\nLearn more about our partnership: [openai.com/index/openai-a…](https://openai.com/index/openai-aws-reinvent-2026/)\n\nApply for cyber credits for essential services: [openai.com/business/partn…](https://openai.com/business/partners/aws/#daybreak-credit-interest)",
+    "images": [],
+    "deepDive": "#OpenAI が、サイバーセキュリティ特化の新モデル「GPT-6.2 Cyber」を発表しました。\nOpenAI公式（@OpenAI）が12/2 9:30、日本時間に、サイバーセキュリティ特化の新モデル「GPT-6.2 Cyber」を[発表しました](https://x.com/OpenAI/status/2127923202923860274)。ポストでは「これまでにないサイバーセキュリティ能力」と「トークン効率の改善」をうたい、対象を絞った顧客への先行アクセスを予告しています。経路は OpenAI API、Codex、Amazon Bedrock の3つです。あわせて、社会インフラなど essential services の企業がサイバー用途に使える AWS クレジットを、OpenAI が最大2,500万ドル分負担するとしています。元ネタは re:Invent 2026 に合わせた[OpenAIの公式ブログ](https://openai.com/index/openai-aws-reinvent-2026/)と[AWS側の発表](https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai)です。\n\n細かい条件は次のとおりです。\n- クレジットは対象となる1社あたり5万ドルで、期限は2027年3月31日\n- 対象業種は[パートナーページ](https://openai.com/business/partners/aws/)によると、医療、金融、交通、食品、水道、通信、エネルギー\n- クレジットを受け取るには、AWS と OpenAI のセキュリティ専門家との合同ワークショップを終える必要がある\n- モデルを使う許可とクレジットの審査は、別々に行われる\n\n2,500万ドルを5万ドルで割ると、最大500社程度、という計算になります。これは私の見方です。\n\n数字と事実を確かめたところ、ひとつ言い回しのズレがありました。ポストは「早期アクセス」と書いていますが、ブログと AWS の発表はどちらも、Bedrock の GPT-6.2 Cyber を「coming soon（近日提供）」としています。いま Bedrock で使えるのは次のモデルです。\n- GPT-6 Cyber：Daybreak Red 経由\n- GPT-6 Sol と GPT-6 Luna：Daybreak Blue 経由\n\nDaybreak は、審査に通った防御目的の利用者にだけ、断りを減らしたモデルを開放する OpenAI の仕組み（Trusted Access for Cyber）のいまの名前です。[ヘルプ記事](https://help.openai.com/en/articles/20001258-openai-daybreak-trusted-access)によると、Cyber 系モデルは通常のアカウント（Daybreak 未承認）では「アクセス不可」です。使えるのは Red 承認を受けた組織などで、GPT-6 Cyber はさらに別の承認が要ります。GPT-6.2 Cyber 自体は、この表にはまだ載っていません。自分が所有している、運用している、または明示的に許可を受けたシステム以外には使えず、顧客向けアプリへの組み込みも禁止です。\n\nGPT-6.2 Cyber 単体のベンチマークは、公式ページを含めて確認できませんでした。参考になるのは11月17日付の[GPT-6.2のシステムカード](https://deploymentsafety.openai.com/gpt-6-2-astra-sol/cybersecurity-trusted-access-for-cyber)ですが、これは汎用モデル（Astra / Sol）の数字です。\n- 両モデルとも、OpenAI の基準でサイバー能力が最上位の「Critical」と判定\n- SEC-Bench Pro（脆弱性の再現）：Sol が 88.34%、Astra が 86.75%\n- 社内の ExploitBench：Astra が 53.5%、前世代の GPT-6 Astra は 31.5%\n\nなお、システムカードによると、公開前の段階で英国 AISI が安全策の後退（ジェイルブレイク耐性の低下）を見つけています。OpenAI は修正したとしていますが、カード公開時点では AISI による再検証はまだでした（[Cortistの整理](https://cortist.com/news/uk-aisi-gpt62-astra-cyber-safeguards-retest-gap-2026/)）。\n\n投稿の経緯については、9:23に最初の版が出て、9:26に @AWSCloud へ編集された版があります。その後9:30に @AWS 表記で同じ文が新規投稿され、9:26の版も消えずに残っています。「誤記を直して再投稿した」とは単純に言い切れず、なぜこうなったかは確認できませんでした。\n\n反応を見ると、ブログを踏まえて「Bedrock では結局『近日』なので、計画は今使えるものだけで立てて」と整理する投稿もあります（[Circuit Brief | AI & Tech News（@CircuitBriefHQ）](https://x.com/CircuitBriefHQ/status/2127819526503096443)）。一方で、「リポジトリ単位で承認を受けて従量課金でいいから使いたい」という声も出ています（[YulmuCoffeeさん（@yulmu_coffee）](https://x.com/yulmu_coffee/status/2127924481545183556)）。\n\n私の見方では、攻撃にも使える能力は「本人確認と審査で門を作り、通った人だけ緩める」という形が、はっきり定着してきました。以前お伝えした、ChatGPT / Codex / API でのサイバー系[追加安全チェック](https://help.openai.com/en/articles/20001326-additional-safety-checks-for-biological-and-cybersecurity-requests-in-chatgpt-codex-and-the-api)が入口の締め付けだとすれば、今回はその反対側の、審査済みの人向けに能力を広げる動きです。個人が GPT-6.2 Cyber を直接使える見込みは、いまのところ低いです。これも私の見方です。ただ、標準のモデルと Codex でも、防御目的で問題を特定したり直したりする範囲なら使えます。ただし、追加の安全チェックがかかることがあります。自分のアプリの脆弱性チェックは、まずそちらで回すのが現実的です。そして攻撃側も同じ水準の AI を手にする前提で、依存パッケージや鍵の管理を固めておく。そういう時期に来ていると、私は見ています。",
+    "followUps": []
+  },
+  {
     "id": "2127907781605011842",
     "cardId": "r38_462",
     "datetime": "2026-12-02T08:48:00+09:00",
@@ -835,7 +1193,18 @@
     "text": "SMBでインターネット上に公開しているところもありそうなんで、これは心当たりある人はCloudflareのゼロトラスト配下にするとか対策が必要ですね。一度この手のがあったら、二度、三度とありますから、もう野晒しは不可ってことですね。\n\n> Synology NASのこの脆弱性",
     "images": [],
     "deepDive": "#Synology DSM の OAuth API の不具合（Synology-SA-26:21 / CVE-2026-120382）が名前に挙がっている件です。\nタイムラインから、connect24hさん（@connect24h）の[ポスト](https://x.com/connect24h/status/2127540299388080286)です（12/1 08:08、日本時間）。引用しているのは、渋川パソコンサポートさん（@shibukawa_pc）の[投稿](https://x.com/shibukawa_pc/status/2127425373541629968)（同日 00:31、日本時間）です。\n\n原因として名前が挙がっているのは、Synology公式アドバイザリ[Synology-SA-26:21](https://www.synology.com/ja-jp/security/advisory/Synology_SA_26_21)のCVE-2026-120382です。11/19に公開された、DSMのOAuth APIの不具合です。公式によると、認証なしでファイルを読み書きされたり、サービスを止められたりします。深刻度はCVSS 9.8です。修正版は次のとおりです。\n\n- DSM 7.4：7.4.1-90080-2以上\n- DSM 7.3：7.3.2-86009-6以上\n- DSM 7.2.2：7.2.2-72806-11以上（公式は7.3.2-86009-6以上への更新も勧めています）\n- DSM 7.2.1：7.2.1-69057-14以上（同上）\n- DSM 7.1：7.1.1-42962-10以上\n- BeeStation OS 1.5：1.5.6-68000以上\n\nアドバイザリの改訂履歴では、7.3と7.4の修正は11/20、7.1と7.2系は11/24、BeeStationは11/26です。すぐ更新できない場合の公式の緩和策は、OAuth Serviceパッケージを止めることです。\n\n[公式コミュニティ](https://community.synology.com/enu/forum/72/post/271257)には、11/26から同じ型の被害報告が続いています。無効にしてあったはずのadminから、「controllead」「helpdeskuser」などの管理者アカウントが作られる、というものです。3台やられたという書き込みでは、パスワードを変え、2段階認証を入れ、DSMを更新したあとでも、およそ30分でまた入られ、ログには2段階認証が「成功」と残っていた、とあります。\n\n渋川さんは「QuickConnectを含め外部公開していて、11/20から11/25の間にDSMを更新していないNASは、侵入されていると思った方がいい」と書いています。これは本人の見立てで、公式の裏づけはありません。connect24hさんは同日08:13にも、YulmuCoffeeさん（@yulmu_coffee）の[投稿](https://x.com/yulmu_coffee/status/2127357961651863978)を引用して、被害事例が広がっている、と書いています。\n\n確認と対処として、フォーラムや投稿で繰り返し出てくるのは次です。コントロールパネルのユーザー一覧に見覚えのない管理者がいないか見る。ログセンターで、無効にしたadminのログインや、アカウント作成の記録を探す。タスクスケジューラに、覚えのないrootのタスクがないか見る。DSMとパッケージをすぐ更新し、OAuth Serviceを止める。ポート転送（5000/5001）、QuickConnect、UPnPを切る。侵入の跡があれば、ネットから切り離してDSMを入れ直し、バックアップから戻す、というものです。\n\n公式の立場は、まだ慎重です。Synologyは11/20の[発表](https://www.synology.com/en-us/company/news/article/NGINX/Synology%20Releases%20Critical%20Security%20Updates)で、「この発表時点では悪用は観測していない」としています。今回の侵入とこのCVEを結びつけているのは、フォーラムの利用者の推定です。米国の当局CISAが悪用中の脆弱性をまとめた一覧（KEV）にも、12/1 04:44（日本時間）公開の版（2026.11.30）では載っていませんでした。JPCERT/CCは、11/26の[週報](https://www.jpcert.or.jp/wr/2026/wr261126.html)で、このアドバイザリへの更新を紹介しています。悪用を認めた公式発表は、私が見た範囲ではまだありません。\n\n私の見方ですが、フォーラムの書き込みを見る限り、更新したあとも再び入られた例は、残された裏口（覚えのないタスクなど）が残っていた可能性が高いと思います。穴をふさぐことと、残された裏口を消すことは、別の作業と考えた方が安全です。connect24hさんが書いているSMBの外部公開は、今回の穴とは別の入り口です。それでも、管理画面や共有フォルダをむき出しにせず、VPNなどの内側に置こう、という結論は同じです。",
-    "followUps": []
+    "followUps": [
+      {
+        "datetime": "2026-12-02T12:47:00+09:00",
+        "clock": "12:47",
+        "title": "",
+        "text": "connect24hさん（@connect24h）が12/2 12:34、日本時間に、Synology NAS の管理者アカウントを巡る続報として、渋川パソコンサポートさん（@shibukawa_pc）の[解説記事](https://shibukawa-pc.com/synology-dsm-cve-2026-120382/)を[紹介していました](https://x.com/connect24h/status/2127969725376508308)。元の[投稿](https://x.com/shibukawa_pc/status/2127943661510156598)は12/2 10:51、日本時間です。\n\n記事では、相談を受けた2台で、心当たりのない管理者アカウントが見つかった、と書かれています。1台は普段の管理者で入れなくなっており、もう1台は普段の管理者では入れたものの、見慣れない管理者が追加されていました。筆者は、以前お伝えした DSM の OAuth API の脆弱性（[CVE-2026-120382](https://www.synology.com/ja-jp/security/advisory/Synology_SA_26_21)）の悪用を疑っています。ただ、記事自身が「不審な管理者が作られた当日の接続ログは残っておらず、この脆弱性が使われたかは特定できなかった」と書いており、持ち出しの有無も判断できない、としています。公式アドバイザリを確認した範囲では、悪用を認めた追記はまだありません。\n\nconnect24hさんは、管理画面を外に出していると今後も致命的な穴が出続けるので、ポートを開けずに [Cloudflare Tunnel でつなぐ構成](https://ippeintel.com/archives/7764)にした方がよい、と書いています。これは本人の提案です。\n\n私の見方では、管理画面をインターネットに直接出さないことと、見覚えのない管理者アカウントが増えていないかを確認すること、という以前と同じ結論になります。更新と、すぐ更新できない場合に OAuth Service パッケージを止める、という公式の案内は変わっていません。",
+        "tweetIds": [
+          "2127969725376508308",
+          "2127943661510156598"
+        ]
+      }
+    ]
   },
   {
     "id": "2127487260300079139",
