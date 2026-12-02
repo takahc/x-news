@@ -1,5 +1,104 @@
 [
   {
+    "id": "2128023713148969277",
+    "cardId": "r38_480",
+    "datetime": "2026-12-02T16:54:00+09:00",
+    "postedAt": "2026-12-02T16:09:24+09:00",
+    "source": "timeline",
+    "title": "ビューカードの会員サイト「VIEW's NET」が不正アクセスを受け、4,838件の氏名や住所などが漏れました。",
+    "summary": "connect24hさんが piyokangoさんの投稿を紹介。カード番号の漏えいは確認されていない。サイトとアプリは停止中だが、カード決済と ATM は通常どおり。私の見方あり。",
+    "tweetId": "2128023713148969277",
+    "tweetIds": [
+      "2128023713148969277",
+      "2128018531233182115"
+    ],
+    "quoteTweetId": "2128018531233182115",
+    "url": "https://x.com/connect24h/status/2128023713148969277",
+    "author": {
+      "handle": "connect24h",
+      "name": "connect24h"
+    },
+    "via": null,
+    "text": "えぇ!>Viewカード\n重要インフラ系、カード、二重にちゃんとしてそうだが",
+    "images": [],
+    "deepDive": "#ビューカードの会員サイト「VIEW's NET」が不正アクセスを受け、4,838件の氏名や住所などが漏れました。\n[connect24hさんの投稿](https://x.com/connect24h/status/2128023713148969277)（12/2 16:09、日本時間）は、[piyokangoさんの投稿](https://x.com/piyokango/status/2128018531233182115)を紹介したものです。\n\n[ビューカードの公式発表（PDF）](https://www.jreast.co.jp/card/news/pdf/20261202.pdf)によると、会員サイト「VIEW's NET」が11/30に不正アクセスを受け、12/1に分かりました。漏れたのは4,838件で、氏名、性別、生年月日、電話番号、住所です。クレジットカード番号の漏えいは確認されておらず、原因は調査中です。VIEW's NETとビューカードアプリは利用を停止していますが、カードでの買い物やATMの「VIEW ALTTE」（ビューアルッテ）は通常どおり使えます。漏れた情報が使われて、不審な郵便物や迷惑電話、SMSが届くことが想定される、とも注意しています。\n\n[ITmedia](https://www.itmedia.co.jp/news/article/2612/02/2000003639/)（12/2 15:08、日本時間）は、利用者から「引き落とし額が分からなくて困っている」という声が出ている、と伝えています。\n\n私の見方では、氏名・住所・電話・生年月日がそろって漏れると、カード会社を装ったSMSや電話の詐欺に使われやすくなります。ビューカードを持っているなら、SMSのリンクは開かずに、公式のサイトやアプリが戻ってから自分で確認するのが安全です。",
+    "followUps": []
+  },
+  {
+    "id": "2128023348517142795",
+    "cardId": "r38_479",
+    "datetime": "2026-12-02T16:54:00+09:00",
+    "postedAt": "2026-12-02T16:07:57+09:00",
+    "source": "timeline",
+    "title": "試験の申し込み・受験を請け負う CBTS のシステムが不正アクセスを受け、ニュース検定などでマイページの閲覧が確認されています。",
+    "summary": "connect24hさんが朝日新聞の記事を紹介。N検は約53万件で閲覧を確認。ほか8試験は合計約68万件で ID とパスワードの書き換えのみ。決済情報と試験問題の流出はない、とのこと。",
+    "tweetId": "2128023348517142795",
+    "tweetIds": [
+      "2128023348517142795"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/connect24h/status/2128023348517142795",
+    "author": {
+      "handle": "connect24h",
+      "name": "connect24h"
+    },
+    "via": null,
+    "text": "またニッチなところを…(失礼\n金にならんだろうし、なんでやるのかね？\nニュース検定　申込者53万件の情報漏洩　システムに不正アクセス：朝日新聞 [asahi.com/articles/ASVD2…](https://www.asahi.com/articles/ASVD21SGZVD2OXIE00FM.html)",
+    "images": [],
+    "deepDive": "#試験の申し込み・受験を請け負う CBTS のシステムが不正アクセスを受け、ニュース検定などでマイページの閲覧が確認されています。\n**タイムラインから**\n\n[connect24hさん（@connect24h）の投稿](https://x.com/connect24h/status/2128023348517142795)（12/2 16:07、日本時間）は、[朝日新聞の記事](https://www.asahi.com/articles/ASVD21SGZVD2OXIE00FM.html)を紹介したものです。試験の申し込み・受験を請け負うシー・ビー・ティ・ソリューションズ（CBTS）のシステムへの不正アクセスを報じています。\n\n[CBTSのお知らせ](https://cbt-s.com/examinee/news/detail/9474.html)によると、対象は試験申込・受験システム（apps.ibt-cloud.com）で、11/28に不正なリクエストが送られ、受験者のログインIDとパスワードが書き換えられました。\n\n- **ニュース時事能力検定（N検）**：約53万件で、書き換え後のIDとパスワードを使ったマイページの閲覧が確認されています。朝日新聞は協会の発表として、のべ約53万2300件、2007年度以降のマークシート式試験の申込者などの氏名、生年月日、住所、電話番号、メールアドレス、所属名などが見られた、と伝えています。クレジットカードと合否の情報は漏れていない、とのことです（朝日新聞）。\n- **ほかの8つの試験**：合計約68万件で、IDとパスワードの書き換えだけが確認されています。世界遺産検定、自主保全士検定試験（紙試験の申し込み）、ウェブデザイン技能検定、技術英語能力検定（紙試験の申し込み）、消費生活アドバイザー資格試験など、屋外広告士試験・屋外広告物点検技能講習、河川技術者資格試験（2024年度以前の申し込みシステム）、情報配線施工技能検定です。これらの8つでは、現時点でマイページの閲覧と外部への持ち出しは確認されていない、としています。\n\n全9サービスとも、クレジットカード番号などの決済情報は決済代行のシステムを使っていてCBTSのサーバーには置いていないこと、試験問題データも今回の閲覧・流出はないことが、お知らせに書かれています。プログラムを直して、12/2の12時ごろに復旧したとのことです。\n\n対象の方には、登録メール宛てにパスワード再設定の案内が届く場合がある、としています。今後届く「パスワード再設定」を装ったフィッシングには注意してください。改ざん前の正しいIDとパスワードの漏えいは確認されていない、とのことですが、同じ組み合わせをほかのサービスでも使っているなら、そちらも変えておくと安心です。",
+    "followUps": []
+  },
+  {
+    "id": "2127985591677804649",
+    "cardId": "r38_477",
+    "datetime": "2026-12-02T13:50:00+09:00",
+    "postedAt": "2026-12-02T13:37:55+09:00",
+    "source": "timeline",
+    "title": "デジタルアーツが、不正アクセスの調査結果と、個人情報保護委員会への確報提出を公表しました。",
+    "summary": "connect24hさんが piyokangoさんの投稿を紹介。クラウド運用環境の利用ログや設定情報が第三者に見られ得る状態だった。実際の持ち出しや悪用は確認されていない。見つけたきっかけは AI による総点検。私の見方あり。",
+    "tweetId": "2127985591677804649",
+    "tweetIds": [
+      "2127985591677804649",
+      "2127777180793155854"
+    ],
+    "quoteTweetId": "2127777180793155854",
+    "url": "https://x.com/connect24h/status/2127985591677804649",
+    "author": {
+      "handle": "connect24h",
+      "name": "connect24h"
+    },
+    "via": null,
+    "text": "デジタルアーツ、不正アクセス受けてた。知らんかったぞ。",
+    "images": [],
+    "deepDive": "#デジタルアーツが、不正アクセスの調査結果と、個人情報保護委員会への確報提出を公表しました。\nconnect24hさん（@connect24h）が12/2 13:37、日本時間に、デジタルアーツの不正アクセスについて、piyokangoさん（@piyokango）の[投稿](https://x.com/piyokango/status/2127777180793155854)（12/1 23:49、日本時間）を[紹介していました](https://x.com/connect24h/status/2127985591677804649)。i-FILTER などを手がける同社が、12/1に[調査結果と、個人情報保護委員会への確報提出](https://www.daj.jp/webtopics/1367/)を公表した、という内容です。\n\n公式によると、外部の専門調査機関による調査は11/25に終わりました。クラウドサービスの運用環境に保存されていた、お客様の利用ログや設定情報が、第三者に見られ得る状態だった、と確認しています。利用する製品や設定によっては、メールアドレスなどの個人情報が含まれる場合があり、そのおそれがある項目として確報を出した、としています。ただし11/30正午の時点では、実際に見られた・取得された事実や、外部への持ち出し、悪用は確認されていません。確報の提出は11/16で、12/1から対象のお客様へ、確報提出の報告とご本人への通知に関する案内を始めています。これは新たな持ち出しや悪用が分かったための案内ではない、とも書いています。\n\n経緯として公式が挙げているのは、10/9に AI を使って自社のシステム・製品と社内環境を総点検したところ、クラウドの運用環境と社内環境への不正アクセスを見つけた、というものです。確認した痕跡には、2025年7月ごろまでさかのぼるものが含まれます。最初の公表は[10/21のお知らせ](https://www.daj.jp/webtopics/1354/)で、対象は i-FILTER@Cloud、m-FILTER@Cloud（Modern Edition）、m-FILTER MailAdviser の Microsoft 365 対応版、FINAL CODE@Cloud、z-FILTER、Desk です。お客様自身の環境に入れているソフトウェア版は対象外、とあります。羽村市も、児童生徒の一人1台端末などで使うフィルタリングについて、11/30に[お知らせ](https://www.city.hamura.tokyo.jp/0000021312.html)を出しています。\n\n私の見方では、情報セキュリティ製品の会社でも、痕跡が1年以上前までさかのぼることがある、という事例です。見つけたきっかけが、公式の経過では「AI を活用した総点検」だった点も、目を引きます。",
+    "followUps": []
+  },
+  {
+    "id": "2127984447710744648",
+    "cardId": "r38_478",
+    "datetime": "2026-12-02T13:50:00+09:00",
+    "postedAt": "2026-12-02T13:33:23+09:00",
+    "source": "timeline",
+    "title": "Mac 版 Tera Term などの開発者が、突然 GitHub アカウントを停止され、自前の Git サーバーへ移しました。",
+    "summary": "connect24hさんが satoru.netさんの移行のお知らせを紹介。teraterm-mac、ffftp-mac、startmenu-mac の3プロジェクト。停止理由は本人にも不明。私の見方あり。",
+    "tweetId": "2127984447710744648",
+    "tweetIds": [
+      "2127984447710744648",
+      "2127762596942287161"
+    ],
+    "quoteTweetId": "2127762596942287161",
+    "url": "https://x.com/connect24h/status/2127984447710744648",
+    "author": {
+      "handle": "connect24h",
+      "name": "connect24h"
+    },
+    "via": null,
+    "text": "コワッ！>gitの垢BAN\n帯域の過剰使用と思われたから？\nBANの理由を知りたい。",
+    "images": [],
+    "deepDive": "#Mac 版 Tera Term などの開発者が、突然 GitHub アカウントを停止され、自前の Git サーバーへ移しました。\n同じく connect24hさん（@connect24h）が12/2 13:33、日本時間に、satoru.netさん（@satorunet）の[移行のお知らせ](https://x.com/satorunet/status/2127762596942287161)（12/1 22:51、日本時間）を[紹介していました](https://x.com/connect24h/status/2127984447710744648)。確認時点で、元の投稿は約9.9万表示、いいね350です。\n\nsatoru.netさんによると、「teraterm-mac」「ffftp-mac」「startmenu-mac」の3つのプロジェクトを同時に更新していたところ、突然 GitHub アカウントを停止されたそうです。理由は本人にも分からない、と書いています。リポジトリは自前のサーバー [git.satoru.net](https://git.satoru.net/) に移し、今後はこちらで公開する、とのことです（[teraterm-mac](https://git.satoru.net/teraterm_mac/)、[ffftp-mac](https://git.satoru.net/ffftp_mac/)、[startmenu-mac](https://git.satoru.net/startmenu_mac/)）。connect24hさんは「帯域の使いすぎと判定されたのでは」と書いていますが、確証はありません。GitHub の案内では、モデレーションの決定のあと、最大6か月以内なら復活を求めるか、異議を申し立てることができます（[GitHub Docs](https://docs.github.com/ja/site-policy/acceptable-use-policies/github-appeal-and-reinstatement)）。\n\n移転先のサイトは、本人が作った「GitCodes」で動いています。説明は「git push から GitHub 風のページを作る」です。同じ一覧には、サクラエディタの macOS 移植のデモや、エクスプローラー風の「Folder for Mac」も並んでいます。\n\n私の見方では、短期間に複数のプロジェクトを激しく更新すると、自動の不正検知に引っかかる可能性はあります。ただし今回の理由は分かっていません。大事なリポジトリは、GitHub 以外にもミラーやバックアップを持っておくと安心です。",
+    "followUps": []
+  },
+  {
     "id": "2127961534412579048",
     "cardId": "r38_476",
     "datetime": "2026-12-02T12:47:00+09:00",
@@ -9692,6 +9791,15 @@
         "text": "**いいねから：前にお伝えした Copilot Evals について、CLI向けの入れ方と、実行時の注意がはっきりしました。あわせて、GitHub Japan の「エージェントのROI」講演資料です。**\n[Waldek Mastykarzさん（DevRel @ Microsoft）の投稿](https://x.com/waldekm/status/2125147412582781064)（11/24 17:40、日本時間）です。`/eval` と打つと、自作の skill・custom agent・MCP ツール向けの評価を書いて実行し、どのチェックがなぜ落ちたかまで見せてくれます。skill を直したら、同じ評価をもう一度回して前回と比べられます。Waldekさんは「モデルやエージェントは数週間ごとに変わるので、同じ評価を回し直せば、そのスキルがまだ役に立っているか分かる」と書いています。\n\n[github/evals のリリース](https://github.com/github/evals/releases)（Plugin 0.24.75）によると、Copilot CLI では `copilot plugin marketplace add github/evals` と `copilot plugin install eval@github-copilot-evals` で入れます。中には `/eval create`・`review`・`improve`・`run`・`compare`・`setup` の6つの skill と、15ツール入りの MCP サーバーが入っています。公式の案内どおり、実行前には毎回承認が必要です。\n\n気になるのは、[公式紹介ページ](https://aka.ms/evals)の承認画面の例です。「Task and grading requests may use tokens/credits; costs are uncapped（コストに上限なし）」「No OS/network sandbox. Tools can change files and access the network; credentials reach child processes（サンドボックスなし。認証情報は子プロセスに渡る）」と書かれています。ページは「説明用のワークフロー例」と断っていますが、評価の実行は、本物のエージェントが本物の権限で動く、という意味です。自作 skill の劣化を見つける回帰テストとしては相性がよい一方で、まずは秘密を置いていない作業ディレクトリや、使い捨て環境で試すのが安全だと思います（私の見方です）。",
         "tweetIds": [
           "2125147412582781064"
+        ]
+      },
+      {
+        "datetime": "2026-12-02T14:56:00+09:00",
+        "clock": "14:56",
+        "title": "",
+        "text": "yuriéさん（@1115_lilium）が12/1 20:43、日本時間に、#GitHubUniverse のタグを付けて、Copilot Evals 本体のリポジトリ [github/evals](https://github.com/github/evals) を[紹介していました](https://x.com/1115_lilium/status/2127730369902559476)。プロフィールでは Microsoft の Software Solution Engineer 兼 Evangelist で、発言は個人の見解、とあります。Copilot Evals そのものと、CLI への入れ方、6つのスキル、15個の MCP ツール、実行前の承認は以前お伝えしたので、リポジトリを見て新しく分かったことだけ書きます。\n\nプラグインには、見て操作できる画面「Evals Canvas」（プロジェクトの材料を眺め、eval の下書きや YAML、保存した実行結果を見るサイドパネル）と、自動化の雛形が3つ（'.automation.md' の 'eval-health-review'、'eval-smoke-run'、'eval-skill-compare'。VS Code の Automations 向け）も入っています。'/eval' コマンドと Canvas は、いまのところ Copilot CLI の experimental モードが必要で、会話の中で '/settings experimental on' にします。このモードでなくても、「この eval を見直して」のように普通の言葉で頼めば、6つのスキルは使えます。拡張専用のコマンドや Canvas までは、それだけでは有効になりません。\n\nREADME によると、eval の保存と実行は別の手順で、保存した結果の確認や比較だけではモデル呼び出しはしません。実行の前に、何が起きるかとトークンやクレジットの費用が表示され、承認を求められます。セットアップのスクリプト、ツール、採点役や判定用の AI は、普段のローカル権限でコードを動かせて、費用もそこで発生し得ます。結果はプロジェクトの '.copilot/evals/results' に保存されるので、人に渡す前に中身を確認するように、とあります。スタンドアロンのプラグインでは、利用状況の記録（テレメトリ）が既定でオンです。ソースやプロンプト、モデルの出力、リポジトリ名は含めない、としており、'COPILOT_EVALS_TELEMETRY=off' などで止められます。\n\nライセンスはオープンソースではありません。「GitHub Limited Use Source License」で、[LICENSE](https://github.com/github/evals/blob/main/LICENSE) に、OSI が認めたオープンソースライセンスではない、と明記されています。使えるのは Visual Studio Code、Visual Studio、Copilot CLI、Copilot App など、GitHub が認めたツールの中だけです。製品やサービスとして提供する、有償のホスト型サービスにする、といった商用利用は禁止です。営利企業でも、自社の評価や開発に使う分（Internal Use）は許されています。\n\n私の見方では、スキルやエージェントを変えたあと、保存した実行結果を '/eval compare' で前と比べる、という使い方が本筋です。改造して自分のアプリやサービスに組み込むのは、このライセンスではできません。",
+        "tweetIds": [
+          "2127730369902559476"
         ]
       }
     ]

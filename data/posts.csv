@@ -1,4 +1,13 @@
 id,datetime,source,author,url,text,summary
+2128023713148969277,2026-12-02T16:54:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2128023713148969277,"えぇ!>Viewカード
+重要インフラ系、カード、二重にちゃんとしてそうだが",connect24hさんが piyokangoさんの投稿を紹介。カード番号の漏えいは確認されていない。サイトとアプリは停止中だが、カード決済と ATM は通常どおり。私の見方あり。
+2128023348517142795,2026-12-02T16:54:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2128023348517142795,"またニッチなところを…(失礼
+金にならんだろうし、なんでやるのかね？
+ニュース検定　申込者53万件の情報漏洩　システムに不正アクセス：朝日新聞 [asahi.com/articles/ASVD2…](https://www.asahi.com/articles/ASVD21SGZVD2OXIE00FM.html)",connect24hさんが朝日新聞の記事を紹介。N検は約53万件で閲覧を確認。ほか8試験は合計約68万件で ID とパスワードの書き換えのみ。決済情報と試験問題の流出はない、とのこと。
+2127985591677804649,2026-12-02T13:50:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2127985591677804649,デジタルアーツ、不正アクセス受けてた。知らんかったぞ。,connect24hさんが piyokangoさんの投稿を紹介。クラウド運用環境の利用ログや設定情報が第三者に見られ得る状態だった。実際の持ち出しや悪用は確認されていない。見つけたきっかけは AI による総点検。私の見方あり。
+2127984447710744648,2026-12-02T13:50:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2127984447710744648,"コワッ！>gitの垢BAN
+帯域の過剰使用と思われたから？
+BANの理由を知りたい。",connect24hさんが satoru.netさんの移行のお知らせを紹介。teraterm-mac、ffftp-mac、startmenu-mac の3プロジェクト。停止理由は本人にも不明。私の見方あり。
 2127961534412579048,2026-12-02T12:47:00+09:00,timeline,nrslib,https://x.com/nrslib/status/2127961534412579048,"本日の『変化するLLM、壊れるハーネス』の資料です
 よろしくお願いします！
 
