@@ -1,4 +1,21 @@
 id,datetime,source,author,url,text,summary
+2128080861333774560,2026-12-02T20:49:00+09:00,timeline,nrslib,https://x.com/nrslib/status/2128080861333774560,"明日の準備もできた
+形式手法をプロダクト開発で使う流れを教えちゃる",nrsさん（@nrslib）。12/3 18:30 から大手町とオンライン。自作ハーネス TAKT と実プロダクトの事例。私の見方あり。
+2128080445510422893,2026-12-02T20:49:00+09:00,timeline,taishiyade,https://x.com/taishiyade/status/2128080445510422893,"Muse Charm、VPNで米国セットしてポチってShiptoとか経由で個人輸入すれば使えると思いきや、日本の回線に切り替えられなかったら使えない？
+eSimなのか、物理simなのか、普通にゴニョゴニョやればアメリカ国外でも使えないんかな？
+1番詳しい人教えて下さいｗ @GOROman",Taishiさんが GOROmanさんに尋ねた。価格は299ドル。Verizon の回線は米国内に限られる。日本での技適やアカウントの扱いは公式には確認できていない（私の推測の域を出ません）。
+2128072689726451974,2026-12-02T19:50:00+09:00,timeline,GithubProjects,https://x.com/GithubProjects/status/2128072689726451974,"An open-source Tesla CAN bus toolkit for Flipper Zero and ESP32 that unlocks FSD and silences hands-on nags.
+
+Tesla Mod plugs into the OBD-II or X179 port and costs from $14, replacing the $200+ S3XY Commander.",GitHub Projects Communityさんが紹介したオープンソース（hypery11/flipper-tesla-fsd）。Tesla は不正装置を検知した車の FSD を遠隔で止めている、との報道も。私の見方あり。
+2128062811272302619,2026-12-02T18:55:00+09:00,timeline,golden_lucky,https://x.com/golden_lucky/status/2128062811272302619,"As far as I know, there are very few commercial Lean books and only one in Japanese, which has seen its sales grow in recent weeks.",鹿野桂一郎さん（@golden_lucky）が、Elixir 作者 José Valimさんの問いかけに答えた。商業出版の日本語 Lean 本は1冊だけで、ここ数週間売れている。どの本かは投稿にない。私の見方あり。
+2128054106002747835,2026-12-02T18:55:00+09:00,timeline,mako_63,https://x.com/mako_63/status/2128054106002747835,"深センのEVディーラーに裏技を教わりました。
+運転支援の「ハンドルを握ってください」という警告を回避するとうたう商品を見せられました。
+
+「上有政策，下有对策」。上がルールを作れば、下は抜け道を考える。まさかEVの売り場でこの言葉を思い出すとは。",吉川真人さん（@mako_63）。中国では「智驾神器」などとも呼ばれる。飲酒運転でこれを使った事例では有罪判決も。私の見方あり。
+2128050328566456430,2026-12-02T18:55:00+09:00,timeline,gorilla0513,https://x.com/gorilla0513/status/2128050328566456430,"ハーネス自己改善のループをどう回そうかなと考えていたところこの本を知った
+ハーネスに限らずシステム開発でも全く同じ考え方を適用できるので全人類読んだほうがよい
+
+[oreilly.com/library/view/a…](https://www.oreilly.com/library/view/agentic-reliability-engineering/0642572294809/)",ゴリラさん（@gorilla0513）。著者は David Jambor。エージェントのハーネスで自己改善ループを回す手がかりになる、とのこと。私の見方あり。
 2128023713148969277,2026-12-02T16:54:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2128023713148969277,"えぇ!>Viewカード
 重要インフラ系、カード、二重にちゃんとしてそうだが",connect24hさんが piyokangoさんの投稿を紹介。カード番号の漏えいは確認されていない。サイトとアプリは停止中だが、カード決済と ATM は通常どおり。私の見方あり。
 2128023348517142795,2026-12-02T16:54:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2128023348517142795,"またニッチなところを…(失礼

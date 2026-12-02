@@ -1,5 +1,180 @@
 [
   {
+    "id": "2128080861333774560",
+    "cardId": "r38_486",
+    "datetime": "2026-12-02T20:49:00+09:00",
+    "postedAt": "2026-12-02T19:56:29+09:00",
+    "source": "timeline",
+    "title": "成瀬允宣さんが、明日の「AI駆動開発まつり2026」で、形式仕様駆動開発について講演します。",
+    "summary": "nrsさん（@nrslib）。12/3 18:30 から大手町とオンライン。自作ハーネス TAKT と実プロダクトの事例。私の見方あり。",
+    "tweetId": "2128080861333774560",
+    "tweetIds": [
+      "2128080861333774560",
+      "2127365662570168446"
+    ],
+    "quoteTweetId": "2127365662570168446",
+    "url": "https://x.com/nrslib/status/2128080861333774560",
+    "author": {
+      "handle": "nrslib",
+      "name": "nrs"
+    },
+    "via": null,
+    "text": "明日の準備もできた\n形式手法をプロダクト開発で使う流れを教えちゃる",
+    "images": [],
+    "deepDive": "#成瀬允宣さんが、明日の「AI駆動開発まつり2026」で、形式仕様駆動開発について講演します。\n[成瀬允宣さん（nrsさん、@nrslib）の投稿](https://x.com/nrslib/status/2128080861333774560)（12/2 19:56、日本時間）は、「明日の準備もできた。形式手法をプロダクト開発で使う流れを教えちゃる」と、明日の講演を予告したものです。\n\n[connpass](https://creationline.connpass.com/event/408628/)によると、12/3（木）18:30から、大手町の3×3Lab Future（大手門タワー・ENEOSビル1階）とオンライン（Zoom）で開かれる「AI駆動開発まつり2026」で、成瀬さんの特別招待講演があります。参加は無料です。イベントのテーマは「レビューで守る品質から、仕組みで守る品質へ」で、成瀬さんの講演は18:50〜19:10、「AIによって現実になった形式仕様駆動開発～TAKTで実践する」です。案内では、AIが書いたコードを人がすべてレビューし続けるのは現実的ではなくなってきた、実装前に仕様を機械で検証できる形で定義し、それをAIの実装につなげる流れを、自作ハーネスのTAKTと実プロダクトの事例で紹介する、としています。形式仕様やモデル検査は書くのも保守するのもコストが高かったが、生成AIでそれが下がった、という主張です。確認した時点で、オンライン枠は192/250人、現地枠は49/50人でした。\n\n私の見方では、先ほどのようにLeanの本が売れている、という話と同じく、形式的な仕様や検証を、AI時代の品質の守り方として実務に降ろそうとしている動きです。",
+    "followUps": []
+  },
+  {
+    "id": "2128080445510422893",
+    "cardId": "r38_485",
+    "datetime": "2026-12-02T20:49:00+09:00",
+    "postedAt": "2026-12-02T19:54:50+09:00",
+    "source": "timeline",
+    "title": "Meta の AI ガジェット「Muse Charm」を、個人輸入すれば日本でも使えるか、という問いです。",
+    "summary": "Taishiさんが GOROmanさんに尋ねた。価格は299ドル。Verizon の回線は米国内に限られる。日本での技適やアカウントの扱いは公式には確認できていない（私の推測の域を出ません）。",
+    "tweetId": "2128080445510422893",
+    "tweetIds": [
+      "2128080445510422893",
+      "2127561007048663513"
+    ],
+    "quoteTweetId": "2127561007048663513",
+    "url": "https://x.com/taishiyade/status/2128080445510422893",
+    "author": {
+      "handle": "taishiyade",
+      "name": "Taishi | AI Language Learning App 🧞‍♂️"
+    },
+    "via": null,
+    "text": "Muse Charm、VPNで米国セットしてポチってShiptoとか経由で個人輸入すれば使えると思いきや、日本の回線に切り替えられなかったら使えない？\neSimなのか、物理simなのか、普通にゴニョゴニョやればアメリカ国外でも使えないんかな？\n1番詳しい人教えて下さいｗ @GOROman",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYh14nkbsAEfJcm.jpg"
+      }
+    ],
+    "deepDive": "#Meta の AI ガジェット「Muse Charm」を、個人輸入すれば日本でも使えるか、という問いです。\n**タイムラインから**\n\n[Taishiさん（@taishiyade）の投稿](https://x.com/taishiyade/status/2128080445510422893)（12/2 19:54、日本時間）は、MetaのAIガジェット「Muse Charm」を、VPNで米国から注文して個人輸入すれば日本でも使えるか、とGOROmanさんに尋ねたものです。[続き](https://x.com/taishiyade/status/2128083187889021085)（12/2 20:05、日本時間）では、「日本では使えないのはガチっぽい」と書いています。[GOROmanさん（@GOROman）の返信](https://x.com/GOROman/status/2128088210614149526)（12/2 20:25、日本時間）は、「VerizonのeSIMで電波法的なアレとローミング無しだと5Gは使えないと思われる。Wifiテザリングモードとかあるなら技適特例で使える可能性」という見立てです。\n\n[The Verge](https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date)（Jay Peters記者、12/2 02:34、日本時間）によると、Muse CharmはMuseとやりとりするための、たまごっちのような小型デバイスで、価格は299ドル、Museに頼めば注文できます。iPhoneとAndroidに対応し、Verizonの5Gが12か月無料で付きます。バッテリーは最大24時間、前後にカメラがあり、防塵防滴はIP54です。Bloombergによると木曜日にMetaの店舗でも発売される、とも伝えています。The Vergeは、MetaがオープンソースのハードウェアでMuse用ガジェットを自作する方法も公開している、としており、専用サイトは[gadgets.muse.ai](https://gadgets.muse.ai/)です。Taishiさんは前日（12/1 09:30、日本時間）に、「4万円は高すぎるので中華製のパーツで自作する」とも[書いていました](https://x.com/taishiyade/status/2127561007048663513)。\n\n[Verizonの規約](https://www.verizon.com/support/muse-charm-legal/)によると、この回線は米国内のVerizon網と、米国内のローミング提携網に限られ、国際ローミングはありません。音声通話・SMS・モバイルホットスポットは含まれず、eSIMはほかの端末では使えません。月15GBを超えると、その月の残りは1Mbpsに落ちます。一方、[Metaのヘルプ](https://www.meta.com/help/muse-charm/2935302140186700/)の案内は「Wi-Fi、モバイルデータ、スマートフォンに接続する方法」となっており、携帯回線だけでなく、Wi-Fiやスマホ経由でもつなぐ前提があるように読めます。GOROmanさんの「5Gは使いにくくても、Wi-Fi側なら動くかもしれない」という見立てと方向は合っています。ただし、日本での技適の扱いや、日本のアカウントで使えるかどうかは、公式には確認できていません（私の推測の域を出ません）。\n\n別の投稿で、GOROmanさんは、説明書がないキットについて触れていた[オータニさん（@otani_ai_memo）の投稿](https://x.com/otani_ai_memo/status/2128068252509339934)を引用し、「MuseにPDFを読ませてマニュアルを作らせた」と[書いています](https://x.com/GOROman/status/2128087359149527155)（12/2 20:22、日本時間）。",
+    "followUps": []
+  },
+  {
+    "id": "2128072689726451974",
+    "cardId": "r38_484",
+    "datetime": "2026-12-02T19:50:00+09:00",
+    "postedAt": "2026-12-02T19:24:01+09:00",
+    "source": "timeline",
+    "title": "Flipper Zero や ESP32 で、Tesla の手放し警告を消したり FSD の制限を外したりできるとうたう「Tesla Mod」です。",
+    "summary": "GitHub Projects Communityさんが紹介したオープンソース（hypery11/flipper-tesla-fsd）。Tesla は不正装置を検知した車の FSD を遠隔で止めている、との報道も。私の見方あり。",
+    "tweetId": "2128072689726451974",
+    "tweetIds": [
+      "2128072689726451974"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/GithubProjects/status/2128072689726451974",
+    "author": {
+      "handle": "GithubProjects",
+      "name": "GitHub Projects Community"
+    },
+    "via": null,
+    "text": "An open-source Tesla CAN bus toolkit for Flipper Zero and ESP32 that unlocks FSD and silences hands-on nags.\n\nTesla Mod plugs into the OBD-II or X179 port and costs from $14, replacing the $200+ S3XY Commander.",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYhu1Yca0AEqQI_.jpg"
+      }
+    ],
+    "deepDive": "#Flipper Zero や ESP32 で、Tesla の手放し警告を消したり FSD の制限を外したりできるとうたう「Tesla Mod」です。\n**タイムラインから**\n\n[GitHub Projects Community（@GithubProjects）の投稿](https://x.com/GithubProjects/status/2128072689726451974)（12/2 19:24、日本時間）は、オープンソースの「Tesla Mod」（[hypery11/flipper-tesla-fsd](https://github.com/hypery11/flipper-tesla-fsd)、GPL-3.0）を紹介したものです。Flipper Zero や ESP32 を使い、Teslaの手放し警告を消したり、FSDの制限を外したりできる、とうたっています。\n\nリポジトリの注意書きでは、FSDの機能を使うには Tesla の正規のFSD契約が必要だ、としています。FAQでは、2026.14.x以降のファームウェアでは、この方法ではFSDを有効化できない（車載の確認と、サーバー側の権利・地域制限がある）とも説明しています。\n\n[Electrek](https://electrek.co/2026/04/09/tesla-cracks-down-fsd-hack-devices-remotely-disables-access/)（2026年4月9日）によると、Teslaは、未承認の地域でFSDを使えるようにする不正な装置を検知した車について、予告なくFSDを遠隔で止め、基本のAutopilotに戻している、という報告が欧州・韓国・中国・トルコなどから出ています。リポジトリ側も、2026年4月から車台番号（VIN）単位のサーバー側の利用制限がある、と書いています。\n\n先ほどお伝えした深センの「智驾神器」は、ハンドル側の物理的な小道具でした。こちらは車両側の信号を書き換えるとうたう、ソフトウェア寄りの版です。私の見方では、「人が監督しているか」を車の中だけで判定していると、そこを偽装されうる、それに対してメーカーはサーバー側で検知して利用を止める、という構図です。AIエージェントの承認や監視も、端末の中だけで完結させていると、同じ種類の穴がありそうです（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2128062811272302619",
+    "cardId": "r38_481",
+    "datetime": "2026-12-02T18:55:00+09:00",
+    "postedAt": "2026-12-02T18:44:46+09:00",
+    "source": "timeline",
+    "title": "Lean の本の売上が、最近の関心の高まりで伸びている、という話です。",
+    "summary": "鹿野桂一郎さん（@golden_lucky）が、Elixir 作者 José Valimさんの問いかけに答えた。商業出版の日本語 Lean 本は1冊だけで、ここ数週間売れている。どの本かは投稿にない。私の見方あり。",
+    "tweetId": "2128062811272302619",
+    "tweetIds": [
+      "2128062811272302619",
+      "2128023924973650304"
+    ],
+    "quoteTweetId": "2128023924973650304",
+    "url": "https://x.com/golden_lucky/status/2128062811272302619",
+    "author": {
+      "handle": "golden_lucky",
+      "name": "専門性・売上・原稿"
+    },
+    "via": null,
+    "text": "As far as I know, there are very few commercial Lean books and only one in Japanese, which has seen its sales grow in recent weeks.",
+    "images": [],
+    "deepDive": "#Lean の本の売上が、最近の関心の高まりで伸びている、という話です。\n**タイムラインから**\n\n[鹿野桂一郎さん（@golden_lucky）の投稿](https://x.com/golden_lucky/status/2128062811272302619)（12/2 18:44、日本時間）は、Elixirの作者 José Valimさん（@josevalim）の[問いかけ](https://x.com/josevalim/status/2128023924973650304)（12/2 16:10、日本時間）を引用したものです。Valimさんは、「Leanの本を出した人に聞きたい。最近の関心の高まりで、売上は伸びているか。技術書全体が下がる流れが、ここで折り返すのではないか」と書いています。鹿野さんの返信は、「商業出版のLean本はごく少なく、日本語では1冊だけ。その1冊がここ数週間で売れている」という内容です。どの本かは、投稿には書かれていません。\n\n背景として、Leanの開発者 Leo de Moura 氏の講演資料[Lean at AWS](https://leodemoura.github.io/static/aws-june-2026/)（2026年6月）では、ユニークなインストール数が27万5000を超え、Leanに依存するGitHubリポジトリが1万件以上ある、とあります。また「形式証明付きでIMOメダル級の成績を出したAIシステムは、すべてLeanを使っていた」とも書かれています。AIが書いた証明をどこまで信頼するかは、Scienceの記事「[AI is shaking up math. But can its proofs be trusted?](https://www.science.org/content/article/ai-shaking-math-can-its-proofs-be-trusted)」でも取り上げられています。\n\n無料で読める日本語の資料としては、[Theorem Proving in Lean 4 日本語訳](https://aconite-ac.github.io/theorem_proving_in_lean4_ja/)と[Lean by Example](https://lean-ja.github.io/lean-by-example/)があります。\n\n私の見方では、AIに証明を書かせて、小さな信頼できる核で確かめる、という使い方が広がっているのが、今の関心の背景だと思います。",
+    "followUps": []
+  },
+  {
+    "id": "2128054106002747835",
+    "cardId": "r38_482",
+    "datetime": "2026-12-02T18:55:00+09:00",
+    "postedAt": "2026-12-02T18:10:10+09:00",
+    "source": "timeline",
+    "title": "深センの EV 販売店で、運転支援の「ハンドルを握ってください」警告を回避するとうたう商品を見せられた、という報告です。",
+    "summary": "吉川真人さん（@mako_63）。中国では「智驾神器」などとも呼ばれる。飲酒運転でこれを使った事例では有罪判決も。私の見方あり。",
+    "tweetId": "2128054106002747835",
+    "tweetIds": [
+      "2128054106002747835"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/mako_63/status/2128054106002747835",
+    "author": {
+      "handle": "mako_63",
+      "name": "吉川真人🇯🇵深セン"
+    },
+    "via": null,
+    "text": "深センのEVディーラーに裏技を教わりました。\n運転支援の「ハンドルを握ってください」という警告を回避するとうたう商品を見せられました。\n\n「上有政策，下有对策」。上がルールを作れば、下は抜け道を考える。まさかEVの売り場でこの言葉を思い出すとは。",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYhd6FXaoAAFoky.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYhd6E_aYAEjHt6.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYhd6FAbUAEvhen.jpg"
+      }
+    ],
+    "deepDive": "#深センの EV 販売店で、運転支援の「ハンドルを握ってください」警告を回避するとうたう商品を見せられた、という報告です。\n[吉川真人さん（@mako_63）の投稿](https://x.com/mako_63/status/2128054106002747835)（12/2 18:10、日本時間）は、深センのEV販売店で、運転支援の「ハンドルを握ってください」という警告を回避するとうたう商品を見せられた、という報告です。\n\nこうした商品は中国では「智驾神器」などとも呼ばれています。[司法部の智慧普法平台に載った央視の報道](https://legalinfo.moj.gov.cn/pub/sfbzhfx/zhfxfzzx/fzzxyw/202510/t20251022_526605.html)（2025年10月22日）によると、ネット上では「方向盘装饰」といった名前で60〜100元ほどで売られていた例があり、公安部道路交通安全研究中心の専門家は、車両の安全検知をすり抜ける「后门作弊工具」（バックドア的な作弊ツール）だと表現しています。杭州では、飲酒したうえでこれを使い、助手席で寝ていた男性が危険運転罪で、拘役1か月15日・罰金4000元の判決を受けています。\n\n規制の動きとしては、[工業情報化部の発表](https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_e28beb9f8fe94a92ba0a3a67c39eea20.html)（2026年7月2日）によると、強制国家標準「智能网联汽车 组合驾驶辅助系统安全要求」（GB 47955—2026）が2026年6月27日に公布され、2027年1月1日から実施予定です。国連の規則と比べ、運転者の状態検出などについてより詳しい技術要件を置いている、と説明されています。\n\nちょうど今日は、[CarNewsChina](https://carnewschina.com/2026/12/02/drunk-driver-in-china-climbs-to-back-seat-with-adas-on-to-dodge-police/)（12/2、日本時間12:39ごろの記事）が、武漢で11/12に、飲酒した男が運転支援を入れたまま後部座席へ移り、警察をごまかそうとした件を伝えています。記事では、この件で検知回避の器具を使ったという報道はない、としています。\n\n私の見方では、「人が監督しているか」を見るセンサーは、物理的な道具で誤認させられうる、という話です。AIエージェントの承認も、形だけの確認だと同じように形骸化しうる、と思います（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2128050328566456430",
+    "cardId": "r38_483",
+    "datetime": "2026-12-02T18:55:00+09:00",
+    "postedAt": "2026-12-02T17:55:10+09:00",
+    "source": "timeline",
+    "title": "ゴリラさんが、O'Reilly の『Agentic Reliability Engineering』を紹介しています。",
+    "summary": "ゴリラさん（@gorilla0513）。著者は David Jambor。エージェントのハーネスで自己改善ループを回す手がかりになる、とのこと。私の見方あり。",
+    "tweetId": "2128050328566456430",
+    "tweetIds": [
+      "2128050328566456430"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/gorilla0513/status/2128050328566456430",
+    "author": {
+      "handle": "gorilla0513",
+      "name": "ゴリラ - 時代はDGX Sparkです"
+    },
+    "via": null,
+    "text": "ハーネス自己改善のループをどう回そうかなと考えていたところこの本を知った\nハーネスに限らずシステム開発でも全く同じ考え方を適用できるので全人類読んだほうがよい\n\n[oreilly.com/library/view/a…](https://www.oreilly.com/library/view/agentic-reliability-engineering/0642572294809/)",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYhadpgbAAAfNVI.jpg"
+      }
+    ],
+    "deepDive": "#ゴリラさんが、O'Reilly の『Agentic Reliability Engineering』を紹介しています。\n[ゴリラさん（@gorilla0513）の投稿](https://x.com/gorilla0513/status/2128050328566456430)（12/2 17:55、日本時間）は、「エージェントのハーネスで自己改善ループをどう回すか考えていたら、この本を知った。ハーネスに限らずシステム開発にも同じ考え方が使えるので、全人類読んだほうがよい」と、O'Reillyの『[Agentic Reliability Engineering](https://www.oreilly.com/library/view/agentic-reliability-engineering/0642572294809/)』を紹介しています。\n\n著者は David Jambor です。O'Reillyのページ（2026年3月時点のアーカイブ）では、2026年11月、中級から上級者向け、とあります。投稿のスクリーンショットでは、表紙に Early Release と表示されていました。目次（当時は「まだ確定ではない」との注記あり）には、「Detect → Reason → Act → Learn」のレジリエンスループ、信頼境界と自律の限界、制御・ガバナンスと意思決定の境界、自己修復システムの失敗モード、などが並んでいます。紹介文では、エージェントによるインシデント対応と学習ループを実装できるようになる、とも書かれています。\n\n私の見方では、「どこまで任せ、どこで止めるか」を先に境界として置く、という整理は、ハーネスに限らず役立ちそうです。",
+    "followUps": []
+  },
+  {
     "id": "2128023713148969277",
     "cardId": "r38_480",
     "datetime": "2026-12-02T16:54:00+09:00",
@@ -428,6 +603,16 @@
         "text": "先ほどお伝えした Sakana AI のモバイルアプリについて、Sakana AI のリサーチサイエンティスト、Takuya Akibaさん（@iwiwi）が12/2 11:46、日本時間に、Namazu と Fugu を日常的に使えるようになった、Sakana Chat で便利な HTML アーティファクトはアプリでも使える、と[書いていました](https://x.com/iwiwi/status/2127957425886257509)。",
         "tweetIds": [
           "2127957425886257509"
+        ]
+      },
+      {
+        "datetime": "2026-12-02T19:50:00+09:00",
+        "clock": "19:50",
+        "title": "",
+        "text": "先ほどお伝えした Sakana AI のモバイルアプリについて、追記です。Sakana AIのリサーチサイエンティスト、Takuya Akibaさん（@iwiwi）が12/2 19:44、日本時間に、街で自社の広告を「発見」したと[書いていました](https://x.com/iwiwi/status/2128077909487394999)。引用している[公式の投稿](https://x.com/SakanaAILabs/status/2128043980919349498)（12/2 17:29、日本時間）によると、本日から東京・麻布台ヒルズでサイネージ広告を出しているそうです。あわせて、今後は Fugu や Namazu、開発中の Sawara などのモデルも順次アプリに載せていく、としています。",
+        "tweetIds": [
+          "2128077909487394999",
+          "2128043980919349498"
         ]
       }
     ]
@@ -2719,6 +2904,15 @@
         "text": "タイムラインから、Trending GitHub Repositories（@trending_repos、GitHubの人気リポジトリを紹介するアカウント）の[投稿](https://x.com/trending_repos/status/2127751568237998126)（12/1 22:08、日本時間）です。Claude Codeに入れて使う、バグ探しと外部向けレッドチーム用のスキル集[Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)が、その日の注目リポジトリとして流れていました。\n\n作者はSachin Sharmaさん（GitHubのelementalsouls）です。リポジトリの説明では、スキル85個、スラッシュコマンド16個、公開済みの報告からまとめたパターン681件（うち608件は出典付き）を、24の脆弱性の種類に分けて収録している、とあります。HackerOneなどで公開された報告を種類ごとのスキルにまとめ、その上に作業の進め方と、対象範囲を守る心得を重ねる構成です。話題に応じて関連スキルが自動で読み込まれる、とも書かれています。コードはMIT、スキルの方法論や文書などはCC BY 4.0です。\n\n投稿の時点では、直近24時間で約1,590スター、合計約30,916スターとあります。いまGitHubのAPIを見ると、スターは31,039、フォークは3,159です。リポジトリ自体は2026年5月5日からあり、11/30には[MarkTechPost](https://www.marktechpost.com/2026/11/30/elementalsoul-claude-bughunter-bug-bounty-skills-claude-code/)が紹介記事を出しています。精度や誤検知についての、第三者の評価は見つけていません。\n\n使うなら、許可された対象だけ、という前提はリポジトリ自身も書いています。人気のスキル集は、中身を確認せずにエージェントへ読み込ませると、サプライチェーン上のリスクになります。スキルが自動で読み込まれ、外部ツールともつなげる、とあるので、入れるなら中身を見たうえで、検証用の環境に限る方が安全です（ここには私の見方も含みます）。11/29にも、依存関係や付属ツールまわりの修正が入っています。攻撃の知見がエージェント向けに整理されて公開されると、自動でのバグ探しの敷居は下がります。公開しているサービスにとっては、守る側の負担にもなり得ます。",
         "tweetIds": [
           "2127751568237998126"
+        ]
+      },
+      {
+        "datetime": "2026-12-02T21:53:00+09:00",
+        "clock": "21:53",
+        "title": "",
+        "text": "昨日お伝えした Claude Code向けスキル集[Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)が、また今日の注目リポジトリとして流れていました。[Trending GitHub Repositories（@trending_repos）の投稿](https://x.com/trending_repos/status/2128098950595092827)（12/2 21:08、日本時間）では、直近24時間で1,593スター、合計32,463スターとあります。いまGitHubのAPIを見ると、スターは32,518、フォークは3,264です（昨日お伝えした時点では31,039スター、3,159フォークでした）。\n\nリポジトリは本日12/2 16:01、日本時間ごろにも更新されています。出典付きの公開報告の件数は、昨日お伝えした608件から633件に増えた、とコミットにあります（Kubernetes、CI/CD、SharePoint の記述を根拠付きにした、とのことです）。ほかに、IPv6の対象判定を厳しくする修正や、証拠の取り扱い（Burpのプロジェクトや書き出しの整理）の案内、OpenCode向けの設定とBurp連携の修正も入っています。\n\nいまのREADMEでは、同じスキルを Claude Code だけでなく、OpenCode、OpenAI の Codex CLI、Hermes Agent、Google AntiGravity にも入れられる、と書かれています。昨日もお伝えしたとおり、使うなら許可された対象だけ、という前提はリポジトリ自身も書いています。複数の実行環境へ一度に入れる案内があるので、入れるなら中身を見たうえで、検証用の環境に限る方が安全です（ここには私の見方も含みます）。",
+        "tweetIds": [
+          "2128098950595092827"
         ]
       }
     ]
