@@ -1,4 +1,103 @@
 id,datetime,source,author,url,text,summary
+2127907781605011842,2026-12-02T08:48:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2127907781605011842,"サーバーにパッチを当てても、流出した鍵の権限は残る。
+CloudSEKの集計では、React2Shell（CVE-2025-55182）を悪用したReact2Keysで、400超の組織から5万件超の認証情報が盗まれた。
+厄介なのは窃取の後。攻撃者は盗んだ鍵をAIサービスで検証し、まだ使えるものを選別していた。鍵を持ち出した後の動きまで見える事案だ。
+CSIRTの封じ込めは、流出した鍵で認証が通らなくなったと確認できるところまで。
+
+[bleepingcomputer.com/news/security/…](https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/)",connect24hさんが BleepingComputer / CloudSEK の報告を紹介。React2Shell（CVE-2025-55182）を悪用し、400超の組織から認証情報を盗んで LLM で選別した。パッチだけでは不十分。私の見方あり。当ページでは初出。
+2127907694552224097,2026-12-02T08:48:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2127907694552224097,"AI診断では、ボットが読む外部ページも監視対象に入る。
+バグバウンティの対象サイトで発見者が見つけたのは、診断ボットにシステムプロンプトの一部やツール一覧、環境変数を求めるプロンプトインジェクション。何の処理を装って要求したのかは、公開された文面に出ている。
+秘密を隔離できているかは、外部ページを読むAIがツール経由で環境変数に届くかで判断する。",connect24hさんが、PortSwigger の James Kettleさん（@albinowax）の報告を紹介。診断対象サイトがプロンプトインジェクションでシステムプロンプトや環境変数を出させようとした。私の見方あり。
+2127904440892231756,2026-12-02T08:48:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2127904440892231756,"嘘だとおもいますが。
+モデルの重みを守る対策が、次の学習開始日を左右する。
+AnthropicのアモデイCEOは、次期モデルの事前学習を2026年11月から2027年1月へ、少なくとも6週間ずらしたと説明した。重みの盗難対策とアライメントの改善が目的で、1月までに改善が足りなければ再延期する方針だ。
+同じエッセイには、一定の能力を超えるモデルを社内で使うまでの14日間と、規制案の60〜90日も出てくる。事前学習の延期とモデル利用の待機では、止めている工程が違う。期間の数字を比べるなら、対象と例外まで読むと話が見える。
+待機期間の実効性は、期限が来ても先に進めない条件をどこまで決めておけるかで変わる。
+
+[itmedia.co.jp/news/article/2…](https://www.itmedia.co.jp/news/article/2612/01/2000003577/)",connect24hさんが紹介し「嘘だと思う」と前置きしていたが、Dario Amodei さんの原文は実在した。重みを守るセキュリティとアライメントのため、自主的に11月から1月へ遅らせた。私の見方あり。
+2127868161437704348,2026-12-02T07:53:00+09:00,timeline,publickey,https://x.com/publickey/status/2127868161437704348,"ブログ書きました： ［速報］AWS、独自開発のオープンウェイトモデル「Amazon Ergo」公開。ソフトウェア開発やAIエージェント向けに最適化された推論モデル
+[publickey1.jp/blog/26/awsama…](https://www.publickey1.jp/blog/26/awsamazon_ergoai.html)","Publickeyさんが re:Invent 2026 の発表を速報。1.1T（アクティブ55B）の MoE で、重みは Hugging Face から無料。年商2,000万ドル超の企業による MaaS は別契約。私の見方あり。"
+2127839008151736748,2026-12-02T07:53:00+09:00,timeline,ClaudeDevs,https://x.com/ClaudeDevs/status/2127839008151736748,"Claude as the trusted issuer for auto-connect is now generally available on Team and Enterprise plans.
+
+Add support to your plugin so teams can automatically connect to it when they log in to Claude.
+
+Start building: [claude.com/docs/connector…](https://claude.com/docs/connectors/building/enterprise-managed-auth)",ClaudeDevsの発表。Team / Enterprise で、Claude が署名する JWT によりプラグインへ自動接続できる。便利さの裏で、Claude アカウントが各ツールの鍵束になる集中リスク。私の見方あり。
+2127826975704088770,2026-12-02T07:53:00+09:00,timeline,poteto,https://x.com/poteto/status/2127826975704088770,grok @bot gets more efficient! ask your bot to convert your routines to event based ones so it only wakes when it needs to!,laurenさん（@poteto）が公式発表を引用。決まった時刻の巡回ではなく、メールや Slack などをきっかけに動く。公式はトークン使用量が94%減った例を挙げている。私の見方あり。
+2127643907169354181,2026-12-02T07:53:00+09:00,likes,componest,https://x.com/componest/status/2127643907169354181,AI Workflow Builder screen by @flohoeller,componestさんが、Floさん（@flohoeller）の AI Workflow Builder 画面を紹介。動画の中身は未確認。affectUI のコンポーネント集の流れ。私の見方あり。
+2127612129062859024,2026-12-02T07:53:00+09:00,likes,hayakawagomi,https://x.com/hayakawagomi/status/2127612129062859024,東大正門前のBambu Labショップ見てきた。置いてあるフィラメント在庫は買えるらしい。秋葉原駅前からバス1本だし、地味に助かる。,ハヤカワ五味さん（@hayakawagomi）の投稿。直営ではなく認定店で、フィラメントはその場で買える。公式の開店お知らせは見つからず、行く前に公式確認を勧める。私の見方あり。
+2127745825639907759,2026-12-01T21:55:00+09:00,timeline,GHCopilotLog,https://x.com/GHCopilotLog/status/2127745825639907759,"🚀✨ Copilot CLI v1.0.118 released!
+
+96 features & enhancements in this release
+
+Top features:
+• Show concise transcript by default, folding tool call runs into one row with Ctrl+O to toggle views 📜
+• Add SDK session option to exclude session-owned extensions while keeping other extension sources
+• Support natural-language schedules for /after, /every, and /loop commands with Auto mode set initially ⏰
+• Selecting Default in /agent restores administrator-managed model after custom agent use
+• Preserve project error.log and rotated logs when pointing --log-dir to project log directory
+• Preserve line endings on unchanged lines when Copilot edits mixed LF and CRLF files
+• Keep shell output and timeline entries visible when ! commands emit terminal control sequences
+• CLI footer clears Autopilot limited badge switching from Manual Approval to Assisted Permissions
+• CLI subcommands honor saved proxy settings for plugin install, marketplace browsing, skill add, and update checks
+• MCP sign-in flows continue properly after /new or /clear even if browser tabs remain open
+
+Enhancements:
+• Load correct plugins immediately on plugin settings changes during activation
+• Keep selected custom agent active on agent list refresh despite duplicate display names
+• Keep typed text in prompt box during Copilot Free account setup after setup completion
+• Keep failed tool logs in copilot -p from overwriting text or altering shell prompt appearance
+• Show separate-line warnings on resume for missing directories, invalid URL rules, or launch flags, and clear spinner
+• Turning off IDE auto-connect in /ide takes effect immediately despite IDE reconnects or workspace opens
+• Completed Copilot Fusion turns no longer end with stale 'Compacting conversation history...' notices
+• When editing repo settings with Ctrl+E, list top-level settings unsaved and keep a copy of edits
+• Prevent false MCP server startup errors after folder trust prompts post /cd command
+• The /settings unset command preserves other concurrently saved setting changes
+• In /config, Enter opens and Esc closes on Account, Usage limits, and Terminal setup panes
+• Refreshing unchanged organization policy avoids false warnings and plugin setup delays
+• Subagents in /tasks screen reader announce running/idle status, maintain alignment on reruns
+• Prevent streamed and sub-agent replies in copilot -p from clearing terminal, moving cursor, or clipboard writes
+• Prevent failed tool output from changing terminal state while preserving colors, text, and links
+• Keep links clickable and prevent stray terminal escape characters on shell output URL lines
+• Prevent HTML comments and invisible HTML blocks from adding blank lines in interactive CLI replies
+• Correctly read first line of .github/allowed_models.txt even with UTF-8 BOM
+• Prevent file edits across blank lines from joining next line or dropping final newline
+
+Bug fixes:
+• Prevent false warnings about required organization plugins when using /restart
+• Avoid terminal paste and cursor display issues caused by certain failed tool outputs
+• MCP sign-in continues robustly after prior session browser tabs stay open
+• Prevent join or drop of newlines on file edits matching across blank lines
+• Preserve terminal window title and hyperlink sequences during command output
+• Fix resumed session warnings to appear on separate lines clearing resume spinner
+• Fix shell command running state announcements for screen readers in /tasks
+• Fix IDE auto-connect toggling to apply immediately despite workspace reconnect
+• Fix saving errors when repository settings edited mid-session with Ctrl+E
+• Fix plugin load failures during activation if settings change mid-session
+
+Misc:
+• Added detailed warnings and UI improvements on session resume to improve user clarity
+• Improved terminal UX by maintaining consistent prompt and color states despite error logs
+• Enhanced compliance by honoring allowed_models.txt files with UTF-8 byte-order marks
+• Improved accessibility via screen reader announcements for subagent and shell command states
+• Refined log preservation and rotation behavior to fit project log directory targets
+• Updated CLI internal state management to avoid stale UI messages after Fusion turn completion
+• Optimized plugin and skill installation commands to respect proxy settings automatically
+• Refined command line experience to keep prompt inputs intact during Free account setups
+• Improved error handling and retries on MCP sign-in processes to smooth user flows
+• Internal improvements to prevent corruption of terminal output with invisible HTML comments
+
+[github.com/github/copilot…](https://github.com/github/copilot-cli/releases/tag/v1.0.118)
+
+#GitHubCopilotCLI",非公式の要約アカウント @GHCopilotLog が紹介。/after・/every・/loop で自然な言葉の予約指定ができるようになり、子プロセス起動を止める設定も追加。権限名の衝突問題はひとつ前の v1.0.117 で修正済み。
+2127738488288350560,2026-12-01T21:55:00+09:00,timeline,GithubProjects,https://x.com/GithubProjects/status/2127738488288350560,An open-source voice model that listens while you talk and answers in a voice that laughs and sighs.,GitHub Projects Communityさんが紹介した Adventists AI のオープンソース。コードも重みも Apache-2.0。割り込みやゼロショットの声クローンに対応。ベンチマークはプロジェクト自身の主張。私の見方あり。
+2127681609818046714,2026-12-01T21:55:00+09:00,likes,MSOfficeJP,https://x.com/MSOfficeJP/status/2127681609818046714,"⋱新機能🚀⋰
+◤Autopilot◢
+
+常時稼働するパーソナル エージェント👤
+名前や役割を設定すれば、仕事の進め方を学習し、指示を待たずにチームメイトとして作業を進めます。
+フォローアップや定期的な業務を実行し、数日から数週間にわたる作業も自律的に進行🔥
+
+▼機能の詳細はコメント欄から",Microsoft 365（@MSOfficeJP）の紹介。名前や役割を決めると、指示を待たずにフォローアップや定期的な仕事を進める。いまはFrontierのプレビューで、当初は条件を満たす米国の顧客に限られる。
 2127722637371806125,2026-12-01T20:51:00+09:00,timeline,koduki,https://x.com/koduki/status/2127722637371806125,groqがあるのに？,紅月さん（@koduki）が「groqがあるのに？」と添えて公式投稿を引用。prefill を NVIDIA、decode を Cerebras が受け持つ。背景として、NVIDIA は2025年12月に Groq の推論技術を非独占でライセンスしている。私の見方あり。
 2127707785479737693,2026-12-01T19:47:00+09:00,timeline,GithubProjects,https://x.com/GithubProjects/status/2127707785479737693,"Switch Claude Code, Codex and Gemini CLI between relay providers with one click.
 

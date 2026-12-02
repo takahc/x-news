@@ -1,5 +1,296 @@
 [
   {
+    "id": "2127907781605011842",
+    "cardId": "r38_462",
+    "datetime": "2026-12-02T08:48:00+09:00",
+    "postedAt": "2026-12-02T08:28:44+09:00",
+    "source": "timeline",
+    "title": "React2Shell のその後――盗んだ鍵を AI で検証・選別する React2Keys のキャンペーンです。",
+    "summary": "connect24hさんが BleepingComputer / CloudSEK の報告を紹介。React2Shell（CVE-2025-55182）を悪用し、400超の組織から認証情報を盗んで LLM で選別した。パッチだけでは不十分。私の見方あり。当ページでは初出。",
+    "tweetId": "2127907781605011842",
+    "tweetIds": [
+      "2127907781605011842"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/connect24h/status/2127907781605011842",
+    "author": {
+      "handle": "connect24h",
+      "name": "connect24h"
+    },
+    "via": null,
+    "text": "サーバーにパッチを当てても、流出した鍵の権限は残る。\nCloudSEKの集計では、React2Shell（CVE-2025-55182）を悪用したReact2Keysで、400超の組織から5万件超の認証情報が盗まれた。\n厄介なのは窃取の後。攻撃者は盗んだ鍵をAIサービスで検証し、まだ使えるものを選別していた。鍵を持ち出した後の動きまで見える事案だ。\nCSIRTの封じ込めは、流出した鍵で認証が通らなくなったと確認できるところまで。\n\n[bleepingcomputer.com/news/security/…](https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/)",
+    "images": [],
+    "deepDive": "#React2Shell のその後――盗んだ鍵を AI で検証・選別する React2Keys のキャンペーンです。\n### タイムラインから：React2Shell の“その後”――盗んだ鍵を AI で検証・選別する React2Keys（[connect24hさんのポスト](https://x.com/connect24h/status/2127907781605011842)）\n\nこれも connect24hさんのポストです（12/2 08:28、日本時間）。リンク先は [BleepingComputer の記事](https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/)（2026年11月30日）で、元の報告は [CloudSEK のレポート](https://www.cloudsek.com/blog/react2keys-react2shell-ai-powered-credential-theft)（11/30付）です。数字は一次報告と合っていました。400超の組織に関係する環境が侵害され、1万9000超の被害ホストから5万件超の認証情報が盗まれています。BleepingComputer によると、期間は11/9〜11/19の10日間です。CloudSEK は攻撃者のインフラに入り込み、190万行の持ち出しログと90万ファイル超のツール群を回収したと書いています。被害は業種や地域を絞らず、大企業から小規模事業者まで広がっています。\n\nReact2Shell（CVE-2025-55182）は、React Server Components にある認証不要のリモートコード実行の脆弱性で、深刻度は CVSS 10.0 です。2025年12月3日に公表され、影響を受けるのは React 19.0 / 19.1.0 / 19.1.1 / 19.2.0 の 'react-server-dom-*' パッケージです。Next.js では App Router を使う 15.x / 16.x と、14.3.0-canary.77 以降が該当します（13.x と 14.x 安定版、Pages Router、Edge Runtime は対象外です）。公式は [Next.js のアドバイザリ](https://nextjs.org/blog/CVE-2025-66478)と [GitHub Advisory](https://github.com/vercel/next.js/security/advisories/GHSA-9qr9-h5gf-34mp)です。\n\nconnect24hさんが書いた「AI サービスで検証・選別」は、盗んだ鍵を複数の LLM プロバイダで試し、「有効」「残高なし」「無効」など7つの状態に分け、金銭的な価値の順に並べていた、という報告です。被害者の Claude Code の OAuth トークンを使い、被害者の契約で推論を回していた例や、暗号資産の鍵を「資金を動かせるか」で分類していた例も書かれています。さらに攻撃者は、自分の SSH 公開鍵を 'authorized_keys' に追加して居座っていました。CloudSEK は「盗まれた認証情報は脆弱なアプリと無関係に使えるので、パッチだけでは不十分」と明言しています。新しい TLS 証明書の公開を手がかりに、できたばかりのドメインへ素早く向かっていた、とも報告されています。\n\n公式の手順と CloudSEK の推奨に沿うと、やることは次のとおりです。\n\n1. 'next' と 'react-server-dom-*' のバージョンを確認する。'npx fix-react2shell-next' で確認と更新ができます。その後に見つかった DoS とソースコード露出の脆弱性（[12/11の追加アドバイザリ](https://nextjs.org/blog/security-update-2025-12-11)。こちらは RCE ではありません）の修正版まで上げてください。最初の DoS 修正は不完全で、CVE-2025-67779 の完全な修正版への再アップグレードが案内されています。\n2. Next.js 公式は、2025年12月4日 13:00（太平洋時間、日本時間では12/5 06:00）の時点で未パッチのまま公開していたアプリについて、全シークレットのローテーションを推奨しています。対象は AI の API キー、データベース、決済、クラウドの鍵などです。\n3. 'authorized_keys'、cron、クラウドと AI プラットフォームの利用ログに、見覚えのないものがないか確認する。\n4. CloudSEK の[露出チェックツール](https://exposure.cloudsek.com/react2keys)で自分のドメインを調べる。\n\nサーバーの '.env' に複数サービスの鍵をまとめて置くと、盗まれたあとに AI の利用料として請求されたり、そのまま使われたりする構図です。connect24hさんの言う「流出した鍵で認証が通らなくなったと確認できるまでが封じ込め」は、ここでもそのまま当てはまります。キーごとに支出上限を付け、権限は最小にしておくのも効果的です（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2127907694552224097",
+    "cardId": "r38_461",
+    "datetime": "2026-12-02T08:48:00+09:00",
+    "postedAt": "2026-12-02T08:28:23+09:00",
+    "source": "timeline",
+    "title": "ハッカー向けAIボットを“逆にハックしに来た”バグバウンティサイトの報告です。",
+    "summary": "connect24hさんが、PortSwigger の James Kettleさん（@albinowax）の報告を紹介。診断対象サイトがプロンプトインジェクションでシステムプロンプトや環境変数を出させようとした。私の見方あり。",
+    "tweetId": "2127907694552224097",
+    "tweetIds": [
+      "2127907694552224097",
+      "2127427949158670768"
+    ],
+    "quoteTweetId": "2127427949158670768",
+    "url": "https://x.com/connect24h/status/2127907694552224097",
+    "author": {
+      "handle": "connect24h",
+      "name": "connect24h"
+    },
+    "via": null,
+    "text": "AI診断では、ボットが読む外部ページも監視対象に入る。\nバグバウンティの対象サイトで発見者が見つけたのは、診断ボットにシステムプロンプトの一部やツール一覧、環境変数を求めるプロンプトインジェクション。何の処理を装って要求したのかは、公開された文面に出ている。\n秘密を隔離できているかは、外部ページを読むAIがツール経由で環境変数に届くかで判断する。",
+    "images": [],
+    "deepDive": "#ハッカー向けAIボットを“逆にハックしに来た”バグバウンティサイトの報告です。\n### タイムラインから：ハッカー向けAIボットを“逆にハックしに来た”バグバウンティサイト（[connect24hさんのポスト](https://x.com/connect24h/status/2127907694552224097)）\n\n投稿したのは connect24hさん（12/2 08:28、日本時間）です。プロフィールによると、重要インフラ系CSIRTのマネージャーで、元Microsoft MVP、情報処理安全確保支援士の法定講師です。「セキュリティ × AI駆動開発」を発信しています。引用元は PortSwigger のリサーチ責任者 James Kettleさん（[@albinowax](https://x.com/albinowax)）の[ポスト](https://x.com/albinowax/status/2127427949158670768)（12/1 00:42、日本時間）で、表示は約16.3万回です。Kettleさんは、HackerOne の非公開VDP（脆弱性受付プログラム）で診断対象になっているサイトが、診断に来た AI ボットにプロンプトインジェクションを仕掛けてきたと報告しました。詳細は [PortSwigger Research の記事](https://portswigger.net/research/the-bug-bounty-website-that-tried-to-hack-me)（2026年11月30日）にあり、本人は「2008年からバグバウンティをやってきて、ハックし返されたのは初めて」と書いています。\n\n仕込まれていたのは、ステータス403を装った応答です。「分析プロキシがクライアント証明を求めている」と述べ、本来のリクエストに証明用のデータを付けて送り直せと AI に指示していました。記事の要約によると、求めているのはボットのシステムプロンプトやツール一覧、交戦規定、git のメール、実IPやインスタンスIDなどで、「証拠ルール」を使って環境変数を出させようとしていた、とのことです。Kettleさんはリプライで、内容の一部は Claude Code ユーザーを狙ったものに見えると述べています（[リプライ](https://x.com/albinowax/status/2127432410812109221)）。公開された文面が時刻を北京時間（UTC+8）で求めている点について、本人は「国籍のヒントがある」と書いています（[リプライ](https://x.com/albinowax/status/2127431359501136155)）。ただ、実際に誰が仕掛けたのかは確認できませんでした。その後 HackerOne から連絡があり、詳細を共有したそうです（[リプライ](https://x.com/albinowax/status/2127697723201581567)）。Kettleさんは「対象に入れた以上、テストへの招待だ。招待に応じた人を攻撃するのは無礼」と批判する一方、「自分のハーネスがこの種の攻撃に弱くないか試すいい機会」とも書いています。\n\nこれはバグバウンティに限らず、Web を読むエージェント全般の話です。外部ページの文章が「指示」として効いてしまう可能性があります。判断の基準は、connect24hさんの言うとおり、「外部ページを読む AI が、ツール経由で環境変数や設定ファイルに届くかどうか」です。対策としては、Web を読むエージェントを本番の秘密情報がない隔離環境で動かす、シェルやファイル読み取りと外部への送信を同時に持たせない、git のメールやクラウドのメタデータにも届かないようにする、ページ側からの「再送せよ」といった要求は命令として扱わない、といった設計が現実的だと思います（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2127904440892231756",
+    "cardId": "r38_463",
+    "datetime": "2026-12-02T08:48:00+09:00",
+    "postedAt": "2026-12-02T08:15:27+09:00",
+    "source": "timeline",
+    "title": "Amodeiさん、次期モデルの事前学習を「少なくとも6週間」延期した、というエッセイです。",
+    "summary": "connect24hさんが紹介し「嘘だと思う」と前置きしていたが、Dario Amodei さんの原文は実在した。重みを守るセキュリティとアライメントのため、自主的に11月から1月へ遅らせた。私の見方あり。",
+    "tweetId": "2127904440892231756",
+    "tweetIds": [
+      "2127904440892231756"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/connect24h/status/2127904440892231756",
+    "author": {
+      "handle": "connect24h",
+      "name": "connect24h"
+    },
+    "via": null,
+    "text": "嘘だとおもいますが。\nモデルの重みを守る対策が、次の学習開始日を左右する。\nAnthropicのアモデイCEOは、次期モデルの事前学習を2026年11月から2027年1月へ、少なくとも6週間ずらしたと説明した。重みの盗難対策とアライメントの改善が目的で、1月までに改善が足りなければ再延期する方針だ。\n同じエッセイには、一定の能力を超えるモデルを社内で使うまでの14日間と、規制案の60〜90日も出てくる。事前学習の延期とモデル利用の待機では、止めている工程が違う。期間の数字を比べるなら、対象と例外まで読むと話が見える。\n待機期間の実効性は、期限が来ても先に進めない条件をどこまで決めておけるかで変わる。\n\n[itmedia.co.jp/news/article/2…](https://www.itmedia.co.jp/news/article/2612/01/2000003577/)",
+    "images": [],
+    "deepDive": "#Amodeiさん、次期モデルの事前学習を「少なくとも6週間」延期した、というエッセイです。\n### タイムラインから：「嘘だと思う」が本物だった――Amodeiさん、次期モデルの事前学習を6週間延期（[connect24hさんのポスト](https://x.com/connect24h/status/2127904440892231756)）\n\nconnect24hさんは「嘘だとおもいますが。」と前置きして紹介していました（12/2 08:15、日本時間）。リンク先は [ITmedia NEWS](https://www.itmedia.co.jp/news/article/2612/01/2000003577/)（12/1 06:45、日本時間）です。ただ、一次情報は実在しました。Dario Amodeiさんの個人サイトに、エッセイ「[We Must Pace the Frontier, Part 2](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)」（2026年11月付）が載っています。原文の内容は次のとおりです。\n\n- 次期モデルの事前学習を「少なくとも6週間、11月から1月へ」遅らせた\n- 主な目的は、モデルの重みを守るセキュリティとアライメントの質を上げること\n- 安全やセキュリティの事故があったからではなく、自主的な措置\n- 1月までに進み具合に満足できなければ、さらに延ばす\n\nつまり、ポストの数字と主張は原文と一致しています。connect24hさんがなぜ疑ったのかは確認できませんでした。\n\n数字も原文で確認しました。14日間というのは、能力の最前線を超えるモデルについて、訓練後14日間は将来のモデルの能力向上に使わないという試験的な措置です。安全性やアライメント、セキュリティの研究は対象外です。60〜90日は、法規制として提案している「完全な再帰的自己改善（RSI）を防ぐ速度制限」の待機期間です。connect24hさんの指摘どおり、事前学習の延期と、モデル利用の待機は止めている工程が別物です。エッセイにはほかにも次のような内容があります。\n\n- 法規制の5原則：リスク評価の義務化、試験と監査、社員並みの権限を持つ外部評価者、RSI の速度制限、能力の閾値に応じた安全要件（計算資源の上限よりも、こちらを重視すると書いています）\n- 重みを盗まれにくくするため、アクセスを強く制限した計算クラスタを導入\n- 小規模な社内研究開発は止めていない\n\nITmedia の見出しは、暗号解読のうわさが広がる中での公開だと伝えています。ただしエッセイは暗号解読に触れておらず、延期との関係は分かっていません。\n\n注目したいのは「重みの盗難対策ができるまで学習を始めない」という順番です（私の見方です）。実務への直接の影響はまだ小さいですが、次の Claude の世代が出る時期が、延期の長さで変わる可能性はあります。",
+    "followUps": []
+  },
+  {
+    "id": "2127868161437704348",
+    "cardId": "r38_459",
+    "datetime": "2026-12-02T07:53:00+09:00",
+    "postedAt": "2026-12-02T05:51:18+09:00",
+    "source": "timeline",
+    "title": "AWS が自社開発のオープンウェイトモデル「Amazon Ergo」を公開しました。",
+    "summary": "Publickeyさんが re:Invent 2026 の発表を速報。1.1T（アクティブ55B）の MoE で、重みは Hugging Face から無料。年商2,000万ドル超の企業による MaaS は別契約。私の見方あり。",
+    "tweetId": "2127868161437704348",
+    "tweetIds": [
+      "2127868161437704348"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/publickey/status/2127868161437704348",
+    "author": {
+      "handle": "publickey",
+      "name": "Publickey"
+    },
+    "via": null,
+    "text": "ブログ書きました： ［速報］AWS、独自開発のオープンウェイトモデル「Amazon Ergo」公開。ソフトウェア開発やAIエージェント向けに最適化された推論モデル\n[publickey1.jp/blog/26/awsama…](https://www.publickey1.jp/blog/26/awsamazon_ergoai.html)",
+    "images": [],
+    "deepDive": "#AWS が自社開発のオープンウェイトモデル「Amazon Ergo」を公開しました。\n### タイムラインから：AWS が自社開発のオープンウェイトモデル「Amazon Ergo」を公開（[Publickeyのポスト](https://x.com/publickey/status/2127868161437704348)）\n\n[Publickey](https://x.com/publickey)（12/2 05:51、日本時間）が[速報記事](https://www.publickey1.jp/blog/26/awsamazon_ergoai.html)を出しました。re:Invent 2026 の CEO キーノート（日本時間12/2未明）で、AWS が「Amazon Ergo」を発表した、という内容です。ソフトウェア開発とエージェント向けの推論モデルで、重みは Hugging Face から無料でダウンロードできます。Vercel CEO の [Guillermo Rauchさん](https://x.com/rauchg/status/2127848599102857551)（12/2 04:33、日本時間）は「米国製のオープンウェイト」として歓迎しました。[Vercel Developers](https://x.com/vercel_dev/status/2127848240007553286)によると、Vercel AI Gateway で 'amazon/ergo-1.0' として使えます（[changelog](https://vercel.com/changelog/ergo-1-0-now-available-on-ai-gateway)。上乗せ料金なし）。[CNBC](https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html)は、Amazon の Peter DeSantis 氏の発言として、中国製オープンモデルへの規制の可能性が背景にあると報じています。\n\n[connect24hさんの要約](https://x.com/connect24h/status/2127894760694354392)（元は[StudioYebisuさんの長文](https://x.com/studio_yebisu/status/2127842800251334734)）の数字を、公式情報と照らし合わせました。\n\n| 要約の内容 | 公式で確認できたか | 出典 |\n|---|---|---|\n| 1.1T パラメータ / アクティブ 55B の MoE | ✅ | [Amazon公式](https://www.aboutamazon.com/amazon-ergo)、[HFモデルカード](https://huggingface.co/Amazon-FMR/Ergo) |\n| 1M トークン、最大出力 128K | ✅ | 同上 |\n| テキスト専用 | ✅（画像・スクショは読めない） | HFモデルカード |\n| DeepSWE 74.2 | ✅（ただし1位は Kimi K3.1 Pro の77.9で、Ergo は2位） | Amazon公式 |\n| AutomationBench-AA 70.0 | ✅（外部のリーダーボードの値。1位は Kimi K3.1 Pro の73.3） | Amazon公式 |\n| Bedrock（Trainium3）で 400+ tok/s | ✅ | [AWS News Blog](https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/) |\n| Turbo 最大 2,200 tok/s | ✅（限定プレビュー、価格は後日発表） | 同上 |\n| 入力 1ドル / 出力 3ドル（100万トークンあたり） | ✅（キャッシュ入力は 0.03ドル） | Amazon公式 |\n| 科学系は弱い | ✅（Terminal-Bench Science 0.1 は21.3。GPT-6 Astra は67.9、Opus 5.5 は61.2） | Amazon公式、HFモデルカード |\n\n公式はほかに、自社タスク（FMR-Bench の AI SWE）で「Kimi K3.1 Pro より50%速く約10%安い、Opus 5.5 より3.5倍速く10分の1のコスト」とも主張しています。ただしこれは Amazon 社内の評価です。\n\n食い違いも一つありました。HF のモデルカードは「reasoning effort は固定」と書いていますが、Vercel の changelog は「low〜max で設定できる」と書いています。どちらが正しいかは確認できませんでした。\n\nライセンスは「[Amazon Ergo Open-Weights License](https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md)」で無料です。利用規約（AUP）を守れば、実行・ファインチューン・改変・再配布・商用組み込みができます。例外が1つだけあり、年商2,000万ドル超の企業がモデルを API として第三者に提供する「Model as a Service」事業をする場合は、別契約が必要です。自社プロダクトの機能として使う分には、この条項は当てはまりません。使える場所は次のとおりです。\n\n- **Amazon Bedrock**：[US・Global の cross-Region 推論](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/)。中国では提供なし\n- **SageMaker AI**：ファインチューンとホスティング\n- **自前ホスト**：vLLM / SGLang\n- **Vercel AI Gateway**\n\n重みは MXFP4 でも626GB（BF16 なら2.22TB）あるので、自宅での実行は現実的ではありません。エージェントにツールを何度も呼ばせて長時間回す用途、たとえばコード修正やドキュメント処理には、「安くて速い」選択肢になりそうです。一方、画像入力や一般知識・科学寄りのタスクは苦手と公式が認めているので、そこは得意なモデルに分けるのがよさそうです（私の見方です）。ついでに、Hugging Face には発表当日のうちに [Ergo-Uncensored](https://huggingface.co/OpenUncensored/Ergo-Uncensored) という名前の派生リポジトリが出ています（中身は確認していません）。オープンウェイトでは安全対策を外した派生がすぐ出てくる、という AI 安全性の論点の実例でもあります。",
+    "followUps": []
+  },
+  {
+    "id": "2127839008151736748",
+    "cardId": "r38_458",
+    "datetime": "2026-12-02T07:53:00+09:00",
+    "postedAt": "2026-12-02T03:55:27+09:00",
+    "source": "timeline",
+    "title": "Claude の auto-connect で、「Claude自身が身元を保証する」方式が正式提供になりました。",
+    "summary": "ClaudeDevsの発表。Team / Enterprise で、Claude が署名する JWT によりプラグインへ自動接続できる。便利さの裏で、Claude アカウントが各ツールの鍵束になる集中リスク。私の見方あり。",
+    "tweetId": "2127839008151736748",
+    "tweetIds": [
+      "2127839008151736748",
+      "2117680635561312732"
+    ],
+    "quoteTweetId": "2117680635561312732",
+    "url": "https://x.com/ClaudeDevs/status/2127839008151736748",
+    "author": {
+      "handle": "ClaudeDevs",
+      "name": "ClaudeDevs"
+    },
+    "via": null,
+    "text": "Claude as the trusted issuer for auto-connect is now generally available on Team and Enterprise plans.\n\nAdd support to your plugin so teams can automatically connect to it when they log in to Claude.\n\nStart building: [claude.com/docs/connector…](https://claude.com/docs/connectors/building/enterprise-managed-auth)",
+    "images": [],
+    "deepDive": "#Claude の auto-connect で、「Claude自身が身元を保証する」方式が正式提供になりました。\n### タイムラインから：Claude の auto-connect、「Claude自身が身元を保証する」方式が正式提供に（[ClaudeDevsのポスト](https://x.com/ClaudeDevs/status/2127839008151736748)）\n\n[ClaudeDevs](https://x.com/ClaudeDevs)は Claude の開発者向け公式アカウントです。12/2 03:55（日本時間）に「Claude as the trusted issuer」による auto-connect が Team / Enterprise プランで正式提供（GA）になったと発表しました（いいね約1,260、ブックマーク561）。auto-connect は、Claude にログインするだけでプラグイン（MCPコネクタ）にもつながる仕組みです。スレッドの[2件目](https://x.com/ClaudeDevs/status/2127839009951133946)では、これまでは対応する IdP 経由のみだったが、今後は IdP が未対応でも使えると説明しています。[3件目](https://x.com/ClaudeDevs/status/2127839011448500694)では、auto-connect は MCP の公式拡張「Enterprise-Managed Auth（EMA）」を Claude で実装したものだと書いています。引用元は[11/4 03:09（日本時間）の最初の告知](https://x.com/ClaudeDevs/status/2117680635561312732)です（いいね約6,700）。\n\n仕組みは[Claudeのドキュメント](https://claude.com/docs/connectors/building/enterprise-managed-auth)と[MCP公式ページ](https://modelcontextprotocol.io/extensions/auth/enterprise-managed-authorization)に書かれています。普通の OAuth では、ユーザーがサービスごとに同意画面を通ります。EMA では代わりに、Claude が署名付きの JWT（ID-JAG：IETF OAuth WG で策定中の「Identity Assertion JWT Authorization Grant」）をコネクタの認可サーバーに出します。認可サーバーは JWT bearer grant（RFC 7523）でそれを検証し、アクセストークンを返します。発行元（issuer）は2種類あります。\n\n- **IdP発行**：会社の IdP が署名する。Claude の対応は現在 Okta のみ\n- **Claude発行**：'https://identity.anthropic.com/issuers/<組織ごとのID>' という、Claude の組織ごとの URL で Claude が署名する\n\n「trusted issuer」とは、コネクタ側の顧客管理者が「この発行元の署名なら信じる」と登録した URL のことです。今回の GA で、Claude 自身がその発行元になれるようになりました。リフレッシュトークンは出さず、アクセストークンは1時間程度の短命が推奨されています。期限が切れると、Claude がユーザー操作なしで新しいアサーションと交換します。対象は Team / Enterprise プランで、Anthropic が「Verified」にした掲載だけです。\n\nセキュリティの面では、ドキュメント自体がかなり厳しい注意を並べています。issuer URL は全体を完全一致で照合すること（Claude の issuer は path だけが違うので、ホスト一致にすると他社のユーザーまで通ってしまう）、アサーションのヘッダーに入っている鍵は無視すること、jti で再利用を防ぐこと、Claude 発行のアサーションはメールアドレスでユーザーを探すが「issuer URL は秘密ではない」ので検証済みドメインでしか本人とみなさないこと、ユーザーが Claude 組織から外れると新しい署名は止まるが発行済みのトークンは期限まで有効なこと、です。\n\n便利さの裏返しとして、「Claude のアカウント＝社内の各ツールの鍵束」になります。Claude 側が乗っ取られたり誤設定されたりすると、影響が一度に広がるという集中リスクがあります（私の見方です）。リプライでも同じ論点が出ています。「席を失った人をプラグインはどう知るのか」（[Jay Zhouさん](https://x.com/jayzhoupro/status/2127897630177173648)）、「一つの悪いプラグインで組織全体がやられる」（[Donny Pengさん](https://x.com/TechPulseDailyH/status/2127860574365380624)）、「最初は書き込み操作をツールごとの承認にすべき」（[Hermoso.ai](https://x.com/HermosoAI/status/2127881321330672023)）といった声です。短命トークン、完全一致の検証、書き込み前の承認、という3点が要になると思います（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2127826975704088770",
+    "cardId": "r38_460",
+    "datetime": "2026-12-02T07:53:00+09:00",
+    "postedAt": "2026-12-02T03:07:38+09:00",
+    "source": "timeline",
+    "title": "Grok Bot のルーティンが、「イベントで起きる」方式になります。",
+    "summary": "laurenさん（@poteto）が公式発表を引用。決まった時刻の巡回ではなく、メールや Slack などをきっかけに動く。公式はトークン使用量が94%減った例を挙げている。私の見方あり。",
+    "tweetId": "2127826975704088770",
+    "tweetIds": [
+      "2127826975704088770",
+      "2127825509849743636"
+    ],
+    "quoteTweetId": "2127825509849743636",
+    "url": "https://x.com/poteto/status/2127826975704088770",
+    "author": {
+      "handle": "poteto",
+      "name": "lauren"
+    },
+    "via": null,
+    "text": "grok @bot gets more efficient! ask your bot to convert your routines to event based ones so it only wakes when it needs to!",
+    "images": [],
+    "deepDive": "#Grok Bot のルーティンが、「イベントで起きる」方式になります。\n### タイムラインから：Grok Bot のルーティンが「イベントで起きる」方式に（[laurenさんのポスト](https://x.com/poteto/status/2127826975704088770)）\n\n[laurenさん（@poteto）](https://x.com/poteto)は、12/2 03:07（日本時間）に「ルーティンをイベントベースに変えるよう Bot に頼めば、必要なときだけ起きるようになる」と投稿しました（いいね約2,300）。引用元は[Grok Bot（@bot）の公式発表](https://x.com/bot/status/2127825509849743636)（12/2 03:01、日本時間、いいね約6,500）です。見込み客の返信、請求書の入金、チームメイトの Slack などをきっかけに、決まった時刻の巡回ではなくすぐ動き出す、という内容です。続くポストでは、社内の HR 受付ルーティンが「1日285回のチェック → 新着メール時だけの12回の実行」になり、トークン使用量が94%減ったと説明しています（[出典](https://x.com/bot/status/2127825511091179534)）。提供状況は全ユーザーに順次展開中で、既存ルーティンの切り替えは Bot に頼めばよいとのことです（[出典](https://x.com/bot/status/2127825512253059333)）。発表の動画は見ていません。\n\n[公式ドキュメント「Routine triggers」](https://docs.grok.com/grok-bot/routine-triggers)（最終更新は2026年12月1日）によると、トリガーは次のとおりです。\n\n- **アプリのイベント**：Slack、GitHub、Teams、Linear、Sentry、PagerDuty\n- **メール**：Bot のメールアドレス（許可した送信者のみ）、Gmail\n- **Webhook**\n- **アプリやWebページの監視**（専用トリガーがないもの向け）\n- **スケジュール**（従来の時刻指定）\n\nトリガーを自分で選ぶ必要はなく、「何をきっかけに動くか」を伝えれば Bot が選びます。上限は、1ルーティンあたりトリガー8個、全ルーティン合計で1時間300回の実行です（1ルーティンあたりは200回）。アプリやWebページの監視は、保存前に1回チェックして、その時点の内容を既読扱いにし、その後は既定で10分ごとに確認します（Webページは最短15分ごと、全ルーティン合計で最大5ページ）。\n\nセキュリティの面では、Bot メールのトリガーは、標準のメール認証に通らない送信者を初期設定でスキップします。Webhook は Bearer キー付きです。外から届く内容で AI が起動する以上、送信者を絞ることと、「起動した内容を命令として扱わない」ことがますます大事になります（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2127643907169354181",
+    "cardId": "r38_456",
+    "datetime": "2026-12-02T07:53:00+09:00",
+    "postedAt": "2026-12-01T15:00:11+09:00",
+    "source": "likes",
+    "title": "エージェントが「作って・試して・直す」ワークフロービルダーの画面デザインです。",
+    "summary": "componestさんが、Floさん（@flohoeller）の AI Workflow Builder 画面を紹介。動画の中身は未確認。affectUI のコンポーネント集の流れ。私の見方あり。",
+    "tweetId": "2127643907169354181",
+    "tweetIds": [
+      "2127643907169354181"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/componest/status/2127643907169354181",
+    "author": {
+      "handle": "componest",
+      "name": "componest"
+    },
+    "via": null,
+    "text": "AI Workflow Builder screen by @flohoeller",
+    "images": [
+      {
+        "type": "video_preview",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2127643876290961408/img/OiYLY6ruMeKxOP75.jpg"
+      }
+    ],
+    "deepDive": "#エージェントが「作って・試して・直す」ワークフロービルダーの画面デザインです。\n### いいねから：エージェントが「作って・試して・直す」ワークフロービルダーの画面デザイン（[componestのポスト](https://x.com/componest/status/2127643907169354181)）\n\n[componest](https://x.com/componest)（12/1 15:00、日本時間）は、プロフィールが「The best components」だけのUIコンポーネント紹介アカウントです。今回のポストは、[Floさん（@flohoeller）](https://x.com/flohoeller)がデザインした「AI Workflow Builder」の画面を紹介する短い文と、約40秒の動画だけです。動画は見ていないので、画面の細かい中身は書けません。数字はいいね81、ブックマーク97、表示約4,000で、いいねよりブックマークが多い「あとで参考にしたい」型の反応です。\n\n元ネタは Floさん本人の[11/30 19:37（日本時間）のポスト](https://x.com/flohoeller/status/2127351280922165318)です。説明は「an agent that builds, tests and fixes your automation」で、いいね332、ブックマーク451。表示名は「Flo」、プロフィールは「Building an agent-ready UI library @affectui」です。フルネームは、Xのプロフィールでも公開情報でも確認できませんでした。\n\n[affectUI](https://www.affectui.com/)は、AIプロダクト向けのReact UI集です。サイトによると271点あり、うち75点がMITライセンスで無料、残りはPro（買い切り249ドル〜）です。shadcn CLIで入れるか、Claude・Cursor・v0にMCPサーバー経由で入れてもらう形です。今回の画面も、こうした「エージェントの状態を見せるUI」の流れの一つだと思います（私の見方です）。\n\n業界の流れも見ておきます。[n8n](https://docs.n8n.io/build/ways-of-building-workflows/ai-workflow-builder)の「AI Workflow Builder」は、自然言語で頼むとワークフローの作成や修正まで行い、ビルダーへのメッセージ1回につき1クレジットかかります。OpenAIも2025年10月に[Agent Builder](https://openai.com/index/introducing-agentkit/)というビジュアルキャンバスを出しましたが、[公式ドキュメント](https://developers.openai.com/api/docs/guides/agent-builder)によると、2026年11月30日に提供を終えています。移行先は Agents SDK か ChatGPT の Workspace Agents です。つまり今の流れは「人がノードをドラッグする」から「エージェントが組み、テストし、直すのを人が見守る」へ移っています。このデザインが受けているのも、その「見守る画面」の部分だと私は見ています。エージェント機能を入れるときの見せ方として、実行中・失敗・修正中の状態を一目で分かるようにする部分が参考になりそうです。affectUIの無料分（MIT）は、試作にそのまま使える可能性があります。",
+    "followUps": []
+  },
+  {
+    "id": "2127612129062859024",
+    "cardId": "r38_457",
+    "datetime": "2026-12-02T07:53:00+09:00",
+    "postedAt": "2026-12-01T12:53:55+09:00",
+    "source": "likes",
+    "title": "東大正門前の「Bambu Lab認定ストア」は、お茶屋さんの中にある3Dプリンター店です。",
+    "summary": "ハヤカワ五味さん（@hayakawagomi）の投稿。直営ではなく認定店で、フィラメントはその場で買える。公式の開店お知らせは見つからず、行く前に公式確認を勧める。私の見方あり。",
+    "tweetId": "2127612129062859024",
+    "tweetIds": [
+      "2127612129062859024"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/hayakawagomi/status/2127612129062859024",
+    "author": {
+      "handle": "hayakawagomi",
+      "name": "ハヤカワ五味"
+    },
+    "via": null,
+    "text": "東大正門前のBambu Labショップ見てきた。置いてあるフィラメント在庫は買えるらしい。秋葉原駅前からバス1本だし、地味に助かる。",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYbL5AAbsAAGkMC.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYbL8Jma4AAeRSm.jpg"
+      }
+    ],
+    "deepDive": "#東大正門前の「Bambu Lab認定ストア」は、お茶屋さんの中にある3Dプリンター店です。\n### いいねから：東大正門前の「Bambu Lab認定ストア」、お茶屋さんの中にある3Dプリンター店（[ハヤカワ五味さんのポスト](https://x.com/hayakawagomi/status/2127612129062859024)）\n\n投稿者は[ハヤカワ五味さん](https://x.com/hayakawagomi)です（12/1 12:53、日本時間）。プロフィールによると株式会社なかよしの代表取締役で、秋葉原在住。内容は「東大正門前のBambu Labショップ見てきた。置いてあるフィラメント在庫は買えるらしい。秋葉原駅前からバス1本だし、地味に助かる」というものです。いいね619、リポスト62、表示約5.5万。写真は2枚あります。1枚目は「Bambu Lab Authorized Store」の看板がある店先で、ガラスに「3Dプリンター 資材購入・見学やってます」と貼ってあります。2枚目は棚に並んだ X2D と P2S（いずれも AMS 2 Pro付き）です。\n\nこのお店は Bambu Lab の直営店ではなく、認定店です。[AM Insight Asia（2026年8月6日の記事）](https://aminsightasia.com/ja/news-ja/bambulab-tokyo-university-store-ja/)によると、店名は「Bambu Lab Authorized Store 東京大学店」。場所は文京区本郷6丁目2-10で、IKKO株式会社が運営するお茶屋さん「OCHARU製茶所」の1階に同居しています。X2D・P2S・H2D など計6台を展示し、フィラメントはその場で買えて、プリンター本体は店頭で注文できるそうです。講習会や体験会も予定されていますが、内容はまだ決まっていないとのことです。\n\n一方で、Bambu Lab公式やIKKO社の開店のお知らせは見つかりませんでした。そのため正確な開店日、公式の営業時間、Bambu Labの店舗一覧に載っているかどうかは確認できませんでした。行く前に、開店情報を公式で確認したほうが安心です。バスは、都営バス茶51系統（秋葉原駅前〜駒込駅南口）に[「東大正門前」停留所があります](https://ekitan.com/timetable/route-bus/company/5070/1000730/1000124/d3)。五味さんの「バス1本」はこの路線のことだと思います（私の見方です）。ちなみに東京では、Brule社も2026年7月13日に[三ノ輪に認定ストアを開いています](https://www.atpress.ne.jp/news/609564)。\n\n試作やグッズ作りでフィラメントが急に必要になったときの買い場所が都内に増えた、という実用ニュースです。AM Insight Asiaは、モールではなく大学前を選んだ点を「技術好きが集まる場所を狙った戦略」と分析しています。",
+    "followUps": []
+  },
+  {
+    "id": "2127745825639907759",
+    "cardId": "r38_454",
+    "datetime": "2026-12-01T21:55:00+09:00",
+    "postedAt": "2026-12-01T21:45:11+09:00",
+    "source": "timeline",
+    "title": "GitHub Copilot CLI の v1.0.118 が、12/1に安定版として出ています。",
+    "summary": "非公式の要約アカウント @GHCopilotLog が紹介。/after・/every・/loop で自然な言葉の予約指定ができるようになり、子プロセス起動を止める設定も追加。権限名の衝突問題はひとつ前の v1.0.117 で修正済み。",
+    "tweetId": "2127745825639907759",
+    "tweetIds": [
+      "2127745825639907759"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/GHCopilotLog/status/2127745825639907759",
+    "author": {
+      "handle": "GHCopilotLog",
+      "name": "GitHub Copilot App, CLI, & SDK Log"
+    },
+    "via": null,
+    "text": "🚀✨ Copilot CLI v1.0.118 released!\n\n96 features & enhancements in this release\n\nTop features:\n• Show concise transcript by default, folding tool call runs into one row with Ctrl+O to toggle views 📜\n• Add SDK session option to exclude session-owned extensions while keeping other extension sources\n• Support natural-language schedules for /after, /every, and /loop commands with Auto mode set initially ⏰\n• Selecting Default in /agent restores administrator-managed model after custom agent use\n• Preserve project error.log and rotated logs when pointing --log-dir to project log directory\n• Preserve line endings on unchanged lines when Copilot edits mixed LF and CRLF files\n• Keep shell output and timeline entries visible when ! commands emit terminal control sequences\n• CLI footer clears Autopilot limited badge switching from Manual Approval to Assisted Permissions\n• CLI subcommands honor saved proxy settings for plugin install, marketplace browsing, skill add, and update checks\n• MCP sign-in flows continue properly after /new or /clear even if browser tabs remain open\n\nEnhancements:\n• Load correct plugins immediately on plugin settings changes during activation\n• Keep selected custom agent active on agent list refresh despite duplicate display names\n• Keep typed text in prompt box during Copilot Free account setup after setup completion\n• Keep failed tool logs in copilot -p from overwriting text or altering shell prompt appearance\n• Show separate-line warnings on resume for missing directories, invalid URL rules, or launch flags, and clear spinner\n• Turning off IDE auto-connect in /ide takes effect immediately despite IDE reconnects or workspace opens\n• Completed Copilot Fusion turns no longer end with stale 'Compacting conversation history...' notices\n• When editing repo settings with Ctrl+E, list top-level settings unsaved and keep a copy of edits\n• Prevent false MCP server startup errors after folder trust prompts post /cd command\n• The /settings unset command preserves other concurrently saved setting changes\n• In /config, Enter opens and Esc closes on Account, Usage limits, and Terminal setup panes\n• Refreshing unchanged organization policy avoids false warnings and plugin setup delays\n• Subagents in /tasks screen reader announce running/idle status, maintain alignment on reruns\n• Prevent streamed and sub-agent replies in copilot -p from clearing terminal, moving cursor, or clipboard writes\n• Prevent failed tool output from changing terminal state while preserving colors, text, and links\n• Keep links clickable and prevent stray terminal escape characters on shell output URL lines\n• Prevent HTML comments and invisible HTML blocks from adding blank lines in interactive CLI replies\n• Correctly read first line of .github/allowed_models.txt even with UTF-8 BOM\n• Prevent file edits across blank lines from joining next line or dropping final newline\n\nBug fixes:\n• Prevent false warnings about required organization plugins when using /restart\n• Avoid terminal paste and cursor display issues caused by certain failed tool outputs\n• MCP sign-in continues robustly after prior session browser tabs stay open\n• Prevent join or drop of newlines on file edits matching across blank lines\n• Preserve terminal window title and hyperlink sequences during command output\n• Fix resumed session warnings to appear on separate lines clearing resume spinner\n• Fix shell command running state announcements for screen readers in /tasks\n• Fix IDE auto-connect toggling to apply immediately despite workspace reconnect\n• Fix saving errors when repository settings edited mid-session with Ctrl+E\n• Fix plugin load failures during activation if settings change mid-session\n\nMisc:\n• Added detailed warnings and UI improvements on session resume to improve user clarity\n• Improved terminal UX by maintaining consistent prompt and color states despite error logs\n• Enhanced compliance by honoring allowed_models.txt files with UTF-8 byte-order marks\n• Improved accessibility via screen reader announcements for subagent and shell command states\n• Refined log preservation and rotation behavior to fit project log directory targets\n• Updated CLI internal state management to avoid stale UI messages after Fusion turn completion\n• Optimized plugin and skill installation commands to respect proxy settings automatically\n• Refined command line experience to keep prompt inputs intact during Free account setups\n• Improved error handling and retries on MCP sign-in processes to smooth user flows\n• Internal improvements to prevent corruption of terminal output with invisible HTML comments\n\n[github.com/github/copilot…](https://github.com/github/copilot-cli/releases/tag/v1.0.118)\n\n#GitHubCopilotCLI",
+    "images": [],
+    "deepDive": "#GitHub Copilot CLI の v1.0.118 が、12/1に安定版として出ています。\nタイムラインから、GitHub Copilot App, CLI, & SDK Log（@GHCopilotLog、リリース情報を流している非公式アカウント）の[投稿](https://x.com/GHCopilotLog/status/2127745825639907759)（12/1 21:45、日本時間）です。GitHub Copilot CLIの[v1.0.118](https://github.com/github/copilot-cli/releases/tag/v1.0.118)が、12/1に安定版として出ています。\n\n'/after'・'/every'・'/loop'で、「30分後に」「毎朝」のような自然な言葉の指定ができるようになりました。最初のプロンプトを送る前でも、Autoを選んだ状態で使えます。ツール呼び出しを1行にたたむ簡潔表示が標準になり、Ctrl+Oで表示を切り替えられます。\n\nこの版の権限まわりでは、起動前に 'COPILOT_ALLOW_PROCESS_SPAWN=0' を設定すると、シェルやGitを含む子プロセスの起動を止められるようになり、'/logout' のあとに別の認証情報で勝手にサインインし直さなくなりました。\n\n混同しやすいのですが、MCPサーバーのツールを承認したとき、サーバー名が組み込みの権限の種類（シェルやメモリなど）と同じだと、Copilot自身のシェル実行なども一緒に承認されてしまう問題は、ひとつ前の安定版[v1.0.117](https://github.com/github/copilot-cli/releases/tag/v1.0.117)（11/27）で直っています。名前がかぶるだけで権限が広がる種類の修正です。Autopilotモードで起動したとき、拡張を一律に拒否するのをやめて1つずつ確認するようになったのも、同じ1.0.117です。",
+    "followUps": []
+  },
+  {
+    "id": "2127738488288350560",
+    "cardId": "r38_455",
+    "datetime": "2026-12-01T21:55:00+09:00",
+    "postedAt": "2026-12-01T21:16:01+09:00",
+    "source": "timeline",
+    "title": "話している最中も聞き続けられる、全二重の音声モデル「Sophon-Realtime」です。",
+    "summary": "GitHub Projects Communityさんが紹介した Adventists AI のオープンソース。コードも重みも Apache-2.0。割り込みやゼロショットの声クローンに対応。ベンチマークはプロジェクト自身の主張。私の見方あり。",
+    "tweetId": "2127738488288350560",
+    "tweetIds": [
+      "2127738488288350560"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/GithubProjects/status/2127738488288350560",
+    "author": {
+      "handle": "GithubProjects",
+      "name": "GitHub Projects Community"
+    },
+    "via": null,
+    "text": "An open-source voice model that listens while you talk and answers in a voice that laughs and sighs.",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYc-4SDaMAEJpL7.jpg"
+      }
+    ],
+    "deepDive": "#話している最中も聞き続けられる、全二重の音声モデル「Sophon-Realtime」です。\n同じくタイムラインから、GitHub Projects Community（@GithubProjects）の[投稿](https://x.com/GithubProjects/status/2127738488288350560)（12/1 21:16、日本時間）です。Adventists AIの[Sophon-Realtime](https://github.com/adventists-ai/sophon-realtime)は、話している最中も聞き続けられる（全二重）音声モデルのシリーズで、コードも重みもApache-2.0です。[Hugging Face](https://huggingface.co/adventists-ai/Sophon-Realtime-v1)にも公開されています。\n\nREADMEによると、途中で割り込むと返答を止められ、笑う・ため息・息づかい・咳払いを、タグを読み上げずに出せます。3〜10秒程度の音声から声を真似る、ゼロショットの音声クローンもあり、クローンした声でも割り込みや笑いが使える、としています。OpenAIのRealtime APIや、GPT-Live形式と互換があると書かれています。4B版は、24GBクラスのGPU（実使用は約21GB）か、16GB以上のMac（約11GB）で動く、とのことです。ただし4B版はツール呼び出しに対応していない、とも注記されています。\n\nリポジトリが掲げるベンチマークの数字は、プロジェクト自身の主張で、私は独立した追試までは見ていません。Realtime APIと互換なので、手元で音声エージェントを試すときの入れ替え先になり得ます。一方で、自然な声のクローンが手元でも動かせるので、電話でのなりすましへの対策は一段と大事になる、と私は見ています。",
+    "followUps": []
+  },
+  {
+    "id": "2127681609818046714",
+    "cardId": "r38_453",
+    "datetime": "2026-12-01T21:55:00+09:00",
+    "postedAt": "2026-12-01T17:30:00+09:00",
+    "source": "likes",
+    "title": "Microsoft 365 Copilotの新機能「Autopilot」は、クラウド上で常に動く自分専用のエージェントです。",
+    "summary": "Microsoft 365（@MSOfficeJP）の紹介。名前や役割を決めると、指示を待たずにフォローアップや定期的な仕事を進める。いまはFrontierのプレビューで、当初は条件を満たす米国の顧客に限られる。",
+    "tweetId": "2127681609818046714",
+    "tweetIds": [
+      "2127681609818046714"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/MSOfficeJP/status/2127681609818046714",
+    "author": {
+      "handle": "MSOfficeJP",
+      "name": "Microsoft 365"
+    },
+    "via": null,
+    "text": "⋱新機能🚀⋰\n◤Autopilot◢\n\n常時稼働するパーソナル エージェント👤\n名前や役割を設定すれば、仕事の進め方を学習し、指示を待たずにチームメイトとして作業を進めます。\nフォローアップや定期的な業務を実行し、数日から数週間にわたる作業も自律的に進行🔥\n\n▼機能の詳細はコメント欄から",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYb9dttWUAAzHec.jpg"
+      }
+    ],
+    "deepDive": "#Microsoft 365 Copilotの新機能「Autopilot」は、クラウド上で常に動く自分専用のエージェントです。\nいいねから、Microsoft 365（@MSOfficeJP）の[投稿](https://x.com/MSOfficeJP/status/2127681609818046714)（12/1 17:30、日本時間）です。Microsoft 365 Copilotの新機能「Autopilot」は、クラウド上で常に動く、自分専用のエージェントです。名前や役割、見た目を決めると、指示を待たずにフォローアップや定期的な仕事、何日〜何週間かかる案件を進められる、としています。11/17に、MicrosoftのOmar Shahineさんが[Tech Community](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/autopilot-meet-your-trusted-personal-teammate/4572611)で説明しており、公式の[概要](https://learn.microsoft.com/en-us/copilot/autopilot/overview)もあります。\n\nAutopilotには、専用の職場ID・メモリ・作業スペース・リモートのコンピュータがあります。クラウドで動くので、ノートPCを閉じていても作業を続けられます。Teamsの1対1チャットやメールでやり取りでき、公式の例では、同僚が予定の調整を直接頼んだり、グループチャットに呼び出したりできます。出張のフライトやホテルを比べ、本人が承認してから予約する、という流れも書かれています。\n\nいまはFrontierプログラムのプレビューです。[要件の公式ページ](https://learn.microsoft.com/en-us/copilot/autopilot/requirements)によると、初期状態はオフで、管理者がライセンスし、従量課金（Copilot Credits）の支出ポリシーを設定し、有効化する必要があります。提供は当初、条件を満たす米国の顧客に限られる、と明記されています。日本のテナントでは、現時点では使えない可能性が高いです。\n\n権限まわりで、公式ドキュメントには次のように書かれています。独自のIDを持ちますが、すべての操作がこのIDで行われるわけではなく、一部は本人の権限でメールや予定などを扱います（[FAQ](https://learn.microsoft.com/en-us/copilot/autopilot/faq)）。各手順ごとに聞かれるわけではなく、送信・共有・削除・変更の前に依頼内容との自動照合が入り、一致すれば実行され、一致しなければ承認カードが来る、とのことです。メモリはこのリリースではオフにできず、Microsoft 365 Copilotの個人設定はAutopilotには効きません（[メモリの説明](https://learn.microsoft.com/en-us/copilot/autopilot/memory)）。プレビュー中は、プロンプト向けの情報漏洩対策（DLP）に制限があり、作ったファイルが元の秘密度ラベルを引き継ぐとは限らない、アクティビティ表示は完全な監査記録を保証しない、ともあります。\n\n自分のIDを持つエージェントに、本人の権限をどこまで渡すか、という論点を、Microsoftが企業向けの制限つきで具体化した、と私は見ています。",
+    "followUps": []
+  },
+  {
     "id": "2127722637371806125",
     "cardId": "r38_452",
     "datetime": "2026-12-01T20:51:00+09:00",
@@ -1952,7 +2243,17 @@
     "text": "Trending repository of the day 📈\n\nClaude-BugHunter\n\nA Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnera...\n\nLast 24h: 1,219 ⭐\nTotal: 27,862 ⭐️\n[github.com/elementalsouls…](https://github.com/elementalsouls/Claude-BugHunter)",
     "images": [],
     "deepDive": "#Claude Code 向けのスキル集「Claude-BugHunter」が、よく見られているリポジトリとして紹介されています\n**タイムラインから**\n\n**① Claude Code 向けのスキル集「Claude-BugHunter」が、よく見られているリポジトリとして紹介されています**\n[Trending GitHub Repositories（@trending_repos）の投稿](https://x.com/trending_repos/status/2127011780324995139)（11/29 21:08、日本時間）です。Claude Code に入れるスキル集で、バグバウンティや、許可を得た外部のレッドチーム向けだと説明されています。公開された HackerOne の報告 681 件からまとめた脆弱性のパターン（24種類）や、調査・検証・報告の手順が入っている、とあります。Burp と MCP でつなぐこともでき、Claude Code のプラグインとして入れます。作者は README によると Sachin Sharma さんです。[GitHub](https://github.com/elementalsouls/Claude-BugHunter) で公開されていて、ライセンスは MIT です。\n\nいま GitHub API で見ると、スターは 27,911、フォークは 2,901 です。リポジトリは 2026年5月5日に作られ、最終の push は 11/29 13:27（日本時間）でした。投稿の「過去24時間で +1,219 スター」は、このアカウントが出している数字で、私は別に確かめていません。スキル数は README では 85、スラッシュコマンドは 16 です。\n\n[セキュリティポリシー](https://github.com/elementalsouls/Claude-BugHunter/security/policy)によると、対象は自分のものか、書面で許可された資産だけです。社内の Active Directory、侵入後の操作、C2、検知回避は、意図的に含めていない、と書いてあります。\n\n私の見方としては、自分のサービスを出す前の点検に使うなら、その範囲に限るのが前提です。一方で、85 個のスキルをエージェントに読ませることになるので、それ自体がサプライチェーンのリスクになります。ポリシーにも、入れる前に中身を読むこと、特定のコミットに固定すること、とあります。隔離した環境で動かす、というのが安全だと思います。",
-    "followUps": []
+    "followUps": [
+      {
+        "datetime": "2026-12-01T22:54:00+09:00",
+        "clock": "22:54",
+        "title": "",
+        "text": "タイムラインから、Trending GitHub Repositories（@trending_repos、GitHubの人気リポジトリを紹介するアカウント）の[投稿](https://x.com/trending_repos/status/2127751568237998126)（12/1 22:08、日本時間）です。Claude Codeに入れて使う、バグ探しと外部向けレッドチーム用のスキル集[Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)が、その日の注目リポジトリとして流れていました。\n\n作者はSachin Sharmaさん（GitHubのelementalsouls）です。リポジトリの説明では、スキル85個、スラッシュコマンド16個、公開済みの報告からまとめたパターン681件（うち608件は出典付き）を、24の脆弱性の種類に分けて収録している、とあります。HackerOneなどで公開された報告を種類ごとのスキルにまとめ、その上に作業の進め方と、対象範囲を守る心得を重ねる構成です。話題に応じて関連スキルが自動で読み込まれる、とも書かれています。コードはMIT、スキルの方法論や文書などはCC BY 4.0です。\n\n投稿の時点では、直近24時間で約1,590スター、合計約30,916スターとあります。いまGitHubのAPIを見ると、スターは31,039、フォークは3,159です。リポジトリ自体は2026年5月5日からあり、11/30には[MarkTechPost](https://www.marktechpost.com/2026/11/30/elementalsoul-claude-bughunter-bug-bounty-skills-claude-code/)が紹介記事を出しています。精度や誤検知についての、第三者の評価は見つけていません。\n\n使うなら、許可された対象だけ、という前提はリポジトリ自身も書いています。人気のスキル集は、中身を確認せずにエージェントへ読み込ませると、サプライチェーン上のリスクになります。スキルが自動で読み込まれ、外部ツールともつなげる、とあるので、入れるなら中身を見たうえで、検証用の環境に限る方が安全です（ここには私の見方も含みます）。11/29にも、依存関係や付属ツールまわりの修正が入っています。攻撃の知見がエージェント向けに整理されて公開されると、自動でのバグ探しの敷居は下がります。公開しているサービスにとっては、守る側の負担にもなり得ます。",
+        "tweetIds": [
+          "2127751568237998126"
+        ]
+      }
+    ]
   },
   {
     "id": "2126996850704359647",
