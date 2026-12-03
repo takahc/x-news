@@ -1,5 +1,82 @@
 [
   {
+    "id": "2128119493897412664",
+    "cardId": "r38_489",
+    "datetime": "2026-12-02T22:51:00+09:00",
+    "postedAt": "2026-12-02T22:30:00+09:00",
+    "source": "timeline",
+    "title": "Sakana AI が、幾何学的深層学習を一つの枠組みにまとめる「HilbNets」を紹介しています。",
+    "summary": "NeurIPS 2026 の Spotlight 論文。各点に関数を持たせ、位置合わせしてから比べます。論文は arXiv:2605.06395。私の見方あり。",
+    "tweetId": "2128119493897412664",
+    "tweetIds": [
+      "2128119493897412664"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/SakanaAILabs/status/2128119493897412664",
+    "author": {
+      "handle": "SakanaAILabs",
+      "name": "Sakana AI"
+    },
+    "via": null,
+    "text": "HilbNets: A Missing Framework for Geometric Deep Learning\n\n[pub.sakana.ai/hilbnets/](https://pub.sakana.ai/hilbnets/)\n\nOur #NeurIPS2026 Spotlight paper introduces HilbNets, one framework that recovers many existing convolutional architectures as special cases, with convergence and transferability guarantees.\n\nConvolutional learning is due for an update.\n\nClassical convolutional networks build a simple fact about images directly into the architecture: a pixel grid looks the same everywhere. Geometric deep learning carried that idea to graphs, manifolds, and meshes, but each domain needed its own bespoke theory of convolutions.\n\nIn a HilbNet, every point in space can carry an entire function, like a time series or a probability distribution. Our architecture follows a central lesson of *Align, then compare.* Functions at neighboring points can't always be compared directly, so the network learns how to line them up first. Differential geometers call this parallel transport. In a controlled traffic-forecasting experiment, learning the alignment lowered error at every forecast horizon.\n\nGraph convolutional, sheaf, gauge-equivariant and spatio-temporal graph networks are all special cases. If you work in geometric deep learning, you have probably trained a HilbNet already.\nOur main theorem extends a classic 2008 result of Belkin and Niyogi to data made of functions. Under its assumptions, the network you actually run converges to a single continuous model as you sample more points and keep more of each function. It follows that you can train a HilbNet on one sampling of a domain and deploy it on another.\n\nWe see HilbNets as a first step toward geometric deep learning 2.0, a theory that describes the architectures people already use, as well as prescribing new ones. The transformer is the obvious test. Our paper sketches how positional encodings and attention could fit this picture, and we are pursuing this direction.\n\nThis is joint work with collaborators at the University of Pennsylvania, Northeastern University, Harvard University and Brown University.\n\nPaper: [arxiv.org/abs/2605.06395](https://arxiv.org/abs/2605.06395)\nCode: [github.com/clabat9/hilbnet](https://github.com/clabat9/hilbnet) 🐟",
+    "images": [
+      {
+        "type": "video_preview",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2128074250032652289/img/iItU9V9IDptGV5Et.jpg"
+      }
+    ],
+    "deepDive": "#Sakana AI が、幾何学的深層学習を一つの枠組みにまとめる「HilbNets」を紹介しています。\nタイムラインから、Sakana AI（@SakanaAILabs）の[投稿](https://x.com/SakanaAILabs/status/2128119493897412664)（12/2 22:30、日本時間）です。NeurIPS 2026のSpotlight論文として、幾何学的深層学習の畳み込みを一つの枠組みにまとめる「HilbNets」（Hilbert bundle neural networks）を紹介しています。[解説ページ](https://pub.sakana.ai/hilbnets/)もあり、論文は[arXiv](https://arxiv.org/abs/2605.06395)（題は \"Consistent Geometric Deep Learning via Hilbert Bundles and Cellular Sheaves\"）、コードは[clabat9/hilbnet](https://github.com/clabat9/hilbnet)です。\n\n各点にベクトルではなく、時系列や確率分布のような「関数」を持たせます。隣り合う点の関数はそのままでは比べられないので、まず位置合わせ（微分幾何でいう平行移動）を学習してから比べます（「Align, then compare」）。交通量予測の実験では、この位置合わせを学習させると、どの予測期間でも誤差が下がった、と公式の投稿にあります。\n\n理論面では、Belkin–Niyogi（2008年）の結果を関数のデータに拡張しています。サンプル点を増やし、各関数の情報をより残すと、実際に動かすネットワークが一つの連続モデルに収束し、ある標本化で学習したモデルを別の標本化へ移せる、というのが主な定理です。グラフ畳み込み、sheaf、ゲージ同変、時空間グラフといった既存のネットワークは、その特殊ケースとして導ける、としています。Transformerの位置エンコーディングとAttentionをこの枠組みで説明する道筋も描いていますが、対応を精密にするのは今後の課題、という書き方です。\n\n著者は Julian Gouldさん（Sakana AI）、Kartik Tandonさん（ペンシルベニア大学）、Claudio Battiloroさん（ブラウン大学）が同等貢献で、ほかに Tanishq Bhatiaさん（ノースイースタン大学）、Francesca Dominiciさん（ハーバード大学）、Alejandro Ribeiroさん（ペンシルベニア大学）です。公式ページでは 2026年12月発表、とあります。\n\n私の見方では、「ばらばらな手法を、保証付きの一つの理論にまとめる」方向は、モデルの振る舞いを検証しやすくする話にもつながります。",
+    "followUps": []
+  },
+  {
+    "id": "2128111995639472151",
+    "cardId": "r38_488",
+    "datetime": "2026-12-02T22:51:00+09:00",
+    "postedAt": "2026-12-02T22:00:12+09:00",
+    "source": "timeline",
+    "title": "GitHub Copilot CLI の v1.0.119 が、12/2に公開されています。",
+    "summary": "@GHCopilotLog の投稿。セッションの自動再開や、作業ディレクトリの途中変更が目立ちます。同じ時間帯に Copilot SDK の v2.0.6 も出ています。",
+    "tweetId": "2128111995639472151",
+    "tweetIds": [
+      "2128111995639472151"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/GHCopilotLog/status/2128111995639472151",
+    "author": {
+      "handle": "GHCopilotLog",
+      "name": "GitHub Copilot App, CLI, & SDK Log"
+    },
+    "via": null,
+    "text": "🚀✨ Copilot CLI v1.0.119 released!\n\n68 features & enhancements in this release\n\nTop features:\n• Enable Change session directory tool in Settings to move session tools mid-session without reloading project config ✨\n• Auto resume local Copilot CLI sessions in terminals supporting Program Resume Protocol (OSC 7577) 🔄\n• Plugins update now reports changed and up-to-date plugins without reinstalling unchanged ones\n• Press Up recalls prompts submitted or canceled before sending, newest first ⬆️\n• Press Esc closes /settings immediately after saving without waiting for server reconnection\n• /mcp command displays which servers are restarting\n• Recover unsent prompt when /clear or /reset closes session during prompt hook\n• /move preserves uncommitted changes and repository access when Git directory accessed via symlink\n• In offline mode, --model, /clear, and /new work with models provided by custom providers\n• Automatic session resume when background agent fails without new prompt required\n\nEnhancements:\n• Plugin updates avoid redundant installation notices for locally managed plugins\n• Editor shortcut with /restart no longer opens external editor over restarted CLI\n• Shell commands starting with cd properly reflect directory changes for ~-, $_, and previous directory\n• Concise transcript shows tool calls as awaiting approval instead of running\n• Ctrl+C interrupted sub-agent and tool calls now marked as cancelled, not failed, in transcript\n• Prompts and replies stay on own rows after failure due to unavailable model or prompt hook block\n• Workspace MCP servers and tools load reliably after folder trust acceptance during /cd\n• On Windows, pnpm 12 installs and uv tool commands function in sandbox; dotnet builds start without MSBuild timeout\n• Honor nested preferences with snake_case or UPPER_CASE keys in settings.json\n• Signing into MCP servers in another Microsoft Entra tenant now prompts for account selection\n• Mission Control Assisted Permissions incorporates user answers when reviewing actions\n• In ACP mode, CLI reports session mode before control updates on start or resume\n• Copilot Fusion preserves plan or proposal context when reviewing or revising answers\n• Prevent duplicate messages in resumed sessions after disk fills during save\n• ACP-compatible editors display correct mode on session start/resume\n• /settings list editor explains invalid changes and continues saving valid edits\n• Returning to saved trusted folder via /cd reloads MCP servers once as expected\n\nBug fixes:\n• Prevent request failures when Auto selects a model requiring different API endpoint\n• Prevent loss of prompt hooks caused by previous cd directory issues\n• Avoid reporting success with token rejected by MCP server in different Entra tenant\n• Prevent edits/patches corrupting unchanged characters in non-UTF-8 files\n• Prevent duplicate messages after disk full conditions during message saving\n• Prevent external editor from opening unnecessarily on /restart shortcut usage\n• Fix session load reliability after folder trust prompt acceptance\n• Fix pnpm and uv tooling issues in Windows sandbox environment\n• Fix dotnet build start delay caused by MSBuild server timeout\n• Fix corrupt prompt and reply layout after model unavailability or hook block\n• Prevent redundant installation notices for managed local plugins\n• Fix background agent failure recovery without new prompt\n• Fix sub-agent/tool call status reported incorrectly on Ctrl+C interruption\n\nMisc:\n• Install MCP servers that require credentials even when COPILOT_HOME is relative path\n• Updated documentation and inline explanations for settings validation errors\n• Improved tooling support for nested preferences configuration\n• Added clear session mode reporting for ACP-compatible editors\n• Enhanced logging and status reporting for server restarts in /mcp\n• Refined handling of folder trust states for smoother MCP server reloads\n• Improved UX for plugin update reporting and session resumption messages\n\n[github.com/github/copilot…](https://github.com/github/copilot-cli/releases/tag/v1.0.119)\n\n#GitHubCopilotCLI",
+    "images": [],
+    "deepDive": "#GitHub Copilot CLI の v1.0.119 が、12/2に公開されています。\nタイムラインから、GitHub Copilot App, CLI, & SDK Log（@GHCopilotLog、非公式の更新まとめボット）の[投稿](https://x.com/GHCopilotLog/status/2128111995639472151)（12/2 22:00、日本時間）です。GitHub Copilot CLIの[v1.0.119](https://github.com/github/copilot-cli/releases/tag/v1.0.119)が、公式のリリースノートでは12/2 21:49、日本時間に公開されています。\n\n公式の説明から、目立つ変更は次のとおりです。\n\n- セッションの自動再開：Program Resume Protocol（OSC 7577）に対応したターミナルが再起動すると、保存されたローカルセッションが自動で再開されます。バックグラウンドのエージェントが失敗したときも、新しいプロンプトを入れずに自動で再開します。\n- 作業ディレクトリの途中変更：設定で「Change session directory」を有効にすると、エージェントがセッションの途中で、すでにある別のディレクトリへ移れます。プロジェクト設定を読み込み直す必要はありません。\n- 承認待ちの表示：簡潔表示のトランスクリプトで、承認待ちのツール呼び出しが、すでに実行中のように見えなくなりました。\n- Ctrl+Cの扱い：中断したサブエージェントやツール呼び出しは、「失敗」ではなく「キャンセル」と記録されます。\n- 文字化け対策：UTF-8以外のファイルを編集したとき、変更していない文字まで壊れる不具合が直っています。\n- Windows：サンドボックス内で pnpm 12 と uv が動き、dotnet のビルドも、MSBuildサーバーのタイムアウトを待たずに始まる、とあります。\n\n同じ時間帯に、Copilot SDKの[v2.0.6](https://github.com/microsoft/copilot-sdk/releases/tag/v2.0.6)も、公式では12/2 22:07、日本時間に出ています。",
+    "followUps": []
+  },
+  {
+    "id": "2127538363137749121",
+    "cardId": "r38_487",
+    "datetime": "2026-12-02T22:51:00+09:00",
+    "postedAt": "2026-12-01T08:00:48+09:00",
+    "source": "likes",
+    "title": "Anthropic の公式講座が GitHub に上がった、という投稿が、再び広がっています。",
+    "summary": "ismaelさん（@n0tisma）のスペイン語の投稿。リンク先の anthropics/courses は2024年5月作成で、いまはアーカイブ済みです。スターは2万3,557。私の見方あり。",
+    "tweetId": "2127538363137749121",
+    "tweetIds": [
+      "2127538363137749121"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/n0tisma/status/2127538363137749121",
+    "author": {
+      "handle": "n0tisma",
+      "name": "ismael."
+    },
+    "via": null,
+    "text": "ANTHROPIC SUBIÓ SUS CURSOS A GITHUB\n\n[github.com/anthropics/cou…](https://github.com/anthropics/courses)\n\nel manual para sacarle el 100% a Claude, escrito por quienes lo hicieron y totalmente GRATIS",
+    "images": [],
+    "deepDive": "#Anthropic の公式講座が GitHub に上がった、という投稿が、再び広がっています。\nいいねから、ismaelさん（@n0tisma）の[スペイン語の投稿](https://x.com/n0tisma/status/2127538363137749121)（12/1 8:00、日本時間）です。「Anthropicが講座をGitHubに上げた。作った本人たちが書いた、Claudeを使いこなすマニュアルが無料」という内容で、いまはいいね3,968、ブックマーク5,463です。\n\nリンク先の[anthropics/courses](https://github.com/anthropics/courses)は、2024年5月31日 0:40、日本時間に作られた公式の教材リポジトリで、いまはアーカイブ済みです。スターは2万3,577です。新しく公開されたものではなく、少し前のリポジトリが「新着」として再び広がっている例です。最後の更新は2026年8月28日 18:37、日本時間です。\n\nREADMEによると、コースは次の5つです。Anthropic APIの基礎、プロンプトエンジニアリングの対話式チュートリアル、実務向けのプロンプト、プロンプトの評価（Prompt evaluations）、Tool use。教材は費用を抑えるため、Claude 3 Haikuを前提にしていることが多い、と注記があり、モデル周りの記述は古めです。\n\n私の見方では、とくに「Prompt evaluations」と「Tool use」は、いまエージェントを組むときにも基礎として参考になります。ただ、スキルやMCPといった新しい機能は、Anthropicの公式ドキュメントで確認した方が確実です。",
+    "followUps": []
+  },
+  {
     "id": "2128080861333774560",
     "cardId": "r38_486",
     "datetime": "2026-12-02T20:49:00+09:00",
@@ -172,7 +249,17 @@
       }
     ],
     "deepDive": "#ゴリラさんが、O'Reilly の『Agentic Reliability Engineering』を紹介しています。\n[ゴリラさん（@gorilla0513）の投稿](https://x.com/gorilla0513/status/2128050328566456430)（12/2 17:55、日本時間）は、「エージェントのハーネスで自己改善ループをどう回すか考えていたら、この本を知った。ハーネスに限らずシステム開発にも同じ考え方が使えるので、全人類読んだほうがよい」と、O'Reillyの『[Agentic Reliability Engineering](https://www.oreilly.com/library/view/agentic-reliability-engineering/0642572294809/)』を紹介しています。\n\n著者は David Jambor です。O'Reillyのページ（2026年3月時点のアーカイブ）では、2026年11月、中級から上級者向け、とあります。投稿のスクリーンショットでは、表紙に Early Release と表示されていました。目次（当時は「まだ確定ではない」との注記あり）には、「Detect → Reason → Act → Learn」のレジリエンスループ、信頼境界と自律の限界、制御・ガバナンスと意思決定の境界、自己修復システムの失敗モード、などが並んでいます。紹介文では、エージェントによるインシデント対応と学習ループを実装できるようになる、とも書かれています。\n\n私の見方では、「どこまで任せ、どこで止めるか」を先に境界として置く、という整理は、ハーネスに限らず役立ちそうです。",
-    "followUps": []
+    "followUps": [
+      {
+        "datetime": "2026-12-02T22:51:00+09:00",
+        "clock": "22:51",
+        "title": "",
+        "text": "同じいいねから、夕方お伝えしたゴリラさん（@gorilla0513）の『Agentic Reliability Engineering』の[紹介ポスト](https://x.com/gorilla0513/status/2128050328566456430)です。いまはいいね369、ブックマーク376まで伸びています。",
+        "tweetIds": [
+          "2128050328566456430"
+        ]
+      }
+    ]
   },
   {
     "id": "2128023713148969277",
@@ -4048,17 +4135,16 @@
     "summary": "複数のエージェントを並列で動かす Antigravity の /swarm は、1体のときより動きの追跡が難しくなる。ただし「Google の17ページPDF」は、Google の資料ではなさそう。connect24hさんが紹介。",
     "tweetId": "2126472624822006175",
     "tweetIds": [
-      "2126472624822006175",
-      "2126214210988409003"
+      "2126472624822006175"
     ],
-    "quoteTweetId": "2126214210988409003",
+    "quoteTweetId": null,
     "url": "https://x.com/connect24h/status/2126472624822006175",
     "author": {
       "handle": "connect24h",
       "name": "connect24h"
     },
     "via": null,
-    "text": "Grok botと、なにが違うんだ？と見えると思うので整理。\n見た目は確かに「賢いbot＋ハーネス」に見えるけど、中身はかなり違う。\n単体のGrok的なbotや普通のハーネスは、一つの会話の中で順番にツールを叩く形。ログも権限もコンテキストも一箇所に集まるから、CSIRT的にはまだ「監視しやすい」。一方、Gemini 4 Neonの/swarmは名前付きの独立エージェントたちがgit worktreeで隔離されながら並列で動き、共有メッセージボードでやり取りして、Verifierが別でチェックする。コーディネーターは基本コードを書かない。これが公式ドキュメントでも明記されてるポイントだ。\n\nCSIRT目線で言うと、ここが一番効く違い：\n•単体エージェントは「暴走したら即止めやすい」\n•スウォームは「誰が何をどこまでやって、どこでインジェクションが伝播したか」の追跡が急に難しくなる。DeepMind自身の研究でも、エージェントを複数協調させるとプロンプトインジェクションの突破率が上がるケースが報告されてる。\n 結局「見た目が似てる」のは正しい。でもCSIRTが本当に気にするのは「何体のAIが、どんな権限で、どの範囲のコードに手を入れられるか」。単体は「一人の新人」、スウォームは「新人チーム＋会議＋査読者」。会議が増えると、セキュリティ会議も増えるんだよね。\n\n公式の/swarmドキュメントも合わせて見るのがおすすめ： [antigravity.google/docs/swarm/](https://antigravity.google/docs/swarm/)",
+    "text": null,
     "images": [],
     "deepDive": "#複数のエージェントを並列で動かす Antigravity の '/swarm' は、1体のときより、動きの追跡が難しくなります。ただし「Google の17ページPDF」は、Google の資料ではなさそうです。\n**タイムラインから：複数のエージェントを並列で動かす Antigravity の '/swarm' は、1体のときより、動きの追跡が難しくなります。ただし「Google の17ページPDF」は、Google の資料ではなさそうです。**\n[connect24hさんの投稿](https://x.com/connect24h/status/2126472624822006175)（11/28 9:25、日本時間）です。1体のエージェントは、会話の中で順番に動くので、ログも権限も一か所に集まり、監視しやすい、と整理しています。一方、[Antigravity の '/swarm'](https://antigravity.google/docs/swarm/) は、複数の作業役が並列で動き、共有の掲示板でやり取りし、Verifier（検証役）がチェックします。誰がどこまでやったか、インジェクションがどこで伝わったかを追うのが、急に難しくなります。\n\n公式と照らすと、まとめ役が自分では技術的な作業をしないこと、掲示板、Verifier は、そのとおりでした。作業場所は、標準では共有です。同時に編集するときは、まとめ役がそれぞれに作業コピーを渡せる、と書いてあります。「git worktree で隔離するのが標準」とは書かれていません。\n\n引用元の [manaさん（株式会社MakeAI CEO）の投稿](https://x.com/makeai_ceo/status/2126214210988409003) は、「Google が17ページのPDFを公開した」としていますが、実際には [Movezさんの X 記事](https://x.com/0xMovez/status/2125577359269019791) を引用したものでした。Google 公式の資料とは確認できませんでした。",
     "followUps": []
@@ -11499,7 +11585,7 @@
       "name": "デューデリくん"
     },
     "via": null,
-    "text": "従業員1人あたり利益\n\n🇸🇻Tether 52億円 (ステーブルコイン) 🇺🇸Midjourney 約12億円 (画像生成AI・推定) 🇺🇸NVIDIA 4.5億円 (GPU) 🇸🇦サウジアラムコ 2.0億円 (石油) 🇰🇷SKハイニックス 1.4億円 (メモリ)\n🇺🇸Meta 1.2億円 (SNS) 🇺🇸Broadcom 1.1億円 (半導体) 🇺🇸Alphabet 1.1億円 (広告) 🇯🇵INPEX 1.1億円 (石油・ガス開発) 🇺🇸Apple 1.1億円 (スマホ) 🇺🇸Microsoft 9,500万円 (ソフトウェア) 🇯🇵キーエンス 3,500万円 (FAセンサー) 🇯🇵三菱商事 1,200万円 (総合商社) 🇯🇵日立製作所 230万円 (電機)",
+    "text": null,
     "images": [],
     "deepDive": "#社員1人あたりの利益では、Tetherが約52億円です\n[@ddkun_さんの投稿](https://x.com/ddkun_/status/2122190062607888511)へのいいねです。同じ日には、社員1人あたりの売上の投稿もあります（[その投稿](https://x.com/ddkun_/status/2122113837700886690)）。ドルと同じ価値になるように作られた暗号資産USDTを出しているTetherは、2025年の純利益が約100億ドル、社員が約300人と報じられています（[Bloombergの報道のまとめ](https://coinness.com/en/news/1151713)）。1人あたり約3,300万ドルで、1ドル155円で計算すると約51億円です。投稿の「52億円」とほぼ合います。\n\nもうけが大きい理由は、USDTを持っている人に利息を払わずに、預かったお金で買ったアメリカの国債の利息を、ほとんどそのまま受け取れるからです。ただ、2026年の1月〜6月は、持っている金やビットコインの値段が下がって損が出ていて、利益は年によって変わります（[解説](https://tokenalphabet.com/blog/tether-stablecoin-issuer-explained-inside-the-company-behind-usdt)）。ほかの会社の数字は出どころが書かれていないので、確かめられていません。Midjourneyの数字は、投稿でも「推定」になっています。",
     "followUps": []
@@ -30802,13 +30888,13 @@
       "2115368885813981625"
     ],
     "quoteTweetId": null,
-    "url": "https://x.com/Dataibridge_01/status/2115368885813981625",
+    "url": null,
     "author": {
-      "handle": "Dataibridge_01",
+      "handle": null,
       "name": "Dataibridge"
     },
     "via": null,
-    "text": "エージェント開発で「モデルを変えても品質が上がらない」本当の理由と、3年間の現場試行錯誤から辿り着いた「RAGがすべて」という結論。RAGの歴史から実践知まで一気通貫で理解できます。\n ・モデル変更・プロンプト詰め・マルチエージェントなど「10の打ち手」を試して全部失敗した現場のリアルと、最終的にRAGが品質を分けていた理由 ・Naive→Advanced→Modular→AgenticへのRAG進化と、チャンク設計・ハイブリッド検索・コーパス分離・2層評価（検索単体＋E2E）の具体的な判断基準 ・知識の置き場所（指示文/Skill/RAG/API）の分け方、MemoryとRAGの違い、HITLの組み込み方など、本番運用で差がつく設計原則\n 「とりあえずモデルを変える」「プロンプトを足す」前に検索ログを読み、評価データを先に作る習慣が身につく。差し戻しや品質低下の原因を「検索問題」として切り分けられるようになり、エージェントの安定運用に直結します。\n 理論や最新論文の紹介で終わらず、「3年かけて10周回った現場の失敗談」から導き出された実践知が濃いです。\n[speakerdeck.com/akiratameto/sh…](https://speakerdeck.com/akiratameto/shoseki-shuppan-kinen-10-shuukai-tte-ejento-kaihatsu-ha-rag-ga-subetedata-rag-no-rekishi-to-kaihatsu-genba-de-mieta-jissen-chi)",
+    "text": null,
     "images": [],
     "deepDive": "[為藤アキラさんのスライド](https://speakerdeck.com/akiratameto/shoseki-shuppan-kinen-10-shuukai-tte-ejento-kaihatsu-ha-rag-ga-subetedata-rag-no-rekishi-to-kaihatsu-genba-de-mieta-jissen-chi)\n\n3年でモデルの載せ替え、ファインチューニング、MCP、Memoryなど10の打ち手を試した結果、人が差し戻した理由のほとんどは検索の問題だった、という発表です。具体的な助言はこうです。\n- チャンクは512トークン前後にし、20〜30%重ねます。\n- 評価データは、最初に5件、本番前までに30件作ります。\n\n評価30件のうち5件をプロンプトインジェクションなどのセキュリティに充てています。個人の記憶を分けることをセキュリティの境界そのものと位置づけている点は、エージェントに秘密を預けるときの参考になります。なお、引用されている「5.9倍」という数字の出典は確認できませんでした。",
     "followUps": []

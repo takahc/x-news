@@ -1,4 +1,92 @@
 id,datetime,source,author,url,text,summary
+2128119493897412664,2026-12-02T22:51:00+09:00,timeline,SakanaAILabs,https://x.com/SakanaAILabs/status/2128119493897412664,"HilbNets: A Missing Framework for Geometric Deep Learning
+
+[pub.sakana.ai/hilbnets/](https://pub.sakana.ai/hilbnets/)
+
+Our #NeurIPS2026 Spotlight paper introduces HilbNets, one framework that recovers many existing convolutional architectures as special cases, with convergence and transferability guarantees.
+
+Convolutional learning is due for an update.
+
+Classical convolutional networks build a simple fact about images directly into the architecture: a pixel grid looks the same everywhere. Geometric deep learning carried that idea to graphs, manifolds, and meshes, but each domain needed its own bespoke theory of convolutions.
+
+In a HilbNet, every point in space can carry an entire function, like a time series or a probability distribution. Our architecture follows a central lesson of *Align, then compare.* Functions at neighboring points can't always be compared directly, so the network learns how to line them up first. Differential geometers call this parallel transport. In a controlled traffic-forecasting experiment, learning the alignment lowered error at every forecast horizon.
+
+Graph convolutional, sheaf, gauge-equivariant and spatio-temporal graph networks are all special cases. If you work in geometric deep learning, you have probably trained a HilbNet already.
+Our main theorem extends a classic 2008 result of Belkin and Niyogi to data made of functions. Under its assumptions, the network you actually run converges to a single continuous model as you sample more points and keep more of each function. It follows that you can train a HilbNet on one sampling of a domain and deploy it on another.
+
+We see HilbNets as a first step toward geometric deep learning 2.0, a theory that describes the architectures people already use, as well as prescribing new ones. The transformer is the obvious test. Our paper sketches how positional encodings and attention could fit this picture, and we are pursuing this direction.
+
+This is joint work with collaborators at the University of Pennsylvania, Northeastern University, Harvard University and Brown University.
+
+Paper: [arxiv.org/abs/2605.06395](https://arxiv.org/abs/2605.06395)
+Code: [github.com/clabat9/hilbnet](https://github.com/clabat9/hilbnet) 🐟",NeurIPS 2026 の Spotlight 論文。各点に関数を持たせ、位置合わせしてから比べます。論文は arXiv:2605.06395。私の見方あり。
+2128111995639472151,2026-12-02T22:51:00+09:00,timeline,GHCopilotLog,https://x.com/GHCopilotLog/status/2128111995639472151,"🚀✨ Copilot CLI v1.0.119 released!
+
+68 features & enhancements in this release
+
+Top features:
+• Enable Change session directory tool in Settings to move session tools mid-session without reloading project config ✨
+• Auto resume local Copilot CLI sessions in terminals supporting Program Resume Protocol (OSC 7577) 🔄
+• Plugins update now reports changed and up-to-date plugins without reinstalling unchanged ones
+• Press Up recalls prompts submitted or canceled before sending, newest first ⬆️
+• Press Esc closes /settings immediately after saving without waiting for server reconnection
+• /mcp command displays which servers are restarting
+• Recover unsent prompt when /clear or /reset closes session during prompt hook
+• /move preserves uncommitted changes and repository access when Git directory accessed via symlink
+• In offline mode, --model, /clear, and /new work with models provided by custom providers
+• Automatic session resume when background agent fails without new prompt required
+
+Enhancements:
+• Plugin updates avoid redundant installation notices for locally managed plugins
+• Editor shortcut with /restart no longer opens external editor over restarted CLI
+• Shell commands starting with cd properly reflect directory changes for ~-, $_, and previous directory
+• Concise transcript shows tool calls as awaiting approval instead of running
+• Ctrl+C interrupted sub-agent and tool calls now marked as cancelled, not failed, in transcript
+• Prompts and replies stay on own rows after failure due to unavailable model or prompt hook block
+• Workspace MCP servers and tools load reliably after folder trust acceptance during /cd
+• On Windows, pnpm 12 installs and uv tool commands function in sandbox; dotnet builds start without MSBuild timeout
+• Honor nested preferences with snake_case or UPPER_CASE keys in settings.json
+• Signing into MCP servers in another Microsoft Entra tenant now prompts for account selection
+• Mission Control Assisted Permissions incorporates user answers when reviewing actions
+• In ACP mode, CLI reports session mode before control updates on start or resume
+• Copilot Fusion preserves plan or proposal context when reviewing or revising answers
+• Prevent duplicate messages in resumed sessions after disk fills during save
+• ACP-compatible editors display correct mode on session start/resume
+• /settings list editor explains invalid changes and continues saving valid edits
+• Returning to saved trusted folder via /cd reloads MCP servers once as expected
+
+Bug fixes:
+• Prevent request failures when Auto selects a model requiring different API endpoint
+• Prevent loss of prompt hooks caused by previous cd directory issues
+• Avoid reporting success with token rejected by MCP server in different Entra tenant
+• Prevent edits/patches corrupting unchanged characters in non-UTF-8 files
+• Prevent duplicate messages after disk full conditions during message saving
+• Prevent external editor from opening unnecessarily on /restart shortcut usage
+• Fix session load reliability after folder trust prompt acceptance
+• Fix pnpm and uv tooling issues in Windows sandbox environment
+• Fix dotnet build start delay caused by MSBuild server timeout
+• Fix corrupt prompt and reply layout after model unavailability or hook block
+• Prevent redundant installation notices for managed local plugins
+• Fix background agent failure recovery without new prompt
+• Fix sub-agent/tool call status reported incorrectly on Ctrl+C interruption
+
+Misc:
+• Install MCP servers that require credentials even when COPILOT_HOME is relative path
+• Updated documentation and inline explanations for settings validation errors
+• Improved tooling support for nested preferences configuration
+• Added clear session mode reporting for ACP-compatible editors
+• Enhanced logging and status reporting for server restarts in /mcp
+• Refined handling of folder trust states for smoother MCP server reloads
+• Improved UX for plugin update reporting and session resumption messages
+
+[github.com/github/copilot…](https://github.com/github/copilot-cli/releases/tag/v1.0.119)
+
+#GitHubCopilotCLI",@GHCopilotLog の投稿。セッションの自動再開や、作業ディレクトリの途中変更が目立ちます。同じ時間帯に Copilot SDK の v2.0.6 も出ています。
+2127538363137749121,2026-12-02T22:51:00+09:00,likes,n0tisma,https://x.com/n0tisma/status/2127538363137749121,"ANTHROPIC SUBIÓ SUS CURSOS A GITHUB
+
+[github.com/anthropics/cou…](https://github.com/anthropics/courses)
+
+el manual para sacarle el 100% a Claude, escrito por quienes lo hicieron y totalmente GRATIS","ismaelさん（@n0tisma）のスペイン語の投稿。リンク先の anthropics/courses は2024年5月作成で、いまはアーカイブ済みです。スターは2万3,557。私の見方あり。"
 2128080861333774560,2026-12-02T20:49:00+09:00,timeline,nrslib,https://x.com/nrslib/status/2128080861333774560,"明日の準備もできた
 形式手法をプロダクト開発で使う流れを教えちゃる",nrsさん（@nrslib）。12/3 18:30 から大手町とオンライン。自作ハーネス TAKT と実プロダクトの事例。私の見方あり。
 2128080445510422893,2026-12-02T20:49:00+09:00,timeline,taishiyade,https://x.com/taishiyade/status/2128080445510422893,"Muse Charm、VPNで米国セットしてポチってShiptoとか経由で個人輸入すれば使えると思いきや、日本の回線に切り替えられなかったら使えない？
@@ -837,16 +925,7 @@ Musecharm 300ドル
 M5Stack          50ドル
 今のうちに買い占めとけば転売できる説あるか？",さじこさんが、報道されている Muse Charm（300ドル）と、自分で Muse につないだ M5Stack（50ドル）を比べている。
 2126477025942843768,2026-11-28T09:53:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2126477025942843768,これいいな。帰ったら常設の弁当箱PCにAntigravity入れてみよう。agyしか使ってなかっし、そろそろ触ってみても良いかも。,Antigravity の Remote Control は Google 公式の機能。スマホから操作できるということは、同じ Google アカウントが、起動中の手元のパソコンへの入口になる。以前お伝えしたリモートエージェント（r34_1）とは別。connect24hさんと sora_bizさんの投稿。
-2126472624822006175,2026-11-28T09:53:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2126472624822006175,"Grok botと、なにが違うんだ？と見えると思うので整理。
-見た目は確かに「賢いbot＋ハーネス」に見えるけど、中身はかなり違う。
-単体のGrok的なbotや普通のハーネスは、一つの会話の中で順番にツールを叩く形。ログも権限もコンテキストも一箇所に集まるから、CSIRT的にはまだ「監視しやすい」。一方、Gemini 4 Neonの/swarmは名前付きの独立エージェントたちがgit worktreeで隔離されながら並列で動き、共有メッセージボードでやり取りして、Verifierが別でチェックする。コーディネーターは基本コードを書かない。これが公式ドキュメントでも明記されてるポイントだ。
-
-CSIRT目線で言うと、ここが一番効く違い：
-•単体エージェントは「暴走したら即止めやすい」
-•スウォームは「誰が何をどこまでやって、どこでインジェクションが伝播したか」の追跡が急に難しくなる。DeepMind自身の研究でも、エージェントを複数協調させるとプロンプトインジェクションの突破率が上がるケースが報告されてる。
- 結局「見た目が似てる」のは正しい。でもCSIRTが本当に気にするのは「何体のAIが、どんな権限で、どの範囲のコードに手を入れられるか」。単体は「一人の新人」、スウォームは「新人チーム＋会議＋査読者」。会議が増えると、セキュリティ会議も増えるんだよね。
-
-公式の/swarmドキュメントも合わせて見るのがおすすめ： [antigravity.google/docs/swarm/](https://antigravity.google/docs/swarm/)",複数のエージェントを並列で動かす Antigravity の /swarm は、1体のときより動きの追跡が難しくなる。ただし「Google の17ページPDF」は、Google の資料ではなさそう。connect24hさんが紹介。
+2126472624822006175,2026-11-28T09:53:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2126472624822006175,,複数のエージェントを並列で動かす Antigravity の /swarm は、1体のときより動きの追跡が難しくなる。ただし「Google の17ページPDF」は、Google の資料ではなさそう。connect24hさんが紹介。
 2126425083334070457,2026-11-28T09:53:00+09:00,likes,GithubProjects,https://x.com/GithubProjects/status/2126425083334070457,"phone-harness lets Claude Code or Codex operate a real iPhone or Android, so it can amaze you.
 Explore it here:
 [osp.fyi/phone-harness](https://osp.fyi/phone-harness)",エージェントに本物のスマホを操作させるツール phone-harness（phone-harness/phone-harness、MIT、Python）。GitHub Projects Communityさんが紹介（公式ではなく UNOFFICIAL）。初期設定のままだと、タスクの中身が外部に送られる。
@@ -2687,10 +2766,7 @@ RAGの改善を速く回すための評価基盤
 [speakerdeck.com/yosukeyoshida/…](https://speakerdeck.com/yosukeyoshida/slides) #AI社会実装Night",答えを見る前に必識の事実を決め、1文ずつ採点する。A/A比較でぶれを測る。モデル変更で81問点が下がったが、人が読むと本当の誤りは約3割。投票で新しいモデルを採用。
 2122216802965192766,2026-11-16T23:10:00+09:00,likes,umiyuki_ai,https://x.com/umiyuki_ai/status/2122216802965192766,Anthropic、日本をClaude非先進国に認定,Economic Indexで、利用割合を働く年齢人口の割合で割った値は1.91。Claudeだけの数字で、ChatGPTやCopilotは含まない。順位はどのAIを選んだかを表す面が大きい（私の推測）。
 2122202125229060376,2026-11-16T23:10:00+09:00,likes,GOROman,https://x.com/GOROman/status/2122202125229060376,ツールチェンジャーじゃんw,1枚の台の上で2台のヘッドが交代する。GOROmanさんはツールチェンジャーに見立てた。形はClaudeが作った。動きの合わせ方は不明。
-2122190062607888511,2026-11-16T23:10:00+09:00,likes,ddkun_,https://x.com/ddkun_/status/2122190062607888511,"従業員1人あたり利益
-
-🇸🇻Tether 52億円 (ステーブルコイン) 🇺🇸Midjourney 約12億円 (画像生成AI・推定) 🇺🇸NVIDIA 4.5億円 (GPU) 🇸🇦サウジアラムコ 2.0億円 (石油) 🇰🇷SKハイニックス 1.4億円 (メモリ)
-🇺🇸Meta 1.2億円 (SNS) 🇺🇸Broadcom 1.1億円 (半導体) 🇺🇸Alphabet 1.1億円 (広告) 🇯🇵INPEX 1.1億円 (石油・ガス開発) 🇺🇸Apple 1.1億円 (スマホ) 🇺🇸Microsoft 9,500万円 (ソフトウェア) 🇯🇵キーエンス 3,500万円 (FAセンサー) 🇯🇵三菱商事 1,200万円 (総合商社) 🇯🇵日立製作所 230万円 (電機)",2025年の純利益約100億ドル、社員約300人。USDTに利息を払わず、国債の利息を受け取るため。2026年前半は金とビットコインで損。ほかの会社の数字は未確認。
+2122190062607888511,2026-11-16T23:10:00+09:00,likes,ddkun_,https://x.com/ddkun_/status/2122190062607888511,,2025年の純利益約100億ドル、社員約300人。USDTに利息を払わず、国債の利息を受け取るため。2026年前半は金とビットコインで損。ほかの会社の数字は未確認。
 2122092312344092791,2026-11-16T23:10:00+09:00,likes,QPS_5595,https://x.com/QPS_5595/status/2122092312344092791,"ティアフォーのAutoware
 使って開発する会社、世界中で
 どんどん出てきそうだよなぁ
@@ -5688,11 +5764,7 @@ Solves a huge number of problems. From not having teams stuck on old model versi
 [github.com/google/adk-rec…](https://github.com/google/adk-recipes)",旧名のgoogle/adk-samplesから転送されていて、リポジトリIDも同じでした。
 2115459123328553137,2026-10-29T08:09:00+09:00,likes,pc_watch,https://x.com/pc_watch/status/2115459123328553137,Amazon「Alexa+」国内提供開始。プライム会員は追加料金なしで使える [pc.watch.impress.co.jp/docs/news/2152…](https://pc.watch.impress.co.jp/docs/news/2152025.html),
 2115412082594361476,2026-10-29T08:09:00+09:00,likes,nekorobi_aws,https://x.com/nekorobi_aws/status/2115412082594361476,qiitaのアップロード制限に引っかかったのでXで記事書いてみました [x.com/i/article/2115…](https://x.com/i/article/2115304904998989824),
-2115368885813981625,2026-10-29T08:09:00+09:00,likes,Dataibridge_01,https://x.com/Dataibridge_01/status/2115368885813981625,"エージェント開発で「モデルを変えても品質が上がらない」本当の理由と、3年間の現場試行錯誤から辿り着いた「RAGがすべて」という結論。RAGの歴史から実践知まで一気通貫で理解できます。
- ・モデル変更・プロンプト詰め・マルチエージェントなど「10の打ち手」を試して全部失敗した現場のリアルと、最終的にRAGが品質を分けていた理由 ・Naive→Advanced→Modular→AgenticへのRAG進化と、チャンク設計・ハイブリッド検索・コーパス分離・2層評価（検索単体＋E2E）の具体的な判断基準 ・知識の置き場所（指示文/Skill/RAG/API）の分け方、MemoryとRAGの違い、HITLの組み込み方など、本番運用で差がつく設計原則
- 「とりあえずモデルを変える」「プロンプトを足す」前に検索ログを読み、評価データを先に作る習慣が身につく。差し戻しや品質低下の原因を「検索問題」として切り分けられるようになり、エージェントの安定運用に直結します。
- 理論や最新論文の紹介で終わらず、「3年かけて10周回った現場の失敗談」から導き出された実践知が濃いです。
-[speakerdeck.com/akiratameto/sh…](https://speakerdeck.com/akiratameto/shoseki-shuppan-kinen-10-shuukai-tte-ejento-kaihatsu-ha-rag-ga-subetedata-rag-no-rekishi-to-kaihatsu-genba-de-mieta-jissen-chi)",
+2115368885813981625,2026-10-29T08:09:00+09:00,likes,Dataibridge,,,
 2115266329863401873,2026-10-29T08:09:00+09:00,likes,tan_go238,https://x.com/tan_go238/status/2115266329863401873,"エンジニアにコンサルの教育をしてFDEとして育てるのは人によっては結構気合いが必要だと思っていて、次のような基本的なことから話さないといけない。
 
 ・一人で抱え込まず、まずは話を聞いてみましょう
