@@ -1,4 +1,227 @@
 id,datetime,source,author,url,text,summary
+2128641156506624234,2026-12-04T09:49:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2128641156506624234,"未開封のメールも、Copilotの回答に使われることがある。
+Cato AI Labsの「ReLeak」は、Microsoft 365 Copilotへの普段どおりの質問をきっかけに、社内メールの機密情報が外部へ流出し得ることを示した実証。仕掛けのあるメールを受信者が開く必要はなかった。
+3経路のうち、ファイルを介した実験では、チャットを閉じてから1〜8分後に外部への通信が届いたとCato AI Labsは説明している。
+Copilotの設計レビューでは、回答を返した後に発生する外部通信までが確認範囲だ。
+
+[bleepingcomputer.com/news/security/…](https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/)",connect24hさん。Cato AI Labs の発表。外へ出す経路は3つで、Microsoft 側では修正済み、とのこと。
+2128635516874850571,2026-12-04T08:50:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2128635516874850571,"ローカルMCPは、AIへの指示を待たずに動ける。
+GitHubの偽MCPサーバーの話で引っかかるのは、起動時の権限。ClaudeやCursorから使う外部MCPを手元で起動すると、そのプロセスに与えた権限次第で、業務ファイルや環境変数にもアクセスできる。
+CSIRT目線でこの件を読むなら、焦点はどのコードがどの権限で起動したか。外部MCPの導入審査では、配布元と起動時の権限がセットになる。
+
+[thehackernews.com/2026/12/fake-m…](https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html)",connect24hさん。ローカルの MCP は入れた人の権限で動く。配布元を確かめる方が安全、とのこと。
+2128635341385199979,2026-12-04T08:50:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2128635341385199979,"会員サイトの負荷対策が、個人情報の誤表示につながった。
+ケーズデンキでは、アクセス集中対策のキャッシュ設定の誤りで、ログイン後に別の会員の個人情報が表示された。誤表示は最大317件。アプリや通販に加え、出張修理のWeb受付にも及んだ。
+Dynabookの「保守パック Web」では、約23万件の顧客情報に漏えいの可能性があり、担当者情報やログインID・パスワードも対象に含まれる。徳島県那賀町では、職員が同僚45人のアカウントに不正ログインし、約3年4か月にわたり給与明細など96文書を閲覧・ダウンロードした。
+CSIRTの影響調査で追うのは、誰の情報が、どの経路で、誰に見える状態だったか。
+
+[scan.netsecurity.ne.jp/article/2026/1…](https://scan.netsecurity.ne.jp/article/2026/12/03/56957.html)",connect24hさん。ほかに法人向け保守パックへの不正アクセスなどの案内。
+2128621163396088106,2026-12-04T07:51:00+09:00,timeline,ClaudeDevs,https://x.com/ClaudeDevs/status/2128621163396088106,"The Anthropic Terraform provider is now in public beta.
+
+Define Claude Managed Agents, workspaces, and members as code, version them with the rest of your infrastructure, and review each change with terraform plan.
+
+Set 'anthropics/anthropic' as a provider to try it.",ClaudeDevs。誰がいつ権限を広げたかを Git の履歴で追えるのが大きい、との見方。
+2128554320027066723,2026-12-04T07:51:00+09:00,timeline,claudeai,https://x.com/claudeai/status/2128554320027066723,"Personal Finance in Claude has now rolled out in beta to 100% of Pro, Max, and Ultra users in the US.",Claude 公式（@claudeai）。銀行口座をつないでお金の相談ができる。本文末尾は、起こし側の記録が途中で切れている。
+2128551052429635794,2026-12-04T07:51:00+09:00,timeline,OpenAI,https://x.com/OpenAI/status/2128551052429635794,"Measuring alignment is difficult. We want to know whether models will behave as intended across far more situations than we can ever test.
+
+At OpenAI, we combine evaluations on fixed tasks, monitoring during training and internal deployment, and adversarial auditing to elicit failures. Each method has limitations, but together they provide stronger evidence for assessing misalignment risk and deciding when and how to release new models.
+
+As model capabilities advance, evidence of alignment from one generation may no longer be enough for the next. We continue to invest in research to develop more reliable ways to measure alignment.
+
+[openai.com/index/how-we-m…](https://openai.com/index/how-we-measure-alignment/)",12/3付の How we measure alignment。先に触れた権限の守りにもつながる、という見方。
+2128499881073627376,2026-12-04T07:51:00+09:00,likes,mmskats,https://x.com/mmskats/status/2128499881073627376,"Copilot Fusion Live Monitor （私もつくったｗ）
+terra が使われたり、Solが使われたり
+#ghcug  #GitHubCopilot  #VSCODE",やまぱん！さん（@mmskats）。私の見方あり。
+2128481883524837709,2026-12-03T22:47:00+09:00,timeline,SakanaAILabs,https://x.com/SakanaAILabs/status/2128481883524837709,"Excited to share ""From Worst Case to Practical Case: Automated Discovery of Faster Algorithms for Least Squares""
+
+Blog: [pub.sakana.ai/auto-disco-ls/](https://pub.sakana.ai/auto-disco-ls/)
+
+Classical algorithms are designed for worst case inputs, which rarely show up in practice. We use LLMs to find faster ones tailored to the problems you have.
+
+Least squares, the math behind fitting a model to data, goes back to Gauss, who used it in 1795 to predict the orbits of celestial bodies. Today it is used everywhere from particle physics to economics, and decades of work have gone into designing algorithms and software that reach high accuracy on every possible input. Yet most people solve the same kind of problem again and again, and only need an answer that is accurate enough.
+
+In our work, we instead search for the fastest algorithm for a given family of problems at a given accuracy. Using ShinkaEvolve, LLMs repeatedly rewrite an algorithm's code, and each candidate that passes an accuracy check is scored by how fast it actually runs. Timings on a real machine are noisy, so the evaluation is designed to reward faster algorithms, not lucky measurements.
+
+The discovered algorithms match or beat strong baselines on every task we tried, with both synthetic matrices and real data. On a million-row regression problem from particle physics, they are up to 2x faster than the best baseline, with an even greater improvement against the default solvers in scientific computing libraries (e.g. SciPy, PyTorch). None of them is a black box: each is a short Python program that can be analyzed to gain further insights. For example, the algorithm discovered in one of our experiments even contains a new stopping rule for its iterative solver, which we later proved guarantees the target accuracy on every input.
+
+Our method is designed to be easy to use for practitioners in any field. You don't need to be an expert in numerical linear algebra: you provide examples of your problems and the accuracy you need, and the search does the rest. It runs once, typically overnight on a single workstation, and every solve after that is faster.
+
+Paper: [arxiv.org/abs/2611.40024](https://arxiv.org/abs/2611.40024)
+Code: [github.com/SakanaAI/AutoD…](https://github.com/SakanaAI/AutoDiscoLS) 🐟",計時のノイズに騙されない評価の作り方が、AIに自分のコードを最適化させるときにも使える、という見方。
+2128462996833976427,2026-12-03T21:47:00+09:00,timeline,ash_djshu,https://x.com/ash_djshu/status/2128462996833976427,やばい、GrokBotに登録頼んだら本名で登録されてるw,金色のアッシュさん（@ash_djshu）。
+2128441363465478326,2026-12-03T19:52:00+09:00,timeline,helloyuki_,https://x.com/helloyuki_/status/2128441363465478326,"ビットセットの実装を通じ、Rustのコードベースにそのまま証明を書けるVerusと、Leanを比較した記事。Verusは近い将来の証明指向プログラミングを、Leanは遠い未来を表現しているようだというまとめはそうかもと思わされた。
+
+Proof-Oriented Programming in Verus vs. Lean
+[willcrichton.net/notes/verus-le…](https://willcrichton.net/notes/verus-lean-bitset/)",yukiさん（@helloyuki_）が Will Crichtonさんの記事を紹介。私の見方あり。
+2128411621987111288,2026-12-03T18:50:00+09:00,timeline,cyber_forecast,https://x.com/cyber_forecast/status/2128411621987111288,"【注意喚起】
+2026年12月3日、不正アプリのインストールへ誘導するフィッシングメールの報告を受けているとして、フィッシング対策協議会が注意喚起をしています。ご確認ください。
+[antiphishing.jp](https://www.antiphishing.jp/)",cyber_forecastさん。公式のお知らせと報道で確認。入れず、報告窓口へ連絡するのが安全、とのこと。
+2128408899695128762,2026-12-03T17:50:00+09:00,timeline,UberEng,https://x.com/UberEng/status/2128408899695128762,,Uber Engineering。元投稿は、取得時点では見つからなかった。私の見方あり。
+2128402528241066181,2026-12-03T17:50:00+09:00,timeline,siyukat,https://x.com/siyukat/status/2128402528241066181,"公開プロキシリスト（脆弱なサーバーをまとめた一覧のようなもの）に掲載されたらしくて、サイバー攻撃の踏み台として使おうとする通信が相次いでる
+なお、プロキシとしては機能しない（プロキシに見せかける挙動をする）ので、特に悪用に加担したりはしない",siyukatさん。プロキシのように見える機能を開けたままにしないことが大事、とのこと。
+2128369434654028270,2026-12-03T15:50:00+09:00,timeline,yuki_arano,https://x.com/yuki_arano/status/2128369434654028270,"未解決問題を大きく捉えすぎな気はする
+
+「Issue閉じました！」
+「いや俺が先に閉じたが？」
+
+と言う争いに見える...",新野ユキさん（@yuki_arano）の引用と、計画性のないナノカちゃんさん（@ema_no_waruguti）の投稿。私の見方あり。
+2128363007990518030,2026-12-03T14:50:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2128363007990518030,"コントか？俺ら試されてる？
+
+> 不正ログイン対策サービスに不正アクセス
+
+不正ログイン対策サービスに不正アクセス　AOKIのネット通販で個人情報漏えいか - ITmedia NEWS
+[itmedia.co.jp/news/article/2…](https://www.itmedia.co.jp/news/article/2612/03/2000003677/)",connect24hさん。委託先はダイアモンドヘッド。ほかでも案内が出るかもしれない、というのは私の推測です。
+2128337212819357795,2026-12-03T13:50:00+09:00,timeline,OpenAI,https://x.com/OpenAI/status/2128337212819357795,"Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography:
+
+We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet.
+
+[openai.com/index/joint-st…](https://openai.com/index/joint-statement-post-quantum-cryptography/)",OpenAI公式など。署名は Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracle の8社。このあとに続報あり。
+2128336862041571508,2026-12-03T12:55:00+09:00,timeline,mako_63,https://x.com/mako_63/status/2128336862041571508,"Unitreeの人型ロボットG1の開発用構成にも載る深度カメラのメーカー、RealSenseを米Cognexが約5億ドルで買収しました。Intelからの独立発表から約17か月です。ただ、技術の始まりは2014年。1年半でゼロから育った会社ではありません。
+
+工場の固定カメラは、決まった位置を流れてくる部品を検査しますが、移動するロボットは、自分も対象物も動くなかで、物までの距離や向きを捉えなければならないので、Cognexが手に入れたのは、カメラだけではなく、開発者がロボットに3D視覚を組み込むためのソフトウェアと、その利用基盤です。",吉川真人さん（@mako_63）。検査の大手が Physical AI の「目」の分野へ広がる、という位置づけ。
+2128324322813166068,2026-12-03T12:55:00+09:00,timeline,publickey,https://x.com/publickey/status/2128324322813166068,"野良AIエージェントを許さずAWS、Azure、Google Cloudで稼働するすべてのAIエージェントを自動的に検出、把握する「AWS Continuum for agents」プレビュー公開
+[publickey1.jp/blog/26/aiawsa…](https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html)",Publickey（@publickey）。gated preview。権限を見る手段が足りない、という課題への答え、との位置づけ。
+2128322240899063868,2026-12-03T12:55:00+09:00,timeline,GOROman,https://x.com/GOROman/status/2128322240899063868,深圳行きのホテルの予約をMuseにさせています。,予約や AliExpress での買い物の途中経過。AliExpress の件は、買う前に止まっている、とのこと。
+2128309494904127745,2026-12-03T11:50:00+09:00,timeline,gazlog_blog,https://x.com/gazlog_blog/status/2128309494904127745,"無印のiPhone 18はメモリがiPhone 18eと同じ9GBにとどまる可能性が浮上
+
+DRAMの高騰で12GBへの増量を見送りか
+
+12GB以上が条件のiOS 27のSiri新機能2つはiPhone 17と同じく非対応の見通し
+
+[gazlog.jp/entry/iphone18…](https://gazlog.jp/entry/iphone18-9gb-for-cost-down/)",ギャズログ（@gazlog_blog）。中国のリーカーの情報で、公式発表ではない。仕様も価格も確定ではない、とのこと。
+2128137832745300002,2026-12-03T11:50:00+09:00,likes,mmskats,https://x.com/mmskats/status/2128137832745300002,"盛り上げよう！！！！ #GitHubCopilot
+＞GitHub Copilot Advent Calendar 2026
+[qiita.com/advent-calenda…](https://qiita.com/advent-calendar/2026/github-copilot)
+#Qiitaアドカレ #Qiita",やまぱんさん（@mmskats）。
+2128294069663367597,2026-12-03T10:51:00+09:00,timeline,taishiyade,https://x.com/taishiyade/status/2128294069663367597,"Museクソ、Grok Botが神とかいつも言ってるけど
+いまだにMuse課金してるし、何週間かかかったけどタスクをうまく分散させてMuse活用できるようになってきた
+トークンは大量に消費するけど、難易度の低いタスクはMuseに任せた方がいい
+というか『AI時代のソロプレナーでお金稼ぎたい』
+って人にアドバイスするとしたら
+『トークンあたりの現金返還CVR意識する』と簡単になると思う
+トークン使って課金して遊んでるだけの人が多いけど、仕事である以上、お金は効率良く稼いだ方が良くて
+結局、我々が一番集中しないといけないのは 『100万トークンあたりいくら稼いだか』やと思う
+あと、AIのモデルとか画像生成、動画生成もクレジットとかトークンっていう概念があって、それぞれのプラットフォームで1トークン(クレジット)あたりの金額が違う
+この辺の細かいのをAIに計算させて、どれが一番ちゃんとコスパいいのかも深く考えた方がいいと思う
+トークンとかクレジットって言葉をごまかしてるけど、実際にはトークンっていうのは『お金と時間の塊』やと思ってる
+我々はトークンを購入してるし、トークンを消費するためには時間がかかる
+トークンは使い切らないと無駄になるし、現金をドブに捨ててるのと同じ
+ここ数年、どれだけの現金をドブに捨てたのか計算させると、みんな数十万円から100万円ぐらいはドブに捨ててると思う
+
+お金と時間をかけて手に入れたトークン(クレジット)を数倍の現金に変換して、さらに非同期で働くバッファの時間を最大化させるのが現代の仕事というか、頭を使うべき唯一のところ
+ここのレバレッジのかけ方が、まだ人間のスキルとか思想とか哲学が乗るところ
+人それぞれの特性が現れる念能力みたいなところ
+この能力が、しょぼい人間がAIを使っても、マジでお金も時間もトークンもGPUも水も電力も無駄になるだけ。
+
+AI使って〇〇できるようになりましたみたいな、遊んでばっかりするのもいいけど、結局はビジネスが上手い出口戦略をしっかり持ってる人以外は、AIで稼ぐみたいなのは幻想
+AIは生産性とかアウトプットの量自体は何倍にでもできるけど、結局詳細がない人間がいくら使っても時間とお金が無駄になって終わるだけ
+最新のモデルを試したり遊んだりするのも、長期で見ると無駄
+(AIで遊ぶこと自体が仕事になってる一部の天才やアイドル的な人を除く)",以前は厳しい評価だったが、難易度の低い作業は任せた方がいい、とのこと。数字の裏付けはなく、私の見方あり。
+2128293892059521189,2026-12-03T10:51:00+09:00,timeline,MacopeninSUTABA,https://x.com/MacopeninSUTABA/status/2128293892059521189,"東京大学が公開した「コンピュータシステム概論」が有益。
+
+GitやPythonの基礎から、SSH、データベース、SSL/TLSによる暗号化まで、Webサービスを動かす仕組みを全82本の講義。
+
+用語解説ではなく、ITの知識とその獲得方法そのものを学べる構成。
+
+[ch.u-tokyo.ac.jp/series/?id=Yia…](https://ch.u-tokyo.ac.jp/series/?id=YiaHTyPXKDBy)",かずなりさん（@MacopeninSUTABA）。講師は小林克志さん。公開項目は82本。私の見方あり。
+2128111394927280428,2026-12-03T10:51:00+09:00,likes,osanpo_icochan,https://x.com/osanpo_icochan/status/2128111394927280428,"銀座の中心 たった300円で居座り放題なコワーキングスペース
+
+時代の流れに逆らって公式が長時間滞在を歓迎している神スペース
+新潟のお茶とお菓子付きで何時間居座っても300円！Wi-Fi電源有
+
+1階の新潟ショップで魚沼産コシヒカリおにぎりを買って持ち込むのおすすめ🍙
+
+📍THE NIIGATA(営業日要確認)",かも蔵さん（@osanpo_icochan）。混む可能性はある、というのは私の推測です。
+2127983434375340380,2026-12-03T10:51:00+09:00,likes,otsukaroom,https://x.com/otsukaroom/status/2127983434375340380,Grok Botのグッズかわいいぃぃぃぃ,大束良明さん（@otsukaroom）。ぬいぐるみは25ドル。本文の一部は、起こし側の記録が途中で切れている。
+2127371983826653333,2026-12-03T10:51:00+09:00,likes,kimitsu_net,https://x.com/kimitsu_net/status/2127371983826653333,"自動運転バス無料運行へ　12月から来年2月26日実証　持続可能な公共交通目指す　袖ケ浦市(千葉日報オンライン)
+#Yahooニュース
+[news.yahoo.co.jp/articles/fc526…](https://news.yahoo.co.jp/articles/fc52622c8e3ee69dbeb7723f16999737cc834026?source=sns&dv=sp&mid=other&date=20261130&ctg=loc&bt=tw_up)",きみつネット（@kimitsu_net）が千葉日報の記事を紹介。レベル2で、車両はティアフォーの Minibus 2.2。
+2128289288341332332,2026-12-03T09:50:00+09:00,timeline,taishiyade,https://x.com/taishiyade/status/2128289288341332332,"【悲報】
+Telegram、ついに独自のAIエージェント『Dictator』をリリース
+
+調査、コーディング、プルリク作成、カレンダー調整
+全部Telegram上で動作
+
+Grok BotやOpenAIのdots、MetaのMuseに似た、隔離された専用のコンピューターで動作
+
+クラウド上のコンピューターではなくDictatorは自分のMac上で稼働
+
+現時点では、動作するのはMacのみ
+
+ChatGPTやClaude、ローカルモデルを接続でき、ベータ版を試した人たちによると、Hermes Agent上で動作するらしい
+
+でも、大きなアップデートはこれだけではない。自分のボットやMini Appsを、サーバー代を払わずにTelegramのサーバー上で無料で動かせるようになった
+
+内容すごいし、みんな欲しがってるようなツールやのにCEO、服のサイズピチピチすぎて全くプレゼンが頭に入ってこないの草",Taishiさん（@taishiyade）。Mac上の隔離した Linux VM で Hermes Agent を動かす。私の見方あり。
+2128275305320399293,2026-12-03T09:50:00+09:00,timeline,OpenAI,https://x.com/OpenAI/status/2128275305320399293,"Good news for builders, the teams at OpenAI and SpaceX have worked hard to reach a new agreement that brings OpenAI models, including Astra, to @Build (formerly Cursor).
+
+Together, we've made important technical progress that will allow us to keep our models available in a tool developers use everyday.",OpenAI公式。Premium 以上で他社モデルが使え、Astra の単価は API と同じ。私の見方あり。
+2128259760268931572,2026-12-03T09:50:00+09:00,likes,tegnike,https://x.com/tegnike/status/2128259760268931572,"おおーすごい、日本語かなり自然だ
+実際に話してみたけど、このクオリティが1秒未満で帰ってくるから普通に会話できる",ニケちゃん（@tegnike）が Sundar Pichaiさんの発表を引用。最初の音声は0.39秒、との公式数字。私の見方あり。
+2128254012420202766,2026-12-03T09:50:00+09:00,likes,pierceboggan,https://x.com/pierceboggan/status/2128254012420202766,"The GitHub Copilot app can now generate interactive charts! Adjust chart type, filter, and copy/save the chart when you're ready.",Pierce Bogganさん（@pierceboggan）。機能自体は v1.5.0（11/24）から。私の見方あり。
+2128268869748048081,2026-12-03T08:46:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2128268869748048081,"※CISAページは直接取得できず、米病院協会（AHA）が掲載する保存版の検索収録本文で確認しています。
+
+⸻
+
+攻撃の手口が同じでも、守る側に残された時間は同じではない。
+
+CISAが11月30日、ARTEX、Cairn、PentAGI、HexStrike、Cyber Strike AIなどの「自律型攻撃フレームワーク（AOF）」の悪用について警告。米連邦政府、地方政府、重要インフラで、関連する複数のインシデントを観測・対応したとしている。
+
+CISAの整理は、攻撃手法や狙われる脆弱性が変わるというより、侵入の速度・規模・試される経路が増える、というもの。対策も公開資産の削減、リスク順のパッチ適用、フィッシング耐性MFA、最小権限、ネットワーク分離を挙げている。
+
+CSIRTとして拾いたいのは、初動の準備まで具体的に踏み込んでいる点。
+
+・ログを別のSIEMへ集約し、改ざんから保護する
+・短時間の大量操作、セキュリティツールの無効化、異常な外向き通信を監視する
+・封じ込め操作は事前承認・テストし、実行担当者を決める
+・ディスク、メモリ、サポートバンドルなどを迅速に保全する訓練を行う
+
+自社なら「検知できます」の次に、「誰が、どの権限で、すぐ止められるか」を確認したい。攻撃が速くなるほど、承認待ちや担当者探しが初動を遅らせる。
+
+[cisa.gov/news-events/al…](https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks)⁠",connect24hさん。名前が挙がっているのは ARTEX、Cairn、PentAGI、HexStrike、Cyber Strike AI。私の見方あり。
+2128265526204154096,2026-12-03T08:46:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2128265526204154096,"1時間おきの確認では、十数分の急増に間に合わないことがある。
+PerplexityのArav Srinivasが公表したピーク時の数字は、13分間で約4.8万リクエスト。攻撃者はAmazon Bedrockの認証情報を狙い、自律型AIエージェントを2週間動かした。
+認証情報まわりの監視は、異常が始まってから担当者に通知が届くまでの分数で測る。",connect24hさん。攻撃には OSS「Cairn」が使われたが、Perplexity 側では何も取られていない、とのこと。私の見方あり。
+2128265373028082156,2026-12-03T08:46:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2128265373028082156,"脆弱性対応で修正方針を外すと、AIのパッチも引きずられる。
+1Passwordの研究チームが複雑な脆弱性6件を対象に、Claude Opus 4.8とGPT 5.5のパッチ生成6080試行を分析。完全に修正できたのは26％だった。
+方針を渡さない条件では完全修正率24.7％。誤った修正案を渡すと7.4％まで落ちた。欠陥の内訳には、塞ぎ残しに加えて、意図しない挙動変更もある。
+AIパッチを通す根拠は、元の脆弱性を塞ぎ、既存の挙動を保てたこと。
+
+[itmedia.co.jp/news/article/2…](https://www.itmedia.co.jp/news/article/2612/02/2000003599/)",connect24hさん。1Password の Off-by-1 Labs の論文。見た目は直っても穴が残る例が多い、とのこと。私の見方あり。
+2128254438108528706,2026-12-03T07:51:00+09:00,timeline,raykataoka,https://x.com/raykataoka/status/2128254438108528706,"3つのLLMに話題を決めずに200〜1,000ラウンド会話させると、言い回しは増えても中身は同じところに寄っていったという論文がNature Machine Intelligenceに出ました。
+
+生成の設定やプロンプト、強化学習など13通りの手を試しても多様さは戻らなかったとのこと。
+
+エージェント同士にアイデア出しやレビューをさせるなら、間に検索結果や実データ、テスト結果を入れ続ける作りにしておく必要があるかもですね
+[nature.com/articles/s4225…](https://www.nature.com/articles/s42256-026-01345-2)",片岡さん（@raykataoka）が、Nature Machine Intelligence の「semantic collapse」論文を紹介。私の見方あり。
+2128202276565135507,2026-12-03T07:51:00+09:00,timeline,nikunjyadav89,https://x.com/nikunjyadav89/status/2128202276565135507,"We shipped 54 connectors for Grok @bot in November, and your bots now work alongside you in Microsoft Teams.
+
+Some of the new ones:
+
+Marketing and ads: Google Search Console, Google Analytics, Metricool, vidIQ, Meta Ad Library
+Finance: QuickBooks, PayPal, NetSuite, SAP, FactSet, Expensify
+Data: Databricks Genie, ClickHouse Loom
+Builders: Expo, AWS Context, Graphify, CreateOS
+Sales: Close, Lusha, folk
+Ops: Superhuman, Front, Obsidian, Jobber
+Life: Eight Sleep, Uber
+
+What should we connect next?",laurenさん（@poteto）がリポストした nikunjさんと matt palmerさんの投稿。ルーティンによる自動購入も。私の見方あり。
+2128193948124619259,2026-12-03T07:51:00+09:00,timeline,OpenAI,https://x.com/OpenAI/status/2128193948124619259,"Customers can now run our models inside their own data centers with AWS AI Factories through Amazon Bedrock.
+
+@AWScloud builds and operates the dedicated infrastructure. Inference stays within the customer's security perimeter, and teams can use the same Amazon Bedrock APIs they use in AWS Regions.",OpenAI公式。GPT-6.2 Cyber の話は既出のため、オンプレ提供の部分だけ。日本で使えるかは確認できず。私の見方あり。
+2127928610984243329,2026-12-03T07:51:00+09:00,likes,TANANY_VC,https://x.com/TANANY_VC/status/2127928610984243329,"どういうことだ、凄い
+
+スタンフォードの神経科学者2人が創業した「声を出さずに話せるヘッドホン」を開発するスタートアップTacitが、約146億円の調達を発表
+――――――――――――
+・ヘッドホンのセンサーが、舌、唇、顎の動きを読む
+・声を出さずに口パクだけで、文字やAIへ指示可能
+・数千人から、約9年分の発話データを集めた
+・出荷は2027年秋の予定
+・Amazon、Arm、Qualcomm、Samsungも出資
+――――――――――――
+話声とタイピングのプライバシーを守る
+AIと話す時間が増えるほど、「人前でも静かに話せる」ことの価値は大きくなると語る","田中洸輝さん（@TANANY_VC）が、共同創業者 Tyler Bensterさん（@tbenst）の発表を引用。調達は累計9,350万ドル。私の見方あり。"
 2128119493897412664,2026-12-02T22:51:00+09:00,timeline,SakanaAILabs,https://x.com/SakanaAILabs/status/2128119493897412664,"HilbNets: A Missing Framework for Geometric Deep Learning
 
 [pub.sakana.ai/hilbnets/](https://pub.sakana.ai/hilbnets/)
