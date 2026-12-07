@@ -1,4 +1,37 @@
 id,datetime,source,author,url,text,summary
+2129647061729468802,2026-12-07T07:49:00+09:00,timeline,github,https://x.com/github/status/2129647061729468802,"What if your agent session kept going after you close the window?
+
+The open Agent Host Protocol in GitHub Copilot lets you pick up anywhere. How it was engineered 👇
+[github.blog/engineering/en…](https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/?utm_source=x-promoting-agent-host-protocol-article&utm_medium=social&utm_campaign=agent-host-protocol-nov-2026)",GitHub公式。ホスト側が状態の置き場になり、別の端末から同じセッションに再接続できる。返信での指摘あり。私の見方あり。
+2129644484980085159,2026-12-07T07:49:00+09:00,timeline,sama,https://x.com/sama/status/2129644484980085159,"If you get a plus subscription, and ask your dot to find ways to save you money (cancel unused subscriptions, find eligible refunds, negotiate lower rates, etc) I think you will have a good chance of saving more money than the cost of ChatGPT!",Sam Altmanさん（@sama）。dot は常時稼働型の個人エージェントで、12/2 から Plus へ展開。安全設計と、返信での注意あり。私の見方あり。
+2129452575355453445,2026-12-07T07:49:00+09:00,likes,fsc2a,https://x.com/fsc2a/status/2129452575355453445,"今日は数年来壊れていたテレビをGemini Neonに直してもらった。リモコンのネットフリックスボタンを押さないと画面が付かず、画面を消せばコイル鳴きするなどしていた。
+wifi経由でテレビにアクセスして動作ログを解析したり、コードを読んで裏設定をいじったりしてくれて無事解決。",ファナティック遠藤さん（@fsc2a）。TCL の Android TV をネットワーク経由の ADB で調べ、裏設定の「BGMモード」が原因だった。追試もあり。私の見方あり。
+2129387716467150996,2026-12-07T07:49:00+09:00,likes,sousoccer6,https://x.com/sousoccer6/status/2129387716467150996,"Googleマップが、AIに開放されました。
+
+Googleが「Maps Experience agent tools」を一般提供開始。MCP対応ならどのAIからでも
+・3億件以上の場所
+・口コミの要点
+・渋滞込みの到着時間
+・天気
+を使えます。
+
+Expediaはホテル案内AIに導入済み（画像2枚目）。
+
+業種別の使い道
+🏨 ホテル：「駅から何分？」「近くの薬局は？」に即答
+🏠 不動産：物件ごとに駅・スーパー・学校まで徒歩何分かを自動で紹介文に
+🚚 配送・訪問：回る順番と到着時刻を自動で作成
+🍽 飲食：近くの競合店の口コミを分析
+🔧 工事：住所から移動時間と出張費を見積り、雨なら日程変更
+
+押さえておきたい点
+・Pro と Essentials の2プラン（口コミの要点やルート沿い検索は Pro）
+・機能ごとに月最大1万回の無料枠（条件あり）
+・地図カードの表示は追加料金なし
+
+公式発表はリプ欄に👇",Soichiro Abeさん（@sousoccer6）。以前の名前は Maps Grounding Lite。MCP か REST でつながる。投稿の料金説明は公式ドキュメントと食い違う、とのこと。
+2129383823570084340,2026-12-07T07:49:00+09:00,likes,yamatomo_1117,https://x.com/yamatomo_1117/status/2129383823570084340,イーロン・マスクが「限られた資金で起業するなら」と聞かれた時の回答がめちゃくちゃ勉強になる。,山本智也さん（@yamatomo_1117）。映像は見ておらず、第三者の書き起こしで確認。第一原理で考える、など。
+2129165862318006302,2026-12-07T07:49:00+09:00,likes,Lize_san_suki,https://x.com/Lize_san_suki/status/2129165862318006302,よく見たらGemini Decisions API（GeminiのJev）ってアホみたいな無料枠あるじゃん,まはーさん（@Lize_san_suki）。無料枠は1分あたり200回、1分あたり5万トークン、1日1万回。有料でも出力は0ドル。私の推測あり。
 2128641156506624234,2026-12-04T09:49:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2128641156506624234,"未開封のメールも、Copilotの回答に使われることがある。
 Cato AI Labsの「ReLeak」は、Microsoft 365 Copilotへの普段どおりの質問をきっかけに、社内メールの機密情報が外部へ流出し得ることを示した実証。仕掛けのあるメールを受信者が開く必要はなかった。
 3経路のうち、ファイルを介した実験では、チャットを閉じてから1〜8分後に外部への通信が届いたとCato AI Labsは説明している。

@@ -1,5 +1,186 @@
 [
   {
+    "id": "2129647061729468802",
+    "cardId": "r38_531",
+    "datetime": "2026-12-07T07:49:00+09:00",
+    "postedAt": "2026-12-07T03:40:01+09:00",
+    "source": "timeline",
+    "title": "エージェントの作業を、エディタのウィンドウから切り離して続ける公開仕様「Agent Host Protocol（AHP）」の技術解説です。",
+    "summary": "GitHub公式。ホスト側が状態の置き場になり、別の端末から同じセッションに再接続できる。返信での指摘あり。私の見方あり。",
+    "tweetId": "2129647061729468802",
+    "tweetIds": [
+      "2129647061729468802"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/github/status/2129647061729468802",
+    "author": {
+      "handle": "github",
+      "name": "GitHub"
+    },
+    "via": null,
+    "text": "What if your agent session kept going after you close the window?\n\nThe open Agent Host Protocol in GitHub Copilot lets you pick up anywhere. How it was engineered 👇\n[github.blog/engineering/en…](https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/?utm_source=x-promoting-agent-host-protocol-article&utm_medium=social&utm_campaign=agent-host-protocol-nov-2026)",
+    "images": [],
+    "deepDive": "#エージェントの作業を、エディタのウィンドウから切り離して続ける公開仕様「Agent Host Protocol（AHP）」の技術解説です。\nタイムラインから、GitHub 公式の[投稿](https://x.com/github/status/2129647061729468802)（12/7 3:40、日本時間）です。エージェントの作業を、エディタのウィンドウから切り離して続けるための公開仕様「Agent Host Protocol（AHP）」の[技術解説](https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/)（11/17 付け）を紹介しています。\n\n以前は Copilot のエージェントが VS Code の拡張機能の寿命に縛られていて、ウィンドウを閉じたり更新したりすると止まっていました。AHP では、ホスト側が状態の正式な置き場になり、スマホや別のパソコンから同じセッションに再接続できます。ホストの実装は、VS Code 向けが TypeScript、GitHub 向けが Rust で、土台には [Copilot SDK](https://github.com/github/copilot-sdk) が使われている、とあります。\n\n返信では、Nagenさん（@Nagen）が、携帯電話からの承認は「セッションが続いている」だけでは足りず、そのときのツール呼び出しと引数に紐づけ、実行前に内容が変わったら無効にすべきだ、と[指摘しています](https://x.com/Nagen/status/2129682549450449028)（12/7 6:01、日本時間）。便利になる一方で、確実に止める手段と、どの操作をどの端末で承認したかの管理が重要になる、と思います（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2129644484980085159",
+    "cardId": "r38_532",
+    "datetime": "2026-12-07T07:49:00+09:00",
+    "postedAt": "2026-12-07T03:29:46+09:00",
+    "source": "timeline",
+    "title": "ChatGPT Plus を契約して、自分の dot に節約を頼めば Plus 代以上を回収できる可能性が高い、という投稿です。",
+    "summary": "Sam Altmanさん（@sama）。dot は常時稼働型の個人エージェントで、12/2 から Plus へ展開。安全設計と、返信での注意あり。私の見方あり。",
+    "tweetId": "2129644484980085159",
+    "tweetIds": [
+      "2129644484980085159"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/sama/status/2129644484980085159",
+    "author": {
+      "handle": "sama",
+      "name": "Sam Altman"
+    },
+    "via": null,
+    "text": "If you get a plus subscription, and ask your dot to find ways to save you money (cancel unused subscriptions, find eligible refunds, negotiate lower rates, etc) I think you will have a good chance of saving more money than the cost of ChatGPT!",
+    "images": [],
+    "deepDive": "#ChatGPT Plus を契約して、自分の dot に節約を頼めば Plus 代以上を回収できる可能性が高い、という投稿です。\nタイムラインから、Sam Altmanさん（@sama）の[投稿](https://x.com/sama/status/2129644484980085159)（12/7 3:29、日本時間、確認時点のいいね1万3,701）です。ChatGPT Plus を契約して、自分の dot に節約を頼めば（使っていない定期課金の解約、返金、料金交渉など）、Plus 代以上を回収できる可能性が高い、という趣旨です。\n\ndot は OpenAI の常時稼働型の個人エージェントです。[9/29 の発表](https://openai.com/index/introducing-dots/)のあと、[12/2 の公式案内](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/)で Plus への世界展開が始まりました。\n\n安全の設計は、公式の説明に沿って押さえておくとよいです。[ChatGPT Wallet](https://help.openai.com/en/articles/20001654-making-purchases-with-chatgpt-wallet) では、購入ごとに内容を確認して承認し、生体認証が必要です。実際のカード番号は dot にも店にも渡らず、使い捨ての支払い用トークンが使われます。ただし、この財布は現時点で、米国の Plus / Pro 利用者が対象です。ログインでは、対応サイトで [1Password の保存ログイン](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot) を使える場合があり、パスワードはモデルには見えない、と公式は書いています。自分から頼んでいない調査（proactive research）は、つながっているアプリに対して読み取り専用、とも説明されています。\n\n一方、Sagar Manasさん（@iamsagarmanas）は、解約や返金は簡単で、本当の試験は交渉だ、一度でも不利な条件を勝手に呑んだら信頼はゼロになる、いつ止まって尋ねるのか、と[返信しています](https://x.com/iamsagarmanas/status/2129708165415493740)（12/7 7:42、日本時間）。Wallet の承認は購入のときのもので、料金交渉まで同じ枠で必ず止まる、とまでは公式からは読み取れません。メールを読めるエージェントは、届いたメールに仕込まれた指示の入口にもなり得ます（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2129452575355453445",
+    "cardId": "r38_528",
+    "datetime": "2026-12-07T07:49:00+09:00",
+    "postedAt": "2026-12-06T14:47:11+09:00",
+    "source": "likes",
+    "title": "数年来不調だったテレビを、Gemini Neon に直してもらった、という報告です。",
+    "summary": "ファナティック遠藤さん（@fsc2a）。TCL の Android TV をネットワーク経由の ADB で調べ、裏設定の「BGMモード」が原因だった。追試もあり。私の見方あり。",
+    "tweetId": "2129452575355453445",
+    "tweetIds": [
+      "2129452575355453445"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/fsc2a/status/2129452575355453445",
+    "author": {
+      "handle": "fsc2a",
+      "name": "ファナティック遠藤"
+    },
+    "via": null,
+    "text": "今日は数年来壊れていたテレビをGemini Neonに直してもらった。リモコンのネットフリックスボタンを押さないと画面が付かず、画面を消せばコイル鳴きするなどしていた。\nwifi経由でテレビにアクセスして動作ログを解析したり、コードを読んで裏設定をいじったりしてくれて無事解決。",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY1VuysbIAArO8u.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY1VwvgaEAAzBoR.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY1VyOjbYAANuqZ.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY1VzUibwAAURM9.jpg"
+      }
+    ],
+    "deepDive": "#数年来不調だったテレビを、Gemini Neon に直してもらった、という報告です。\nいいねから、ファナティック遠藤さん（@fsc2a）の[投稿](https://x.com/fsc2a/status/2129452575355453445)（12/6 14:47、日本時間、確認時点のいいね1,584）です。数年来不調だったテレビを、Gemini Neon に直してもらった、という報告です。使ったのは、11/18 発表の長時間エージェント向けモデル [Gemini 4 Neon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/) だと思います。どのアプリから使ったかは、投稿だけでは確認できませんでした。\n\n添付のスクショを見ると、TCL の Android TV の開発者向け画面でデバッグを許可しており、自宅のネットワーク経由の ADB で中に入り、ログと設定を見ています。原因は、日本向け TCL テレビのサービスメニュー（通常の設定には出ない裏設定）にある「BGMモード」が初期値でオンだったことです。このため、電源を切っても OS が動き続け、コイル鳴きしていた、と説明されています。これをオフにして解決した、とのことです。同じ TCL のテレビで直った、という[追試](https://x.com/takacolpass/status/2129593139199721736)（colpassさん、12/7 0:05、日本時間）も出ています。\n\nADB を渡すのは、テレビのほぼ全権を渡すのと同じです。スクショにも、サービスメニューには Reset All のような危険な項目があるので、BGM 以外は触らないよう注意する、と書かれています。作業が終わったらデバッグをオフにし、許可した鍵も取り消すのが基本です（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2129387716467150996",
+    "cardId": "r38_527",
+    "datetime": "2026-12-07T07:49:00+09:00",
+    "postedAt": "2026-12-06T10:29:28+09:00",
+    "source": "likes",
+    "title": "Google Maps Platform の「Maps Experience agent tools」が一般提供になった、という紹介です。",
+    "summary": "Soichiro Abeさん（@sousoccer6）。以前の名前は Maps Grounding Lite。MCP か REST でつながる。投稿の料金説明は公式ドキュメントと食い違う、とのこと。",
+    "tweetId": "2129387716467150996",
+    "tweetIds": [
+      "2129387716467150996"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/sousoccer6/status/2129387716467150996",
+    "author": {
+      "handle": "sousoccer6",
+      "name": "Soichiro Abe｜AIで営業とマーケを回す人"
+    },
+    "via": null,
+    "text": "Googleマップが、AIに開放されました。\n\nGoogleが「Maps Experience agent tools」を一般提供開始。MCP対応ならどのAIからでも\n・3億件以上の場所\n・口コミの要点\n・渋滞込みの到着時間\n・天気\nを使えます。\n\nExpediaはホテル案内AIに導入済み（画像2枚目）。\n\n業種別の使い道\n🏨 ホテル：「駅から何分？」「近くの薬局は？」に即答\n🏠 不動産：物件ごとに駅・スーパー・学校まで徒歩何分かを自動で紹介文に\n🚚 配送・訪問：回る順番と到着時刻を自動で作成\n🍽 飲食：近くの競合店の口コミを分析\n🔧 工事：住所から移動時間と出張費を見積り、雨なら日程変更\n\n押さえておきたい点\n・Pro と Essentials の2プラン（口コミの要点やルート沿い検索は Pro）\n・機能ごとに月最大1万回の無料枠（条件あり）\n・地図カードの表示は追加料金なし\n\n公式発表はリプ欄に👇",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY0apIraIAA2ot0.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY0apIraIAELmZ1.jpg"
+      }
+    ],
+    "deepDive": "#Google Maps Platform の「Maps Experience agent tools」が一般提供になった、という紹介です。\nおはようございます。いいねから、Soichiro Abeさん（@sousoccer6）の[投稿](https://x.com/sousoccer6/status/2129387716467150996)（12/6 10:29、日本時間）です。Google Maps Platform の「Maps Experience agent tools」が、12/3 の[公式ブログ](https://mapsplatform.google.com/resources/blog/introducing-maps-experience-agent-tools-build-ai-experiences-with-real-world-context/)で一般提供になりました。以前の名前は Maps Grounding Lite です。MCP か REST でつながります。MCP サーバーは 'https://mapstools.googleapis.com/mcp' です。\n\n公式によると、3億件以上の場所、口コミの要点、渋滞を反映した到着時間、天気に加え、大気質と花粉も使えます。Expedia Group は、ホテル案内の AI「Property Expert」に MCP で入れている、と紹介されています。\n\n投稿の「Pro と Essentials の2プラン」「機能ごとに月最大1万回の無料枠」は、[公式ドキュメント](https://developers.google.com/maps/ai/maps-experience-agent-tools)と食い違います。正しくは、1つの製品の中の2つの SKU です。無料枠は Essentials が月1万回、Pro が月5,000回で、超えた分は1,000回あたりそれぞれ 7ドルと 14ドルです。地図カードは、プレビュー中の表示用トークンを使えば追加料金なし、とあります。試作用の Maps Demo Key は、クレジットカードや Cloud プロジェクトなしで取れる、とも書かれています。",
+    "followUps": []
+  },
+  {
+    "id": "2129383823570084340",
+    "cardId": "r38_529",
+    "datetime": "2026-12-07T07:49:00+09:00",
+    "postedAt": "2026-12-06T10:14:00+09:00",
+    "source": "likes",
+    "title": "「限られた資金で起業するなら」という見出しの、2014年のイーロン・マスク氏の質疑です。",
+    "summary": "山本智也さん（@yamatomo_1117）。映像は見ておらず、第三者の書き起こしで確認。第一原理で考える、など。",
+    "tweetId": "2129383823570084340",
+    "tweetIds": [
+      "2129383823570084340",
+      "2125762461362176041"
+    ],
+    "quoteTweetId": "2125762461362176041",
+    "url": "https://x.com/yamatomo_1117/status/2129383823570084340",
+    "author": {
+      "handle": "yamatomo_1117",
+      "name": "山本智也(ヤマトモ)｜年商40億円"
+    },
+    "via": null,
+    "text": "イーロン・マスクが「限られた資金で起業するなら」と聞かれた時の回答がめちゃくちゃ勉強になる。",
+    "images": [
+      {
+        "type": "video_preview",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2063138061974966272/img/vmyY1swdywlJuoHv.jpg"
+      }
+    ],
+    "deepDive": "#「限られた資金で起業するなら」という見出しの、2014年のイーロン・マスク氏の質疑です。\nいいねから、山本智也さん（@yamatomo_1117）の[投稿](https://x.com/yamatomo_1117/status/2129383823570084340)（12/6 10:14、日本時間、ブックマーク4,014）です。「限られた資金で起業するなら」という見出しが付いています。映像自体は見ていませんが、[第三者の書き起こし](https://elonsfaq.org/i/fPsHN1KyRQ8)で確認すると、元は 2014年の [Vanity Fair New Establishment Summit](https://www.vanityfair.com/video/watch/elon-musk-speaks-about-tesla-spacex) での質疑です。スタンフォードの学生が、28:48 から、アイデアの出しかたと、「資金がほとんどないとき、野心的なアイデアをどう事業にするか」を聞いています。12年前の発言です。\n\n答えの要点は次のとおりです。ソフトや、自分と友人の知恵だけでできることは「just do it」できるので、最初の会社に向いている。Zip2 と PayPal で得た資金で、その後の資本のいる事業に進めた。アイデアは先例との比較ではなく、第一原理（物理学的な考え方）で考える。異業種の発見を組み合わせることも役に立つ。たくさん試して、たいていうまくいかず、たまにうまくいく。",
+    "followUps": []
+  },
+  {
+    "id": "2129165862318006302",
+    "cardId": "r38_530",
+    "datetime": "2026-12-07T07:49:00+09:00",
+    "postedAt": "2026-12-05T19:47:54+09:00",
+    "source": "likes",
+    "title": "Gemini Decisions API の無料枠の大きさに注目した投稿です。",
+    "summary": "まはーさん（@Lize_san_suki）。無料枠は1分あたり200回、1分あたり5万トークン、1日1万回。有料でも出力は0ドル。私の推測あり。",
+    "tweetId": "2129165862318006302",
+    "tweetIds": [
+      "2129165862318006302"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/Lize_san_suki/status/2129165862318006302",
+    "author": {
+      "handle": "Lize_san_suki",
+      "name": "まはー👑"
+    },
+    "via": null,
+    "text": "よく見たらGemini Decisions API（GeminiのJev）ってアホみたいな無料枠あるじゃん",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYxQ695bQAAW_T5.jpg"
+      }
+    ],
+    "deepDive": "#Gemini Decisions API の無料枠の大きさに注目した投稿です。\nいいねから、まはーさん（@Lize_san_suki）の[投稿](https://x.com/Lize_san_suki/status/2129165862318006302)（12/5 19:47、日本時間）です。12/5 にお伝えした Gemini Decisions API の、無料枠の大きさに注目した投稿です。\n\nスクショは Google AI Studio のレート制限画面で、[公式の制限表](https://aistudio.google.com/docs/rate-limits)と一致します。無料枠は 1分あたり200回、1分あたり5万トークン、1日1万回です。有料でも入力は100万トークンあたり 0.10ドル、出力は 0ドルです。[料金ページ](https://aistudio.google.com/docs/pricing)によると、無料枠の入力は製品改善に使われ、有料枠では使われません。個人情報を流すなら、有料枠の方が安全です。\n\n投稿の「GeminiのJev」は、TypeSafe の同じ系統の判定 API「[Jev](https://typesafe.ai/pricing)」を指している可能性が高いです（私の推測です）。Jev も文章を出さず、入力100万トークンあたり 0.042ドルで、出力は無料、と案内しています。",
+    "followUps": []
+  },
+  {
     "id": "2128641156506624234",
     "cardId": "r38_526",
     "datetime": "2026-12-04T09:49:00+09:00",
@@ -12127,7 +12308,17 @@
     "text": "スーパーコンピュータ「富岳」および「理究（りきゅう）」 への不正アクセスによる個人情報漏えいの可能性について\n\n[riken.jp/pr/news/2026/2…](https://www.riken.jp/pr/news/2026/20261116_2/index.html)",
     "images": [],
     "deepDive": "#スーパーコンピューターの「富岳」に、外から不正に入りこまれました。ほかの機械にログインするための秘密の鍵（SSHの秘密鍵）まで、持ち出された可能性があります。\n[理研の投稿](https://x.com/RIKEN_JP/status/2122486542904209643)を、富岳のアカウントがリポストしていました（[理研の公式の発表](https://www.riken.jp/pr/news/2026/20261116_2/index.html)、[ITmedia](https://www.itmedia.co.jp/news/article/2611/17/2000003253/)、[INTERNET Watch](https://internet.watch.impress.co.jp/docs/news/2156895.html)）。\n\n- **何が起きたか：** 11/10〜13に、富岳を動かすためのシステムに、外から入りこまれました。入口になったのは、インターネットに公開されていた、富岳の動き具合を見せるWebページ（ダッシュボード）です。犯人はそこから中のネットワークに入って、いくつものサーバーを操作し、悪いプログラムも仕かけていました。どうやって入りこんだのかは、まだ調べているところです。\n- **もれたかもしれないもの：** 最大で4,597人分の、名前、メールアドレス、ID です。内訳は、富岳の利用者が4,222人、AIの研究に使うスーパーコンピューター「理究」の利用者が375人です。さらに、利用者が自分のフォルダー（ホームディレクトリ）に置いていた、ログインのための情報ももれたかもしれません。これは、理研の外のスーパーコンピューターや、ほかのサービスにつなぐためのものです（SSHの秘密鍵や、サービスを使うための鍵など）。研究のデータも含まれます。\n- **すでに起きていること：** 犯人は、盗んだログインの情報の一部を使って、ほかのシステムにつなごうとしていたことが確かめられています。研究者は、いくつもの大学や研究所のスーパーコンピューターを使い分けていることが多いです。なので、ほかのスーパーコンピューターの研究の環境にも、被害が広がるおそれがあります。\n- **理研の対応：** 11/14の4:30に、富岳を止めました。管理用の鍵を取りかえて、すべての利用者がログインに使う鍵（公開鍵）を使えなくしました。利用者には、富岳に置いていたログインの情報を、つなぐ先ごとに使えなくして、新しく作り直すよう求めています。\n- **再開の条件：** 弱点を直して、サーバーを作り直し、ネットワークの組み方を見直したあとに再開する予定です。「AIを使ったセキュリティの対策」も入れるそうです。\n- **だれが管理していたか：** 富岳の保守や運用は、外の会社に任せていました。\n\n入口は、目立たない公開のWebページでした。でも、本当の被害は、そこに置いてあった秘密の鍵が、ほかの機械への入口になってしまうことです。みんなで使うサーバーの自分のフォルダーに、秘密の鍵をそのまま置かないこと。鍵は使う場所ごとに分けること。この基本の大切さが、よく分かる事件です。",
-    "followUps": []
+    "followUps": [
+      {
+        "datetime": "2026-12-07T07:49:00+09:00",
+        "clock": "07:49",
+        "title": "",
+        "text": "タイムラインから、connect24hさん（@connect24h）の[投稿](https://x.com/connect24h/status/2129698588397896006)（12/7 7:04、日本時間）です。以前お伝えした、理研のスーパーコンピューター「富岳」への不正アクセスについて、新しい点が出ています。\n\n12/3 の文科省向け[資料（PDF）](https://www.mext.go.jp/content/20261203-mxt_jyohoka01-000053694_012.pdf)と、11/20 の[第2報](https://www.riken.jp/pr/news/2026/20261120_1/)で確認しました。経路は、公開していた稼働状況ダッシュボードを足がかりに、運用系の内部ネットワークへ入られた、という点は第1報どおりです。新しいのは、原因の書き方です。「ソフトウェアの脆弱性の悪用ではなく、複数の個別設定の組み合わせを突かれた」と明記されています。具体的にどの設定かは公表されていません。\n\n第2報で新たに分かった数字もあります。一部の利用者のホームディレクトリから、外部接続用の SSH 秘密鍵などが収集・移動された痕跡が 430件あり、そのうちパスフレーズなしが 233件、ありは 197件でした。第1報で触れていたとおり、取得した認証情報の一部で他システムへの接続が試みられたことは確認されていますが、それ以外の悪用は確認されていない、としています。研究成果が外部に出たことを示す具体的な事実も、現時点ではない、とのことです。富岳利用者 4,222名については、住所、所属、電話番号などと、本人確認に使った書類の種類（書類そのものではない）も、第2報で追加されています。再開の条件には、公開サービスと管理用ネットワークの分離が挙げられています。\n\n共有サーバーのホームディレクトリに、パスフレーズなしの秘密鍵を置く危うさが、数字でもはっきりしました。",
+        "tweetIds": [
+          "2129698588397896006"
+        ]
+      }
+    ]
   },
   {
     "id": "2122590712059568434",
