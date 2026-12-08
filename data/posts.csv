@@ -1,4 +1,18 @@
 id,datetime,source,author,url,text,summary
+2130081010671051226,2026-12-08T08:47:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2130081010671051226,"使っている人要注意ね。めんどいね。
+「署名検証に通った」だけで、次のアップデートを入れていいのか。HashiCorpのCI/CDで、リリースの署名・公開に使う認証情報が流出した疑い。
+
+Aikidoによると、12のリポジトリに不正なブランチが作られ、少なくとも6つのCI/CD環境から認証情報が流出。Vault、Packer、TerraformのAWS・Google・Azureプロバイダーなどが含まれる。Aikidoの調査時点で、改ざんされたリリースの配布は未確認。
+
+自分なら、対象製品の自動更新を一時停止。Terraformは既知のプロバイダーバージョンと .terraform.lock.hcl を維持し、HashiCorpが認証情報のローテーションと復旧を確認するまで新規リリースの採用を保留する。
+
+[aikido.dev/blog/stolen-ha…](https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk)",connect24hさん。12/7 の公式告知 HCSEC-2026-64 と、Aikido の調査。公開済みリリースが侵害された証拠は見つかっていない一方、署名鍵そのものが盗まれていると、署名の検証だけでは安全と言い切れない、とのこと。
+2130080359870353901,2026-12-08T08:47:00+09:00,timeline,taishiyade,https://x.com/taishiyade/status/2130080359870353901,"【地味に革命的に便利なんじゃ？】
+Codexが動画撮影QAプラグイン「Capture」をリリース
+
+アプリを実際に動かして録画し、修正まで済ませて、変更内容を見せるデモ動画をPRに自動で添付
+
+今までQAは人間がやってたけど、VLMが強みのOpenAIらしいアプローチ",Taishiさん（@taishiyade）。元ネタは OpenAI Developers のポスト。公式の説明で確認できるのは映像の編集までで、PR への自動添付までは確認できない、とのこと。
 2129647061729468802,2026-12-07T07:49:00+09:00,timeline,github,https://x.com/github/status/2129647061729468802,"What if your agent session kept going after you close the window?
 
 The open Agent Host Protocol in GitHub Copilot lets you pick up anywhere. How it was engineered 👇

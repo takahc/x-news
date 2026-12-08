@@ -1,5 +1,54 @@
 [
   {
+    "id": "2130081010671051226",
+    "cardId": "r38_533",
+    "datetime": "2026-12-08T08:47:00+09:00",
+    "postedAt": "2026-12-08T08:24:22+09:00",
+    "source": "timeline",
+    "title": "HashiCorp の CI が侵害され、リリースの署名に使う認証情報が流出した疑いがあります。",
+    "summary": "connect24hさん。12/7 の公式告知 HCSEC-2026-64 と、Aikido の調査。公開済みリリースが侵害された証拠は見つかっていない一方、署名鍵そのものが盗まれていると、署名の検証だけでは安全と言い切れない、とのこと。",
+    "tweetId": "2130081010671051226",
+    "tweetIds": [
+      "2130081010671051226"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/connect24h/status/2130081010671051226",
+    "author": {
+      "handle": "connect24h",
+      "name": "connect24h"
+    },
+    "via": null,
+    "text": "使っている人要注意ね。めんどいね。\n「署名検証に通った」だけで、次のアップデートを入れていいのか。HashiCorpのCI/CDで、リリースの署名・公開に使う認証情報が流出した疑い。\n\nAikidoによると、12のリポジトリに不正なブランチが作られ、少なくとも6つのCI/CD環境から認証情報が流出。Vault、Packer、TerraformのAWS・Google・Azureプロバイダーなどが含まれる。Aikidoの調査時点で、改ざんされたリリースの配布は未確認。\n\n自分なら、対象製品の自動更新を一時停止。Terraformは既知のプロバイダーバージョンと .terraform.lock.hcl を維持し、HashiCorpが認証情報のローテーションと復旧を確認するまで新規リリースの採用を保留する。\n\n[aikido.dev/blog/stolen-ha…](https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk)",
+    "images": [],
+    "deepDive": "#HashiCorp の CI が侵害され、リリースの署名に使う認証情報が流出した疑いがあります。\nおはようございます。タイムラインから2件です。\n\n**HashiCorpのCIが侵害され、リリースの署名に使う認証情報が流出した疑い**\n[connect24hさんのポスト](https://x.com/connect24h/status/2130081010671051226)\n\nHashiCorpは12/7付の公式告知（[HCSEC-2026-64](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844)）で、12/5に自社のCI（継続的インテグレーション）システムで不審な活動を見つけたと発表しました。ビルド、署名、配布に使う認証情報への不正アクセスがあったかどうか、公開済みのリリースへの影響があったかどうかを調べている段階です。これまでの調査では、公開済みのコミュニティ版・エンタープライズ版のリリースが侵害された証拠は見つかっていないとしています。一方で念のため、新しいリリースには制限をかけています。\n\n詳しく調べて公開したのはセキュリティ企業のAikidoです（[Aikidoの記事](https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk)）。それによると、HashiCorpのボットアカウント2つが12のリポジトリにブランチを作り、CIの秘密情報を外へ持ち出すためのワークフローを置いていました。対象にはVault、Packer、開発者向けサイト、TerraformのAWS・Google・Azure・HCPプロバイダーなどが含まれます。少なくとも6つのリポジトリのCIから認証情報が外に出たとみていて、その中にはリリースの鍵と、署名サービスSignoreの認証情報が含まれているようです。Aikidoは、これはリリースを作り、署名し、公開するのに必要な一式だと指摘しています。\n\nここが怖いところで、署名鍵そのものが盗まれていると、「署名の検証に通った」ことだけでは安全だと言い切れなくなります。危ないのは、すでに配られている版ではなく、これから出るリリースです。HashiCorpが利用者に勧めているのは、Terraformの依存関係をロックファイルで固定すること、公式の配布経路を使うこと、調査と署名用認証情報の入れ替えが終わるまで自動アップグレードを一時的に止めることです。",
+    "followUps": []
+  },
+  {
+    "id": "2130080359870353901",
+    "cardId": "r38_534",
+    "datetime": "2026-12-08T08:47:00+09:00",
+    "postedAt": "2026-12-08T08:21:47+09:00",
+    "source": "timeline",
+    "title": "Codex に「Capture」プラグインが追加され、アプリを動かした様子を撮って PR にデモ動画を付けられるようになった、という紹介です。",
+    "summary": "Taishiさん（@taishiyade）。元ネタは OpenAI Developers のポスト。公式の説明で確認できるのは映像の編集までで、PR への自動添付までは確認できない、とのこと。",
+    "tweetId": "2130080359870353901",
+    "tweetIds": [
+      "2130080359870353901",
+      "2130036423755780118"
+    ],
+    "quoteTweetId": "2130036423755780118",
+    "url": "https://x.com/taishiyade/status/2130080359870353901",
+    "author": {
+      "handle": "taishiyade",
+      "name": "Taishi | AI Language Learning App 🧞‍♂️"
+    },
+    "via": null,
+    "text": "【地味に革命的に便利なんじゃ？】\nCodexが動画撮影QAプラグイン「Capture」をリリース\n\nアプリを実際に動かして録画し、修正まで済ませて、変更内容を見せるデモ動画をPRに自動で添付\n\n今までQAは人間がやってたけど、VLMが強みのOpenAIらしいアプローチ",
+    "images": [],
+    "deepDive": "#Codex に「Capture」プラグインが追加され、アプリを動かした様子を撮って PR にデモ動画を付けられるようになった、という紹介です。\n**Codexに「Capture」プラグインが追加され、アプリを動かした様子を撮ってPRにデモ動画を付けられるように**\n[Taishiさんのポスト](https://x.com/taishiyade/status/2130080359870353901)（元ネタは[OpenAI Developersのポスト](https://x.com/openaidevs/status/2130036423755780118)）\n\nCaptureは、Codexのオプションのプラグインです。会話で '@Capture' を呼んで頼むと、動いているアプリのスクリーンショット、変更前後の比較、操作の流れを見せる短い動画を撮ってくれます。字幕やハイライトも付けられます。OpenAI Developersは、撮った映像を編集して、レビューする人やチームに渡せるデモにできる、と書いています。見た目が変わるプルリクエストを開いたあとに、Codexのほうから撮影を提案してくることもあります。\n\n入れる場所は、ChatGPTデスクトップアプリのCodexにあるPluginsです。Enterpriseのワークスペースでは、管理者が許可するまで入れられません。\n\n公式ヘルプは、共有する前にスクリーンショットや動画の全体を見て、認証情報や個人データが映っていないか確かめるよう求めています。必要なら切り抜きやマスクをしてください、とも書いています。添付リンクは非公開リポジトリの外からも見られる場合がある、という注意もあります。テスト用のデータを使い、映したくないものは閉じておくのが前提です（[OpenAIのヘルプ](https://help.openai.com/en/articles/20001731-capturing-screenshots-and-videos-in-codex)）。\n\nTaishiさんは「修正まで済ませて、デモ動画をPRに自動で添付」と書いています。ただ、公式の説明で確認できるのは映像の編集までです。撮ったものを付ける前に、手元で確認する流れも用意されています。",
+    "followUps": []
+  },
+  {
     "id": "2129647061729468802",
     "cardId": "r38_531",
     "datetime": "2026-12-07T07:49:00+09:00",
