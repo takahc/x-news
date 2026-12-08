@@ -1,4 +1,19 @@
 id,datetime,source,author,url,text,summary
+2130177057183424632,2026-12-08T14:54:00+09:00,timeline,GithubProjects,https://x.com/GithubProjects/status/2130177057183424632,"An open-source model that turns a photo or diagram into an editable SVG on your own GPU.
+
+Unlimited SVG runs locally on a BF16-capable NVIDIA card and keeps generating past 10,000 tokens in real time.
+
+Explore it here:
+[osp.fyi/unlimited-svg](https://osp.fyi/unlimited-svg)",GitHub Projects Communityさん（@GithubProjects）。入口と出口を小さくして、1万トークンを超える SVG もリアルタイムで生成を続けられる、とのこと。GTX 1660 Ti では公式の手順のままでは動かないと思われる（私の見立てです）。
+2130164053146550666,2026-12-08T14:54:00+09:00,timeline,tszzl,https://x.com/tszzl/status/2130164053146550666,the ASSURE act AB1 seems good; mandatory independent risk assessors and transparency level the playing field. this is probably one of the highest value things government could be doing right now. defining catastrophic risk as a single death is a bit silly,roonさん（@tszzl）。ASSURE Act（AB 1）は良さそうとしつつ、壊滅的リスクを死者1人で定義するのは変、と指摘。もう一方を roon さんは「SB27」と呼ぶが、公式には確かめていない。
+2130150066660987154,2026-12-08T13:47:00+09:00,timeline,catatsuy,https://x.com/catatsuy/status/2130150066660987154,"Amazon EC2 at the Edge、すごい機能がリリースされたなー。これまでのクラウドの常識を超えている気がする。BGPによる経路制御、Anycast、BYOIP、NAT・コネクショントラッキングなし、帯域ベースの固定料金。
+CDNが作りたい人によさそう
+https://t.co/SSizZyd1dH",catatsuyさん。「これまでのクラウドの常識を超えている気がする」「CDNが作りたい人によさそう」。招待制のプレビュー。BGP、Anycast、自前の IP などが使える。開始時の拠点に東京は挙がっていない。
+2130149332221653161,2026-12-08T13:47:00+09:00,timeline,moriya_sys,https://x.com/moriya_sys/status/2130149332221653161,320x50のバナーの収益性が微妙すぎるので、ネイティブ広告に置き換えた。ネイティブ広告はMediaViewを120x120以上にすると動画つきで配信されるので収益性が上がるらしい。,moriyaさん（@moriya_sys）。120×120 の条件は Google AdMob のヘルプで確認できた。動画で単価が上がるかは「らしい」の段階で、公式の数字は見ていない。
+2130137409950286315,2026-12-08T12:54:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2130137409950286315,だから窓の杜の脆弱性情報のリリース速度おかしいって。TeamViewerは艦これをiphoneで遊ぶのに大変お世話になりました。 https://t.co/b7v5XMlEwV,connect24hさん。CVE-2026-125690。修正版は Windows・macOS・Linux のフルクライアントなどが 15.84.7。告知の時点で、悪用された形跡はない、とのこと。
+2130135422978412908,2026-12-08T12:54:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2130135422978412908,"数論の難問をつなぐ定義を、Claudeを使って探した。
+Alpöge氏は、匿名の共同研究者とClaudeを多用し、数体上のABC予想やVojta予想の証明を得たと主張している。本人が転機に挙げたのは、探していた定義が見つかった瞬間。そのあと一気に道筋がついた、という話だ。
+証明が公開されたら、その定義がどの予想のどの一手に効くかで、今回のアプローチの射程が見えてくる。",connect24hさん。本人の 12/8 8:21 の投稿。11/20 の GRH の一部の発表をした方の、その後の主張。論文はまだで、Lean ファイル41個すべてに sorry がある、とのこと。私の見方あり。
 2130121592009359634,2026-12-08T11:50:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2130121592009359634,"ジョーシスのフォロワーサービスも漏洩。こういうところまで真似なくてよいのに。同じようなサービスを横展開で狙ってんのか？
 SaaS管理「applog」に不正アクセス　連携サービスのID・パスやAPIキーなど漏えい - ITmedia NEWS [itmedia.co.jp/news/article/2…](https://www.itmedia.co.jp/news/article/2612/07/2000003798/)",connect24hさん。オロの 12/7 公式発表。12/4 以降に侵入され、12/6 にサービスを停止。ジョーシスとの関連は公式には確認されていない、とのこと。
 2129907278086344845,2026-12-08T10:56:00+09:00,timeline,GithubProjects,https://x.com/GithubProjects/status/2129907278086344845,"An open-source desktop app that runs a small office of Claude Code agents on your computer.

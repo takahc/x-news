@@ -1,5 +1,156 @@
 [
   {
+    "id": "2130177057183424632",
+    "cardId": "r38_542",
+    "datetime": "2026-12-08T14:54:00+09:00",
+    "postedAt": "2026-12-08T14:46:01+09:00",
+    "source": "timeline",
+    "title": "Baidu のオープンモデル「Unlimited-SVG」で、写真や図を、編集できる SVG に描き直す、という紹介です。",
+    "summary": "GitHub Projects Communityさん（@GithubProjects）。入口と出口を小さくして、1万トークンを超える SVG もリアルタイムで生成を続けられる、とのこと。GTX 1660 Ti では公式の手順のままでは動かないと思われる（私の見立てです）。",
+    "tweetId": "2130177057183424632",
+    "tweetIds": [
+      "2130177057183424632"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/GithubProjects/status/2130177057183424632",
+    "author": {
+      "handle": "GithubProjects",
+      "name": "GitHub Projects Community"
+    },
+    "via": null,
+    "text": "An open-source model that turns a photo or diagram into an editable SVG on your own GPU.\n\nUnlimited SVG runs locally on a BF16-capable NVIDIA card and keeps generating past 10,000 tokens in real time.\n\nExplore it here:\n[osp.fyi/unlimited-svg](https://osp.fyi/unlimited-svg)",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY_ovr7aEAEfhTu.jpg"
+      }
+    ],
+    "deepDive": "#Baidu のオープンモデル「Unlimited-SVG」で、写真や図を、編集できる SVG に描き直す、という紹介です。\nタイムラインから、GitHub Projects Communityさん（@GithubProjects、非公式の紹介アカウント）の[投稿](https://x.com/GithubProjects/status/2130177057183424632)（12/8 14:46、日本時間）です。Baidu のオープンモデル「Unlimited-SVG」で、写真や図を、編集できる SVG に描き直します。\n\n[リポジトリの README](https://github.com/baidu/unlimited-svg) によると、複雑な画像の SVG は1万トークンを超えることが多く、大きなモデルだと遅く、高くつきます。このモデルは、入口と出口の両方を小さくしています。入口では、DeepSeek-OCR をベースにしたエンコーダーが、2048×2048 の画像を1024トークンに縮めます。出口では、MoE（Mixture of Experts）により、1トークンあたり動くパラメータは約5億（0.5B）です。この組み合わせで、1万トークンを超えてもリアルタイムで生成を続けられる、と書いています。公開は12/1で、Hugging Face にデモもあります。\n\n温度の目安もあります。CAD、図、グラフのように形や文字を正確にしたい画像は 0〜0.3、写真のような自然な場面は、同じ線の繰り返しを避けて変化を出すために 0.5〜0.8 です。\n\n手元で動かす条件は、x86-64 の Linux と、BF16 に対応した NVIDIA GPU です。BF16 は一般に Ampere 世代（RTX 30 系）以降の対応なので、Turing 世代の GTX 1660 Ti では、公式の手順のままでは動かないと思われます（私の見立てです）。",
+    "followUps": []
+  },
+  {
+    "id": "2130164053146550666",
+    "cardId": "r38_541",
+    "datetime": "2026-12-08T14:54:00+09:00",
+    "postedAt": "2026-12-08T13:54:21+09:00",
+    "source": "timeline",
+    "title": "カリフォルニア州で AI 安全の法案が2本提出され、roon さんが反応しています。",
+    "summary": "roonさん（@tszzl）。ASSURE Act（AB 1）は良さそうとしつつ、壊滅的リスクを死者1人で定義するのは変、と指摘。もう一方を roon さんは「SB27」と呼ぶが、公式には確かめていない。",
+    "tweetId": "2130164053146550666",
+    "tweetIds": [
+      "2130164053146550666",
+      "2130017808431853857"
+    ],
+    "quoteTweetId": "2130017808431853857",
+    "url": "https://x.com/tszzl/status/2130164053146550666",
+    "author": {
+      "handle": "tszzl",
+      "name": "roon"
+    },
+    "via": null,
+    "text": "the ASSURE act AB1 seems good; mandatory independent risk assessors and transparency level the playing field. this is probably one of the highest value things government could be doing right now. defining catastrophic risk as a single death is a bit silly",
+    "images": [],
+    "deepDive": "#カリフォルニア州で AI 安全の法案が2本提出され、roon さんが反応しています。\nタイムラインから、roonさん（@tszzl）の投稿2件です（12/8 13:54、日本時間）。カリフォルニア州で、AI 安全の法案が2本提出されたことへの反応です。\n\n[1件目](https://x.com/tszzl/status/2130164053146550666)は、Bauer-Kahan 州下院議員の「ASSURE Act」（AB 1）についてです。「良さそう。独立したリスク評価者の義務化と透明性で、競争条件がそろう。いま政府ができる最も価値の高いことの一つ」と書いています。一方で、「壊滅的リスクを死者1人で定義するのはちょっと変」とも指摘しています。\n\n[続く返信](https://x.com/tszzl/status/2130164055281484169)は、もう一方の法案についてで、roonさんは「SB27」と呼んでいます。AI 研究開発に回す計算資源の割合や、安全に割く割合に上限を設けるのは、指標として間違っている、とかなり懐疑的です。理由は、世界中の一般ユーザー向けの推論に大量の計算資源を使う OpenAI のほうが、かえって研究開発に多く回せる、というものです。\n\n[AB 1 の公式発表](https://bauer-kahan.asmdc.org/press-releases/20261207-assemblymember-bauer-kahan-introduces-ab-1-ai-safety-standards-uniform)（12/7）によると、大手のフロンティア開発企業それぞれに、州が割り当てた独立の評価者を常駐させます。再帰的自己改善（AI がさらに高度な AI を作ること）を含む深刻な脅威は、社内で使う前や公開する前に評価して対処させ、そのあとも人が継続して監視します。roonさんが引っかかった点も、発表に書かれています。壊滅的リスクの基準を、死者50人から、死者または重傷1人に下げる、という項目です。内部告発者の保護を強め、州の緊急事態対応局（CalOES）には、モデルの学習・利用・公開を止める緊急命令の権限を与えます。重大インシデントの政府への報告期限は、15日から24時間に、命が差し迫って危険な場合は1時間に縮めます。発表は、OpenAI と Hugging Face の件のあと、という位置づけです。州司法長官の Bonta 氏、Encode AI、Secure AI Project が推進しています。提出から30日間は、審議にかけられません。\n\nもう一方は、Becker 州上院議員の[「Keeping Human Control of AI Act」](https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure)です。議員の発表には法案番号は出ていないので、roonさんの「SB27」がこの法案を指すかは、公式には確かめていません。大手のフロンティア開発企業に、計算資源をリスク対策、研究開発、顧客向けサービスにどう割り振っているかを、独立の検証つきで毎月報告させます。より高性能な AI を作るための計算資源には上限を設けます。CalOES は、能力の伸びがリスク対策を追い越すときに、研究開発向けの計算資源に上限を置く、新しいモデルを社内の AI 研究開発に使うのを遅らせる、研究開発の計算資源のうちリスク対策に回す最低割合を求める、といった介入ができます。\n\nSecure AI Project の共同創業者 Thomas Woodside さんは、[提出当日の投稿](https://x.com/Thomas_Woodside/status/2130017808431853857)（12/8 4:13、日本時間）で、この上限の対象を、AI 研究開発に年10億ドル以上使う最大手だと書いています。上限の具体的な数字と待機期間は、意見を聞くためにまだ空欄で、成立前に埋める、とも書いています。どちらも提出されたばかりで、成立するかは分かりません。",
+    "followUps": []
+  },
+  {
+    "id": "2130150066660987154",
+    "cardId": "r38_539",
+    "datetime": "2026-12-08T13:47:00+09:00",
+    "postedAt": "2026-12-08T12:58:46+09:00",
+    "source": "timeline",
+    "title": "AWS の「Amazon EC2 at the Edge」で、回線事業者と1ホップのエッジ拠点で EC2 を起動できるようになった、という紹介です。",
+    "summary": "catatsuyさん。「これまでのクラウドの常識を超えている気がする」「CDNが作りたい人によさそう」。招待制のプレビュー。BGP、Anycast、自前の IP などが使える。開始時の拠点に東京は挙がっていない。",
+    "tweetId": "2130150066660987154",
+    "tweetIds": [
+      "2130150066660987154"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/catatsuy/status/2130150066660987154",
+    "author": {
+      "handle": "catatsuy",
+      "name": "健康"
+    },
+    "via": null,
+    "text": "Amazon EC2 at the Edge、すごい機能がリリースされたなー。これまでのクラウドの常識を超えている気がする。BGPによる経路制御、Anycast、BYOIP、NAT・コネクショントラッキングなし、帯域ベースの固定料金。\nCDNが作りたい人によさそう\nhttps://t.co/SSizZyd1dH",
+    "images": [],
+    "deepDive": "#AWS の「Amazon EC2 at the Edge」で、回線事業者と1ホップのエッジ拠点で EC2 を起動できるようになった、という紹介です。\nタイムラインから、catatsuyさん（@catatsuy）の[投稿](https://x.com/catatsuy/status/2130150066660987154)（12/8 12:58、日本時間）です。「これまでのクラウドの常識を超えている気がする」「CDNが作りたい人によさそう」と、AWS の「Amazon EC2 at the Edge」を紹介しています。\n\n[AWS の公式ブログ](https://aws.amazon.com/jp/blogs/networking-and-content-delivery/introducing-amazon-ec2-at-the-edge-high-performance-networking-for-packet-intensive-workloads-gated-preview/)（12/7）によると、インターネットの回線事業者と1ホップでつながる AWS のエッジ拠点で、EC2 を起動できるようになりました。まだ招待制のプレビューです。各拠点に「Virtual Edge Network」という新しいネットワークを作り、その中で専用インスタンス M8iden-edge を動かします。\n\nこのネットワークでは、BGP、ECMP、BFD、Anycast を、IPv4 と IPv6 の両方で使えます。IP アドレスと AS 番号は、自前のもの（BYOIP）でも Amazon が用意したものでもかまいません。インスタンスは公開アドレスを直接使い、NAT はありません。拠点どうしの振り分けは Anycast、同じ拠点の中では ECMP が複数のインスタンスにトラフィックを分け、BFD が不調なインスタンスを1秒未満で外します。フィルタは、状態を持たないネットワーク ACL です。\n\n性能は、1台あたり最大1億パケット毎秒、100Gbps、ローカルの NVMe SSD は最大45TB です。送信の料金は10Gbps単位の月額固定で、インターネット向けは最低30Gbpsです。GB あたりの従量課金はなく、受信は無料です。開始時の拠点はバージニア、サンフランシスコ、ダブリン、シンガポールの4か所で、東京は挙がっていません。\n\nブログは、これまでエッジだけは、コロケーションを借り、ピアリングを交渉し、ルーターを設置する、という自前の構築が必要だった、と書いています。その自前の拠点やルーターを EC2 に置き換える、というのがこの発表です。想定しているのは、CDN、SASE、SD-WAN や VPN のゲートウェイ、通信事業者のネットワーク機能、それに AI モデルの配信やゲームです。最低30Gbpsの固定料金からなので、個人で試す規模のものではありません。",
+    "followUps": []
+  },
+  {
+    "id": "2130149332221653161",
+    "cardId": "r38_540",
+    "datetime": "2026-12-08T13:47:00+09:00",
+    "postedAt": "2026-12-08T12:55:51+09:00",
+    "source": "timeline",
+    "title": "320×50 のバナーをネイティブ広告に置き換え、MediaView を 120×120 以上にすると動画付きで配信されて収益性が上がるらしい、という投稿です。",
+    "summary": "moriyaさん（@moriya_sys）。120×120 の条件は Google AdMob のヘルプで確認できた。動画で単価が上がるかは「らしい」の段階で、公式の数字は見ていない。",
+    "tweetId": "2130149332221653161",
+    "tweetIds": [
+      "2130149332221653161"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/moriya_sys/status/2130149332221653161",
+    "author": {
+      "handle": "moriya_sys",
+      "name": "moriya@個人開発"
+    },
+    "via": null,
+    "text": "320x50のバナーの収益性が微妙すぎるので、ネイティブ広告に置き換えた。ネイティブ広告はMediaViewを120x120以上にすると動画つきで配信されるので収益性が上がるらしい。",
+    "images": [],
+    "deepDive": "#320×50 のバナーをネイティブ広告に置き換え、MediaView を 120×120 以上にすると動画付きで配信されて収益性が上がるらしい、という投稿です。\nタイムラインから、moriyaさん（@moriya_sys）の[投稿](https://x.com/moriya_sys/status/2130149332221653161)（12/8 12:55、日本時間）です。320×50 のバナーは収益性がいまひとつなので、ネイティブ広告に置き換えたそうです。ネイティブ広告は、MediaView を 120×120 以上にすると動画付きで配信されるので、収益性が上がるらしい、と書いています。プロフィールでは、2026年3月から個人開発で生計を立てている、とあります。直前の[投稿](https://x.com/moriya_sys/status/2130139164054360320)では、自分の収益の「98%以上が広告収益」とも書いています。\n\n120×120 の条件は、[Google AdMob のヘルプ](https://support.google.com/admob/answer/6329638?hl=en)で確認できました。ネイティブの動画広告では、メインの素材を出す MediaView が、Android で 120×120dp、iOS で 120×120pt 以上必要です。どの方向でも 120 未満だと、動画広告は配信されません。広告ビュー自体は、Android で 32×32dp、iOS で 32×32pt より小さいと配信されない、ともあります。\n\n同じヘルプは、広告をコンテンツと明確に区別することも求めています。必須の要素として、「Ad」「Advertisement」「Sponsored」といった広告の表示と、AdChoices のアイコンが挙がっています。周りの操作ボタンに見せかけたり、この表示を隠したりするのは禁止です。動画で単価が上がるかどうかは、moriyaさんの「らしい」の段階で、公式の数字は見ていません。",
+    "followUps": []
+  },
+  {
+    "id": "2130137409950286315",
+    "cardId": "r38_538",
+    "datetime": "2026-12-08T12:54:00+09:00",
+    "postedAt": "2026-12-08T12:08:29+09:00",
+    "source": "timeline",
+    "title": "TeamViewer のクライアントに、深刻度が満点（CVSS 10.0）の脆弱性が見つかり、修正版が出ています。",
+    "summary": "connect24hさん。CVE-2026-125690。修正版は Windows・macOS・Linux のフルクライアントなどが 15.84.7。告知の時点で、悪用された形跡はない、とのこと。",
+    "tweetId": "2130137409950286315",
+    "tweetIds": [
+      "2130137409950286315"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/connect24h/status/2130137409950286315",
+    "author": {
+      "handle": "connect24h",
+      "name": "connect24h"
+    },
+    "via": null,
+    "text": "だから窓の杜の脆弱性情報のリリース速度おかしいって。TeamViewerは艦これをiphoneで遊ぶのに大変お世話になりました。 https://t.co/b7v5XMlEwV",
+    "images": [],
+    "deepDive": "#TeamViewer のクライアントに、深刻度が満点（CVSS 10.0）の脆弱性が見つかり、修正版が出ています。\nTeamViewer のクライアントに、深刻度が満点の脆弱性が見つかり、修正版が出ています。connect24hさん（@connect24h）の[投稿](https://x.com/connect24h/status/2130137409950286315)（12/8 12:08、日本時間）が、窓の杜の[記事](https://forest.watch.impress.co.jp/docs/news/2162659.html)（12/8 9:30、日本時間）を引用しています。\n\n[TeamViewer の公式告知 TV-2026-1017](https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/)（12/7）によると、バグ報奨金で報告された複数の脆弱性をつなげると、ネットワーク越しに端末上でコードを実行できるおそれがあります。CVE 番号は CVE-2026-125690、CVSS 3.1 の基本値は 10.0（Critical）です。悪用を防ぐため、技術的な詳細は利用者の更新が進むまで伏せています。告知の時点で、悪用された形跡はなく、この告知より前に公に知られていたこともない、としています。\n\n修正版は、Windows・macOS・Linux のフルクライアント、Host、QuickSupport が 15.84.7 です。Windows 7/8 向けの 15.64 系は 15.64.12 です。Android と iOS の QuickSupport なども、それぞれ修正版が出ています。すぐに更新できない場合は、更新するまでアプリとサービスを止めるよう勧めています。\n\nサーバー側の応急処置もあります。古いバージョンの端末は、過去に接続に成功した相手からしか接続を受け付けなくなりました。ただし公式は、これは更新の代わりにはならない、と書いています。TeamViewer DEX、Frontline、Engage は対象外です。",
+    "followUps": []
+  },
+  {
+    "id": "2130135422978412908",
+    "cardId": "r38_537",
+    "datetime": "2026-12-08T12:54:00+09:00",
+    "postedAt": "2026-12-08T12:00:35+09:00",
+    "source": "timeline",
+    "title": "Anthropic の Levent Alpöge さんが、Claude を多用して数体上の abc 予想なども得たと主張しています。公開されている Lean は主張だけで、未証明の印 sorry が残っています。",
+    "summary": "connect24hさん。本人の 12/8 8:21 の投稿。11/20 の GRH の一部の発表をした方の、その後の主張。論文はまだで、Lean ファイル41個すべてに sorry がある、とのこと。私の見方あり。",
+    "tweetId": "2130135422978412908",
+    "tweetIds": [
+      "2130135422978412908",
+      "2130080183470411888"
+    ],
+    "quoteTweetId": "2130080183470411888",
+    "url": "https://x.com/connect24h/status/2130135422978412908",
+    "author": {
+      "handle": "connect24h",
+      "name": "connect24h"
+    },
+    "via": null,
+    "text": "数論の難問をつなぐ定義を、Claudeを使って探した。\nAlpöge氏は、匿名の共同研究者とClaudeを多用し、数体上のABC予想やVojta予想の証明を得たと主張している。本人が転機に挙げたのは、探していた定義が見つかった瞬間。そのあと一気に道筋がついた、という話だ。\n証明が公開されたら、その定義がどの予想のどの一手に効くかで、今回のアプローチの射程が見えてくる。",
+    "images": [],
+    "deepDive": "#Anthropic の Levent Alpöge さんが、Claude を多用して数体上の abc 予想なども得たと主張しています。公開されている Lean は主張だけで、未証明の印 sorry が残っています。\nタイムラインから、connect24hさん（@connect24h）の[投稿](https://x.com/connect24h/status/2130135422978412908)（12/8 12:00、日本時間）です。元になっているのは、Anthropic の Levent Alpöge さん本人の[投稿](https://x.com/__alpoge__/status/2130080183470411888)（12/8 8:21、日本時間）で、確認時点のいいねは約1万、表示は約175万回です。11/20 に、一般化リーマン予想（GRH）の一部を証明したと発表した方です。\n\n本人は、その GRH の数日後に、いまは匿名の共同研究者と「Claude をものすごく使って」次の結果を得たと書いています。数体上の abc 予想（一様で、第1近似で最適、Szpiro 予想も）、effective Roth、effective Mordell、Vojta 予想（Bombieri–Lang も）、混合志村多様体についての effective Zilber–Pink、ERH・Artin・Dedekind の新しい証明などです。決め手は「正しい定義」を探し当てたことで、見つかった時点で道筋はそろっていた、とも書いています。論文は「もうすぐ出す」としています。\n\nいま公開されているのは、定理の主張だけを書いた Lean ファイルのアーカイブ（[statements_only.tar.gz](https://alpo.ge/statements_only.tar.gz)）です。中を見ると Lean ファイルは41個あり、41個すべてに未証明の印 'sorry' が入っていました。主張を Lean で書いただけで、機械が確かめた証明ではありません。\n\n[MathOverflow の質問](https://mathoverflow.net/questions/518514/how-does-alp%c3%b6ge-s-claimed-proof-of-the-abc-conjecture-compare-with-mochizuki-s)も、Lean でも証明の多くが欠けていて、読める論文の PDF もない、と指摘しています。この形で数学の結果を発表するのが適切か、ほかの人がこうした「結果」を相手にすべきか、という疑問も書いています。比べる相手は、望月新一さんの宇宙際タイヒミュラー理論（IUT）による abc 予想の主張です。\n\nいまの段階で言えるのは、本人が大きな結果を得たと述べ、その主張を Lean で書き出した、というところまでです（私の見方です）。判断材料になるのは、証明そのものが出て、その 'sorry' が埋まったときです。",
+    "followUps": []
+  },
+  {
     "id": "2130121592009359634",
     "cardId": "r38_536",
     "datetime": "2026-12-08T11:50:00+09:00",
@@ -4092,6 +4243,18 @@
           "2127630967871529274",
           "2127420455531495608",
           "2127465500565508397"
+        ]
+      },
+      {
+        "datetime": "2026-12-08T12:54:00+09:00",
+        "clock": "12:54",
+        "title": "",
+        "text": "以前からお伝えしている、新野ユキさん（Yuki Obuchi、@yuki_arano）の自律研究エージェント「ETRIEL」の続きです。新野さんの[投稿](https://x.com/yuki_arano/status/2130148055722995737)（12/8 12:50、日本時間）が、第三者による Lean での確認を受けての反応です。\n\n対象は、3正則なエキスパンダーグラフ上の Tseitin 公式を PCR で反駁するには、同時に Ω(n) 個の単項式を記憶する必要がある、という下界の主張です。新野さんは論文の代わりに[証明の骨子を投稿](https://x.com/yuki_arano/status/2129950579195843022)し、「手元のAIに読み込ませて数学的正しさとインパクトを確認して下さい」と呼びかけていました。\n\nこれに DEGwer さん（@DEGwer3456）が[「正しそうです（Lean もできました）」と返しています](https://x.com/DEGwer3456/status/2130141376247734297)（12/8 12:24、日本時間）。添付の画面には、Lean 4.33.1 でコンパイルし、leanchecker による再検証も終了コード 0、'sorry' なし、とあります。依存している公理は 'propext'、'Classical.choice'、'Quot.sound' の3つだけ、とも書かれています。示された不等式は ＼( n ＼le (27d^2 + 28d + 1)s ＼) で、＼( d = ＼lceil 1/h ＼rceil ＼) です。ここから空間の下界が Ω(n) になる、という形です。\n\nインパクトについては、DEGwer さん自身は回路計算量にあまり詳しくない、と書いています。AI に評価させたら ICALP/CCC くらいと言っていたが、信用はしていない、ともあります。添付の評価表でも、ICALP は「本命」、CCC は「有力候補」ですが、STOC/FOCS は「十分に挑戦できる」にとどまっています。\n\n新野さんは、Lean までやってもらったなら自分からこれ以上出せるものはないかもしれない、としつつ、あとで証明と Lean を整えて公開する予定だと書いています。続く[返信](https://x.com/yuki_arano/status/2130148604094619686)では、学術的な評価は欲していない、この量をちゃんとした流れで査読に出す労力は掛けられない、として、「未査読だけど手元の検証では正しそう」くらいがちょうどいい受け止め、と書いています。\n\n12/7 にお伝えした時点では、第三者による検証はまだ見当たりませんでした。今回は、外部の人が Lean で形式化して、未証明の箇所がないところまで確認した、という点が新しいところです。ただ、Lean が確かめるのは、書き出した定式化が証明できているかどうかです。その定式化が、もともとの未解決問題と同じかどうかは、人が読む必要があります。",
+        "tweetIds": [
+          "2130148055722995737",
+          "2129950579195843022",
+          "2130141376247734297",
+          "2130148604094619686"
         ]
       }
     ]
