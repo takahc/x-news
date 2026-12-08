@@ -1,4 +1,40 @@
 id,datetime,source,author,url,text,summary
+2130256739736174674,2026-12-08T20:52:00+09:00,timeline,nrslib,https://x.com/nrslib/status/2130256739736174674,"認知負荷を TAKT で AI に押し付けよう！！
+
+ソフトウェアスタジオ――ソフトウェアファクトリーの一歩先へ｜nrs [zenn.dev/nrs/articles/5…](https://zenn.dev/nrs/articles/59993f1865031b) #zenn",nrsさん（@nrslib、タイムライン）。Director 自体は 11/2 にお伝えした v0.74.0 で試験的に入っていた機能。今回の記事で新しいのは、その位置づけ。
+2130241233478168744,2026-12-08T19:50:00+09:00,timeline,GOROman,https://x.com/GOROman/status/2130241233478168744,"ワンバンクのAIエージェント用のクレカ
+試してみた 最初からMuseとかGrok Botのプロンプトがあった(自分でコピペ",GOROmanさん（タイムライン）。入金は最大10万円。対応する AI は、発表時点では Muse、Grok Bot、Instinct。
+2130224348195942633,2026-12-08T19:50:00+09:00,likes,taishiyade,https://x.com/taishiyade/status/2130224348195942633,"【AIでSNS運用に革命】
+JEVで話題のtypesafeから
+AIエージェントが、Reddit、TikTok、YouTubeを100%無料で読み取れる『Free Social API』をリリース
+
+[freeapi.so](https://freeapi.so) で誰でも利用可能
+
+オープンソース
+サブスクリプションなし
+無料",Taishiさんのいいね。リンク先の freeapi.so は Monid のページに転送される。SKILL.md をエージェントに取り込ませる案内があり、中身を人が先に読むのが安全、という見方あり。
+2130191859381329923,2026-12-08T19:50:00+09:00,likes,aryarya,https://x.com/aryarya/status/2130191859381329923,"住宅扶助、27年度に検証へ　支給上限額、家賃上昇で
+[news.jp/i/150292342156…](https://news.jp/i/1502923421565764070)",ありゃりゃさんのいいね。検証する、という話で、上限が上がると決まったわけではない。反映は2028年になるとみられている。
+2129874305521492412,2026-12-08T19:50:00+09:00,likes,uufu_engineer,https://x.com/uufu_engineer/status/2129874305521492412,"テックリードがレビューでたびたび「ちょっとプロンプト見せてもらえますか？」とコメントしている。
+
+言われたエンジニアはClaude Codeのセッションのスクショを貼るなり画面共有でサクッと見せるなりして対応。
+
+で、それに対して「ここで〇〇の前提が考慮できてないです」とか「この部分でこっちを選ぶと良かったです」といったレビューが入る。
+
+これが有益なので、タスクによっては手元ではなくGitHubのIssue上でClaude Code Actionを使って開発を進める方針となった。
+
+途中経過がすべてIssueに残り、本人の考えも含めてレビューできるので、今のところレビューする側にも好評。
+
+レビューされる側の僕としては、むしろ従来のコードレビューよりもピンポイントなフィードバックを受けられる感覚がある。
+
+AIによって失われる学習機会に目が向きがちだけど、逆にAIがあることで生まれる学びの機会もあるなと。",うーふさんのいいね。テックリードが「ちょっとプロンプト見せてもらえますか？」と聞く流れ。1人の職場での体験談。
+2129769121864990988,2026-12-08T19:50:00+09:00,likes,weeklyascii,https://x.com/weeklyascii/status/2129769121864990988,国立国会図書館、52万点の資料が新たに自宅で閲覧可能に　1990年代の本も多数 [weekly.ascii.jp/elem/000/004/4…](https://weekly.ascii.jp/elem/000/004/458/4458396/),週刊アスキーのいいね。国会図書館の 12/4 発表。個人向け送信には本登録が必要で、簡易登録では使えない。利用は無料。
+2130136569327841409,2026-12-08T18:48:00+09:00,likes,itmedia_news,https://x.com/itmedia_news/status/2130136569327841409,"「GitHub Copilot」導入企業、ITエンジニア新規採用が29％減　若手は約4割減　MITとMicrosoftが5414社を分析
+[itmedia.co.jp/news/article/2…](https://www.itmedia.co.jp/news/article/2612/08/2000003685/)",ITmedia NEWS のいいね。MIT と Microsoft Research の論文（2026/11/6）。解雇を含む離職は増えておらず、新しく採る人を減らした形、とのこと。
+2130129124090053025,2026-12-08T18:48:00+09:00,likes,fujitech_ai,https://x.com/fujitech_ai/status/2130129124090053025,残念ながら弊社も中途採用を止めました。新卒はまだやっていますがかなり狭き門で、ハードルは相当高いようです。自分は4月入社なので滑り込みでした。,すたーまんさん（@fujitech_ai）のいいね。引用元はサカモトさん。どちらも個人の体験と伝聞で、日本全体の数字ではない。先の論文の方向とは重なる、とのこと。
+2130224449375101214,2026-12-08T17:56:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2130224449375101214,これ、コメントしてる人わかってないなぁ。LINEをフロントエンドにmuse、dots、grokなどをサブエージェントに呼び出せるところに意味があるんだよ。LINEをMCPで呼び出してどうするんだよ。逆だよLINEから、各エージェントと会話したいんだよ。課金も握ってるし、個人のコンテキスト持ってるんだからLINE最強だろ。,connect24hさん（タイムライン）。公式に確認できるのは、トークで自社の Agent i を呼ぶところまで。Muse や dots など外部のエージェントを呼べる、という公式の記載は見当たらない。
+2130220516082692422,2026-12-08T17:56:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2130220516082692422,"我が家の体重計はぁ。よりにもよって
+エーレーコームーwww",connect24hさん（タイムライン）。エレコムの 12/7 公式発表。対象期間は2023年6月から2026年11月11日。メールアドレスや氏名は含まれていない、とのこと。
 2130177057183424632,2026-12-08T14:54:00+09:00,timeline,GithubProjects,https://x.com/GithubProjects/status/2130177057183424632,"An open-source model that turns a photo or diagram into an editable SVG on your own GPU.
 
 Unlimited SVG runs locally on a BF16-capable NVIDIA card and keeps generating past 10,000 tokens in real time.
