@@ -1,4 +1,12 @@
 id,datetime,source,author,url,text,summary
+2130121592009359634,2026-12-08T11:50:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2130121592009359634,"ジョーシスのフォロワーサービスも漏洩。こういうところまで真似なくてよいのに。同じようなサービスを横展開で狙ってんのか？
+SaaS管理「applog」に不正アクセス　連携サービスのID・パスやAPIキーなど漏えい - ITmedia NEWS [itmedia.co.jp/news/article/2…](https://www.itmedia.co.jp/news/article/2612/07/2000003798/)",connect24hさん。オロの 12/7 公式発表。12/4 以降に侵入され、12/6 にサービスを停止。ジョーシスとの関連は公式には確認されていない、とのこと。
+2129907278086344845,2026-12-08T10:56:00+09:00,timeline,GithubProjects,https://x.com/GithubProjects/status/2129907278086344845,"An open-source desktop app that runs a small office of Claude Code agents on your computer.
+
+Don't Be Michael lets an AI office manager route your email and admin work to specialist agents, no code needed.
+
+Explore it here:
+[osp.fyi/dontbemichael](https://osp.fyi/dontbemichael)",GitHub Projects Communityさん（@GithubProjects）。12/7 21:52 のタイムライン紹介の補足。その後いいねにも入っていた。Webに出られるのはリサーチ担当の Pete だけ、など。
 2130081010671051226,2026-12-08T08:47:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2130081010671051226,"使っている人要注意ね。めんどいね。
 「署名検証に通った」だけで、次のアップデートを入れていいのか。HashiCorpのCI/CDで、リリースの署名・公開に使う認証情報が流出した疑い。
 

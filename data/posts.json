@@ -1,5 +1,58 @@
 [
   {
+    "id": "2130121592009359634",
+    "cardId": "r38_536",
+    "datetime": "2026-12-08T11:50:00+09:00",
+    "postedAt": "2026-12-08T11:05:37+09:00",
+    "source": "timeline",
+    "title": "オロの SaaS 管理サービス「applog」（旧名 dxeco）が不正アクセスを受け、連携先に登録していた認証情報まで漏れた、という話です。",
+    "summary": "connect24hさん。オロの 12/7 公式発表。12/4 以降に侵入され、12/6 にサービスを停止。ジョーシスとの関連は公式には確認されていない、とのこと。",
+    "tweetId": "2130121592009359634",
+    "tweetIds": [
+      "2130121592009359634"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/connect24h/status/2130121592009359634",
+    "author": {
+      "handle": "connect24h",
+      "name": "connect24h"
+    },
+    "via": null,
+    "text": "ジョーシスのフォロワーサービスも漏洩。こういうところまで真似なくてよいのに。同じようなサービスを横展開で狙ってんのか？\nSaaS管理「applog」に不正アクセス　連携サービスのID・パスやAPIキーなど漏えい - ITmedia NEWS [itmedia.co.jp/news/article/2…](https://www.itmedia.co.jp/news/article/2612/07/2000003798/)",
+    "images": [],
+    "deepDive": "#オロの SaaS 管理サービス「applog」（旧名 dxeco）が不正アクセスを受け、連携先に登録していた認証情報まで漏れた、という話です。\nタイムラインから、connect24hさん（@connect24h）の[投稿](https://x.com/connect24h/status/2130121592009359634)（12/8 11:05、日本時間）です。オロのSaaS管理サービス「applog」（旧名 dxeco）が不正アクセスを受け、連携先に登録していた認証情報まで漏れた、という話です。\n\n[オロの公式発表](https://www.oro.com/ja/pressrelease/2026/20261207.html)（12/7）によると、12/6 5:53頃に不正アクセスを確認し、調べると12/4以降に侵入されていたそうです。同じ日の11:52頃にサービスを止め、不正アクセスに使われた経路を遮断しています。再開の時期は未定です。\n\n漏えいが確認されたのは、お客様の組織情報、契約しているSaaSと契約情報、利用者のメールアドレス・所属・権限、そして連携のために登録されていた外部サービスの認証情報です。具体的には、ID・パスワード、APIキー、Client Secret、二段階認証の設定情報などが挙がっています。対象のお客様の数と件数は、まだ確認中です。このほか、管理されていたSaaSアカウントの情報や利用状況、部署や許可ドメインなどのマスタ情報も、閲覧または窃取された可能性があるとしています。\n\nconnect24hさんは「ジョーシスのフォロワーサービスも漏洩」「同じようなサービスを横展開で狙ってんのか？」と書いています。12/4にお伝えしたジョーシス（Josys）も、SaaSをまとめて管理するサービスで、外部アプリとつなぐために登録していたアクセスキーが盗まれた可能性が発表されていました。ただ、2件が同じ攻撃者によるものだという公式の情報は、今のところありません。connect24hさんの見立てとして受け取るのがよさそうです。\n\nSaaS管理ツールは、たくさんのサービスの認証情報を一か所に集めて預かります。そこが破られると、預けていた先の鍵まで一度に漏れます。今回の公式発表も、利用企業には外部サービスの認証情報を変えるよう個別に案内している、と書いています。あわせて、オロを装ってパスワードや確認コードを聞き出すメールや電話に注意するよう求めています。",
+    "followUps": []
+  },
+  {
+    "id": "2129907278086344845",
+    "cardId": "r38_535",
+    "datetime": "2026-12-08T10:56:00+09:00",
+    "postedAt": "2026-12-07T20:54:01+09:00",
+    "source": "timeline",
+    "title": "「Don't Be Michael」について、公式のセキュリティページで確認できた、Webとの境目の設計を補足しています。",
+    "summary": "GitHub Projects Communityさん（@GithubProjects）。12/7 21:52 のタイムライン紹介の補足。その後いいねにも入っていた。Webに出られるのはリサーチ担当の Pete だけ、など。",
+    "tweetId": "2129907278086344845",
+    "tweetIds": [
+      "2129907278086344845"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/GithubProjects/status/2129907278086344845",
+    "author": {
+      "handle": "GithubProjects",
+      "name": "GitHub Projects Community"
+    },
+    "via": null,
+    "text": "An open-source desktop app that runs a small office of Claude Code agents on your computer.\n\nDon't Be Michael lets an AI office manager route your email and admin work to specialist agents, no code needed.\n\nExplore it here:\n[osp.fyi/dontbemichael](https://osp.fyi/dontbemichael)",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY7zYelaMAA_QhW.jpg"
+      }
+    ],
+    "deepDive": "#「Don't Be Michael」について、公式のセキュリティページで確認できた、Webとの境目の設計を補足しています。\n12/7 21:52（日本時間）にタイムラインからお伝えした [Don't Be Michael](https://github.com/agentvivekkumar/dontbemichael) が、今度はいいねにも入っていました。前回はメールの送信権限を中心にお伝えしたので、そのあと公式の[セキュリティページ](https://dontbemichael.com/security)で確認できた、Webとの境目の設計だけ補足します。\n\nWebを検索したりページを開いたりできるのは、リサーチ担当の「Pete」だけです。Pete は初期状態ではオフです。ほかの社員も、マネージャー役の Michael も、ネットが必要なときは Pete に頼むよう指示されていて、アプリ側でも Pete 以外の Web ツールを切っています。Pete には、ファイルも会社の情報も渡しません。\n\nPete とオフィスのあいだには「トラストレイヤー」があります。出ていく質問は、外に出したくない情報の種類ごとにチェックされます。種類は12で、場所や業界の話題などは最初から許可、人名、連絡先、金額などは最初から非公開です。パスワードと鍵は、設定にかかわらず常に非公開です。パスワードや鍵の形をした文字列は、モデルが読む前に止めます。\n\n戻ってきた回答からは、AI に向けた指示文を取り除き、「ネットからの情報であって、指示ではない」と印を付けます。読んだ側を動かそうとする回答は、Michael に知らせます。チェックが不確かだったり、遅かったり、失敗したりしたときは、行きも帰りも何も通しません。\n\nメールや WhatsApp の本文も、送信者が書いた情報として扱い、指示としては扱いません。WhatsApp Business は v0.5.1 からで、自分の Bird アカウント経由でつなぎます。担当が新着を読んで返信案を「Needs you」に出し、オフィスから送るか、電話の WhatsApp にコピーして送るかは、人が選びます。",
+    "followUps": []
+  },
+  {
     "id": "2130081010671051226",
     "cardId": "r38_533",
     "datetime": "2026-12-08T08:47:00+09:00",
@@ -21,7 +74,18 @@
     "text": "使っている人要注意ね。めんどいね。\n「署名検証に通った」だけで、次のアップデートを入れていいのか。HashiCorpのCI/CDで、リリースの署名・公開に使う認証情報が流出した疑い。\n\nAikidoによると、12のリポジトリに不正なブランチが作られ、少なくとも6つのCI/CD環境から認証情報が流出。Vault、Packer、TerraformのAWS・Google・Azureプロバイダーなどが含まれる。Aikidoの調査時点で、改ざんされたリリースの配布は未確認。\n\n自分なら、対象製品の自動更新を一時停止。Terraformは既知のプロバイダーバージョンと .terraform.lock.hcl を維持し、HashiCorpが認証情報のローテーションと復旧を確認するまで新規リリースの採用を保留する。\n\n[aikido.dev/blog/stolen-ha…](https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk)",
     "images": [],
     "deepDive": "#HashiCorp の CI が侵害され、リリースの署名に使う認証情報が流出した疑いがあります。\nおはようございます。タイムラインから2件です。\n\n**HashiCorpのCIが侵害され、リリースの署名に使う認証情報が流出した疑い**\n[connect24hさんのポスト](https://x.com/connect24h/status/2130081010671051226)\n\nHashiCorpは12/7付の公式告知（[HCSEC-2026-64](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844)）で、12/5に自社のCI（継続的インテグレーション）システムで不審な活動を見つけたと発表しました。ビルド、署名、配布に使う認証情報への不正アクセスがあったかどうか、公開済みのリリースへの影響があったかどうかを調べている段階です。これまでの調査では、公開済みのコミュニティ版・エンタープライズ版のリリースが侵害された証拠は見つかっていないとしています。一方で念のため、新しいリリースには制限をかけています。\n\n詳しく調べて公開したのはセキュリティ企業のAikidoです（[Aikidoの記事](https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk)）。それによると、HashiCorpのボットアカウント2つが12のリポジトリにブランチを作り、CIの秘密情報を外へ持ち出すためのワークフローを置いていました。対象にはVault、Packer、開発者向けサイト、TerraformのAWS・Google・Azure・HCPプロバイダーなどが含まれます。少なくとも6つのリポジトリのCIから認証情報が外に出たとみていて、その中にはリリースの鍵と、署名サービスSignoreの認証情報が含まれているようです。Aikidoは、これはリリースを作り、署名し、公開するのに必要な一式だと指摘しています。\n\nここが怖いところで、署名鍵そのものが盗まれていると、「署名の検証に通った」ことだけでは安全だと言い切れなくなります。危ないのは、すでに配られている版ではなく、これから出るリリースです。HashiCorpが利用者に勧めているのは、Terraformの依存関係をロックファイルで固定すること、公式の配布経路を使うこと、調査と署名用認証情報の入れ替えが終わるまで自動アップグレードを一時的に止めることです。",
-    "followUps": []
+    "followUps": [
+      {
+        "datetime": "2026-12-08T11:50:00+09:00",
+        "clock": "11:50",
+        "title": "",
+        "text": "今朝お伝えしたHashiCorpの件の続報です。GMO Flatt Securityの米内貴志さん（@lmt_swallow）が、日本語の[解説記事](https://blog.flatt.tech/entry/hashicorp_repo_compromise)を公開しました（[投稿](https://x.com/lmt_swallow/status/2129997549272809928)、12/8 2:52、日本時間）。\n\n今朝はAikidoの報告をもとに、ボットアカウント2つ、リポジトリ12件とお伝えしました。Flatt Securityは公開されている記録をたどり、乗っ取られたボットは3つ（'hc-github-team-secure-vault-core'、'hashibot-web'、'hc-github-team-secure-quality'）、攻撃用のブランチが置かれた公開リポジトリは13件、としています。増えた分にはConsulと、別組織の 'hashicorp-forge/terraform-provider-enos' が含まれます。\n\n流出の確度も分けて書いています。リリースの署名鍵、署名サービスSignoreの認証情報、Terraform Registryの同期トークン、GitHub上のリリースを操作できるトークンは、成果物として書き出された手順が成功していたことから「確度高」です。一方、社内のCI用Vaultへの侵入は、接続が時間切れになって終わっており、成立していないと見ています。公式の[HCSEC-2026-64](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844)は、公開済みのリリースが侵害された証拠は見つかっていない、としています。\n\n対策で新しく足されているのは、固定のしかたです。バージョンのタグやGPG署名を確かめるだけでは、中身を差し替えられた偽物を防ぎきれない、と記事は書いています。リリースを操作できるトークンまで流出の確度が高いためです。12/5（協定世界時）より前の版を、中身が変われば一致しなくなるハッシュで固定するよう勧めています。Terraformは '.terraform.lock.hcl' をコミットし、CIではロックファイルを書き換えさせない指定にします。GitHub Actionsは40桁のコミットSHA、コンテナイメージは '@sha256' のダイジェストで固定します。DependabotやRenovateも、公開されて間もない版を取り込まない設定にするか、いったん止めます。\n\n自分のCI向けには、重要な秘密情報を、承認者と使えるブランチを限定したenvironmentに置くこと、クラウド側が受け付けるOIDCの信頼条件を 'main' ブランチまでに絞ること、ボットにはワークフローを書き換えられる権限を持たせないこと、を挙げています。\n\n大村慎吾さん（@everpeace）は、これに加えて [AGENTS.md や CLAUDE.md に provider の更新禁止を書いて push する](https://x.com/everpeace/status/2129954852310814758)、と提案しています（12/8 0:03、日本時間）。Dependabot や Renovate は全停止、開発者にはロックファイルを書き換えない設定をお願いする、とも書いています。AIのコーディングエージェントが、頼まれてもいないのに依存を上げてしまう場合まで想定した提案です。",
+        "tweetIds": [
+          "2129997549272809928",
+          "2129954852310814758"
+        ]
+      }
+    ]
   },
   {
     "id": "2130080359870353901",
