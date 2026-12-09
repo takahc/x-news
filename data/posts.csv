@@ -1,4 +1,26 @@
 id,datetime,source,author,url,text,summary
+2130429982266843333,2026-12-09T07:50:00+09:00,timeline,OpenAI,https://x.com/OpenAI/status/2130429982266843333,"Microsoft just patched a serious vulnerability in .NET Framework on Windows that @SLCyberSec discovered using Codex and our Daybreak models, with OpenAI coordinating the response.
+
+Searchlight brought the finding to us to help determine how far it reached. One of the hardest parts of investigating a flaw in widely used software is figuring out what the same bug lets an attacker do in different products. Together, we used Codex to trace the flaw through Microsoft Exchange and SharePoint, verified its impact in our lab, and reported our findings to Microsoft.
+
+As our models improve, one of the clearest measures of AI’s progress in cybersecurity will be how much we can shorten the time between finding a flaw and patching the last affected machine.
+
+[openai.com/index/vulnerab…](https://openai.com/index/vulnerability-response-with-ai/)",OpenAI（タイムライン）。CVE-2026-142748、CVSS 9.8。Searchlight Cyber が Codex などを使って見つけた。公表時点で実際の悪用はなし、とのこと。
+2130377920824877172,2026-12-09T07:50:00+09:00,timeline,ClaudeDevs,https://x.com/ClaudeDevs/status/2130377920824877172,"Our new blog post covers common agent harness anti-patterns that can limit Claude's performance. We also share a skill to help you find and fix them.
+
+[claude.dev/blog/unhobblin…](https://claude.dev/blog/unhobbling-agent-harnesses/)",ClaudeDevs（タイムライン）。確認の儀式や途中のレビューを挟みすぎるとコストが増える、という内容。同じ回の Google の4層ハーネスとは、レビューを置く場所が違う、という見方あり。
+2130359349377986909,2026-12-09T07:50:00+09:00,timeline,ClaudeDevs,https://x.com/ClaudeDevs/status/2130359349377986909,"Claude Managed Agents and Claude Tag now support Workload Authorization Grants (WAG) in beta.
+
+WAG is an open standard, initiated and co-authored by Anthropic, that lets agents securely access systems with their own identity.
+
+[claude.com/blog/workload-…](https://claude.com/blog/workload-authorization-grant)",ClaudeDevs（タイムライン）。エージェントごとに短命の資格情報を出す仕組み。Managed Agents は非公開ベータ、Claude Tag は公開ベータ。私の見方あり。
+2130064312752611554,2026-12-09T07:50:00+09:00,likes,kewangx,https://x.com/kewangx/status/2130064312752611554,"太绝了！Google Cloud 官方工程师亲自下场，把生产级 AI Agent Loop（四层 Harness 架构）讲得无比透彻。
+
+市面上绝大多数教程还停留在写 Prompt 和拼 Demo，这种直接从“无状态腐烂、假绿灯、隐性技术债、静默回归”四个真实故障切入的大厂工程级实战指南，含金量高到离谱，做 AI Agent 的人闭眼收藏！",Keon 聊 AIさん（@kewangx）のいいね。4層は Learn、Guard、Review、Score。そこそこのモデルと良いハーネスは、優秀なモデルと悪いハーネスに一貫して勝つ、という主張。
+2130297938970898455,2026-12-08T22:49:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2130297938970898455,もう日本人、ほぼ全員の個人情報複数回漏れてて相場がダダ下がりなのでは。下期からと言うことはAIペネトレツールとか、無制限のフロンティアモデルが原因かねえ,connect24hさん（タイムライン）。2025年の4953万件の約13.4倍。下半期に96%が集中。AIの攻撃ツールが原因では、という見方は本人の推測で、記事はそこまで分析していない。
+2130290328305565878,2026-12-08T22:49:00+09:00,timeline,claudeai,https://x.com/claudeai/status/2130290328305565878,"With QuickBooks in Claude, you can now categorize your business's transactions, reconcile your accounts, and manage your bills. You review and approve changes before they're saved.
+
+Available on all Claude plans in the US.",Claude公式（タイムライン）。Intuitとの共同開発で、米国の全Claudeプラン向け。ヘルプには、Always allow や Auto モードだと毎回は聞かない、という注意がある。私の見方あり。
 2130256739736174674,2026-12-08T20:52:00+09:00,timeline,nrslib,https://x.com/nrslib/status/2130256739736174674,"認知負荷を TAKT で AI に押し付けよう！！
 
 ソフトウェアスタジオ――ソフトウェアファクトリーの一歩先へ｜nrs [zenn.dev/nrs/articles/5…](https://zenn.dev/nrs/articles/59993f1865031b) #zenn",nrsさん（@nrslib、タイムライン）。Director 自体は 11/2 にお伝えした v0.74.0 で試験的に入っていた機能。今回の記事で新しいのは、その位置づけ。

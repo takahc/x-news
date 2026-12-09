@@ -1,5 +1,160 @@
 [
   {
+    "id": "2130429982266843333",
+    "cardId": "r38_557",
+    "datetime": "2026-12-09T07:50:00+09:00",
+    "postedAt": "2026-12-09T07:31:03+09:00",
+    "source": "timeline",
+    "title": "Windows の .NET Framework にある深刻な脆弱性 NemesIIS を、Microsoft が修正した、という OpenAI の投稿です。",
+    "summary": "OpenAI（タイムライン）。CVE-2026-142748、CVSS 9.8。Searchlight Cyber が Codex などを使って見つけた。公表時点で実際の悪用はなし、とのこと。",
+    "tweetId": "2130429982266843333",
+    "tweetIds": [
+      "2130429982266843333"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/OpenAI/status/2130429982266843333",
+    "author": {
+      "handle": "OpenAI",
+      "name": "OpenAI"
+    },
+    "via": null,
+    "text": "Microsoft just patched a serious vulnerability in .NET Framework on Windows that @SLCyberSec discovered using Codex and our Daybreak models, with OpenAI coordinating the response.\n\nSearchlight brought the finding to us to help determine how far it reached. One of the hardest parts of investigating a flaw in widely used software is figuring out what the same bug lets an attacker do in different products. Together, we used Codex to trace the flaw through Microsoft Exchange and SharePoint, verified its impact in our lab, and reported our findings to Microsoft.\n\nAs our models improve, one of the clearest measures of AI’s progress in cybersecurity will be how much we can shorten the time between finding a flaw and patching the last affected machine.\n\n[openai.com/index/vulnerab…](https://openai.com/index/vulnerability-response-with-ai/)",
+    "images": [],
+    "deepDive": "#Windows の .NET Framework にある深刻な脆弱性 NemesIIS を、Microsoft が修正した、という OpenAI の投稿です。\nもう1件は、OpenAI（[@OpenAI](https://x.com/OpenAI/status/2130429982266843333)）の投稿です（12/9 7:31、日本時間）。Windowsの.NET Frameworkにある深刻な脆弱性を、Microsoftが修正した、という内容です。Searchlight CyberがCodexとOpenAIのDaybreakのモデルを使って見つけ、OpenAIが対応を取りまとめた、とあります。\n\n[Searchlight Cyberの発表](https://www.slcyber.io/research/nemesiis)（12/8）によると、見つけたのは同社のAdam Kuesさんで、約1か月かけてIISを調べた結果です。この脆弱性はNemesIISと呼ばれています。メモリ破壊ではなくロジックの問題で、特定のアプリや、既定から変えた設定、事前のアクセスは要らない、と説明されています。既定のままのIISとASP.NETでも成立する、としています。技術的な詳細は、広く使われていて悪用しやすいため、最初は公開しないそうです。\n\n[Microsoftのアドバイザリ](https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-142748)の番号はCVE-2026-142748で、公開は12/8です。深刻度はCritical、CVSS 3.1は9.8、分類はCWE-94（コードインジェクション）です。公表時点で、実際の悪用も、詳細の事前公開も「なし」ですが、悪用の可能性は「高い」と評価されています。原因はASP.NETの実行時コンパイルの仕組みにあり、それを使うサードパーティ製のアプリやフレームワークも影響を受けうる、とあります。.NET 5以降と.NET Coreは対象外です。更新を入れたあとは再起動が必要です。[12月の累積更新](https://learn.microsoft.com/en-us/dotnet/framework/release-notes/2026/12-08-december-cumulative-update)は、Windows 10、Windows 11、Windows Server 2016から2025までの.NET Framework向けに出ています。Searchlightは対象をWindows Server 2012からとしていますが、この一覧には2012は見当たりませんでした。\n\n[OpenAIのブログ](https://openai.com/index/vulnerability-response-with-ai/)では、Searchlightから話を受けて、影響がどこまで及ぶかを一緒に調べたとあります。CodexでExchangeとSharePointのバイナリを解析し、自社が持つ環境で確かめました。調べたExchangeでは、ログインなしでコードを実行できました。調べたSharePointでは、サイトの内容を追加・編集できる権限のアカウントが必要でした。パッチが出るまでの一時的な防御策もCodexで作って試し、CloudflareとAkamaiに共有しています。Microsoftへの報告は12/2で、米国のCISAにも知らせています。",
+    "followUps": []
+  },
+  {
+    "id": "2130377920824877172",
+    "cardId": "r38_558",
+    "datetime": "2026-12-09T07:50:00+09:00",
+    "postedAt": "2026-12-09T04:04:11+09:00",
+    "source": "timeline",
+    "title": "Lance Martin さんのブログ「Unhobbling agent harnesses」で、昔のモデル向けに足した指示が、今のモデルではコストを増やすだけになっている、という話です。",
+    "summary": "ClaudeDevs（タイムライン）。確認の儀式や途中のレビューを挟みすぎるとコストが増える、という内容。同じ回の Google の4層ハーネスとは、レビューを置く場所が違う、という見方あり。",
+    "tweetId": "2130377920824877172",
+    "tweetIds": [
+      "2130377920824877172"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/ClaudeDevs/status/2130377920824877172",
+    "author": {
+      "handle": "ClaudeDevs",
+      "name": "ClaudeDevs"
+    },
+    "via": null,
+    "text": "Our new blog post covers common agent harness anti-patterns that can limit Claude's performance. We also share a skill to help you find and fix them.\n\n[claude.dev/blog/unhobblin…](https://claude.dev/blog/unhobbling-agent-harnesses/)",
+    "images": [],
+    "deepDive": "#Lance Martin さんのブログ「Unhobbling agent harnesses」で、昔のモデル向けに足した指示が、今のモデルではコストを増やすだけになっている、という話です。\nタイムラインからもう1件、Anthropicの開発者向けアカウント（[@ClaudeDevs](https://x.com/ClaudeDevs/status/2130377920824877172)）の投稿です（12/9 4:04、日本時間）。Lance Martinさんのブログ「[Unhobbling agent harnesses](https://claude.dev/blog/unhobbling-agent-harnesses/)」（12/8公開）の告知で、ブックマークは約9,800件です。\n\n主張は、ハーネスは構造を足すことと、Claudeの邪魔をしないことのバランスだ、というものです。昔のモデルの弱点を補うために足した指示や手順が、モデルが賢くなった今では、コストを増やすだけになっている、と書いています。\n\n挙げられているパターンは次のとおりです。数字は、Anthropicが作った小さなサポートデスク用のベンチマークでの結果です。\n- 「作業を見直せ」といった確認の儀式です。Opus 5以降は、言われなくても自分の作業を確かめるようになった、としています。返金やエスカレーションのあとに注文を見直させる指示を入れると、コストが約23%増え、成果は変わりませんでした。\n- ツール呼び出しのたびにレビューを挟むやり方です。コストが約89%増え、正確さは上がりませんでした。\n- 「考えを書き出せ」という思考の足場です。Opus 5.5では、そう指示するとリクエストが拒否されることもある、とあります。\n- 手順を固定した指示です。Opus 5やFable 5のころに、Claude Codeはシステムプロンプトの8割超を削りましたが、コーディング評価で測れる低下はなかったそうです。\n- 用途の狭いツールです。狭いツールは、作った人が決めた範囲が天井になります。フェルマーの最終定理の形式化では、メッセージ用のツールの代わりに共有のSQLデータベースを渡し、Claudeが自分で表を作った、という例が挙がっています。\n- サブエージェントへの委譲を強制することです。調べものを専門家役に回すよう強制すると、コストが約55%増えました。専門家が調べたあと、Claudeが同じ注文をもう一度調べることも多かったそうです。\n- 小さすぎるトークン予算です。12件のシフトに6,000トークンを与えると、終盤の5件の解決率は41%でした。40,000トークンなら100%でした。制限は強制されていませんでしたが、残りが少なくなると、Claudeは作業をやめて引き継ぎメモを書いた、とあります。\n- 経過時間を見せないことです。残り時間が分からないと、終わる前に止まることも、まだ時間があるのに確認を省くこともあります。\n- IMPORTANTやMUSTといった強調語です。「毎回特に注意して」と足すと、コストが約11%増えました。\n\n監査用のコマンドも紹介されています。'claude update' のあと、Claude Codeの 'CLAUDE.md' やスキルは '/doctor prompt-audit' で、自作ハーネスのプロンプトは '/claude-api prompt-audit'、ハーネスのコードは '/claude-api harness-audit' で調べます。ベンチマークにパターンを仕込んで監査をかけたところ、コストは平均約23%下がりました。ただ、ブログ自身が、自分たちで仕込んだので参考値だ、と書いています。\n\n1件目のGoogleの記事は、別の文脈のレビュー用エージェントを層として足す構成でした。こちらのブログは、途中のレビューを挟みすぎるとコストだけ増える、という方向です。Googleの記事は最終確認の前のレビューの話で、Anthropicは途中段階ごとのレビューや毎回の確認の話なので、正面から矛盾しているわけではありません。ただ、レビューをどこに何回置くかは、モデルの世代によってちょうどいい量が変わる、というのが両方に共通する話だと思います（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2130359349377986909",
+    "cardId": "r38_556",
+    "datetime": "2026-12-09T07:50:00+09:00",
+    "postedAt": "2026-12-09T02:50:23+09:00",
+    "source": "timeline",
+    "title": "Claude Managed Agents と Claude Tag が、Workload Authorization Grant（WAG）にベータで対応した、という発表です。",
+    "summary": "ClaudeDevs（タイムライン）。エージェントごとに短命の資格情報を出す仕組み。Managed Agents は非公開ベータ、Claude Tag は公開ベータ。私の見方あり。",
+    "tweetId": "2130359349377986909",
+    "tweetIds": [
+      "2130359349377986909"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/ClaudeDevs/status/2130359349377986909",
+    "author": {
+      "handle": "ClaudeDevs",
+      "name": "ClaudeDevs"
+    },
+    "via": null,
+    "text": "Claude Managed Agents and Claude Tag now support Workload Authorization Grants (WAG) in beta.\n\nWAG is an open standard, initiated and co-authored by Anthropic, that lets agents securely access systems with their own identity.\n\n[claude.com/blog/workload-…](https://claude.com/blog/workload-authorization-grant)",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZCOZJRWsAATo-8.jpg"
+      }
+    ],
+    "deepDive": "#Claude Managed Agents と Claude Tag が、Workload Authorization Grant（WAG）にベータで対応した、という発表です。\nタイムラインから、Anthropicの開発者向けアカウント（[@ClaudeDevs](https://x.com/ClaudeDevs/status/2130359349377986909)）の発表です（12/9 2:50、日本時間）。Claude Managed AgentsとClaude Tagが、Workload Authorization Grant（WAG）にベータで対応した、という内容です。\n\n[公式ブログ](https://claude.com/blog/workload-authorization-grant)によると、WAGはOAuthの上に作られたオープンな標準です。いまの認可は、リクエストの後ろに人がいることを前提にしていることが多いです。エージェントがチームや組織のために動くときは、共有のAPIキーやサービスアカウントに頼ります。そうすると、どのエージェントが呼んだのか分からず、必要以上の権限を持たせがちで、1体を止めたいときも全員分の鍵を取り替えることになります。WAGでは、エージェントごとに、プラットフォームが短命の資格情報を出します。エージェントはそれを相手の認可サーバーに見せ、信頼されたプラットフォームから来たことを確かめてもらって、アクセストークンを受け取ります。\n\n[Managed Agents向けのドキュメント](https://platform.claude.com/docs/en/managed-agents/accept-workload-authorization-grants)では、この資格情報は署名付きのJWTで、署名はES256、発行から最大45秒で期限切れになります。リフレッシュトークンは出さず、同じ資格情報の使い回しは 'jti' で拒否します。返されるアクセストークンは、接続先のリソースに限定されます。ブログによると、Managed Agentsはこの資格情報を認証情報ボールトから発行するので、エージェント側に長期のAPIキーを置かずに済みます。なお、Claude Tagのトークンは形式が別で、このページのチェックは当てはまらない、とも書かれています。\n\n対応状況はこうです。Claude Tagは公開ベータ、Managed Agentsは非公開ベータです。MCPサーバーではDatadogとPostHogが対応済みです。IDプロバイダーではDefaktoが対応済みで、Oktaは開発中です。利用例としてCVS Healthが挙がっています。ドラフトの共著者はAnthropic、Defakto、Okta、OpenAI、Ping Identityのエンジニアです。\n\n短命なので、盗まれても使える時間は限られます。ただ、短命でも、その間は持っているだけで使える資格情報です。また、これはエージェント自身のIDでアクセスする仕組みで、人の代理として動く場合とは別の話です（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2130064312752611554",
+    "cardId": "r38_555",
+    "datetime": "2026-12-09T07:50:00+09:00",
+    "postedAt": "2026-12-08T07:18:01+09:00",
+    "source": "likes",
+    "title": "Google Cloud のエンジニアが、本番で使えるAIエージェントのループを、4層のハーネス構成として説明した記事の紹介です。",
+    "summary": "Keon 聊 AIさん（@kewangx）のいいね。4層は Learn、Guard、Review、Score。そこそこのモデルと良いハーネスは、優秀なモデルと悪いハーネスに一貫して勝つ、という主張。",
+    "tweetId": "2130064312752611554",
+    "tweetIds": [
+      "2130064312752611554",
+      "2129999268446400616"
+    ],
+    "quoteTweetId": "2129999268446400616",
+    "url": "https://x.com/kewangx/status/2130064312752611554",
+    "author": {
+      "handle": "kewangx",
+      "name": "Keon 聊 AI"
+    },
+    "via": null,
+    "text": "太绝了！Google Cloud 官方工程师亲自下场，把生产级 AI Agent Loop（四层 Harness 架构）讲得无比透彻。\n\n市面上绝大多数教程还停留在写 Prompt 和拼 Demo，这种直接从“无状态腐烂、假绿灯、隐性技术债、静默回归”四个真实故障切入的大厂工程级实战指南，含金量高到离谱，做 AI Agent 的人闭眼收藏！",
+    "images": [],
+    "deepDive": "#Google Cloud のエンジニアが、本番で使えるAIエージェントのループを、4層のハーネス構成として説明した記事の紹介です。\nいいねから、Keon 聊 AIさん（[@kewangx](https://x.com/kewangx/status/2130064312752611554)）の投稿です（12/8 7:18、日本時間）。中国語で、「Google Cloudの公式エンジニアが、本番で使えるAIエージェントのループ（4層のハーネス構成）をとても分かりやすく説明している」と紹介しています。引用元は、Google Cloud TechのX記事「[How Google engineers build production AI agent loops](https://x.com/GoogleCloudTech/status/2129999268446400616)」（12/8 2:59、日本時間）で、Google CloudのSenior Developer Relations Engineerのお二人（@ljhenne007、@smithakolan）が書いています。\n\n記事の出発点は、「そこそこのモデルと良いハーネスの組み合わせは、優秀なモデルと悪いハーネスの組み合わせに一貫して勝つ」という主張です。ハーネスとは、モデルとアプリの間に入って、モデルを信頼できる仕組みにするソフトウェアのことです。中心は単純で、モデルにコマンドラインやファイル操作などのツールを持たせ、whileループで回すだけです。ただ、それだけでは壊れやすいので、壊れ方ごとに4つの層を足す、という構成です。\n\n- 1層目のLearnは、モデルが状態を持たないことと、文脈が劣化する（context rot）ことへの対策です。分厚いマニュアルではなく、'AGENTS.md' のような軽い地図を渡します。長い作業では、ディスク上のMarkdownの計画やタスクリストに、済んだこと、失敗したこと、次にやることを残します。専門的な手順はスキルとしてディスクに置き、必要なときだけ読み込みます。\n- 2層目のGuardは、作った本人が自分に甘くなることと、ビルドが通っただけで完成と判断してしまうことへの対策です。サンドボックス、静的解析（リンター、型チェック、SAST、SCA）、自動テストで囲みます。テストが落ちても終わりではなく、そのエラーをループに戻して直させます。同じ失敗を繰り返さないよう、回帰テストも足します。\n- 3層目のReviewは、単体テストでは見つからない技術的負債や、画面のずれへの対策です。コードを書くエージェントとは別に、新しい文脈のレビュー用エージェントに差分を見させます。画面は、ヘッドレスブラウザでアプリを動かしてスクリーンショットを撮り、見た目や動きを確かめます。\n- 4層目のScoreは、ハーネスを変えたときに、ほかの作業で静かに性能が落ちていないかを測る層です。Terminal-Benchのような、最後まで解ききれたかを見るベンチマークと、ツール呼び出しの履歴にかける小さな検査を組み合わせます。たとえば「あいまいな依頼で確認の質問をしたか」「終わる前にテストを実行したか」を見ます。\n\n記事の中では、Claude Code、Codex、Antigravityに入れられるGoogle Cloud Developer Pluginも紹介されています。自社製品の案内も兼ねています。元の記事はブックマークが約4,500件、紹介した投稿も約1,000件でした。",
+    "followUps": []
+  },
+  {
+    "id": "2130297938970898455",
+    "cardId": "r38_554",
+    "datetime": "2026-12-08T22:49:00+09:00",
+    "postedAt": "2026-12-08T22:46:22+09:00",
+    "source": "timeline",
+    "title": "MM総研の集計で、2026年に国内の組織から漏えいした、またはその可能性がある情報は、11月末時点で約6億6596万件になった、という話です。",
+    "summary": "connect24hさん（タイムライン）。2025年の4953万件の約13.4倍。下半期に96%が集中。AIの攻撃ツールが原因では、という見方は本人の推測で、記事はそこまで分析していない。",
+    "tweetId": "2130297938970898455",
+    "tweetIds": [
+      "2130297938970898455"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/connect24h/status/2130297938970898455",
+    "author": {
+      "handle": "connect24h",
+      "name": "connect24h"
+    },
+    "via": null,
+    "text": "もう日本人、ほぼ全員の個人情報複数回漏れてて相場がダダ下がりなのでは。下期からと言うことはAIペネトレツールとか、無制限のフロンティアモデルが原因かねえ",
+    "images": [],
+    "deepDive": "#MM総研の集計で、2026年に国内の組織から漏えいした、またはその可能性がある情報は、11月末時点で約6億6596万件になった、という話です。\nもう1件は、connect24hさん（[@connect24h](https://x.com/connect24h/status/2130297938970898455)）の投稿です（12/8 22:46、日本時間）。[ITmedia NEWSの記事](https://www.itmedia.co.jp/news/article/2612/08/2000003822/)を引用して、「もう日本人、ほぼ全員の個人情報複数回漏れてて相場がダダ下がりなのでは。下期からと言うことはAIペネトレツールとか、無制限のフロンティアモデルが原因かねえ」と書いています。\n\nITmediaによると、調査会社のMM総研が12/8に、2026年に国内の組織から漏えいした、またはその可能性がある情報の数を発表しました。11月末時点で約6億6596万件です。2025年は4953万件だったので、約13.4倍です。それ以前は、2022年が890万件、2023年が1588万件、2024年が2358万件でした。\n\n増えたのは後半に集中しています。8月までは月に最大4156万件でしたが、9月は1億1118万件、10月は3億1880万件、11月は1億4191万件でした。下半期（7月以降）に96%が起きているそうです。\n\n漏れた情報の中身では、パスワードなどの認証情報が約1億8486万件で前年の約36倍、クレジットカード情報が約554万件で約46倍と、伸びが大きくなっています。連絡先は約6億2237万件、氏名は約4億2401万件です。\n\n業種では、漏れた情報の件数が多いのは卸売業・小売業（約1億8800万件、28%）と情報通信業（約1億6900万件、25%）で、この2つで半分を超えます。一方、攻撃を受けた件数で最も多いのは情報通信業で、前年の約4.6倍の約259件でした。そのうち83件は、SaaSなど他社に業務システムを提供する事業者です。\n\n集計の対象は、2022年1月1日から2026年11月30日までに、国内企業が最初に発表したサイバー攻撃の事案です。誤送信、紛失、内部不正などの人的な原因や、注意喚起、続報は除かれています。\n\nMM総研は、企業に対して、どのサービスにどの情報を預けているかを把握し、契約に事故時の通知やデータの消去を盛り込み、サービス提供元が被害を受けたときに自社の顧客へすぐ知らせる手順を整えるよう求めています。サービスを提供する側には、管理画面、開発環境、APIの防御を強めること、預かる情報を必要な分に絞ることを求めています。\n\nconnect24hさんの「AIの攻撃ツールや制限のないフロンティアモデルが原因では」という見方は、本人の推測です。記事は原因をそこまで分析していません。",
+    "followUps": []
+  },
+  {
+    "id": "2130290328305565878",
+    "cardId": "r38_553",
+    "datetime": "2026-12-08T22:49:00+09:00",
+    "postedAt": "2026-12-08T22:16:07+09:00",
+    "source": "timeline",
+    "title": "QuickBooks in Claude で、取引の分類、口座の照合、請求書の管理ができるようになった、という発表です。変更は保存する前に確認して承認できる、とありますが、設定ひとつで確認なしにもできます。",
+    "summary": "Claude公式（タイムライン）。Intuitとの共同開発で、米国の全Claudeプラン向け。ヘルプには、Always allow や Auto モードだと毎回は聞かない、という注意がある。私の見方あり。",
+    "tweetId": "2130290328305565878",
+    "tweetIds": [
+      "2130290328305565878"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/claudeai/status/2130290328305565878",
+    "author": {
+      "handle": "claudeai",
+      "name": "Claude"
+    },
+    "via": null,
+    "text": "With QuickBooks in Claude, you can now categorize your business's transactions, reconcile your accounts, and manage your bills. You review and approve changes before they're saved.\n\nAvailable on all Claude plans in the US.",
+    "images": [
+      {
+        "type": "video_preview",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2130284957582962688/img/gkxO821zVz0fetGF.jpg"
+      }
+    ],
+    "deepDive": "#QuickBooks in Claude で、取引の分類、口座の照合、請求書の管理ができるようになった、という発表です。変更は保存する前に確認して承認できる、とありますが、設定ひとつで確認なしにもできます。\nタイムラインから、Claudeの公式アカウント（[@claudeai](https://x.com/claudeai/status/2130290328305565878)）の投稿です（12/8 22:16、日本時間）。「QuickBooks in Claude で、取引の分類、口座の照合、請求書の管理ができるようになった。変更は保存する前に確認して承認できる。米国の全Claudeプランで利用可能」という内容です。\n\n[Intuitの発表](https://investors.intuit.com/news-events/press-releases/detail/1336/intuit-and-anthropic-announce-quickbooks-in-claude-frontier-ai-meets-the-trusted-financial-platform-behind-millions-of-businesses)（12/8）によると、QuickBooksのプラグインと、会計士向けのIntuit Accountant Suiteのプラグインが、両社の共同開発で米国の全Claudeユーザーに提供されました。Intuitは、自社の顧客がAIパートナーを通じて総勘定元帳（取引を記録する帳簿の本体）を直接扱えるようになったのは初めてだ、としています。\n\n[Claudeのヘルプ](https://support.claude.com/en/articles/18795823-use-intuit-quickbooks-in-claude)に、できることが書かれています。たまった取引の分類、請求書との突き合わせ、銀行明細との照合、取引先ごとの分類ルールの設定、未払いの顧客の確認と督促メールの下書き、給与や支払いをまかなえるかの確認、損益や資金繰りの確認です。Shopify、PayPal、Stripe、Squareの売上も取り込めます。会計士向けのIntuit Accountant Suiteのプラグインはベータで、これも米国のみです。\n\n大事なのは承認のところです。発表は「すべての変更は記録される前に承認される」と書いています。ところがヘルプには注意書きがあります。「Always allow」や「Allow for all scheduled runs」を選ぶか、AutoモードやSkipモードを使うと、Claudeは毎回聞かずに変更できます。取引を自動で追加するルールを一度承認すると、その後に当てはまる取引は確認なしで追加されます。送信や削除の操作にも「Always allow」が選べます。承認の設定はツールごとに行い、変更は記録に残ります。TeamプランとEnterpriseプランでは、管理者がこれを制限できます。ヘルプは、Claudeは間違えることがあるので、承認する前に変更を確かめ、財務や税の判断は専門家に相談するよう勧めています。\n\n表向きは毎回承認する作りでも、設定ひとつで確認なしの自動実行に切り替えられる、という点が、AIにお金や帳簿を任せるときの分かれ目だと思います（私の見方です）。",
+    "followUps": []
+  },
+  {
     "id": "2130256739736174674",
     "cardId": "r38_552",
     "datetime": "2026-12-08T20:52:00+09:00",
