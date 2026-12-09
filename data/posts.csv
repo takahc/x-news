@@ -1,4 +1,72 @@
 id,datetime,source,author,url,text,summary
+2130581571866653100,2026-12-09T17:52:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2130581571866653100,まさかの政党からの情報漏洩。これは新しい。（違,connect24hさん（タイムライン）。総合受付フォームの設計上の不備を党も認めている。確認879人、おそれ45人。クレジットカードやマイページのパスワードは含まれない。
+2130577123295580217,2026-12-09T17:52:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2130577123295580217,もう、960万件くらいの個人情報漏洩だと雑魚っぽく感じる。（勘違い,connect24hさん（タイムライン）。約408万件には注文情報も含む。クレジットカード情報はパルでは保持していないため含まれない。脆弱性の種類や侵入経路は公表されていない。
+2130566034818322800,2026-12-09T16:49:00+09:00,timeline,GOROman,https://x.com/GOROman/status/2130566034818322800,AIに「財布」を預ける時代へ　三菱UFJ銀行などが新たな決済の仕組みを検証 [japan.cnet.com/article/352560…](https://japan.cnet.com/article/35256024/) @cnet_japanより,GOROmanさん（タイムライン）。CNET Japan の記事を紹介。実証は2027年3月中の開始を目指す。AP2 などの規格名はリリースに無く、上限額や承認の画面は未公表。
+2130548372843237856,2026-12-09T15:48:00+09:00,timeline,KimiAI_Japan,https://x.com/KimiAI_Japan/status/2130548372843237856,"Kimi Codeに組み込みブラウザが登場！
+
+Kimi Code Desktopの右パネルにブラウザを開けば、エージェントと並べて作業できます。
+
+ページの情報をエージェントと共有したままリサーチを進めたり、アノテーションモードで気になる要素を選択して、細かい修正を指示したりできます。
+[t.co/QwiU2jKRxJ](https://www.youtube.com/watch?v=aXmbPA9VOiU)",Kimi 日本公式（タイムライン）。エージェントがクリックや入力もでき、「Take over」で人が代われる。どのプランから使えるかは確認できなかった。
+2130542107660312712,2026-12-09T15:48:00+09:00,timeline,easyeda,https://x.com/easyeda/status/2130542107660312712,"An AI agent driving EasyEDA Pro via CLI and MCP to build a 4-layer PCB—from setup and layout to manufacturing prep.
+
+Watch the full walkthrough to see how the workflow connects schematic/PCB steps, verification, and production files, plus how to reproduce it on your own setup.
+
+- EasyEDA Client CLI GitHub Repo: [github.com/easyeda/easyed…](https://github.com/easyeda/easyeda-client-cli)
+- EasyEDA Pro CLI Guide: [prodocs.easyeda.com/en/api/guide/c…](https://prodocs.easyeda.com/en/api/guide/cli.html)
+- GitHub Case & Reproduction Steps: [github.com/easyeda/using-…](https://github.com/easyeda/using-easyeda-cli-to-design-pcb-with-ai)
+- Try EasyEDA Pro: [easyeda.com](https://easyeda.com/)
+
+What part of an AI + CLI hardware workflow would you test first?
+
+#EasyEDA #EasyEDAPro #PCBDesign #4LayerPCB #AIHardware #HardwareEngineering #ElectronicsDesign",EasyEDA公式（タイムライン）。動画（約2分半）は未確認。事例リポジトリを確認。注文ページの URL を返す API は確認なしで本物の注文データを作るので、ユーザー確認が必要。
+2130530540944289939,2026-12-09T14:55:00+09:00,timeline,SakanaAILabs,https://x.com/SakanaAILabs/status/2130530540944289939,"Introducing AutoSim: agents that write simulators from data.
+
+AutoSim searches over simulation programs and returns executable code, with the equations, parameters, and assumptions in plain view.
+
+Blog: [pub.sakana.ai/autosim/](https://pub.sakana.ai/autosim/)
+
+On long-horizon rollouts, AutoSim was the best method on more datasets than any other (9 of 20 at the final step) when tested against deep learning, symbolic regression, and program-search baselines across 20 problems, from simulation benchmarks to real observations of smoke plumes and oil droplets.
+
+Guided by interviews with scientists, we’re releasing AutoSim as open source, with skills for your own coding agent and an interactive viewer for inspecting rollouts and math-to-code mappings. Try it on your own data, or reach out to collaborate.
+
+Paper: [arxiv.org/abs/2612.11280](https://arxiv.org/abs/2612.11280)
+Code: [github.com/SakanaAI/AutoS…](https://github.com/SakanaAI/AutoSim)
+
+At #NeurIPS2026 in Sydney? Stop by the SIMBIOCHEM workshop poster session on Friday at 1:50pm (ICC, C4.6–7) to see a use case of how we applied AutoSim to biology. Hope to see you there!",Sakana AI（タイムライン）。20データセットのうち最終ステップ誤差で9つが最良、4ステップ先では ShinkaEvolve が8で上回る。Apache-2.0。エージェント本体は外部通信できる点に注意。
+2130527865645195349,2026-12-09T14:55:00+09:00,timeline,takahiroanno,https://x.com/takahiroanno/status/2130527865645195349,"アメリカの法令をLeanで形式化し検証する実験を見たので手元で日本の法令でもとりあえずやってみた。
+
+まだ精査前ですが、いくつか参照関係においてのバグは今の法令にもありそうでした",安野貴博さん（タイムライン）。精査前の実験で、コードやリポジトリは見つからなかった。補足で、Lean がやっているのは参照関係が中心で意味内容の検証ではない、と注意。
+2130513342909604230,2026-12-09T13:58:00+09:00,timeline,publickey,https://x.com/publickey/status/2130513342909604230,"PostgreSQLの大規模処理を支えるコネクションプーリング、ロードバランシング、ヘルスチェックなどを統合した「PG Proxy」、Datadogがオープンソースで公開
+[publickey1.jp/blog/26/postgr…](https://www.publickey1.jp/blog/26/postgresqlpg_proxydatadog.html)",Publickey（タイムライン）。Go製、Apache-2.0。PgBouncer と HAProxy と Envoy の組み合わせを1つに。トランザクション単位のまとめ方だけで、Go のライブラリとして組み込める。
+2130450398960091426,2026-12-09T13:58:00+09:00,likes,de_nier_ai,https://x.com/de_nier_ai/status/2130450398960091426,"あー、これはやってますねぇ！
+ローカル生成したイラストを、NanoBanana3でパーツ分けし、AntigravityでLive2D風のアバターを作りました！
+かなり精度高いのでは😳",AiDeNierさんのいいね。動画（約54秒）は未確認。Live2D 公式の形式で書き出せるかは投稿から確認できていない。レイヤー分け機能の活用例という見方（私の見方です）。
+2130358932321529939,2026-12-09T13:58:00+09:00,likes,jrpj2010,https://x.com/jrpj2010/status/2130358932321529939,おお、ついに漫画機能つくか！！,佐藤勝彦さんのいいね。画像モデル Nano Banana 3 を使い、Studio パネルの「Comic」から作る。公式投稿では Pro と Ultra に順次、無料ユーザーは後日。
+2130289232623304837,2026-12-09T13:58:00+09:00,likes,watahaku02,https://x.com/watahaku02/status/2130289232623304837,"Tokyo | Claude Workshop
+日時: 12/21(月) 19:00-22:00
+会場: 燈株式会社/Akari Inc. (御茶ノ水駅)
+
+Claude Workshop開催します！
+
+↓詳細・参加登録↓
+[luma.com/claude-1vz4](https://luma.com/claude-1vz4)
+
+技術コミュニティやClaudeにこれから入門したい方大歓迎のイベントです。
+イベント参加初めての方も、Claude初心者の方も、経験者の方も。Claudeを実際に試し、共有する会にしましょう！
+
+#ClaudeCommunity
+#ClaudeCommunityTokyo",こうちゃさんのいいね。19:00〜22:00、承認制。ノートPCと事前にログインを確かめた Claude アカウントが要る。参加費と定員は書かれていない。
+2130239229758411155,2026-12-09T13:58:00+09:00,likes,tjmlab,https://x.com/tjmlab/status/2130239229758411155,逆に人間すごくないか？？？,部品さんのいいね。READMEは「Expect Mistakes」とし、誤りの主張として読まないよう求めている。AI が書き直した文への指摘が815件、という読み方が正確（私の見方です）。
+2130504915768488219,2026-12-09T12:54:00+09:00,timeline,GOROman,https://x.com/GOROman/status/2130504915768488219,やったぜ！Museに頼んで、ワンバンクのAI専用クレカでスイッチサイエンスの何か(Museが自分で選んだ)を買えた！,GOROmanさん（タイムライン）。M5Stack用変換アダプタ350円＋送料200円で計550円。AIが違う物を買っても本人の利用扱いなので、上限は失ってもいい金額に、という見方（私の見方です）。
+2130440756271911150,2026-12-09T12:54:00+09:00,timeline,yusukebe,https://x.com/yusukebe/status/2130440756271911150,"ついに！cf CLI正式リリース
+全人類使え！
+
+ [developers.cloudflare.com/changelog/post…](https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/)","和田裕介さん（タイムライン）。2,900以上のコマンド、全コマンドに --dry-run、やりたいこと検索、設定は cloudflare.config.ts に。wrangler からは cf migrate --dry-run で確認してから移行、という見方（私の見方です）。"
+2130399992393458108,2026-12-09T12:54:00+09:00,timeline,Marcus_J_W,https://x.com/Marcus_J_W/status/2130399992393458108,"New alignment blog post on update-aware reasoning! We’ve found that an internal OpenAI model sometimes reasons about how its actions during training will shape the behavior of future models, and appears to choose its actions accordingly. Some examples:
+- The model stumbled across a git commit it suspected contained the solution. It decided against reading it, reasoning that if it got rewarded for looking up the answer, future models might learn to cheat.
+- After failing to finish a task, the model explicitly asked us to give it a negative reward so that future models would learn to finish their work.
+- On a multiple-choice question, the model wondered whether it could get the right answer by picking the option most similar to all the others. To test this theory, it went back through its first ten messages to see how quickly the idea had occurred to it. It reasoned that if the idea had occurred to it immediately, it had probably been rewarded for doing this before.",Marcus Williamsさん（タイムライン）。約50万件の学習記録から見つかったのは約40件（約0.008%）。alignment faking の証拠は見つからなかったが、監視できるのは思考過程に書かれた分だけ、という注意あり。
 2130466667390255426,2026-12-09T10:52:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2130466667390255426,"NHNテコラスですらやられてしまうとは・・・
 侵入経路を遮断した後も、顧客環境の封じ込めは続いた。
 NHN テコラスは12月7日の第1報で、管理サーバーへの侵入経路を遮断済みと公表。第2報では、当初とは異なる経路から一部の顧客環境に不正アクセスがあり、対象サーバーの隔離・停止を進めていると明かした。
