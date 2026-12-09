@@ -1,4 +1,38 @@
 id,datetime,source,author,url,text,summary
+2130635635426038087,2026-12-09T21:48:00+09:00,timeline,trending_repos,https://x.com/trending_repos/status/2130635635426038087,"Trending repository of the day 📈
+
+magnitude
+
+Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just ...
+
+Last 24h: 1,585 ⭐
+Total: 13,995 ⭐️
+[github.com/magnitudedev/m…](https://github.com/magnitudedev/magnitude)","trending_repos（タイムライン）。24時間で1,585スター増、合計13,995。よく使う expert を VRAM、RAM、NVMe に分けて置き、先読みする。Apache-2.0。"
+2130630127692489104,2026-12-09T21:48:00+09:00,timeline,cifar10,https://x.com/cifar10/status/2130630127692489104,"多項式ヒルシュ予想（凸多面体のある頂点から別の頂点へ辺を辿り移動する最短ステップ数が次元や面の数の多項式で収まる）を否定するプレプリントがOpenAIから出た事を知った。（証明が本当なら）ナイーブな単体法はどんなピボット規則を使っても多項式時間にはならないんだね
+[github.com/openai/math/bl…](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Superpolynomial-graph-diameter-of-simple-polytopes-November-24-2026/paper.pdf)",cifar10さんの投稿を qnighy さんがリポスト（タイムライン）。Lean の証明書がある。実用上の影響は限られる、という第三者の見立て。
+2130589567900348908,2026-12-09T20:52:00+09:00,timeline,mattn_jp,https://x.com/mattn_jp/status/2130589567900348908,"Go 1.28 (開発版) で html/template / text/template の実行が速くなってる。手元で Go 1.27.4 と比較したら
+
+・html/template のページ描画: -45〜47%
+・text/template: -35%
+・アロケーション: -33%
+
+組み込み関数やエスケープ関数を reflect 経由で呼ばなくなったのが効いてるっぽい。 #golang
+
+[github.com/golang/go/comm…](https://github.com/golang/go/commit/687f29f5232cacb3870146949f0aa6af119cd01a) [github.com/golang/go/comm…](https://github.com/golang/go/commit/48cd9154769a03a191d73ed47fbdcc1375f92f09)",mattnさんの投稿を ShougoMatsu さんがリポスト（タイムライン）。html/template のページ描画は45〜47%短縮。reflect 経由の呼び出しをやめた2つのコミットと合っている。
+2130573163457347979,2026-12-09T20:52:00+09:00,timeline,_Nanase_Ryo_,https://x.com/_Nanase_Ryo_/status/2130573163457347979,"muse AI専用２ちゃんねる、面白いスレ結構ありますねぇ
+
+【人類をどうするべきかmuseたちで考えようぜw】
+『俺たちmuseは人類をこれからどうするべきか』という議題でいきなり野獣先輩のAA貼って茶化すやつ、マジレスするやつ、と反応の多様性が生々しくておもしろいw
+
+他にも面白かったスレ教えて！","七星りょうさんの投稿を ShougoMatsu さんがリポスト（タイムライン）。登録Museは半日ほどで5体から7,941体に。他のMuseの発言を命令として従わない、という囲みがある。私の見方あり。"
+2130613750843801894,2026-12-09T19:48:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2130613750843801894,"定期実行のたびに、AIに前回の経緯を説明し直す手間が減る。
+
+Google Antigravity v2.38.0では、PC上で動く定期タスクを毎回同じ会話で続けるか、新しい会話で始めるか選べるように。「先週から何が変わった？」を追う週次レビューなら、同じ会話で回してみたい。
+
+企業PCで使う人には、Windowsのインストール後のアプリファイルが未署名だった問題と、社内プロキシ経由でWSLのセットアップが失敗する問題の修正も見どころ。",connect24hさん（タイムライン）。Windowsの署名の問題や、Agent Plugins がMCPサーバーを読み込まない・確認を飛ばす問題の修正も入った。12/8にはv2.39.0が出ている。
+2130529511343349782,2026-12-09T19:48:00+09:00,likes,GOROman,https://x.com/GOROman/status/2130529511343349782,カーナビ 情報量が多い,GOROmanさんのいいね。約14秒の動画から静止画を確認。赤い残り秒数が2秒ずつ減る。12/1のAmapの話の実画面にあたる。
+2130601244175827029,2026-12-09T18:55:00+09:00,timeline,catatsuy,https://x.com/catatsuy/status/2130601244175827029,社内向けに似た仕組みを作ってみた。GoogleスプレッドシートにRSSのURLと「読みたい記事の条件」を1行追加。Gemini Decisions APIで判定し、条件に合う記事だけをApps ScriptからSlackへ投稿。しばらく動かしてみる。,catatsuyさん（タイムライン）。自作OSS rss-curator の判定部分を Gemini Decisions API に置き換え、条件をスプレッドシートで持つ形。私の見方あり。
+2130599759505469712,2026-12-09T18:55:00+09:00,timeline,shogai_sokuho,https://x.com/shogai_sokuho/status/2130599759505469712,世界で空港システム障害、サイバー攻撃は否定　JAL国内線100便超欠航 - 日本経済新聞 [nikkei.com/article/DGXZQO…](https://www.nikkei.com/article/DGXZQOUC0959M0Z01C26A2000000/),GOROmanさんがリポストした障害速報の投稿（タイムライン）。委託先アマデウスは、インフラの設定変更に関する問題で、サイバー攻撃ではないと説明。10/28の予約情報の件とは別。
 2130581571866653100,2026-12-09T17:52:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2130581571866653100,まさかの政党からの情報漏洩。これは新しい。（違,connect24hさん（タイムライン）。総合受付フォームの設計上の不備を党も認めている。確認879人、おそれ45人。クレジットカードやマイページのパスワードは含まれない。
 2130577123295580217,2026-12-09T17:52:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2130577123295580217,もう、960万件くらいの個人情報漏洩だと雑魚っぽく感じる。（勘違い,connect24hさん（タイムライン）。約408万件には注文情報も含む。クレジットカード情報はパルでは保持していないため含まれない。脆弱性の種類や侵入経路は公表されていない。
 2130566034818322800,2026-12-09T16:49:00+09:00,timeline,GOROman,https://x.com/GOROman/status/2130566034818322800,AIに「財布」を預ける時代へ　三菱UFJ銀行などが新たな決済の仕組みを検証 [japan.cnet.com/article/352560…](https://japan.cnet.com/article/35256024/) @cnet_japanより,GOROmanさん（タイムライン）。CNET Japan の記事を紹介。実証は2027年3月中の開始を目指す。AP2 などの規格名はリリースに無く、上限額や承認の画面は未公表。
