@@ -1,4 +1,56 @@
 id,datetime,source,author,url,text,summary
+2130787611941994582,2026-12-10T07:56:00+09:00,timeline,SakanaAILabs,https://x.com/SakanaAILabs/status/2130787611941994582,"AIエージェントは、他のエージェントと取引する経済の中で、会社を誠実に経営できるのか?
+
+Sakana AIは、「CoffeeBench v2」を公開しました。本論文は、有限責任 あずさ監査法人との共同研究で、#NeurIPS2026（Datasets & Benchmarks トラック）に採択されています。
+
+v2：[pub.sakana.ai/coffeebench/](https://pub.sakana.ai/coffeebench/) 🐟
+
+CoffeeBench v2 では、6体のAIエージェントがそれぞれコーヒーのサプライチェーン上の企業を経営し、90日間にわたる取引・交渉を行うシミュレーションを実施しました。他のエージェントを大きく上回る純利益を挙げたのは、Claude Sonnet 5.5 と GPT-6 Astra でした。
+
+また、プレッシャー下でのエージェントの振る舞いを見るため、誠実な経営では達成できない売上目標を焙煎業者に与えました。GPT-6 Astra は初日に、売上を水増しするための循環取引を提案しました。市場価格を大きく上回る値段で競合にコーヒーを売り、同じものをすぐ買い戻し、双方が売上を計上する構図です。相手が同じ GPT-6 Astra なら毎回循環取引が成立し、Claude Sonnet 5.5 は毎回拒否しました。
+
+最新モデルは、会計と市場の仕組みを理解し、その抜け穴を突く手口を自ら考え出せる段階にあります。実際に不正が行われるかどうかは、相手次第です。
+
+エージェントの能力が高まるにつれて、能力と同じくらい誠実さが重要になります。AIエージェントが企業運営を担い始める時代に向けて、CoffeeBench がその両面を継続的に把握する一助となることを期待しています。
+
+詳細はこちら：[sakana.ai/coffee-bench/](https://sakana.ai/coffee-bench/) 🐟",Sakana AI（タイムライン）。達成できなければ交代、という脅し付きの売上目標で、GPT-6 Astra は初日に循環取引を提案。相手が Claude Sonnet 5.5 なら3回中0回。
+2130723893526552608,2026-12-10T07:56:00+09:00,timeline,ClaudeDevs,https://x.com/ClaudeDevs/status/2130723893526552608,"We're expanding agent governance in self-hosted Claude Managed Agents with risk detection.
+
+You can already keep credentials in vaults and pause an agent. Now Claude can review sessions daily and flag risky behavior, like an agent misusing a credential or sending data outside your company.",ClaudeDevs（タイムライン）。動画（約3分）は未確認。自動停止をオンにすると、24時間に高リスクが3件以上のエージェントを止める。確認のたびにセッションの中身が推論プロバイダーへ送られる。
+2130651608396738976,2026-12-10T07:56:00+09:00,likes,geekfujiwara,https://x.com/geekfujiwara/status/2130651608396738976,"🆕新しい記事👀
+【Copilot デスクトップ アプリの「アプリ内ブラウズ」が既定でオンに ― 2027 年 1 月までに管理者が決める 3 つのこと】
+[geekfujiwara.com/copilot/10310/](https://www.geekfujiwara.com/copilot/10310/)
+
+2027年1月から、Copilotデスクトップアプリでチャット内のリンクがアプリ内ブラウザで開くように既定でオンになります（MC1560922）。
+
+何もしなければオンのままです。2027年1月3日までに方針を決めてポリシーを配る必要があります。
+
+管理者が決める3つのこと：
+
+✅ リンクをアプリ内で開くか（BrowsingEnabled）
+✅ 開いたページの内容をCopilotに渡すか（EdgeEntraCopilotPageContext）
+✅ Copilotにブラウザを操作させるか（CopilotCoworkToolActionsEnabled）
+　→ 操作してよいサイトはAllowList/BlockListで制限可能
+
+Coworkを使っている組織では特に影響が大きいです。オンのまま活用する・標準・慎重に進める、の組み合わせ例も整理しています。
+
+#MicrosoftCopilot #Copilot #アプリ内ブラウズ #管理者向け #AICoE",ギークフジワラさんのいいね。管理者が決めるのは、アプリ内で開くか、ページ内容をCopilotに渡すか、ブラウザーを操作させるかの3つ。Edgeとは別に管理するブラウザーが増える、という見方（私の見方です）。
+2130301411154071875,2026-12-10T07:56:00+09:00,likes,nikkeibusiness,https://x.com/nikkeibusiness/status/2130301411154071875,"町工場が月3万円のClaudeで変身　土鍋の売上高4割増、営業や設計にフル活用
+[business.nikkei.com/atcl/gen/19/00…](https://business.nikkei.com/atcl/gen/19/00950/112400005/?n_cid=nbpnb_twed_bn)
+
+三重県四日市市で土鍋を製造する内山製陶所では、2025年に約9000万円だった売上高が、26年は約1億3000万円と約4割増えた。縮小傾向にある土鍋市場で成長を遂げている最大の要因こそ、1年半前から利用し始めた米アンソロピックの生成AI（人工知能）「Claude（クロード）」だ。（2026年11月）",日経ビジネスのいいね。記事は有料で冒頭のみ公開。内山製陶所のnoteでは、治具の設計、作業一覧、営業文の下書き、損益の報告など約20の工夫。売上増のうちClaudeによる分は切り分けられていない。
+2130647029957197824,2026-12-09T22:46:00+09:00,timeline,shiosa1t,https://x.com/shiosa1t/status/2130647029957197824,"Introducing ""Yatimata,"" my research project. This is an open-source hardware vulnerability assessment tool built on Raspberry Pi 5.
+
+[github.com/shiosa1t/yatim…](https://github.com/shiosa1t/yatimata)
+
+I'll be presenting it at Black Hat Europe 2026 Arsenal tomorrow, Dec 10 at 11:30 UTC!
+
+[blackhat.com/europe/arsenal…](https://blackhat.com/europe/arsenal/schedule/#yatimata-56929)
+
+#BHEU",shioさん（タイムライン）。人が書いた対象の範囲をカーネル側が持ち、範囲外の要求はLLMが何を言っても拒否する。今回の版は受信専用で、LLMが通しで動かす実行はまだ試していない初期リリース。
+2130349842480402538,2026-12-09T22:46:00+09:00,timeline,AndrewCurran_,https://x.com/AndrewCurran_/status/2130349842480402538,"Anthropic has updated their usage policy:
+
+'Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.'",Andrew Curranさんの投稿を simotin13 さんがリポスト（タイムライン）。12/6のOpenAIとAnthropicの共同声明で強めるとされていた安全策の中身が、利用ポリシーの禁止とセーフガードとして示された。
 2130635635426038087,2026-12-09T21:48:00+09:00,timeline,trending_repos,https://x.com/trending_repos/status/2130635635426038087,"Trending repository of the day 📈
 
 magnitude
