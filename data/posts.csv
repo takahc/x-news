@@ -1,4 +1,60 @@
 id,datetime,source,author,url,text,summary
+2131154351523758208,2026-12-11T07:51:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2131154351523758208,"ヤバすぎなのでは。
+
+> 自分の個人情報を登録したり、借り入れ状況といった信用情報の開示を請求したりするためのシステムが不正アクセス
+
+全銀協、借り入れ情報流出か　不正アクセス、8千人分(共同通信)
+#Yahooニュース
+[news.yahoo.co.jp/articles/6c80f…](https://news.yahoo.co.jp/articles/6c80f2d4ae7254a91665fac1c20a46efc14c4204?source=sns&dv=sp&mid=other&date=20261211&ctg=bus&bt=tw_ud)",connect24hさん（タイムライン）。漏えいした可能性があるのは約12万4千人。本人申告は郵送で申し込める。手口は公表されていない。
+2131090969177334183,2026-12-11T07:51:00+09:00,timeline,claudeai,https://x.com/claudeai/status/2131090969177334183,"Claude Duet is out of research preview.
+
+It's a proactive agent for work that checks connected tools like your email and calendar and picks up tasks without waiting to be asked.
+
+Available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist.",Claude 公式（タイムライン）。日本も対象。Team では 12/17 に有効。予定しておいたタスクの実行では、いつも確認するとは限らない。
+2131051998372151738,2026-12-11T07:51:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2131051998372151738,"偽CAPTCHAの先で起動するのが、正規の開発AIだ。
+Microsoft Threat Intelligenceが観測したClickFixは、暗号資産の価格サイトを起点に、WindowsへOpenCodeを導入する。ChromeとEdgeのCookieデータベースを収集・送信する指示まで見つかっている。
+CSIRTの初動で被害範囲を絞る手がかりは、OpenCodeの起動時刻と、その前後のファイルアクセスや外向き通信の記録だ。
+
+[bleepingcomputer.com/news/security/…](https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/)",connect24hさん（タイムライン）。一次情報は Microsoft Security Blog（12/8）。攻撃者の指示は、マルウェアではなく自然な文章のプロンプト。
+2130977880884891850,2026-12-11T07:51:00+09:00,likes,TiagerBao,https://x.com/TiagerBao/status/2130977880884891850,"4 倍 Token 差距！微软推荐编程 Agent 用 Playwright CLI + Skill 替代 MCP。
+
+同样跑 10 步网页测试：
+MCP：约 11.4 万 Token
+CLI：约 2.7 万 Token
+
+关键是按需读取页面快照，不再反复加载庞大的 DOM 和工具定义。
+
+支持请求拦截、登录态保存和失败后人工接管。
+
+兼容 Claude Code、Codex、GitHub Copilot。
+
+安装：npm install -g @playwright/cli@latest
+GitHub：[github.com/microsoft/play…](https://github.com/microsoft/playwright-cli)
+
+高频浏览器测试，你会继续用 MCP，还是切换 CLI + Skill？
+
+#Playwright #ClaudeCode #Codex #AgentSkills #开源项目",旺旺さんのいいね。11.4万対2.7万は2026年2月のデモ1回分の数字。第三者の測り直しでは差が縮んでいる。私の見方あり。
+2130974508207022196,2026-12-11T07:51:00+09:00,likes,haskologlu,https://x.com/haskologlu/status/2130974508207022196,"iShowSpeed'in Çin'e yaptığı ziyaret sırasında kendisine denemesi için verilen hareket yakalama teknolojisine sahip robotun yapabildikleri:
+
+İnanılmaz.",ibrahim Haskoloğluさんのいいね。深セン。ロボットは EngineAI の遠隔操作の仕組みで動いていた、と記事は説明。動画（約2分）は未確認。
+2130920485475012773,2026-12-11T07:51:00+09:00,likes,GHchangelog,https://x.com/GHchangelog/status/2130920485475012773,"Work with Word, Excel, and PowerPoint files directly in the GitHub Copilot app during public preview.
+• Create, edit, or collaborate on Office files using your Microsoft 365 account and save files to OneDrive.
+
+[blog.github.com/changelog/2026…](https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/)",GitHub Changelog のいいね。パブリックプレビュー。Business と Enterprise では最初から無効。Copilot に直接編集させるには Microsoft 365 Copilot のライセンスが要る。
+2127576524169875732,2026-12-11T07:51:00+09:00,likes,seratch_ja,https://x.com/seratch_ja/status/2127576524169875732,"📣 12/10（木）12:15-13:00 OpenAI Japan の FDE が日本語のウェビナーを開催します。
+
+FDE のキャリア、AI 活用の推進にご興味のある方、ぜひご参加ください！👇
+
+[forum.openai.com/ja/public/even…](https://forum.openai.com/ja/public/events/openainofdegaru-denoaino-4u0ogl5sn8?agenda_day=6af7529505ac16915e7be7cd&agenda_track=6af7529705ac16915e7be7ee&agenda_stage=6af7529505ac16915e7be7d2&agenda_filter_view=stage&agenda_view=list)",瀬良和弘さんのいいね。録画（44分15秒）が公開されているが、中身は未確認。
+2131018828134191411,2026-12-10T22:56:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2131018828134191411,"サービス多すぎると、守るの大変だと言う証左
+GMO系でまた情報漏洩、顧客712件のメアドなど　サーバー管理に不備 - 日本経済新聞 [nikkei.com/article/DGXZQO…](https://www.nikkei.com/article/DGXZQOUC109180Q6A211C2000000/)",connect24hさん（タイムライン）。12/3 に wps104 へ不正アクセスがあり、12/4 に管理者権限を取られた。12/7 以降「サーバー障害」として案内していたものが、不正アクセスだったと分かった。対象は712契約。
+2131013557341069480,2026-12-10T22:56:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2131013557341069480,"Hermes Agentがついに正式版へ。エビとの確執でちょっと勢い減った感があるが、無事にリリースされたようでおめでとうございます。
+手元のPCとリモートのエージェントが、同じグループチャットに入れる。
+ベータを卒業したHermes Agent v1.0.0は、刷新したデスクトップ版とWeb版で、ローカル、リモートサーバー、Hermes Cloudをまたいで使える。
+複数マシンのチャットで気になるのは、誰の権限で操作が走るか。たとえば検証サーバーでテストを回す権限と、本番サーバーの設定を書き換える権限は、同じチャットから触れても扱いが違う。
+社内でどこまで仕事を任せられるかは、実行先ごとの権限で決まる。
+
+[forest.watch.impress.co.jp/docs/news/2163…](https://forest.watch.impress.co.jp/docs/news/2163214.html)",connect24hさん（タイムライン）。リモートのエージェントが手元の PC を操作できる機能が加わったが、初期状態ではオフ。一部のテストが失敗したまま公開した、という注記あり。
 2130998313088348633,2026-12-10T21:48:00+09:00,timeline,trending_repos,https://x.com/trending_repos/status/2130998313088348633,"Trending repository of the day 📈
 
 hindsight

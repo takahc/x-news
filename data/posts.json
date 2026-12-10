@@ -1,5 +1,231 @@
 [
   {
+    "id": "2131154351523758208",
+    "cardId": "r38_639",
+    "datetime": "2026-12-11T07:51:00+09:00",
+    "postedAt": "2026-12-11T07:29:26+09:00",
+    "source": "timeline",
+    "title": "全銀協の信用情報センターの「インターネット本人申告・本人開示システム」への不正アクセスです。",
+    "summary": "connect24hさん（タイムライン）。漏えいした可能性があるのは約12万4千人。本人申告は郵送で申し込める。手口は公表されていない。",
+    "tweetId": "2131154351523758208",
+    "tweetIds": [
+      "2131154351523758208"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/connect24h/status/2131154351523758208",
+    "author": {
+      "handle": "connect24h",
+      "name": "connect24h"
+    },
+    "via": null,
+    "text": "ヤバすぎなのでは。\n\n> 自分の個人情報を登録したり、借り入れ状況といった信用情報の開示を請求したりするためのシステムが不正アクセス\n\n全銀協、借り入れ情報流出か　不正アクセス、8千人分(共同通信)\n#Yahooニュース\n[news.yahoo.co.jp/articles/6c80f…](https://news.yahoo.co.jp/articles/6c80f2d4ae7254a91665fac1c20a46efc14c4204?source=sns&dv=sp&mid=other&date=20261211&ctg=bus&bt=tw_ud)",
+    "images": [],
+    "deepDive": "#全銀協の信用情報センターの「インターネット本人申告・本人開示システム」への不正アクセスです。\n次のタイムラインは、全銀協の信用情報センターのシステムへの不正アクセスです。connect24hさん（@connect24h）が[共同通信の記事](https://news.yahoo.co.jp/articles/6c80f2d4ae7254a91665fac1c20a46efc14c4204)を引用し、「ヤバすぎなのでは」と書いています（[投稿](https://x.com/connect24h/status/2131154351523758208)、12/11 7:29、日本時間）。\n\n[全銀協の公式発表](https://www.zenginkyo.or.jp/news/2026/n121001/)（12/10）で確かめました。狙われたのは、全国銀行個人信用情報センターの本体とは別に設置された「インターネット本人申告・本人開示システム」です。12/9 に不正アクセスを検知し、同じ日にサービスを止めて、遮断しました。\n\n本人申告は、免許証などの本人確認書類をなくしたり、盗まれたり、情報が漏れたりしたときに、本人の申告で信用情報に「本人申告情報」を登録し、金融機関が与信を慎重に判断できるようにする仕組みです。本人開示は、住宅ローンやカードローン、クレジットカードの契約内容と返済状況を、本人が確認する仕組みです。\n\n漏えいした可能性があるのは、約12万4千人です。内訳はこうです。\n- 2026年9月14日以降に、インターネットで本人申告を申し込んだ約11万2千人。氏名、住所、生年月日、電話番号、メールアドレス、入力した人は勤務先名と勤務先電話番号です。\n- 同じ期間に、インターネットで本人開示を申し込んだ約1万2千人。上と同じ項目に加えて、旧姓・旧住所での開示も申し込んだ人は、本人確認書類の画像です（人数は確認中）。すでに報告書が返されていた約8千人は、借り入れ情報などを載せた登録情報開示報告書も、漏えいした可能性があります。\n\nサービスは、安全が確認できるまで、インターネットでの受付を止めています。本人申告は郵送で申し込めます。本人開示の郵送での受付は、今は相続に伴うものだけです。手口は公表されていません。全銀協は、漏れた情報が悪用され、センターなどを装った不審なメール、SMS、電話、郵便が届く可能性があるとして、注意を呼びかけています。",
+    "followUps": []
+  },
+  {
+    "id": "2131090969177334183",
+    "cardId": "r38_638",
+    "datetime": "2026-12-11T07:51:00+09:00",
+    "postedAt": "2026-12-11T03:17:35+09:00",
+    "source": "timeline",
+    "title": "Claude Duet がリサーチプレビューを終え、Pro、Max、Ultra、Team のプランでウェイトリストなしに使えるようになりました。",
+    "summary": "Claude 公式（タイムライン）。日本も対象。Team では 12/17 に有効。予定しておいたタスクの実行では、いつも確認するとは限らない。",
+    "tweetId": "2131090969177334183",
+    "tweetIds": [
+      "2131090969177334183"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/claudeai/status/2131090969177334183",
+    "author": {
+      "handle": "claudeai",
+      "name": "Claude"
+    },
+    "via": null,
+    "text": "Claude Duet is out of research preview.\n\nIt's a proactive agent for work that checks connected tools like your email and calendar and picks up tasks without waiting to be asked.\n\nAvailable in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist.",
+    "images": [
+      {
+        "type": "video_preview",
+        "url": "https://pbs.twimg.com/media/HZMo7vBWAAA49U7.jpg"
+      }
+    ],
+    "deepDive": "#Claude Duet がリサーチプレビューを終え、Pro、Max、Ultra、Team のプランでウェイトリストなしに使えるようになりました。\nタイムラインから、Claude Duet がリサーチプレビューを終えた、という発表です。[Claude 公式の投稿](https://x.com/claudeai/status/2131090969177334183)（12/11 3:17、日本時間）は、「Claude Duet is out of research preview」と書いています。メールやカレンダーなど、つないだツールを見て、頼まれる前に仕事を進める先回り型のエージェントで、ウェイトリストなしで、Pro、Max、Ultra、Team のプランで使える、とあります。\n\n[公式の変更履歴](https://claude.com/changelog/claude-duet-out-of-research-preview)（12/10）で確かめました。使えるのは iOS、Android、Mac、ウェブです。EEA、英国、スイスは対象外で、対応を進めている、とあります。[サポートページ](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)の対応国の一覧には、日本も入っていました。Team プランでは 12/17 に有効になり、オーナーはそれより早くオンにすることも、オフのままにすることもできます。\n\n変わった点として、変更履歴は4つ挙げています。仕事をより多く仕上げる、割り込みが減る、ほかの Claude 製品との連携が深まる、何をしているかをより多く見せる、です。\n\nお金と承認の書き方も見ました。メールの送信や購入のような重要な操作の前には確認する作りですが、予定しておいたタスクを実行するときなどは、いつも確認するとは限らない、と変更履歴にあります。サポートページでは、Stripe 連携で未払いの請求書を確認し、督促メールの下書きを作って承認を待つ、とあります。購入は、承認したものだけを Link や Shop Pay で払い、購入ごとに1回だけ使えるカードを使う、とあります。人が書いたメールやウェブページには、エージェントを惑わす指示が紛れていることがあり、その対策は完璧ではない、とも書かれています。だからこそ、重大な操作の前には承認を待つ作りにしている、という説明です。",
+    "followUps": []
+  },
+  {
+    "id": "2131051998372151738",
+    "cardId": "r38_640",
+    "datetime": "2026-12-11T07:51:00+09:00",
+    "postedAt": "2026-12-11T00:42:44+09:00",
+    "source": "timeline",
+    "title": "偽の reCAPTCHA（ClickFix）を使って、正規の AI コーディングエージェント「OpenCode」を入れさせ、情報を盗む攻撃です。",
+    "summary": "connect24hさん（タイムライン）。一次情報は Microsoft Security Blog（12/8）。攻撃者の指示は、マルウェアではなく自然な文章のプロンプト。",
+    "tweetId": "2131051998372151738",
+    "tweetIds": [
+      "2131051998372151738"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/connect24h/status/2131051998372151738",
+    "author": {
+      "handle": "connect24h",
+      "name": "connect24h"
+    },
+    "via": null,
+    "text": "偽CAPTCHAの先で起動するのが、正規の開発AIだ。\nMicrosoft Threat Intelligenceが観測したClickFixは、暗号資産の価格サイトを起点に、WindowsへOpenCodeを導入する。ChromeとEdgeのCookieデータベースを収集・送信する指示まで見つかっている。\nCSIRTの初動で被害範囲を絞る手がかりは、OpenCodeの起動時刻と、その前後のファイルアクセスや外向き通信の記録だ。\n\n[bleepingcomputer.com/news/security/…](https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/)",
+    "images": [],
+    "deepDive": "#偽の reCAPTCHA（ClickFix）を使って、正規の AI コーディングエージェント「OpenCode」を入れさせ、情報を盗む攻撃です。\nもう1件は、偽の reCAPTCHA を使って、正規の AI コーディングエージェント「OpenCode」を入れさせ、情報を盗む攻撃です。connect24hさん（@connect24h）が[BleepingComputer の記事](https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/)を紹介し、「偽CAPTCHAの先で起動するのが、正規の開発AIだ」と書いています（[投稿](https://x.com/connect24h/status/2131051998372151738)、12/11 0:42、日本時間）。\n\n一次情報は、[Microsoft Security Blog](https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/)（12/8）です。ページ本体はこちらから開けなかったので、検索で出た本文の抜粋で確かめました。Microsoft Threat Intelligence が、暗号資産の利用者を狙った ClickFix の攻撃を見つけた、という内容です。ClickFix は、偽の確認画面で、利用者自身にコマンドを実行させる手口です。\n\n流れは、高レベルにはこうです。暗号資産の価格のページを装った偽の確認画面から、Windows にインストーラーを入れさせます。インストーラーは2つを入れます。1つは「PDF Viewer」を名乗る悪意のあるブラウザ拡張で、Cookie の収集、スクリーンショット、ウェブページへのスクリプトの注入ができます。もう1つは、正規の OpenCode に、攻撃者が用意した指示を渡して定期的に動かす仕組みです。\n\n注目されているのは、この指示が、マルウェアのコードではなく自然な文章のプロンプトだという点です。実際の攻撃では、システム情報と、Chrome と Edge の Cookie のデータベースを集めて、圧縮して送る指示が見つかりました。BleepingComputer によると、パスワード、暗号資産のウォレットのファイル、シードフレーズ、秘密鍵などを盗む指示も見つかっていますが、今回の攻撃で実際に使われたのは確認されていません。\n\nMicrosoft は、拡張を消すだけでは、居座り続ける仕組みが残る、としています。攻撃者の名前、始まった時期、被害の台数は公表されていません。Windows で、ブラウザの確認画面に従って何かを貼り付けて実行するよう促されたら、その場で止めるのが安全です。",
+    "followUps": []
+  },
+  {
+    "id": "2130977880884891850",
+    "cardId": "r38_636",
+    "datetime": "2026-12-11T07:51:00+09:00",
+    "postedAt": "2026-12-10T19:48:13+09:00",
+    "source": "likes",
+    "title": "Playwright の CLI と Skill を使うと、MCP よりトークンが4分の1で済む、という投稿です。",
+    "summary": "旺旺さんのいいね。11.4万対2.7万は2026年2月のデモ1回分の数字。第三者の測り直しでは差が縮んでいる。私の見方あり。",
+    "tweetId": "2130977880884891850",
+    "tweetIds": [
+      "2130977880884891850"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/TiagerBao/status/2130977880884891850",
+    "author": {
+      "handle": "TiagerBao",
+      "name": "旺旺"
+    },
+    "via": null,
+    "text": "4 倍 Token 差距！微软推荐编程 Agent 用 Playwright CLI + Skill 替代 MCP。\n\n同样跑 10 步网页测试：\nMCP：约 11.4 万 Token\nCLI：约 2.7 万 Token\n\n关键是按需读取页面快照，不再反复加载庞大的 DOM 和工具定义。\n\n支持请求拦截、登录态保存和失败后人工接管。\n\n兼容 Claude Code、Codex、GitHub Copilot。\n\n安装：npm install -g @playwright/cli@latest\nGitHub：[github.com/microsoft/play…](https://github.com/microsoft/playwright-cli)\n\n高频浏览器测试，你会继续用 MCP，还是切换 CLI + Skill？\n\n#Playwright #ClaudeCode #Codex #AgentSkills #开源项目",
+    "images": [],
+    "deepDive": "#Playwright の CLI と Skill を使うと、MCP よりトークンが4分の1で済む、という投稿です。\nもう1つのいいねは、Playwright の CLI と Skill を使うと、MCP よりトークンが4分の1で済む、という投稿です。旺旺さん（@TiagerBao）の[投稿](https://x.com/TiagerBao/status/2130977880884891850)（12/10 19:48、日本時間）で、中国語で「4倍のトークン差、マイクロソフトはコーディングエージェントに Playwright CLI + Skill を勧めていて、MCP の代わりになる」と書いています。同じ10ステップのウェブテストで、MCP は約11.4万トークン、CLI は約2.7万トークン、としています。\n\n[Playwright の公式ドキュメント](https://playwright.dev/docs/getting-started-cli)でも、コーディングエージェントには CLI と skill を勧めています。理由は、大きなツール定義やページ全体の構造を、毎回モデルのコンテキストに読み込まずに済むからです。ただ、11.4万対2.7万という数字は、公式ページには載っていませんでした。\n\n第三者の検証では、この差は今は縮んでいる、とあります。\n- [Halmurat T. さんの記事](https://www.halmurattahir.com/blog/ai-testing/playwright-mcp-vs-cli-vs-agents-2026/)（11/5 更新）は、11.4万対2.7万を、2026年2月の Playwright チームのデモ動画1回分の数字としています。Playwright 1.65 で測り直すと、MCP が44.8K、CLI が20.4Kでした。CLI で約2倍少ない計算です。差の原因は、Claude Code が大きな結果をどう扱うかでした。MCP 経由ではページの構造をまるごとコンテキストに入れ、Bash 経由では2,000文字の抜粋だけを渡していた、とあります。MCP の出力上限を下げると、MCP も21.9Kになりました。\n- [UI Verify の記事](https://uiverify.ai/blog/playwright-cli-vs-mcp)（11/6）は、11/2 に測り直し、2つはほぼ同じだったとしています。差を決めるのは、エージェントがページをどれだけ読むかだ、という結論です。\n\n「4倍」は古い条件の数字で、今は、ページの読み方やエージェント側の設定のほうが効く、と読むのがよさそうです（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2130974508207022196",
+    "cardId": "r38_637",
+    "datetime": "2026-12-11T07:51:00+09:00",
+    "postedAt": "2026-12-10T19:34:49+09:00",
+    "source": "likes",
+    "title": "iShowSpeed が中国で、モーションキャプチャで動く人型ロボットを操作した動画です。",
+    "summary": "ibrahim Haskoloğluさんのいいね。深セン。ロボットは EngineAI の遠隔操作の仕組みで動いていた、と記事は説明。動画（約2分）は未確認。",
+    "tweetId": "2130974508207022196",
+    "tweetIds": [
+      "2130974508207022196"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/haskologlu/status/2130974508207022196",
+    "author": {
+      "handle": "haskologlu",
+      "name": "ibrahim Haskoloğlu"
+    },
+    "via": null,
+    "text": "iShowSpeed'in Çin'e yaptığı ziyaret sırasında kendisine denemesi için verilen hareket yakalama teknolojisine sahip robotun yapabildikleri:\n\nİnanılmaz.",
+    "images": [
+      {
+        "type": "video_preview",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2130946180158783488/img/qrdRvfcsGO6GMEFg.jpg"
+      }
+    ],
+    "deepDive": "#iShowSpeed が中国で、モーションキャプチャで動く人型ロボットを操作した動画です。\nいいねのもう1件は、iShowSpeed が中国で、モーションキャプチャで動く人型ロボットを操作した動画です。ibrahim Haskoloğluさん（@haskologlu）の[投稿](https://x.com/haskologlu/status/2130974508207022196)（12/10 19:34、日本時間）は、トルコ語で「中国訪問中に試させてもらった、モーションキャプチャ技術のロボットができること。信じられない」と書いています。元は [IShowSpeed 公式の動画](https://x.com/IShowSpeedHQ/status/2130946559743267157)で、約2分あります。動画そのものは見ていません。\n\n[Hypefresh の記事](https://www.hypefresh.com/ishowspeed-stunned-as-humanoid-robot-in-china-copies-his-every-move/)（12/10）によると、場所は深センです。Speed はモーションキャプチャの装備を着け、向かいに立つ白い人型ロボットが、手を振る、腕を上げる、横に動く、スクワット、腕立て伏せなどを、ほぼリアルタイムでまねました。最後に Speed がバク宙をすると、ロボットもバク宙をして着地し、Speed は「What the heck?」「Nah, this is fake」を繰り返した、とあります。\n\n同じ記事は、ロボットが自分でまねたのではなく、Speed が遠隔で動かしていた、と説明しています。使われたのは、EngineAI の全身遠隔操作の仕組み「Parallel Space」です。遅延60ミリ秒未満、同期99%超という数字は EngineAI 自身の発表で、第三者の検証はありません。拡散している投稿の中には、このロボットを Unitree 製としているものもありますが、記事は EngineAI 製としています。",
+    "followUps": []
+  },
+  {
+    "id": "2130920485475012773",
+    "cardId": "r38_635",
+    "datetime": "2026-12-11T07:51:00+09:00",
+    "postedAt": "2026-12-10T16:00:08+09:00",
+    "source": "likes",
+    "title": "GitHub Copilot アプリで、Word、Excel、PowerPoint のファイルを扱えるようになりました。",
+    "summary": "GitHub Changelog のいいね。パブリックプレビュー。Business と Enterprise では最初から無効。Copilot に直接編集させるには Microsoft 365 Copilot のライセンスが要る。",
+    "tweetId": "2130920485475012773",
+    "tweetIds": [
+      "2130920485475012773"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/GHchangelog/status/2130920485475012773",
+    "author": {
+      "handle": "GHchangelog",
+      "name": "GitHub Changelog"
+    },
+    "via": null,
+    "text": "Work with Word, Excel, and PowerPoint files directly in the GitHub Copilot app during public preview.\n• Create, edit, or collaborate on Office files using your Microsoft 365 account and save files to OneDrive.\n\n[blog.github.com/changelog/2026…](https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/)",
+    "images": [],
+    "deepDive": "#GitHub Copilot アプリで、Word、Excel、PowerPoint のファイルを扱えるようになりました。\n次のいいねは、GitHub Copilot アプリで Word、Excel、PowerPoint のファイルを扱えるようになった、というものです。[GitHub Changelog の投稿](https://x.com/GHchangelog/status/2130920485475012773)（12/10 16:00、日本時間）が、[12/9 の公式の変更履歴](https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/)を紹介しています。パブリックプレビューです。\n\n公式によると、Copilot にファイルを新しく作らせたり、OneDrive や SharePoint にある既存のファイルのリンクを渡したりできます。ファイルは会話の横のキャンバスで開き、自分で編集することも、Copilot に変更を頼むこともできます。ほかの人と同時に編集して、変更をその場で見ることもできます。新しいファイルは OneDrive に保存されます。\n\n条件が2つあります。\n- この機能は Copilot のポリシーで切り替えます。個人向けプランでは最初から有効、Business と Enterprise では最初から無効です。\n- Copilot にファイルの作成や変更を直接させるには、Microsoft 365 Copilot のライセンスが要ります。ファイルへのアクセスは、Microsoft 365 の権限で管理されます。",
+    "followUps": []
+  },
+  {
+    "id": "2127576524169875732",
+    "cardId": "r38_634",
+    "datetime": "2026-12-11T07:51:00+09:00",
+    "postedAt": "2026-12-01T10:32:26+09:00",
+    "source": "likes",
+    "title": "OpenAI Japan の FDE（顧客先に入り込んで導入を進めるエンジニア）のウェビナーが、12/10 に開かれました。",
+    "summary": "瀬良和弘さんのいいね。録画（44分15秒）が公開されているが、中身は未確認。",
+    "tweetId": "2127576524169875732",
+    "tweetIds": [
+      "2127576524169875732"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/seratch_ja/status/2127576524169875732",
+    "author": {
+      "handle": "seratch_ja",
+      "name": "Kazuhiro Sera (瀬良)"
+    },
+    "via": null,
+    "text": "📣 12/10（木）12:15-13:00 OpenAI Japan の FDE が日本語のウェビナーを開催します。\n\nFDE のキャリア、AI 活用の推進にご興味のある方、ぜひご参加ください！👇\n\n[forum.openai.com/ja/public/even…](https://forum.openai.com/ja/public/events/openainofdegaru-denoaino-4u0ogl5sn8?agenda_day=6af7529505ac16915e7be7cd&agenda_track=6af7529705ac16915e7be7ee&agenda_stage=6af7529505ac16915e7be7d2&agenda_filter_view=stage&agenda_view=list)",
+    "images": [],
+    "deepDive": "#OpenAI Japan の FDE（顧客先に入り込んで導入を進めるエンジニア）のウェビナーが、12/10 に開かれました。\nいいねから、OpenAI Japan の FDE（Forward Deployed Engineer、顧客先に入り込んで導入を進めるエンジニア）のウェビナーです。OpenAI の瀬良和弘さん（@seratch_ja）が、12/1 に[開催を告知していた投稿](https://x.com/seratch_ja/status/2127576524169875732)です。\n\n[イベントページ](https://forum.openai.com/public/events/openainoforward-deployed-engineergaru-denoaino-4u0ogl5sn8)によると、12/10（木）12:15〜13:00（日本時間）に、日本語で開かれました。登壇したのは、FDE の中野翔吾さん、Sean Saitoさん（モデレーター）、Simon Takenakaさんと、Deployment Lead の筑摩成寛さんです。内容は、日本企業の顧客との課題解決や AI 導入の現場、チームの働き方、研究・プロダクトチームとの連携です。\n\n[録画（Event Replay、44分15秒）](https://forum.openai.com/public/videos/event-replay-openainoforward-deployed-engineergaru-denoaino-2026-12-10)が公開されています。中身は見ていないので、話された内容までは分かりません。ログインが要るかどうかも確認できていません。",
+    "followUps": []
+  },
+  {
+    "id": "2131018828134191411",
+    "cardId": "r38_632",
+    "datetime": "2026-12-10T22:56:00+09:00",
+    "postedAt": "2026-12-10T22:30:55+09:00",
+    "source": "timeline",
+    "title": "GMO 系のレンタルサーバー「あんしんWPサーバー」への不正アクセスです。connect24hさんが、日経の記事を紹介しています。",
+    "summary": "connect24hさん（タイムライン）。12/3 に wps104 へ不正アクセスがあり、12/4 に管理者権限を取られた。12/7 以降「サーバー障害」として案内していたものが、不正アクセスだったと分かった。対象は712契約。",
+    "tweetId": "2131018828134191411",
+    "tweetIds": [
+      "2131018828134191411"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/connect24h/status/2131018828134191411",
+    "author": {
+      "handle": "connect24h",
+      "name": "connect24h"
+    },
+    "via": null,
+    "text": "サービス多すぎると、守るの大変だと言う証左\nGMO系でまた情報漏洩、顧客712件のメアドなど　サーバー管理に不備 - 日本経済新聞 [nikkei.com/article/DGXZQO…](https://www.nikkei.com/article/DGXZQOUC109180Q6A211C2000000/)",
+    "images": [],
+    "deepDive": "#GMO 系のレンタルサーバー「あんしんWPサーバー」への不正アクセスです。connect24hさんが、日経の記事を紹介しています。\nタイムラインから、GMO 系の「あんしんWPサーバー」への不正アクセスです。connect24hさん（@connect24h）が[日経の記事](https://www.nikkei.com/article/DGXZQOUC109180Q6A211C2000000/)「GMO系でまた情報漏洩、顧客712件のメアドなど　サーバー管理に不備」を紹介し、「サービス多すぎると、守るの大変だと言う証左」と書いています（[投稿](https://x.com/connect24h/status/2131018828134191411)、12/10 22:30、日本時間）。\n\n[GMOグローバルサイン・ホールディングスの公式発表（第1報）](https://www.gmogshd.com/news/news-17676)（12/10）で確かめました。対象は、レンタルサーバー「WADAX byGMO」の WordPress 向けサービス「あんしんWPサーバー」です。\n\n公式によると、流れはこうです。\n- 12/3、'wps104.anshin-sv.jp' に不正アクセスがありました。\n- 12/4、このサーバーの管理者権限を取られました。\n- 12/7、不正アクセスを確認し、サーバーを止め、使われた認証情報を無効にして、経路を遮断しました。\n- 12/8、'wps102' と 'wps103' でも同じことが分かったので、止めました。バックアップサーバーを含む、関連するほかのサーバーの調査も始まりました。\n- 12/9、'wps105' でも分かり、止めました。\n- 12/10、公表しました。\n\n12/7 以降は「サーバー障害」として案内していたものが、調査の結果、不正アクセスだったと分かった、と公式は書いています。\n\n侵入の経緯は、一部のお客さまの Web サイトに不正なプログラムが置かれ、会社側のサーバー管理上の不備から、サーバーの管理者権限を取られ、お客さまの情報を含むデータが外に持ち出された、という説明です。\n\n漏えいが確認されているのは 'wps104' です。サーバー上のサイトの中身、メールの中身、メールアドレス、データベース、WordPress の設定ファイル（データベースの接続情報を含む）、これらを含むバックアップデータです。'wps102'、'wps103'、'wps105' に保存されていたデータは、同じ侵害の形跡があり、漏えいの可能性があるとして調査中です。4台の利用者の、メールアカウントや FTP などのパスワードも、漏えいの可能性ありとして調査中です。対象は712契約（12/9 時点）です。WADAX の契約管理のために会社が持っている登録情報は、今のところ漏えいは確認されていない、としています。\n\n漏れた情報を悪用したとみられる、クレジットカード会社をかたる不審なメールも、一部で確認されています。対象の利用者には、WordPress の管理画面、メール、データベースなどのパスワードを変えるよう求めています。",
+    "followUps": []
+  },
+  {
+    "id": "2131013557341069480",
+    "cardId": "r38_633",
+    "datetime": "2026-12-10T22:56:00+09:00",
+    "postedAt": "2026-12-10T22:09:59+09:00",
+    "source": "timeline",
+    "title": "Hermes Agent の正式版 v1.0.0「The Olympus Release」が出ました。",
+    "summary": "connect24hさん（タイムライン）。リモートのエージェントが手元の PC を操作できる機能が加わったが、初期状態ではオフ。一部のテストが失敗したまま公開した、という注記あり。",
+    "tweetId": "2131013557341069480",
+    "tweetIds": [
+      "2131013557341069480"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/connect24h/status/2131013557341069480",
+    "author": {
+      "handle": "connect24h",
+      "name": "connect24h"
+    },
+    "via": null,
+    "text": "Hermes Agentがついに正式版へ。エビとの確執でちょっと勢い減った感があるが、無事にリリースされたようでおめでとうございます。\n手元のPCとリモートのエージェントが、同じグループチャットに入れる。\nベータを卒業したHermes Agent v1.0.0は、刷新したデスクトップ版とWeb版で、ローカル、リモートサーバー、Hermes Cloudをまたいで使える。\n複数マシンのチャットで気になるのは、誰の権限で操作が走るか。たとえば検証サーバーでテストを回す権限と、本番サーバーの設定を書き換える権限は、同じチャットから触れても扱いが違う。\n社内でどこまで仕事を任せられるかは、実行先ごとの権限で決まる。\n\n[forest.watch.impress.co.jp/docs/news/2163…](https://forest.watch.impress.co.jp/docs/news/2163214.html)",
+    "images": [],
+    "deepDive": "#Hermes Agent の正式版 v1.0.0「The Olympus Release」が出ました。\nもう1件は、Hermes Agent の正式版 v1.0.0 です。connect24hさん（@connect24h）が[窓の杜の記事](https://forest.watch.impress.co.jp/docs/news/2163214.html)を紹介し、「Hermes Agentがついに正式版へ」と書いています（[投稿](https://x.com/connect24h/status/2131013557341069480)、12/10 22:09、日本時間）。投稿は続けて、手元の PC とリモートのエージェントが同じグループチャットに入れること、そして「複数マシンのチャットで気になるのは、誰の権限で操作が走るか」という点に触れています。検証サーバーでテストを回す権限と、本番サーバーの設定を書き換える権限は、同じチャットから触れても扱いが違う、という問題提起です。冒頭の「エビとの確執」が何を指すのかは、確認できませんでした。\n\n[リリースノート](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0)は 12/8 21:23（日本時間）に公開され、名前は「The Olympus Release」です。v0.23.0 からの規模は、約22,110コミット、マージされた PR が約5,345件、コントリビューターが約2,300人です。\n\nセキュリティの面で目を引くのは、リモートで動くエージェントが、手元の PC を操作できるようになった機能です。Hermes Cloud のマシン、SSH 先、リモートの URL で動いているエージェントが、デスクトップアプリを開いている PC で、コマンドの実行、ファイルの読み書き、画面の操作をできます。これは初期状態ではオフです。オンにするときは、Settings → Machines → Your computer で、「毎回確認」か「常に許可」を選びます。「毎回確認」では、チャットに「今回だけ許可」「このチャットで許可」「拒否」のカードが出ます。危険なコマンドの承認は引き続き必要で、実行するコマンドからは API キーが取り除かれる、とあります。\n\nほかの変更です。\n- デスクトップ版と Web 版の画面が刷新され、初期状態で使われます。Nous にサインインすると、自分の Hermes Cloud のマシンが、URL やトークンを貼らずに一覧に出ます。\n- グループチャットは、別のマシンのゲートウェイで動くボットも入れられるようになりました。デスクトップを閉じても続きます。\n- プラグインのカタログは、1,051件から2,918件に増えました。\n\n冒頭には、一部のテストが失敗したまま公開した、という注記があります。対象は、CI の e2e テストと、Windows の署名済みパッケージの受け入れテストです。リリースノートは、失敗の原因をテスト環境側の問題としています。製品側の動作は確かめた、とも書いています。",
+    "followUps": []
+  },
+  {
     "id": "2130998313088348633",
     "cardId": "r38_631",
     "datetime": "2026-12-10T21:48:00+09:00",
