@@ -1,4 +1,50 @@
 id,datetime,source,author,url,text,summary
+2130912917738737721,2026-12-10T15:50:00+09:00,timeline,GithubProjects,https://x.com/GithubProjects/status/2130912917738737721,"A bigger codebase is not a better one, especially when an agent has to read all of it.
+
+nanolize has your coding agent rewrite a repo to half the code while passing frozen behavior checks.
+
+Explore it here:
+[osp.fyi/nanolize](https://osp.fyi/nanolize)",GitHub Projects Community（タイムライン）。動画（10秒）は未確認。全機能を残した Python の9件では平均45.3%減。機能が残ったと言えるのは、チェックで測れる振る舞いだけ（私の見方です）。
+2130647747149660193,2026-12-10T14:50:00+09:00,likes,0xMarsel,https://x.com/0xMarsel/status/2130647747149660193,"Photon ist ab heute überflüssig. (sorry @komoot)
+
+Weltweite Adresssuche mit OpenStreetMap hieß bisher: 98 GB Platte, OpenSearch, Java-VM, und trotzdem oft auf einem kleinen VPS bei 100 Anfragen/Sekunde tot.
+
+Also habe ich mit Claude und Neon von Null eine eigene Geocoding-Engine in Rust gebaut.
+
+- Eine 2-MB-Binary.
+- Die ganze Welt in 9,57 GiB.
+- Läuft sogar in 2 GB RAM.
+- Über 65x schneller als Photon + treffsicherer in jedem einzelnen getesteten Land.
+
+Drop-in-Ersatz für die Photon-API. Open Source (MIT).
+
+Das ist Tachyon: [github.com/marselnenaj/ta…](https://github.com/marselnenaj/tachyon)",marselさんのいいね。動画（約30秒）は未確認。全世界のデータは Photon の10.3分の1。日本の精度も Photon より上だが、初期の版では Photon が勝っていた。MIT。
+2130605807742136449,2026-12-10T14:50:00+09:00,likes,0xtkgshn,https://x.com/0xtkgshn/status/2130605807742136449,"えきねっと購入を自動化しよう！Skillを配布します
+[scrapbox.io/tkgshn/%E3%81%…](https://scrapbox.io/tkgshn/%E3%81%88%E3%81%8D%E3%81%AD%E3%81%A3%E3%81%A8%E8%B3%BC%E5%85%A5%E3%82%92%E8%87%AA%E5%8B%95%E5%8C%96%E3%81%99%E3%82%8Bskill)",たかさんのいいね。支払いの確定は本人が押す。えきねっとの利用規約は自動操作を禁止しており、購入後の作業でも当たりうる（私の見方です）。
+2130880938372415539,2026-12-10T13:53:00+09:00,timeline,gazlog_blog,https://x.com/gazlog_blog/status/2130880938372415539,"GeForceドライバー620系で性能低下の報告
+621.47では平均FPSがほぼ変わらない一方、1% lowはR615系より最大18%低下
+
+CPU負荷の高い場面ほど落ち込みが大きい傾向
+
+カクつきが気になる場合は617.42へ戻すと解消
+
+[gazlog.jp/entry/geforce-…](https://gazlog.jp/entry/geforce-621-driver-low-performance-issue/)",ギャズログさん（タイムライン）。NVIDIA が公式に認めた話ではなく、フォーラムの報告と計測のまとめ。621.47 で新しく入った問題ではなさそう。対処として挙がるのは617.42へのロールバック。
+2130875676819603522,2026-12-10T13:53:00+09:00,timeline,koduki,https://x.com/koduki/status/2130875676819603522,「Google AI」サブスクで、他社製エージェントでも「Gemini 4」を利用可能に、2027年1月9日まで試験提供 - 窓の杜 [share.google/HjVpYRe1XMO4HJ…](https://share.google/HjVpYRe1XMO4HJPW8) これは攻めたね。邪推をすると人んちのハーネスの振る舞いというか使われ方を学習したいのかもだがw,紅月さん（タイムライン）。2027年1月9日までの30日間、対象ツールは7つ。他社アプリから送ったリクエストは記録され、Google の製品改善に使われる可能性がある、と公式に書かれている。
+2130698932653363576,2026-12-10T13:53:00+09:00,likes,OpenAI,https://x.com/OpenAI/status/2130698932653363576,"We're sharing our research with @Mazda_PR on how AI agents can help engineers explore a wide range of car designs and pursue performance gains that were previously out of reach.
+
+Using the tools Mazda's engineers already use, Astra in Codex designed and simulated parts to reduce aerodynamic drag and absorb more energy in a crash.
+
+Working with AI agents gives Mazda's engineers more room to explore how to improve performance while preserving the car's distinctive design.
+
+[openai.com/index/mazda-op…](https://openai.com/index/mazda-openai-automotive-design-astra/)",OpenAI公式のいいね。クラッシュカンは四角い筒のほぼ2倍のエネルギーを吸収。空力の部品は局所的には良くなったが、車全体の空気抵抗は増えた。代理モデルの誤差を突くおそれへの注意あり。私の見方あり。
+2130685401778327978,2026-12-10T13:53:00+09:00,likes,Daifuku_Ram,https://x.com/Daifuku_Ram/status/2130685401778327978,"Androidタブレットに車のGPSとCAN信号を送信
+これにより、タブレットの便利な検索、最新の地図に、正確な位置情報・速度が組み合わさります☺️",だいふくさんのいいね。純正ナビの地図更新は1万〜3万円かかり、新しい道路も反映されなくなった、という返信あり。車からの信号の取り出し方は書かれていない。私の見方あり。
+2130635234748354933,2026-12-10T13:53:00+09:00,likes,mmskats,https://x.com/mmskats/status/2130635234748354933,"学生は特典盛りだくさんだから、、、MSA なろうな！！
+
+ #mstechcampjp",やまぱん！さんのいいね。「応募・審査は不要」は登録の話で、特典が付く Ambassador になるには活動が要る、という二段構え。
+2130610933919834434,2026-12-10T13:53:00+09:00,likes,balaena01,https://x.com/balaena01/status/2130610933919834434,自作ドパガキ向けハーネス、最高😃,くじらさんのいいね。作業や承認のたびにコンボや演出が増えるゲーム風の画面。複数のAIの作業のぶつかりを、Lean で証明したルールのカーネルが裁く。動画（約72秒）は未確認。私の見方あり。
+2130526203262198210,2026-12-10T13:53:00+09:00,likes,mita08971,https://x.com/mita08971/status/2130526203262198210,"データサイエンティストって最近どうなんだろう。
+AIの影響をどう受けてるのか気になる。",mittaさんのいいね。返信は個人の実感で、求人数などの統計はない。分析だけの人から、分析も実装も顧客対応もやる人へ移っている、という方向は複数で共通（私の見方です）。
 2130866680494719055,2026-12-10T12:50:00+09:00,timeline,siyukat,https://x.com/siyukat/status/2130866680494719055,"Claude Duetが「reCAPTCHAを解いても良いですか？」と質問してきたので、許可してみたらやってくれてる
 進化",siyukatuさん（タイムライン）。Claude Code の Chrome 連携は CAPTCHA で止まって人に頼む。Duetの安全性の記事にCAPTCHAの扱いは書かれていなかった。私の推測と私の見方あり。
 2130861709204312183,2026-12-10T12:50:00+09:00,timeline,gorilla0513,https://x.com/gorilla0513/status/2130861709204312183,"最近は判断を削るのにAREなるものを知って、少しずつ環境の整備を進めている

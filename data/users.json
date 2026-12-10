@@ -20,6 +20,11 @@
     "avatarUrl": "https://pbs.twimg.com/profile_images/1555415418571214850/mSMgBUiH_normal.png"
   },
   {
+    "handle": "0xMarsel",
+    "name": "marsel",
+    "avatarUrl": "https://pbs.twimg.com/profile_images/2049414593785765889/AzOLOUIt_normal.jpg"
+  },
+  {
     "handle": "0xMovez",
     "name": "Movez",
     "avatarUrl": "https://pbs.twimg.com/profile_images/1998148360478322688/851J4fBL_normal.jpg"
@@ -550,6 +555,11 @@
     "avatarUrl": "https://pbs.twimg.com/profile_images/1588300762420940800/KWge9Hsj_normal.jpg"
   },
   {
+    "handle": "balaena01",
+    "name": "Kujirachan/くじら",
+    "avatarUrl": "https://pbs.twimg.com/profile_images/2057834441737912320/OcF41ZVN_normal.jpg"
+  },
+  {
     "handle": "BambulabJapan",
     "name": "Bambulab Japan",
     "avatarUrl": "https://pbs.twimg.com/profile_images/2016823548854358017/KjYf2Uhz_normal.jpg"
@@ -885,9 +895,19 @@
     "avatarUrl": "https://pbs.twimg.com/profile_images/1939846741299482624/mhOaP-wP_normal.png"
   },
   {
+    "handle": "Cygames_PR",
+    "name": "Cygames公式アカウント",
+    "avatarUrl": "https://pbs.twimg.com/profile_images/1391559247289229312/WKun5i5x_normal.png"
+  },
+  {
     "handle": "d9acOaMyTO99532",
     "name": "マンゼンADHD",
     "avatarUrl": "https://pbs.twimg.com/profile_images/2114362033965797376/T0xr8_OG_normal.jpg"
+  },
+  {
+    "handle": "Daifuku_Ram",
+    "name": "だいふく",
+    "avatarUrl": "https://pbs.twimg.com/profile_images/2039376438869237760/ULgbzFCL_normal.jpg"
   },
   {
     "handle": "daigo_hirooka",
@@ -2525,6 +2545,11 @@
     "avatarUrl": "https://pbs.twimg.com/profile_images/1478405222305509377/vWhZzvWz_normal.jpg"
   },
   {
+    "handle": "mita08971",
+    "name": "mitta",
+    "avatarUrl": "https://pbs.twimg.com/profile_images/2053391675494748161/keCx4jx6_normal.jpg"
+  },
+  {
     "handle": "miyagawa",
     "name": "Tatsuhiko Miyagawa",
     "avatarUrl": "https://pbs.twimg.com/profile_images/1107507727/userpic-square_normal.jpg"
@@ -3448,6 +3473,11 @@
     "handle": "Sankei_news",
     "name": "産経ニュース",
     "avatarUrl": "https://pbs.twimg.com/profile_images/1628409626759925760/HbgE5V0m_normal.png"
+  },
+  {
+    "handle": "sans_isc",
+    "name": "SANS.edu Internet Storm Center",
+    "avatarUrl": "https://pbs.twimg.com/profile_images/30071042/twitter_isc_normal.jpg"
   },
   {
     "handle": "sasakitoshinao",
