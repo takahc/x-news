@@ -1,5 +1,318 @@
 [
   {
+    "id": "2130866680494719055",
+    "cardId": "r38_610",
+    "datetime": "2026-12-10T12:50:00+09:00",
+    "postedAt": "2026-12-10T12:26:20+09:00",
+    "source": "timeline",
+    "title": "Claude Duet が「reCAPTCHA を解いても良いですか？」と許可を求め、許可したら解き始めた、という報告です。",
+    "summary": "siyukatuさん（タイムライン）。Claude Code の Chrome 連携は CAPTCHA で止まって人に頼む。Duetの安全性の記事にCAPTCHAの扱いは書かれていなかった。私の推測と私の見方あり。",
+    "tweetId": "2130866680494719055",
+    "tweetIds": [
+      "2130866680494719055"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/siyukat/status/2130866680494719055",
+    "author": {
+      "handle": "siyukat",
+      "name": "siyukatu"
+    },
+    "via": null,
+    "text": "Claude Duetが「reCAPTCHAを解いても良いですか？」と質問してきたので、許可してみたらやってくれてる\n進化",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZJb82sawAAT6Nj.jpg"
+      }
+    ],
+    "deepDive": "#Claude Duet が「reCAPTCHA を解いても良いですか？」と許可を求め、許可したら解き始めた、という報告です。\n**タイムラインから：Claude Duet が「reCAPTCHA を解いても良いですか？」と許可を求め、許可したら解き始めた、という報告です。**\nsiyukatuさん（@siyukat）の[投稿](https://x.com/siyukat/status/2130866680494719055)（12/10 12:26、日本時間）です。\n\n添付のスクリーンショットを見ると、開いているのは 'google.com/sorry/index' です。Google が普段と違うアクセスと判断したときに出すページで、「バイクのマスをすべて選択」という画像の問題が出ています。下のほうには作業中のステップ「7つのキーワードをGoogleで検索する」と、「操作を引き継ぐ」ボタンがあります。Duet がクラウド上のブラウザで Google 検索を続けたところ、この確認ページに当たった、という流れに見えます（私の推測です）。\n\n同じ Anthropic のブラウザ操作でも、扱いが違うのが面白いところです。[Claude Code の Chrome 連携のドキュメント](https://code.claude.com/docs/en/chrome)には、ログイン画面や CAPTCHA に当たったら止まって、人が手で対応するよう頼む、と書かれています。今回の Duet は止まらずに、解いてよいかを聞いてきました。\n\n[Duet の安全性の記事](https://claude.com/resources/articles/claude-duet-safety-privacy-and-security)（10/23）も確認しました。送信、支払い、削除の前には承認を求めること、証券取引や口座間の送金などは承認があってもやらないことが書かれています。承認の確認は、作業するモデルの外側で動くので、ページに隠された指示の影響を受けない、ともあります。一方で、CAPTCHA をどう扱うかについての記述は、この記事では見つかりませんでした。\n\nCAPTCHA は、相手が人間かどうかを確かめるための仕組みです。エージェントが利用者の許可を取ってそれを越えると、サイト側のボット対策は効きにくくなります。どこで止まり、どこで許可を取って進むかの線引きが、製品ごとに違うことが分かる例だと思います（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2130861709204312183",
+    "cardId": "r38_611",
+    "datetime": "2026-12-10T12:50:00+09:00",
+    "postedAt": "2026-12-10T12:06:35+09:00",
+    "source": "timeline",
+    "title": "ゴリラさんが、12/2 にお伝えした本『Agentic Reliability Engineering』を、今度は「人間の判断をどう減らすか」という問いへの答えとして挙げています。",
+    "summary": "ゴリラさん（タイムライン）。信頼できると決めた範囲からはみ出さないようにし、はみ出した部分は人間が判定する。12/2の紹介カードとは別の投稿なので新カード。私の見方あり。",
+    "tweetId": "2130861709204312183",
+    "tweetIds": [
+      "2130861709204312183"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/gorilla0513/status/2130861709204312183",
+    "author": {
+      "handle": "gorilla0513",
+      "name": "ゴリラ - 時代はDGX Sparkです"
+    },
+    "via": null,
+    "text": "最近は判断を削るのにAREなるものを知って、少しずつ環境の整備を進めている\n人間が信頼できると決めた範囲を逸脱しないようにして、そこをはみ出している部分は人間が判定して、少しずつ信頼範囲を広げるみたいな話\n[oreilly.com/library/view/a…](https://www.oreilly.com/library/view/agentic-reliability-engineering/0642572294809/)",
+    "images": [],
+    "deepDive": "#ゴリラさんが、12/2 にお伝えした本『Agentic Reliability Engineering』を、今度は「人間の判断をどう減らすか」という問いへの答えとして挙げています。\n**タイムラインから：ゴリラさんが、12/2 にお伝えした本『Agentic Reliability Engineering』を、今度は「人間の判断をどう減らすか」という問いへの答えとして挙げています。**\n[ゴリラさん（@gorilla0513）の投稿](https://x.com/gorilla0513/status/2130861709204312183)（12/10 12:06、日本時間）です。引用しているのは、谷本心さん（@cero_t）の[質問](https://x.com/cero_t/status/2130829957303877862)（12/10 10:00、日本時間）です。AI との会話は文脈の補足や判断など必要なことばかりで、それを削れる気がしない、ハーネスを組んで自動化するときは、人間が判断する機会も減らす方向で頑張るのか、という問いです。\n\nゴリラさんの答えは、判断そのものをなくす、というものではありません。人間が信頼できると決めた範囲からはみ出さないようにし、はみ出した部分は人間が判定する。そうして、信頼する範囲を少しずつ広げていく、という進め方です。12/2 の紹介では、この本がエージェントのハーネスでの自己改善ループを考えるきっかけになった、と書かれていました。今回は、その考えを実際の運用の仕方として説明している点が新しいです。\n\nエージェントに任せる範囲を、最初から広く取るのではなく、実績に合わせて広げる。Duet の承認の設計とも同じ話につながると思います（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2130856307687129566",
+    "cardId": "r38_608",
+    "datetime": "2026-12-10T11:52:00+09:00",
+    "postedAt": "2026-12-10T11:45:07+09:00",
+    "source": "timeline",
+    "title": "GitHub Copilot アプリ v1.7.0 で、サインイン済みの Chrome や Edge を操作する「Browser Use」が、macOS と Windows の全員に開放されました。",
+    "summary": "GHCopilotLog（タイムライン、非公式ボット）。公開プレビューで初期状態はオフ。長い貼り付けで権限の自動レビューを飛ばす不具合も修正。今朝のMicrosoft 365 Copilotのアプリ内ブラウザーとは別の製品。",
+    "tweetId": "2130856307687129566",
+    "tweetIds": [
+      "2130856307687129566"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/GHCopilotLog/status/2130856307687129566",
+    "author": {
+      "handle": "GHCopilotLog",
+      "name": "GitHub Copilot App, CLI, & SDK Log"
+    },
+    "via": null,
+    "text": "🚀✨ GitHub Copilot App v1.7.0 released!\n\n114 features & enhancements in this release\n\nTop features:\n• Browser Use now available to all users on macOS and Windows, allowing sessions to control signed-in Chrome or Edge 🖥️\n• Computer Use support added for Linux desktops (x64 and arm64), enabling accessibility features and running apps under XWayland\n• Sessions hitting temporary rate limits display a countdown and automatically resume when limits reset ⏳\n• MCP Apps setting enabled for all users to show interactive apps from MCP servers within conversations and side panel\n• Direct copy of charts and images from artifact viewer, file viewer, image previews, and inline charts using Copy image button or context menu\n• Added option to pause media during voice dictation on macOS and Windows to avoid overlap with playback\n• Agents in WSL and SSH sessions can archive child sessions they created or coordinate\n• Added opt-in proxy sign-in setting for built-in browser to support proxies with Basic authentication\n\nEnhancements:\n• Copy button added beside file name in editor header to copy full file path\n• Filter activity feeds by comments, reviews, unresolved threads, and timeline events for better focus\n• Images in artifact review and image tabs can be zoomed and panned using pinch, scroll-wheel, keyboard, and on-screen controls 🔍\n• Pull request and issue tabs now have an 'Open in browser' context menu option\n• Quick Open enhanced to search users and organizations and navigate to their pages within the app\n• Selecting users or organizations in issues, timeline avatars, and Markdown now opens their page in-app instead of browser\n• Dictation experience improved with Cancel/Done buttons, live waveform, sounds for start/stop/cancel, and better keyboard controls\n• Recently used apps stay pinned atop Open in menus for faster access\n• Tab keyboard shortcuts limited to visible right-panel tabs to prevent chat closure; last tab jump shortcut include 9 key\n• Tab tooltips streamlined to show only when adding meaningful info like cut-off label or keyboard shortcuts\n• MCP server setup UI improved to prioritize name, type, and URL or command, with advanced settings collapsible by default if empty\n• Selecting Continue now reopens MCP browser sign-in pages without resetting authentication progress\n• Plugin extensions allowed to run in Autopilot mode (Assisted permission) with new 'Allow in Autopilot' toggle\n• Composer dictation now has a simplified Stop button that ends session and retains transcript instantly\n\nBug fixes:\n• Fixed issue causing Changes tab in cloud sessions not to load correctly\n• Resolved problem where the reopen closed tab shortcut triggered unexpected behavior\n• Corrected pause/resume of media playback during voice dictation on supported platforms\n• Fixed bugs with archiving sessions created by agents in WSL and SSH environments\n• Addressed visual and interaction glitches in image zoom and pan controls on artifact and image tabs\n\nMisc:\n• Updated documentation for MCP Apps and proxy sign-in setup\n• Improved tooling for scanning and adding MCP servers\n• Enhanced session management and settings persistence for better stability\n• Miscellaneous internal optimizations and codebase cleanup\n\n[github.com/github/app/rel…](https://github.com/github/app/releases/tag/v1.7.0)\n\n#GitHubCopilotApp",
+    "images": [],
+    "deepDive": "#GitHub Copilot アプリ v1.7.0 で、サインイン済みの Chrome や Edge を操作する「Browser Use」が、macOS と Windows の全員に開放されました。\n**タイムラインから：GitHub Copilot アプリ v1.7.0 で、サインイン済みの Chrome や Edge を操作する「Browser Use」が、macOS と Windows の全員に開放されました。**\n[GHCopilotLog の投稿](https://x.com/GHCopilotLog/status/2130856307687129566)（12/10 11:45、日本時間）です。このアカウントは、プロフィールに非公式のボットと書いてあり、公式の[リリース v1.7.0](https://github.com/github/app/releases/tag/v1.7.0)（12/10 11:44、日本時間に公開）を要約しています。\n\n[公式ドキュメント](https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/browser-use)で確認したことです。\n- Browser Use は公開プレビューです。初期状態ではオフで、Chrome ウェブストアの GitHub Copilot 拡張を入れ、アプリ側で有効にすると使えます。アプリでは、Computer Use を有効にしていないと Browser Use は有効にできません。Edge で使う場合も、Chrome のインストールが必要です。\n- すでにサインインしているサイトも操作できます。そのため、ページに表示された内容は Copilot に渡す情報に入ります。\n- 公式は、あいまいな指示や、ページに予期しない内容があると、意図しない操作につながることがある、と警告しています。本物の認証情報を入力させないこと、確認していない変更をさせないことも勧めています。\n- 企業の管理者は、管理設定の 'features.browserUse' を 'false' にすると、利用者が有効にできないようにできます。\n\n同じリリースには、権限まわりの修正も入っています。\n- 10万字を超える文章を貼り付けると、そのセッションのその後の権限リクエストが自動レビューを飛ばしてしまう不具合が直りました。長い貼り付けは、本文に入れずにファイルとして添付されるようになっています。\n- 「読み取り専用」を名乗るサードパーティの MCP ツールが、確認なしで自動承認されなくなりました。これからは、利用者の確認か Assisted Permissions の審査が必要です。\n- Linux の Computer Use が追加されました。ただし、デスクトップのアクセシビリティ設定をオンにしたまま元に戻さず、root で動かすと Chromium をサンドボックスなしで起動する、とリリースノートに書かれています。\n\n今朝お伝えした Microsoft 365 Copilot のアプリ内ブラウザー（2027年1月に初期設定オン）とは別の製品で、こちらは GitHub の Copilot アプリの話です。",
+    "followUps": []
+  },
+  {
+    "id": "2130844732251324793",
+    "cardId": "r38_609",
+    "datetime": "2026-12-10T11:52:00+09:00",
+    "postedAt": "2026-12-10T10:59:08+09:00",
+    "source": "timeline",
+    "title": "Apple も、Chrome に続いて、ECDSA P-256 の鍵を持つ認証局の証明書を 2027年3月15日にブロックすると決めました。",
+    "summary": "Guillermo Rauchさんの投稿（タイムライン）。対象は認証局側の鍵で、サイト側の証明書の鍵には左右されない。Windowsは2027年2月23日、Edgeは3月15日。",
+    "tweetId": "2130844732251324793",
+    "tweetIds": [
+      "2130844732251324793"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/rauchg/status/2130844732251324793",
+    "author": {
+      "handle": "rauchg",
+      "name": "Guillermo Rauch"
+    },
+    "via": null,
+    "text": " Apple has joined Google Chrome in deprecating ECDSA P-256 keys for certificate authorities (CAs) on a very short timeline: Mar 15, 2027.\n\nAfter that date, Apple devices trying to visit affected websites (or connect from iOS/macOS apps) will hit a security error and refuse to connect, just like Chrome.\n\nVercel is already rolling out P-384 certs automatically to have you covered well before this date.\n\nGuidance on [ismywebsitepostquantum.vercel.app/#changelog-202…](https://ismywebsitepostquantum.vercel.app/#changelog-2026-12-10) has been updated. h/t @MartinShkreli",
+    "images": [],
+    "deepDive": "#Apple も、Chrome に続いて、ECDSA P-256 の鍵を持つ認証局の証明書を 2027年3月15日にブロックすると決めました。\n**タイムラインから：Apple も、Chrome に続いて、ECDSA P-256 の鍵を持つ認証局（CA）の証明書を 2027年3月15日にブロックすると決めました。**\nVercel CEO の Guillermo Rauch さん（@rauchg）の[投稿](https://x.com/rauchg/status/2130844732251324793)（12/10 10:59、日本時間）です。その日以降、対象のサイトを Apple の端末で開いたり、iOS・macOS アプリから接続したりすると、Chrome と同じようにセキュリティエラーになって接続を拒否する、と書いています。\n\n[Apple Root Program のポリシー](https://github.com/apple/apple-root-program/blob/main/policy.md)で確認しました。12/10 付けで追加された 1.7.1 節に、次のようにあります。\n- 2027年3月15日に、Apple Root Program に入っている CA 証明書のうち、ECDSA P-256 の鍵を持つものを、すべての用途でブロックします。\n- このブロックは、サイト側の証明書（利用者向けの証明書）の鍵には左右されません。対象になるのは、ルートや中間といった認証局側の鍵です。\n- 2027年1月15日からは、CA が P-256 の鍵で利用者向けの証明書やその事前証明書に署名することも禁止されます。\n\nほかの会社も同じ方向です。Google は 12/5 にお伝えしたとおり、Chrome が 2027年3月15日から P-256 の CA を信頼しなくなります。[Microsoft の告知](https://github.com/TrustedRootProgram/Program-Requirements/blob/main/Announcements.md)では、Windows が 2027年2月23日、Edge が 3月15日です。\n\n[Let's Encrypt のコミュニティ](https://community.letsencrypt.org/t/google-plans-to-stop-trusting-ca-keys-using-ecdsa-p-256-in-chrome-on-march-15-2027/254345)では、Let's Encrypt のルートと中間はすでに P-384 なので、この変更の影響は受けない、とスタッフが答えています。ただし、サイト側の証明書そのものの鍵を P-384 以上にするかは、利用者や ACME クライアント次第だ、とも書かれています。Rauch さんは、Vercel では P-384 の証明書の自動配布をすでに進めている、としています。",
+    "followUps": []
+  },
+  {
+    "id": "2130607573934170492",
+    "cardId": "r38_607",
+    "datetime": "2026-12-10T11:52:00+09:00",
+    "postedAt": "2026-12-09T19:16:45+09:00",
+    "source": "likes",
+    "title": "エンジニアの書類選考では、有名企業にいたかより、その中で具体的に何をしたかが書かれているかを見る、という記事です。",
+    "summary": "Nafmoさんのいいね。内容が少なく判断が難しいときは、迷わずNGにする。ただしポートフォリオが添えられていれば、そちらも見る。",
+    "tweetId": "2130607573934170492",
+    "tweetIds": [
+      "2130607573934170492"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/Nafmo2/status/2130607573934170492",
+    "author": {
+      "handle": "Nafmo2",
+      "name": "Nafmo"
+    },
+    "via": null,
+    "text": "あぁ、わかるなぁの顔をしています\n[blog.takehata-engineer.com/entry/reviewin…](https://blog.takehata-engineer.com/entry/reviewing-engineer-resumes)",
+    "images": [],
+    "deepDive": "#エンジニアの書類選考では、有名企業にいたかより、その中で具体的に何をしたかが書かれているかを見る、という記事です。\n**いいねから：エンジニアの書類選考では、有名企業にいたかより、その中で具体的に何をしたかが書かれているかを見る、という記事です。**\n[Nafmoさん（@Nafmo2）の投稿](https://x.com/Nafmo2/status/2130607573934170492)（12/9 19:16、日本時間）で、「あぁ、わかるなぁの顔をしています」と記事を共有しています。記事は、タケハタ組織づくり事務所のタケハタさんの[「エンジニアの書類選考で職務経歴書をどう読むか」](https://blog.takehata-engineer.com/entry/reviewing-engineer-resumes)です（アドベントカレンダーの8日目）。\n\n記事の例は、バックエンドで決済まわりを担当した、という職務経歴書です。「APIの設計・実装・テストを担当」とだけ書かれていれば、たとえ有名企業でも、本人が仕様の決定に関わったかは分かりません。一方で「PdMやデザイナーと一緒に機能の仕様を検討」「技術的な制約を踏まえた仕様の変更や代替案の提案」とあれば、どう関わったかが想像しやすい、としています。筆者の経験では、内容が薄い経歴書の人と面接をしても、通過した人はいなかったそうです。\n\n内容が薄くなる理由として、筆者は3つ挙げています。\n- 実際にやっていたことが薄い、または理解していない。\n- 書類を読む人が何を知りたいかを想像できていない。筆者はこれを特に大事だとしています。\n- アピールする気がない。転職にそこまで積極的でない場合です。\n\n結論は、内容が少なく判断が難しいときは「もしかしたら」と考えず、迷わず NG にする、です。ただしポートフォリオが添えられている場合は、そちらも見る、と断っています。",
+    "followUps": []
+  },
+  {
+    "id": "2130830858789454324",
+    "cardId": "r38_606",
+    "datetime": "2026-12-10T10:47:00+09:00",
+    "postedAt": "2026-12-10T10:04:00+09:00",
+    "source": "timeline",
+    "title": "AI に実装を任せるとき、人間は「仕様と具体例」を書き、それをコンパイル時に確かめる、という発表資料が紹介されています。",
+    "summary": "かずなりさん（タイムライン）。言語 Souther によるExample駆動開発。Example が全部通っても固定値を返す実装で通ることがあり、境界値の不足を機械に指摘させる。私の見方あり。",
+    "tweetId": "2130830858789454324",
+    "tweetIds": [
+      "2130830858789454324"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/MacopeninSUTABA/status/2130830858789454324",
+    "author": {
+      "handle": "MacopeninSUTABA",
+      "name": "かずなり | 生成AI活用術"
+    },
+    "via": null,
+    "text": "「AIに実装を任せるなら、人間は何を書くのか？」が有益。\n\n仕様とExampleの違いから、業務ルール専用言語Southerの書き方、そしてコンパイル時の検証までをわかりやすくまとめている。\n\nこちら👉\n[speakerdeck.com/gishi_yama/jju…](https://speakerdeck.com/gishi_yama/jjugccc26f)",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYu_RuyaYAAy-X6.png"
+      }
+    ],
+    "deepDive": "#AI に実装を任せるとき、人間は「仕様と具体例」を書き、それをコンパイル時に確かめる、という発表資料が紹介されています。\n**タイムラインから：AI に実装を任せるとき、人間は「仕様と具体例」を書き、それをコンパイル時に確かめる、という発表資料が紹介されています。**\n[かずなりさん（@MacopeninSUTABA）の投稿](https://x.com/MacopeninSUTABA/status/2130830858789454324)（12/10 10:04、日本時間）が取り上げているのは、[「AIに実装を任せるなら、人間は何を書くのか？ ― SoutherによるExample駆動開発」](https://speakerdeck.com/gishi_yama/jjugccc26f)という資料です。JJUG CCC 2026 Fall で発表されました。発表者は、公立千歳科学技術大学の准教授で Java User Group 北海道のリーダーでもある山川広人さん（@gishi_yama）です。表紙には、言語 Souther を作った川島義隆さんの名前もあります。\n\n資料の主張はこうです。正しさの拠り所（Source of Truth）があいまいだと、AI は仕様を推測するしかありません。ときには、その推測を正当化するようなテストまで書いてしまいます。そこで、業務ルールを型・条件・ふるまいで書いた「仕様」と、具体的な入力と期待する結果の組である「Example」を、人間が先に書きます。Example は実装のあとに書くテストではなく、モデルと同時に書く仕様の具体例だ、という位置づけです。\n\nSouther は、業務ルールを書くことに特化した小さな言語です（[GitHub](https://github.com/souther-lang/souther)）。\n- 文法は F# や Elm に近く、null も例外も可変な状態もありません。DB、画面、通信には触れないので、ほかの言語と組み合わせて使います。動かすには JDK 25 が必要です。\n- 'data' と 'invariant' で型と制約を書き、'behavior' で入力と起こりうる結果を宣言します。その横に 'example' を書くと、コンパイルのたびに実行して照合され、合わなければエラーになります。\n- 'souther examples' を使うと、境界値や同値分割などの観点で、どの入力が Example で押さえられていないかを測ってくれます。'--generate' を付けると、足りない入力も提案します。'--strict' を付ければ、足りないものがあるときにビルドを失敗させられます。\n\n資料のデモが分かりやすいです。用意した Example がすべて通っても、'return 90' と固定の値を返すだけの実装でも通ってしまう、と示しています。そこで Souther に境界値の不足を指摘させ、提案された入力を足すと、その抜けがなくなりました。期待する結果を決めるのは人間で、実装は AI に書かせてもよい、という役割分担です。\n\nAI に自分でテストを書かせると、自分の実装に合わせてしまいがちです。期待する結果を人間が先に決めておき、入力の抜けを機械に洗い出させるこの考え方は、Souther を使わなくても応用できそうです（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2130824108502036944",
+    "cardId": "r38_604",
+    "datetime": "2026-12-10T09:56:00+09:00",
+    "postedAt": "2026-12-10T09:37:10+09:00",
+    "source": "timeline",
+    "title": "Linux カーネルを Go のコードに変換し、Go のプログラムの中で本物の Linux とコンテナを動かす「go-linux」が紹介されています。",
+    "summary": "ゴリラさん（タイムライン）。デーモン、root権限、ハイパーバイザー、cgoは不要。起動は速いが計算は遅い。go-linux自身はMITだが、中のカーネルとBusyBoxはGPL-2.0。",
+    "tweetId": "2130824108502036944",
+    "tweetIds": [
+      "2130824108502036944"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/gorilla0513/status/2130824108502036944",
+    "author": {
+      "handle": "gorilla0513",
+      "name": "ゴリラ - 時代はDGX Sparkです"
+    },
+    "via": null,
+    "text": "これすごいな\nハイパーバイザーとかじゃなくてunkernelをwasm2goでGoコードに変換して、そのままLinuxが動くのか\nしかもコンテナも動く\nすごい\n[github.com/goccy/go-linux](https://github.com/goccy/go-linux)",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZI1Ov1bUAAD4wk.png"
+      }
+    ],
+    "deepDive": "#Linux カーネルを Go のコードに変換し、Go のプログラムの中で本物の Linux とコンテナを動かす「go-linux」が紹介されています。\n**タイムラインから：Linux カーネルを Go のコードに変換し、Go のプログラムの中で本物の Linux とコンテナを動かす「go-linux」が紹介されています。**\n[ゴリラさん（@gorilla0513）の投稿](https://x.com/gorilla0513/status/2130824108502036944)（12/10 9:37、日本時間）です。「ハイパーバイザーとかじゃなくて unkernel を wasm2go で Go コードに変換して、そのまま Linux が動くのか しかもコンテナも動く」と驚いています。作者の五嶋壮晃さん（@goccy54）は、前日 12/9 22:09（日本時間）に[「なんか凄いものができてしまった」](https://x.com/goccy54/status/2130651123749175299)と公開しています。\n\n[README](https://github.com/goccy/go-linux) によると、11/28 にお伝えした、ブラウザで Linux を動かす unkernel のカーネルがもとになっています。unkernel は Linux カーネルを WebAssembly にしたもので、その中で 64 ビット ARM の CPU をエミュレートしています。go-linux は、それを五嶋さんの wasm2go で Go のコードに変換しています。そのため、デーモンも root 権限もハイパーバイザーも cgo もいらず、Go のライブラリを呼び出すだけで Linux が1台起動します。対応しているのは macOS と Linux で、ホストの CPU は amd64 でも arm64 でも構いません。\n\n- **起動の速さ：** Apple M5 での計測として、最初のプログラムの結果が出るまでが基本システムで 23 ms、OCI イメージで 50 ms とあります。動いているマシンのスナップショットは 2〜3 ms で復元でき、PostgreSQL をスナップショットから戻すと 46 ms 後に接続を受け付けます。Redis は起動から最初の応答まで約 160 ms、PostgreSQL の初回起動（'initdb' あり）は約 8 秒です。\n- **計算の遅さ：** CPU をエミュレートしているので、ゲストの中の計算は遅くなります。ゲストの Perl プログラムは、ホストで動かした場合の 7〜38 倍の時間がかかった、と書かれています。「起動は速いが、計算は速くない」という整理です。\n- **JIT：** 選べる JIT があります。arm64 のホストで、ゲストのよく実行されるコードをネイティブコードにコンパイルします。速くなった倍率は、シェルのループで 2.1 倍、'sort' で 1.7 倍、'sha256sum' で 6 倍です。ただし初期状態ではオフです。実行可能なメモリをプロセスに割り当て、ゲストが選んだコードをコンパイルすることになるためです。実行する前に、コンパイルした関数ごとに、メモリアクセスがゲストのメモリの中に収まり、分岐がゲストのコードの中に収まることを機械語のレベルで確かめる、とあります。\n- **隔離：** 何も設定していない状態では、ゲストはホストに何も届きません。ファイルシステム、通信先、ホストのプログラム、各種の上限は、すべて Go 側から許可したものだけが使えます。通信のルールは接続ごとにホスト側で判定し、名前解決もルールが許したときだけ行われます。\n- **コンテナ：** OCI イメージを動かせますが、linux/arm64 版があるイメージに限られます。amd64 しかないイメージは拒否されます。'docker build' はありません。Docker Engine API を自分のプロセスの中で提供するので、'docker' コマンドや testcontainers-go から使える、とあります。'golinux save' でイメージを1つのファイルにして '//go:embed' で埋め込めば、カーネルとコンテナを1つのバイナリとして配れます。\n- **ライセンス：** go-linux 自身のコードは MIT です。ただし中で動くカーネルと BusyBox は GPL-2.0 で、Go に変換してもライセンスは変わらない、と README は説明しています。自分で動かす分には問題ありませんが、go-linux を組み込んだバイナリを配布するときは、GPL-2.0 の条件に従う必要があり、バイナリのほかの部分にも及ぶかもしれないので、配布前に確認するよう勧めています。\n\nGitHub のスターは、確認した時点で 181 でした。リポジトリは 11/30 に作られています。",
+    "followUps": []
+  },
+  {
+    "id": "2130819221160431840",
+    "cardId": "r38_603",
+    "datetime": "2026-12-10T09:56:00+09:00",
+    "postedAt": "2026-12-10T09:17:45+09:00",
+    "source": "timeline",
+    "title": "Claude Managed Agents の auto モードが、カスタムツールにも対応しました。",
+    "summary": "ClaudeDevs（タイムライン）。公開ベータ。審査の結果は evaluated_permission でアプリに届く。ドキュメントは、auto は人が確認する仕組みではない、と書いている。今朝のリスク検知とは、実行直前に止める点が違う。",
+    "tweetId": "2130819221160431840",
+    "tweetIds": [
+      "2130819221160431840"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/ClaudeDevs/status/2130819221160431840",
+    "author": {
+      "handle": "ClaudeDevs",
+      "name": "ClaudeDevs"
+    },
+    "via": null,
+    "text": "Auto mode in Claude Managed Agents reviews built-in and MCP tool calls before they run, so you don't have to approve each one.\n\nToday we're launching auto mode support for custom tools. Your app gets the result in 'evaluated_permission', so it knows whether to run the call.",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZIEqgLXgAEXpEi.jpg"
+      }
+    ],
+    "deepDive": "#Claude Managed Agents の auto モードが、カスタムツールにも対応しました。\n**タイムラインから：Claude Managed Agents の auto モードが、カスタムツールにも対応しました。**\n[ClaudeDevs の投稿](https://x.com/ClaudeDevs/status/2130819221160431840)（12/10 9:17、日本時間）と、その[返信](https://x.com/ClaudeDevs/status/2130819224440553700)です。返信では公開ベータ（public beta）とされています。\n\nauto モードは、エージェントがツールを呼ぶたびに、実行する前にサーバーが審査する仕組みです。これまでは組み込みツールと MCP のツールが対象でしたが、今回から自分のアプリ側で実装するカスタムツールも審査できるようになりました。カスタムツールを実際に動かすのは自分のアプリなので、審査の結果は 'evaluated_permission' という項目でアプリに届きます。アプリは、その結果が 'allow' の呼び出しと、自分で承認した呼び出しだけを実行する、という作りにします。\n\n[公式ドキュメント](https://platform.claude.com/docs/en/managed-agents/permission-policies#custom-tools)で確認できた中身です。\n- ツールごとの方針は 'auto'、'always_ask'（毎回承認待ち）、'always_allow'（審査なし）の3つです。API の初期値は、組み込みツールとカスタムツールが 'always_allow'、MCP が 'always_ask' です。\n- auto の結果は allow、ask、deny のどれかです。deny の理由コードは、危険度が高いと判断された 'high_risk' と、判断がつかなかった 'indeterminate' があります。indeterminate の例として、組織のクレジット切れや利用上限に達した場合が挙げられています。\n- 「利用者の意図」として数えられるのは、'user.message' で送られた内容だけです。ツールの結果、取得したウェブページ、MCP サーバーの応答、セッション内のスレッドどうしのメッセージは、意図としては数えられません。ただし、それらが後の判断に影響することはある、と書かれています。一方で、'user.message' に中継した信頼できない入力も意図として扱われるので、エンドユーザーに勝手に実行させたくないツールは 'always_ask' にするよう勧めています。\n- ドキュメントは、auto は人が確認する仕組みではない、とはっきり書いています。サーバーが許可した呼び出しを人が見ることはなく、結果を元に戻せないこともある、という注意です。\n- カスタムツールの場合、サーバーはツールの名前と説明をもとに審査するので、そのツールが何を変えるのかを説明に書くよう求めています。\n- 古い SDK のツール実行の仕組みは、拒否された呼び出しまで実行してしまうことがあります。そのため、先に SDK を更新するよう注意しています。対応する版は Python 2.16.0、TypeScript 1.16.0、Go 2.17.0 以降です。\n- Anthropic がホストする Managed Agents では、auto の審査に料金はかからない、とあります。\n\n今朝お伝えした「リスク検知」は、セッションを1日1回あとから点検するものでした。今回は、ツールを1回呼ぶごとに、実行する直前に止めるかどうかが決まる仕組みなので、役割が違います。",
+    "followUps": []
+  },
+  {
+    "id": "2130816771120890009",
+    "cardId": "r38_605",
+    "datetime": "2026-12-10T09:56:00+09:00",
+    "postedAt": "2026-12-10T09:08:01+09:00",
+    "source": "timeline",
+    "title": "TIER IV CEO の加藤真平さんが共著者の、自動運転20年を振り返る論考が Nature に掲載されました。",
+    "summary": "加藤真平さん（タイムライン）。論考（Perspective）で、12/9掲載。加藤さんを含む産業界の3人は、業界の視点、資料、フィードバックを担当。本文は読めなかった。",
+    "tweetId": "2130816771120890009",
+    "tweetIds": [
+      "2130816771120890009"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/ShinpeiKato/status/2130816771120890009",
+    "author": {
+      "handle": "ShinpeiKato",
+      "name": "Shinpei KATO (加藤真平)"
+    },
+    "via": null,
+    "text": "Thrilled to share that our paper on autonomous driving has been published in Nature—a major milestone for the field. I am honored to have contributed alongside such an extraordinary group of researchers. Huge congratulations to the entire team!\n​[nature.com/articles/s4158…](https://www.nature.com/articles/s41586-026-11374-x)",
+    "images": [],
+    "deepDive": "#TIER IV CEO の加藤真平さんが共著者の、自動運転20年を振り返る論考が Nature に掲載されました。\n**タイムラインから：TIER IV CEO の加藤真平さんが共著者の、自動運転 20 年を振り返る論考が Nature に掲載されました。**\n[加藤さんの投稿](https://x.com/ShinpeiKato/status/2130816771120890009)（12/10 9:08、日本時間）で、「自動運転に関する私たちの論文が Nature に掲載された。分野にとって大きな節目だ」と報告しています。\n\n論文は [The safety and scalability trade-off over 20 years of autonomous driving](https://www.nature.com/articles/s41586-026-11374-x) です。種類は Perspective（論考）で、2026/3/11 に受付、10/29 に受理、12/9 に掲載されています。\n\n著者は8人で、所属は論文ページの著者情報で確認しました。\n- Henry X. Liu さんと Zhong Cao さんはミシガン大学で、この2人が責任著者です。\n- Xintao Yan さんは香港大学です。\n- Shuo Feng さんと Qiujing Lu さんは清華大学です。\n- Alberto Broggi さんは Ambarella の VisLab です。\n- Matt Cragun さんは NVIDIA です。\n- 加藤さんは TIER IV です。\n\n役割分担も書かれています。Liu さんと Cao さんが論文全体の枠組みを作り、執筆と改訂を主導しました。加藤さんを含む産業界の3人は、業界の視点、資料、フィードバックを担当した、とあります。\n\n要旨によると、2004年の DARPA Grand Challenge から約 20 年を振り返る内容です。商用の例として、米国の Waymo のロボタクシーと Tesla の Full Self-Driving (Supervised)、中国の百度のロボタクシーを挙げています。どれも限られた地域で、人の監視が少なくて済む自動運転を実現してきました。一方で、信頼性、まれな状況への対応、社会へのなじみ方には課題が残っていて、安全性の保証と、実際に広く展開することとの間に、まだ解消していない緊張がある、としています。そのうえで、何が試され、何が成功し、何が繰り返し失敗したかを整理し、自動運転と、より広い意味での「物理世界で動く AI」への教訓を論じる、と書かれています。\n\n図の見出しからは、時代の分け方も読み取れます。設計で作る DARPA 時代の「AV 1.0」、深層学習でデータから学ぶ「AV 2.0」、基盤モデルによる「AV 3.0」という流れです。本文は読めなかったので、それぞれの時代についての具体的な結論までは確認できていません。",
+    "followUps": []
+  },
+  {
+    "id": "2130803209757458886",
+    "cardId": "r38_601",
+    "datetime": "2026-12-10T08:56:00+09:00",
+    "postedAt": "2026-12-10T08:14:08+09:00",
+    "source": "timeline",
+    "title": "Claude Code と Claude のアプリで、6月から10月にかけてマージした変更が7倍以上に増え、変更を取り消す割合は約3分の2に減った、という内容です。",
+    "summary": "ClaudeDevs（タイムライン）。承認が要る変更を機械的に決める「Claude Approvals」（ベータ）の社内での使われ方。11月上旬で変更の96%が人が1人以下で入った。11/24のClaude Shipの続きにあたるが、続報とは書かれていない。",
+    "tweetId": "2130803209757458886",
+    "tweetIds": [
+      "2130803209757458886"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/ClaudeDevs/status/2130803209757458886",
+    "author": {
+      "handle": "ClaudeDevs",
+      "name": "ClaudeDevs"
+    },
+    "via": null,
+    "text": "From June to October we merged 7x as many changes across Claude Code and our apps, while our revert rate fell by two thirds.\n\nWe wrote up how we decide which PRs still need a human review, and how we test that against a year of real incidents and reverts.\n\n[claude.dev/blog/our-prs-d…](https://claude.dev/blog/our-prs-doubled-every-45-days/)",
+    "images": [],
+    "deepDive": "#Claude Code と Claude のアプリで、6月から10月にかけてマージした変更が7倍以上に増え、変更を取り消す割合は約3分の2に減った、という内容です。\nタイムラインから、Anthropicの開発者向けアカウント（[@ClaudeDevs](https://x.com/ClaudeDevs/status/2130803209757458886)）の投稿です（12/10 8:14、日本時間）。6月から10月にかけて、Claude CodeとClaudeのアプリでマージした変更が7倍以上に増え、一方で変更を取り消す割合（revert率）は約3分の2に減った、という内容です。\n\n[ブログ](https://claude.dev/blog/our-prs-doubled-every-45-days/)（Mohamed Hegazyさん、12/8）によると、PRはおよそ45日ごとに倍になっていて、人が全部を見るやり方では追いつかなくなっていました。そこで、どの変更に誰の承認が要るかを機械的に決める「Claude Approvals」（ベータ）を作りました。「このファイルは大事」ではなく、「このファイルにどんな種類の変更をしてよいか」で判断するのが特徴です。\n\n判定の材料には、レビューのコメントを使いませんでした。コメントは主観的だからです。代わりに、過去12か月について、次のものを集めて評価用のデータにしました。\n- 利用者に影響した障害\n- GitHubで話題になったissue\n- すべてのrevert\n- 自分たちが入れた不具合を直した変更\n- Claude Code CLIで、カナリア版を安定版に上げられなかった件\n\n最初に作った複雑な決定木は、危険な変更は拾えていたものの、安全な変更まで止めすぎて使えませんでした。うまくいったのは、製品の種類、リスクのある場所、壊れたときの直しが高い場所を説明したうえで、モデルに「この変更には人の判断が要るか」を聞く、単純な分類器だったそうです。過去のデータのうち一部を取っておき、それで確かめてから本番に入れています。\n\n課金、利用者のデータ、セキュリティ、ログイン、認証情報に関わる変更や、規制上どうしても人が見る必要がある箇所は、引き続き人が見ます。11月上旬の時点で、変更の96%が「人が1人以下」で入り、約3分の1は、ポリシーが許す範囲で人のレビューなしで入っていました。\n\n数字はほかにもあります。\n- 1,000件あたりのrevertは、6月の4.9から10月の1.6に下がりました。\n- 9月末の時点で、Code Reviewは評価データにある実際の障害の8割近くを見つけていました。\n- claude.ai（ウェブ版）の中央値では、承認待ちが5時間から2時間、本番への反映が11時間から4時間、最初のpushから本番までが21時間から8時間になりました。\n- 直近3か月で、ClaudeのチャットAPIの可用性は99.76%から99.988%、Claude CodeのAPIは99.82%から99.985%になりました。ただし、これには多くのチームの取り組みが効いている、とブログ自身が書いています。\n\n11/24にお伝えしたClaude Shipの中の「Claude Approvals」が、社内でどう使われ、どう評価されたかを書いた回です。",
+    "followUps": []
+  },
+  {
+    "id": "2130800156664533124",
+    "cardId": "r38_602",
+    "datetime": "2026-12-10T08:56:00+09:00",
+    "postedAt": "2026-12-10T08:02:00+09:00",
+    "source": "timeline",
+    "title": "ログラス社の「マルチプロダクトSaaSにおける認証基盤の立ち上げ」のスライドが有益、とかずなりさんが紹介しています。",
+    "summary": "かずなりさん（タイムライン）。呼び出しの主体を、権限の持ち主（sub）と実行者（act）の組で捉える。内部からの呼び出しはKubernetesのJWTで身元を証明する。",
+    "tweetId": "2130800156664533124",
+    "tweetIds": [
+      "2130800156664533124"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/MacopeninSUTABA/status/2130800156664533124",
+    "author": {
+      "handle": "MacopeninSUTABA",
+      "name": "かずなり | 生成AI活用術"
+    },
+    "via": null,
+    "text": "ログラス社の「マルチプロダクトSaaSにおける認証基盤の立ち上げ」が有益。\n\nプロダクトごとの認証の限界から、内部JWTへの一本化、AIエージェントの呼び出しの扱い、そしてEnvoy Gatewayの選定まで解説している。\n\nこちら👉\n[speakerdeck.com/dada4386/logla…](https://speakerdeck.com/dada4386/loglass-multi-product-auth-platform-ai-agent)",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYu_HLSbEAAlhRW.png"
+      }
+    ],
+    "deepDive": "#ログラス社の「マルチプロダクトSaaSにおける認証基盤の立ち上げ」のスライドが有益、とかずなりさんが紹介しています。\nタイムラインからもう1件、かずなりさん（[@MacopeninSUTABA](https://x.com/MacopeninSUTABA/status/2130800156664533124)）の紹介です（12/10 8:02、日本時間）。「ログラス社の『マルチプロダクトSaaSにおける認証基盤の立ち上げ』が有益」と、ログラスの村山大貴さん（基盤部 エンジニアリングマネージャー）が11/30のイベントで発表した[スライド](https://speakerdeck.com/dada4386/loglass-multi-product-auth-platform-ai-agent)を紹介しています。\n\n出発点は2つです。ログラスはプロダクトを増やし続けていて、プロダクトごとに認証を作ると、SSOや多要素認証の水準がそろいません。さらにAIエージェントは、人のログインを通らずに内部から呼び出すので、「誰の権限か」と「誰が実行したか」を分けて確かめる必要が出ました。\n\n設計の中心は、呼び出しの主体を「権限の持ち主」と「実行者」の組で捉えることです。外からの認証方法が違っても、プロダクトが受け取るのは、認証基盤が発行する内部JWTの1種類だけです。内部JWTでは、権限の持ち主を 'sub'、実行者を 'act'（OAuthのトークン交換の仕様 RFC 8693 にある項目）に書きます。プロダクトは 'sub' の権限で許可を判断し、'act' は誰が実行したかの記録に使います。\n\n経路ごとの仕組みです。\n- 外部からの呼び出しでは、ブラウザにJWTを持たせないBFF構成（ブラウザ向けOAuthのベストプラクティス、RFC 10017）にして、ゲートウェイで内部JWTに変換します。ゲートウェイにはEnvoy Gatewayを選び、変換はext_proc（リクエストを外部のサービスで検査・変更させるEnvoyの仕組み）で自前実装しています。\n- 内部からの呼び出しでは、エージェント実行基盤が、Kubernetesが配る宛先・期限付きのJWTで自分の身元を証明します。サービス自身は署名鍵を持ちません。\n- 利用者が離れたあとに動く処理では、キューにJWTそのものではなく「委任ID」を積みます。内部JWTを発行するたびに、委任した利用者の今の権限を確かめ直すので、権限の変更や取り消しが反映されます。\n\n今後の検討として、MCPやA2A（エージェント同士をつなぐ規格）の受け口、ID-JAGへの対応、その場の承認で委任の範囲を足すこと、が挙がっています。Envoy Gatewayを選んだ「ほかの2点」は、スライドの文字起こしには書かれていませんでした。",
+    "followUps": []
+  },
+  {
+    "id": "2130775182012821555",
+    "cardId": "r38_600",
+    "datetime": "2026-12-10T08:56:00+09:00",
+    "postedAt": "2026-12-10T06:22:45+09:00",
+    "source": "likes",
+    "title": "Google が、複数のアプリにまたがる仕事を任せられる法人向けの「Geminiエージェント」の世界展開を、段階的に始めました。",
+    "summary": "CNET Japanのいいね。同時に専用エージェント「minis」も出た。外部へのメールや会議の招待は、送る前に必ず承認の確認が入る。国ごとの提供時期は確認できなかった。",
+    "tweetId": "2130775182012821555",
+    "tweetIds": [
+      "2130775182012821555"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/cnet_japan/status/2130775182012821555",
+    "author": {
+      "handle": "cnet_japan",
+      "name": "CNET Japan"
+    },
+    "via": null,
+    "text": "Google、仕事を丸ごと任せる「Geminiエージェント」提供開始 [japan.cnet.com/article/352561…](https://japan.cnet.com/article/35256107/)",
+    "images": [],
+    "deepDive": "#Google が、複数のアプリにまたがる仕事を任せられる法人向けの「Geminiエージェント」の世界展開を、段階的に始めました。\nいいねから、CNET Japan（[@cnet_japan](https://x.com/cnet_japan/status/2130775182012821555)）の投稿です（12/10 6:22、日本時間）。Googleが12/9（現地時間）、複数のアプリにまたがる仕事を任せられる法人向けの「Geminiエージェント」の世界展開を、段階的に始めたという内容です。\n\n[Google Workspaceの公式ブログ](https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace)（12/9）によると、手順を細かく指示するのではなく、目的を渡すと、アプリをまたいだ複数の作業を仕上げるエージェントです。\n- GmailとChatは、仕事を頼んだり、外に出す前に承認したりする窓口になります。外部へのメールや会議の招待は、送る前に必ず承認の確認が入ります。\n- Docs、Sheets、Slidesは、人とエージェントが一緒に編集する場所になります。\n- Driveは、記憶として使われます。\n- Jira、Microsoft 365、Salesforce、ServiceNow、Slackとは、MCP（ツールとつなぐ共通規格）で連携します。\n- クラウドで動き続けるので、PCを閉じても作業が進み、定期的な仕事も任せられます。\n\n同時に、専用のエージェント「minis」も出ました。チーム用のminisは、自分専用のWorkspaceアカウントとメールアドレス（'name@agents.yourcompany.com'）を持ちます。新しいチーム用miniは、社内の非公開データに一切アクセスできない状態から始まり、新しい同僚を迎えるように、特定のフォルダを共有したり、Chatのスペースに招待したりして仕事を渡します。最初はチーム用minisのプレビューからで、個人用minisは今後数週間かけて順に出る予定です。\n\n[Google Cloudのブログ](https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent)（Thomas Kurianさん）では、Gemini 4 Neonに最適化しつつ、Gemini 4 ArgonとGemini 4 Hydrogenも作業に応じて使い分ける、とあります。Google Cloudでは、管理者がClaude Opus 5.5とClaude Sonnet 5.5を有効にできます。OpenAIのモデルは、翌週から試験提供が始まる予定です。\n\n管理の面では、コードの実行とウェブの閲覧は一時的な隔離環境で動き、外部ツールへの通信はエージェント用のゲートウェイを通して監査されます。管理用の新しいコンソール 'gemini.admin.google.com' もできました。エンタープライズでは、利用者がチーム用minisを作る権限は初期状態でオフです。\n\n提供の範囲はこうです。新規のセルフサービス契約では、Business StandardとBusiness Plusは各アプリの中と単体版の両方、Business Starterは単体版（ウェブとモバイル）だけです。既存のBusinessとEnterpriseの契約には、数週間かけて広げます。Enterprise Starter、教育機関向け、個人向けのGoogle Oneは、最初の展開の対象外です。国ごとの提供時期は確認できませんでした。",
+    "followUps": []
+  },
+  {
     "id": "2130787611941994582",
     "cardId": "r38_599",
     "datetime": "2026-12-10T07:56:00+09:00",

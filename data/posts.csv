@@ -1,4 +1,92 @@
 id,datetime,source,author,url,text,summary
+2130866680494719055,2026-12-10T12:50:00+09:00,timeline,siyukat,https://x.com/siyukat/status/2130866680494719055,"Claude Duetが「reCAPTCHAを解いても良いですか？」と質問してきたので、許可してみたらやってくれてる
+進化",siyukatuさん（タイムライン）。Claude Code の Chrome 連携は CAPTCHA で止まって人に頼む。Duetの安全性の記事にCAPTCHAの扱いは書かれていなかった。私の推測と私の見方あり。
+2130861709204312183,2026-12-10T12:50:00+09:00,timeline,gorilla0513,https://x.com/gorilla0513/status/2130861709204312183,"最近は判断を削るのにAREなるものを知って、少しずつ環境の整備を進めている
+人間が信頼できると決めた範囲を逸脱しないようにして、そこをはみ出している部分は人間が判定して、少しずつ信頼範囲を広げるみたいな話
+[oreilly.com/library/view/a…](https://www.oreilly.com/library/view/agentic-reliability-engineering/0642572294809/)",ゴリラさん（タイムライン）。信頼できると決めた範囲からはみ出さないようにし、はみ出した部分は人間が判定する。12/2の紹介カードとは別の投稿なので新カード。私の見方あり。
+2130856307687129566,2026-12-10T11:52:00+09:00,timeline,GHCopilotLog,https://x.com/GHCopilotLog/status/2130856307687129566,"🚀✨ GitHub Copilot App v1.7.0 released!
+
+114 features & enhancements in this release
+
+Top features:
+• Browser Use now available to all users on macOS and Windows, allowing sessions to control signed-in Chrome or Edge 🖥️
+• Computer Use support added for Linux desktops (x64 and arm64), enabling accessibility features and running apps under XWayland
+• Sessions hitting temporary rate limits display a countdown and automatically resume when limits reset ⏳
+• MCP Apps setting enabled for all users to show interactive apps from MCP servers within conversations and side panel
+• Direct copy of charts and images from artifact viewer, file viewer, image previews, and inline charts using Copy image button or context menu
+• Added option to pause media during voice dictation on macOS and Windows to avoid overlap with playback
+• Agents in WSL and SSH sessions can archive child sessions they created or coordinate
+• Added opt-in proxy sign-in setting for built-in browser to support proxies with Basic authentication
+
+Enhancements:
+• Copy button added beside file name in editor header to copy full file path
+• Filter activity feeds by comments, reviews, unresolved threads, and timeline events for better focus
+• Images in artifact review and image tabs can be zoomed and panned using pinch, scroll-wheel, keyboard, and on-screen controls 🔍
+• Pull request and issue tabs now have an 'Open in browser' context menu option
+• Quick Open enhanced to search users and organizations and navigate to their pages within the app
+• Selecting users or organizations in issues, timeline avatars, and Markdown now opens their page in-app instead of browser
+• Dictation experience improved with Cancel/Done buttons, live waveform, sounds for start/stop/cancel, and better keyboard controls
+• Recently used apps stay pinned atop Open in menus for faster access
+• Tab keyboard shortcuts limited to visible right-panel tabs to prevent chat closure; last tab jump shortcut include 9 key
+• Tab tooltips streamlined to show only when adding meaningful info like cut-off label or keyboard shortcuts
+• MCP server setup UI improved to prioritize name, type, and URL or command, with advanced settings collapsible by default if empty
+• Selecting Continue now reopens MCP browser sign-in pages without resetting authentication progress
+• Plugin extensions allowed to run in Autopilot mode (Assisted permission) with new 'Allow in Autopilot' toggle
+• Composer dictation now has a simplified Stop button that ends session and retains transcript instantly
+
+Bug fixes:
+• Fixed issue causing Changes tab in cloud sessions not to load correctly
+• Resolved problem where the reopen closed tab shortcut triggered unexpected behavior
+• Corrected pause/resume of media playback during voice dictation on supported platforms
+• Fixed bugs with archiving sessions created by agents in WSL and SSH environments
+• Addressed visual and interaction glitches in image zoom and pan controls on artifact and image tabs
+
+Misc:
+• Updated documentation for MCP Apps and proxy sign-in setup
+• Improved tooling for scanning and adding MCP servers
+• Enhanced session management and settings persistence for better stability
+• Miscellaneous internal optimizations and codebase cleanup
+
+[github.com/github/app/rel…](https://github.com/github/app/releases/tag/v1.7.0)
+
+#GitHubCopilotApp",GHCopilotLog（タイムライン、非公式ボット）。公開プレビューで初期状態はオフ。長い貼り付けで権限の自動レビューを飛ばす不具合も修正。今朝のMicrosoft 365 Copilotのアプリ内ブラウザーとは別の製品。
+2130844732251324793,2026-12-10T11:52:00+09:00,timeline,rauchg,https://x.com/rauchg/status/2130844732251324793," Apple has joined Google Chrome in deprecating ECDSA P-256 keys for certificate authorities (CAs) on a very short timeline: Mar 15, 2027.
+
+After that date, Apple devices trying to visit affected websites (or connect from iOS/macOS apps) will hit a security error and refuse to connect, just like Chrome.
+
+Vercel is already rolling out P-384 certs automatically to have you covered well before this date.
+
+Guidance on [ismywebsitepostquantum.vercel.app/#changelog-202…](https://ismywebsitepostquantum.vercel.app/#changelog-2026-12-10) has been updated. h/t @MartinShkreli",Guillermo Rauchさんの投稿（タイムライン）。対象は認証局側の鍵で、サイト側の証明書の鍵には左右されない。Windowsは2027年2月23日、Edgeは3月15日。
+2130607573934170492,2026-12-10T11:52:00+09:00,likes,Nafmo2,https://x.com/Nafmo2/status/2130607573934170492,"あぁ、わかるなぁの顔をしています
+[blog.takehata-engineer.com/entry/reviewin…](https://blog.takehata-engineer.com/entry/reviewing-engineer-resumes)",Nafmoさんのいいね。内容が少なく判断が難しいときは、迷わずNGにする。ただしポートフォリオが添えられていれば、そちらも見る。
+2130830858789454324,2026-12-10T10:47:00+09:00,timeline,MacopeninSUTABA,https://x.com/MacopeninSUTABA/status/2130830858789454324,"「AIに実装を任せるなら、人間は何を書くのか？」が有益。
+
+仕様とExampleの違いから、業務ルール専用言語Southerの書き方、そしてコンパイル時の検証までをわかりやすくまとめている。
+
+こちら👉
+[speakerdeck.com/gishi_yama/jju…](https://speakerdeck.com/gishi_yama/jjugccc26f)",かずなりさん（タイムライン）。言語 Souther によるExample駆動開発。Example が全部通っても固定値を返す実装で通ることがあり、境界値の不足を機械に指摘させる。私の見方あり。
+2130824108502036944,2026-12-10T09:56:00+09:00,timeline,gorilla0513,https://x.com/gorilla0513/status/2130824108502036944,"これすごいな
+ハイパーバイザーとかじゃなくてunkernelをwasm2goでGoコードに変換して、そのままLinuxが動くのか
+しかもコンテナも動く
+すごい
+[github.com/goccy/go-linux](https://github.com/goccy/go-linux)",ゴリラさん（タイムライン）。デーモン、root権限、ハイパーバイザー、cgoは不要。起動は速いが計算は遅い。go-linux自身はMITだが、中のカーネルとBusyBoxはGPL-2.0。
+2130819221160431840,2026-12-10T09:56:00+09:00,timeline,ClaudeDevs,https://x.com/ClaudeDevs/status/2130819221160431840,"Auto mode in Claude Managed Agents reviews built-in and MCP tool calls before they run, so you don't have to approve each one.
+
+Today we're launching auto mode support for custom tools. Your app gets the result in 'evaluated_permission', so it knows whether to run the call.",ClaudeDevs（タイムライン）。公開ベータ。審査の結果は evaluated_permission でアプリに届く。ドキュメントは、auto は人が確認する仕組みではない、と書いている。今朝のリスク検知とは、実行直前に止める点が違う。
+2130816771120890009,2026-12-10T09:56:00+09:00,timeline,ShinpeiKato,https://x.com/ShinpeiKato/status/2130816771120890009,"Thrilled to share that our paper on autonomous driving has been published in Nature—a major milestone for the field. I am honored to have contributed alongside such an extraordinary group of researchers. Huge congratulations to the entire team!
+​[nature.com/articles/s4158…](https://www.nature.com/articles/s41586-026-11374-x)",加藤真平さん（タイムライン）。論考（Perspective）で、12/9掲載。加藤さんを含む産業界の3人は、業界の視点、資料、フィードバックを担当。本文は読めなかった。
+2130803209757458886,2026-12-10T08:56:00+09:00,timeline,ClaudeDevs,https://x.com/ClaudeDevs/status/2130803209757458886,"From June to October we merged 7x as many changes across Claude Code and our apps, while our revert rate fell by two thirds.
+
+We wrote up how we decide which PRs still need a human review, and how we test that against a year of real incidents and reverts.
+
+[claude.dev/blog/our-prs-d…](https://claude.dev/blog/our-prs-doubled-every-45-days/)",ClaudeDevs（タイムライン）。承認が要る変更を機械的に決める「Claude Approvals」（ベータ）の社内での使われ方。11月上旬で変更の96%が人が1人以下で入った。11/24のClaude Shipの続きにあたるが、続報とは書かれていない。
+2130800156664533124,2026-12-10T08:56:00+09:00,timeline,MacopeninSUTABA,https://x.com/MacopeninSUTABA/status/2130800156664533124,"ログラス社の「マルチプロダクトSaaSにおける認証基盤の立ち上げ」が有益。
+
+プロダクトごとの認証の限界から、内部JWTへの一本化、AIエージェントの呼び出しの扱い、そしてEnvoy Gatewayの選定まで解説している。
+
+こちら👉
+[speakerdeck.com/dada4386/logla…](https://speakerdeck.com/dada4386/loglass-multi-product-auth-platform-ai-agent)",かずなりさん（タイムライン）。呼び出しの主体を、権限の持ち主（sub）と実行者（act）の組で捉える。内部からの呼び出しはKubernetesのJWTで身元を証明する。
+2130775182012821555,2026-12-10T08:56:00+09:00,likes,cnet_japan,https://x.com/cnet_japan/status/2130775182012821555,Google、仕事を丸ごと任せる「Geminiエージェント」提供開始 [japan.cnet.com/article/352561…](https://japan.cnet.com/article/35256107/),CNET Japanのいいね。同時に専用エージェント「minis」も出た。外部へのメールや会議の招待は、送る前に必ず承認の確認が入る。国ごとの提供時期は確認できなかった。
 2130787611941994582,2026-12-10T07:56:00+09:00,timeline,SakanaAILabs,https://x.com/SakanaAILabs/status/2130787611941994582,"AIエージェントは、他のエージェントと取引する経済の中で、会社を誠実に経営できるのか?
 
 Sakana AIは、「CoffeeBench v2」を公開しました。本論文は、有限責任 あずさ監査法人との共同研究で、#NeurIPS2026（Datasets & Benchmarks トラック）に採択されています。
