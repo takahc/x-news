@@ -1340,6 +1340,11 @@
     "avatarUrl": "https://pbs.twimg.com/profile_images/1645646265794056194/5BgfBOY9_normal.jpg"
   },
   {
+    "handle": "GitHubNext",
+    "name": "GitHub Next",
+    "avatarUrl": "https://pbs.twimg.com/profile_images/1445094957354655745/-znTubDN_normal.png"
+  },
+  {
     "handle": "GithubProjects",
     "name": "GitHub Projects Community",
     "avatarUrl": "https://pbs.twimg.com/profile_images/1679831765744259073/hoVtsOZ9_normal.jpg"
@@ -1493,6 +1498,11 @@
     "handle": "HarmNao",
     "name": "Nao",
     "avatarUrl": "https://pbs.twimg.com/profile_images/2094287377342906368/ZPBKzbwf_normal.jpg"
+  },
+  {
+    "handle": "harmo_snipe",
+    "name": "はるか",
+    "avatarUrl": "https://pbs.twimg.com/profile_images/1745444671634145280/jFEHF4Ue_normal.jpg"
   },
   {
     "handle": "hAru_mAki_ch",

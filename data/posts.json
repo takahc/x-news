@@ -1,5 +1,279 @@
 [
   {
+    "id": "2130998313088348633",
+    "cardId": "r38_631",
+    "datetime": "2026-12-10T21:48:00+09:00",
+    "postedAt": "2026-12-10T21:09:24+09:00",
+    "source": "timeline",
+    "title": "エージェント用の記憶の仕組み「Hindsight」が、GitHub のトレンド入りしたリポジトリとして紹介されています。",
+    "summary": "Trending GitHub Repositories（タイムライン）。記憶は4種類、操作は retain、recall、reflect。LongMemEval の成績は開発元自身の主張。私の見方あり。",
+    "tweetId": "2130998313088348633",
+    "tweetIds": [
+      "2130998313088348633"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/trending_repos/status/2130998313088348633",
+    "author": {
+      "handle": "trending_repos",
+      "name": "Trending GitHub Repositories"
+    },
+    "via": null,
+    "text": "Trending repository of the day 📈\n\nhindsight\n\nHindsight: Agent Memory That Learns\n\nLast 24h: 2,236 ⭐\nTotal: 69,042 ⭐️\n[github.com/hindsightai/hi…](https://github.com/hindsightai/hindsight)",
+    "images": [],
+    "deepDive": "#エージェント用の記憶の仕組み「Hindsight」が、GitHub のトレンド入りしたリポジトリとして紹介されています。\nタイムラインから、エージェント用の記憶の仕組み「Hindsight」です。[Trending GitHub Repositories の投稿](https://x.com/trending_repos/status/2130998313088348633)（12/10 21:09、日本時間）が、その日のトレンド入りしたリポジトリとして紹介しています。投稿の数字は、直近24時間で2,236スター、合計69,042スターです。GitHub で今確かめると、合計は69,097スターで、ライセンスは MIT です。\n\n[README](https://github.com/hindsightai/hindsight) の冒頭は、「多くのエージェント用メモリは会話の履歴を思い出すことに力を入れているが、Hindsight は覚えるだけでなく学ぶエージェントを目指す」という趣旨です。開発元の Vectorize は、社名を Hindsight AI に変えました。\n\n記憶は4種類に分けて持ちます。\n- World facts は、世界についての事実です（例：「コンロは熱くなる」）。\n- Experiences は、エージェント自身の体験です（例：「コンロに触ったら痛かった」）。\n- Observations は、多くの記憶からまとめた考えで、根拠の引用と、裏付けの件数を持ちます。\n- Mental models は、Observations と事実から組み立てた、世界についての理解です。\n\n操作は3つです。'retain' で記憶し、'recall' で思い出し、'reflect' で記憶どうしのつながりを掘り下げます。記憶するとき、LLM が事実、時刻、登場するもの、その関係を抜き出します。置き場所は「bank」という単位で分かれ、サーバーは bank ごとに MCP の接続口を持っています。コーディングエージェント向けには、リポジトリごとの bank を git の履歴や過去のセッションから自動で作り、作業を始めるときに渡すパッケージもあります。\n\n精度については、長期記憶のベンチマーク LongMemEval で最高水準だ、と README にあります。バージニア工科大学の Sanghani Center と The Washington Post の研究協力者が、その成績を独立に再現した、とも書いています。ただし、ほかの製品の点数は各社の自己申告です。「史上最高精度」は開発元自身の主張なので、割り引いて見るのがよさそうです（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2130990825178062878",
+    "cardId": "r38_629",
+    "datetime": "2026-12-10T20:51:00+09:00",
+    "postedAt": "2026-12-10T20:39:39+09:00",
+    "source": "timeline",
+    "title": "初代『Goat Simulator』の Steam Workshop の mod で、任意のコードが実行できてしまう脆弱性（CVE-2026-149029）です。",
+    "summary": "luminさん（タイムライン）。CVSS v4 9.3。mod から呼べる URL を開く機能で、UnrealScript のサンドボックスを抜け出す。悪用や修正版の情報は見当たらなかった。私の見方あり。",
+    "tweetId": "2130990825178062878",
+    "tweetIds": [
+      "2130990825178062878"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/lumin/status/2130990825178062878",
+    "author": {
+      "handle": "lumin",
+      "name": "lumin"
+    },
+    "via": null,
+    "text": "ヤギもmodでRCE CVE-2026-149029 CVSSv4 9.3\n[hardzone.es/noticias/juego…](https://hardzone.es/noticias/juegos/goat-simulator-steam-fallo-critico-mods-windows/)",
+    "images": [],
+    "deepDive": "#初代『Goat Simulator』の Steam Workshop の mod で、任意のコードが実行できてしまう脆弱性（CVE-2026-149029）です。\nタイムラインから、初代『Goat Simulator』の Steam Workshop の mod で、任意のコードが実行できてしまう脆弱性です。luminさん（@lumin）が[「ヤギもmodでRCE CVE-2026-149029 CVSSv4 9.3」](https://x.com/lumin/status/2130990825178062878)と書いて、スペイン語のゲームメディア HardZone の記事を紹介しています（12/10 20:39、日本時間）。\n\n[VulnCheck のアドバイザリ](https://www.vulncheck.com/advisories/goat-simulator-through-build-1629888-workshop-mod-sandbox-escape-rce-via-launchurl)と [CVE の記録](https://www.cve.org/CVERecord?id=CVE-2026-149029)で確かめました。どちらも 12/9 付けで、見つけたのは drbloop さんです。対象は、Windows 版の初代 Goat Simulator の build 1629888 以前です。分類は CWE-749（危険なメソッドの露出）です。深刻度は CVSS v4 で 9.3（Critical）、v3.1 では 8.6（High）です。\n\n内容はこうです。Steam Workshop の mod は、本来 UnrealScript のサンドボックスの中で動きます。ところが、mod から呼べる、URL を開くためのエンジンの機能を使うと、そのサンドボックスを抜け出せます。悪意のある mod が公開されていれば、それを入れたプレイヤーの権限でコードが実行されます。実際に悪用されたという報告や、修正版が出たという情報は、確認した範囲では見当たりませんでした。\n\nWorkshop のように、利用者が mod を手軽に購読できる配布の仕組みは、mod そのものが攻撃の入口になりうる、という例です（私の見方です）。タイトルの「ヤギも」の「も」が何を指すのかは、投稿からは分かりません。",
+    "followUps": []
+  },
+  {
+    "id": "2130981892036149510",
+    "cardId": "r38_630",
+    "datetime": "2026-12-10T20:51:00+09:00",
+    "postedAt": "2026-12-10T20:04:09+09:00",
+    "source": "timeline",
+    "title": "siyukatuさんが、Claude Code のチャットに API キーを貼ると表示が伏せられる、という気づきを書いています。",
+    "summary": "siyukatuさん（タイムライン）。公式の変更履歴には記載なし。画面で伏せられても、モデルに送られないことまでは意味しない。私の見方あり。",
+    "tweetId": "2130981892036149510",
+    "tweetIds": [
+      "2130981892036149510"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/siyukat/status/2130981892036149510",
+    "author": {
+      "handle": "siyukat",
+      "name": "siyukatu"
+    },
+    "via": null,
+    "text": "知らなかったんだけど、Claude CodeのチャットにそのままAPIキーを貼り付けると非表示になるらしい",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZLEplNbAAADBeN.png"
+      }
+    ],
+    "deepDive": "#siyukatuさんが、Claude Code のチャットに API キーを貼ると表示が伏せられる、という気づきを書いています。\nもう1件は、Claude Code のチャットに API キーを貼ると表示が伏せられる、という気づきです。siyukatuさん（@siyukat）の[投稿](https://x.com/siyukat/status/2130981892036149510)（12/10 20:04、日本時間）で、「知らなかったんだけど、Claude CodeのチャットにそのままAPIキーを貼り付けると非表示になるらしい」とあります。\n\n添付のスクリーンショットを見ました。文章は「今回のClaudeによるラベル付け用のAPIキーを作成しました。この開発が完了次第無効化する予定です。本番では使用せず、この確認にのみ使用してください。」です。その下のキーは、先頭の 'sk-ant-u' だけが見えて、残りは点で伏せられています。右端には、目のアイコンがあります。\n\nただ、Anthropic の公式の変更履歴には、入力欄に貼った API キーを画面上で伏せる、という記載は見つかりませんでした。第三者の非公式サイト core-directive には、関連する記録が2つあります。どちらも、配布されているプログラムから読み取った内容で、Anthropic とは関係のないサイトです。\n- [v2.1.236（8/19）](https://changelogs.core-directive.com/v/2.1.236/e/prompt-history-checks-pasted-content-for-secrets)では、貼り付けた文章に秘密情報が含まれる場合に、プロンプトの履歴に残さないようになった、とあります。\n- [v2.1.248（8/27）](https://changelogs.core-directive.com/v/2.1.248/e/wider-secret-redaction)では、伏せる対象が、API キーやトークンに加えて、接続文字列、Cookie、セッションID、Bearer トークン、パスワード、'*_key' という名前のものにも広がった、とあります。\n\nどちらも、履歴や、外部に出る文章から秘密を取り除く話です。画面の入力欄で点に置き換わる動きそのものを説明したものではありません。\n\n画面で伏せられていても、モデルに送られないことや、会話の記録に残らないことまでは意味しません。そこまで守られるかは、公式には確認できませんでした。キーをチャットに貼らないほうが安全です（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2130962229994705255",
+    "cardId": "r38_628",
+    "datetime": "2026-12-10T18:56:00+09:00",
+    "postedAt": "2026-12-10T18:46:01+09:00",
+    "source": "timeline",
+    "title": "読めないバイナリを、質問できる普通の C のコードに逆コンパイルする「Zword」が紹介されています。",
+    "summary": "GitHub Projects Community（タイムライン、非公式）。速度や読みやすさの数字は作者自身の測定。Issue #50 では、20MB 超のバイナリで Ghidra との出力に差があったという報告。私の見方あり。",
+    "tweetId": "2130962229994705255",
+    "tweetIds": [
+      "2130962229994705255"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/GithubProjects/status/2130962229994705255",
+    "author": {
+      "handle": "GithubProjects",
+      "name": "GitHub Projects Community"
+    },
+    "via": null,
+    "text": "From a binary you can't read to plain C you can ask about.\n\nZword decompiles whole binaries in seconds and plugs into your AI agent, so you can ask what any function does.",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZKy2w8bIAA3Tau.jpg"
+      }
+    ],
+    "deepDive": "#読めないバイナリを、質問できる普通の C のコードに逆コンパイルする「Zword」が紹介されています。\nもう1件は、Zword です。[GitHub Projects Community の投稿](https://x.com/GithubProjects/status/2130962229994705255)（12/10 18:46、日本時間）が、「読めないバイナリを、質問できる普通の C のコードに。Zword はバイナリ全体を数秒で逆コンパイルし、AI エージェントにつなぐので、どの関数が何をするかを聞ける」と紹介しています。このアカウントは非公式です。\n\n[リポジトリ](https://github.com/sai2fast/zword)（Apache-2.0、スター1,968、作成は 12/7）の README で確かめた内容です。\n- コマンドライン用の 'zword' と、MCP サーバーの 'zword-mcp' があります。MCP でつなぐ相手として、README は Claude Code、Claude Desktop、Cursor、Pi を挙げています。\n- 対応している CPU は、x86-64、AArch64、ARM32、RISC-V、PowerPC、MIPS などです。APK、IPA、ディスクイメージ、iOS のファームウェア（IPSW）の中も扱える、とあります。\n- 答えごとに、ファイルから直接読んだことと推論したことを分けて示し、関数ごとに「complete」か「partial」の状態を付けます。\n- Ghidra や IDA で付けた名前やコメントを取り込んだり、書き出したりできます。\n\n速度の数字は、すべて作者自身の測定です。実在のバイナリ8つで、全関数を逆コンパイルするのに Zword は61秒、Ghidra 12.2 は39分だった、とあります。メモリは Zword が最大57MB、Ghidra が最大2.9GB です。読みやすさの比較でも、105関数のうち Zword が53、Ghidra が33、引き分けが18、とあります。\n\n一方で、[Issue #50](https://github.com/sai2fast/zword/issues/50)（12/10 12:15、日本時間にクローズ）では、20MB を超える実際の Windows と Linux のバイナリで、Ghidra との出力に多くの差があった、という報告が出ています。公開から3日ほどのツールなので、作者の数字は割り引いて見るのがよさそうです（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2130957902026600603",
+    "cardId": "r38_627",
+    "datetime": "2026-12-10T18:56:00+09:00",
+    "postedAt": "2026-12-10T18:28:49+09:00",
+    "source": "timeline",
+    "title": "GOROmanさんが、Even G2 の AI を起動して、別の人（オータニさん）の Muse に伝言を届けた、という使い方を紹介しています。",
+    "summary": "GOROmanさん（タイムライン）。写真3枚では、送信結果に「Chamu」と出ている。Muse どうしの伝言が Meta の公式機能かは確認できなかった。私の推測あり。",
+    "tweetId": "2130957902026600603",
+    "tweetIds": [
+      "2130957902026600603"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/GOROman/status/2130957902026600603",
+    "author": {
+      "handle": "GOROman",
+      "name": "NULL=RUN"
+    },
+    "via": null,
+    "text": "“Hey! Even”(でEven G2のAI起動)\n↓\n“今から下に行くとオータニのMuseに伝えて”(Museに届く)\n\nでオータニのMuseに連絡行くので便利\n\nMuse間通信は秘書間通信みたいな感じだ",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZKu6CGbgAAi7xe.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZKu6CFasAEG69d.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZKu6CFaoAEOEHn.jpg"
+      }
+    ],
+    "deepDive": "#GOROmanさんが、Even G2 の AI を起動して、別の人（オータニさん）の Muse に伝言を届けた、という使い方を紹介しています。\n次のタイムラインは、GOROmanさん（@GOROman）の投稿です（[投稿](https://x.com/GOROman/status/2130957902026600603)、12/10 18:28、日本時間）。「\"Hey! Even\"（でEven G2のAI起動）→ \"今から下に行くとオータニのMuseに伝えて\"（Museに届く）でオータニのMuseに連絡行くので便利。Muse間通信は秘書間通信みたいな感じだ」と書いています。\n\n付いている写真3枚を、回転させて読みました。グラスの表示はこうなっています。\n- 聞き取った言葉として「今から下に行くって、大谷のミュズに…電話しといて」と出ています。\n- その下に「[Muse] 送ったよ。Chamuに『今から下に行く』と伝えた。」と出ています。\n\n話す相手の呼び方は「大谷のミュズ」で、送信結果の表示は「Chamu」です。Chamu が、オータニさん（@otani_ai_memo）の Muse に付けた名前なのかは、投稿からは分かりません（私の推測です）。\n\nEven G2 と Muse の連携そのものは、12/4 と 12/6 にお伝えしたとおり、Even アプリ v2.5.0 からの公式機能です。ただ、自分の Muse から別の人の Muse へ伝言を渡す仕組みが、Meta の公式機能なのかは、今回は確認できませんでした。どの経路を通ったのかも、投稿からは分かりません。",
+    "followUps": []
+  },
+  {
+    "id": "2130950659579236466",
+    "cardId": "r38_626",
+    "datetime": "2026-12-10T18:56:00+09:00",
+    "postedAt": "2026-12-10T18:00:03+09:00",
+    "source": "timeline",
+    "title": "国家サイバー統括室が、.NET Framework の重大な脆弱性（CVE-2026-142748、通称 NemesIIS）の悪用が新たに確認された、と事業者向けに呼びかけています。",
+    "summary": "国家サイバー統括室（タイムライン）。今朝 7:53 にお伝えした CISA の KEV 追加と、昼の SANS ISC の Yellow に続く、日本の公的機関の呼びかけ。対策は同じで、12/8 のセキュリティ更新と再起動。",
+    "tweetId": "2130950659579236466",
+    "tweetIds": [
+      "2130950659579236466",
+      "2130487762344370637"
+    ],
+    "quoteTweetId": "2130487762344370637",
+    "url": "https://x.com/cyber_forecast/status/2130950659579236466",
+    "author": {
+      "handle": "cyber_forecast",
+      "name": "国家サイバー統括室(注意・警戒情報)"
+    },
+    "via": null,
+    "text": "【事業者向け】2026年12月9日、Microsoft社から月例セキュリティ更新プログラムが公開されています。「.NET Framework」の重大な脆弱性（CVE-2026-142748）の悪用が新たに確認されています。対象環境の管理者は、影響の有無を確認の上、アップデートの適用など必要な対策をお願いします。",
+    "images": [],
+    "deepDive": "#国家サイバー統括室が、.NET Framework の重大な脆弱性（CVE-2026-142748、通称 NemesIIS）の悪用が新たに確認された、と事業者向けに呼びかけています。\nタイムラインから、国家サイバー統括室（注意・警戒情報）の[投稿](https://x.com/cyber_forecast/status/2130950659579236466)です（12/10 18:00、日本時間）。「【事業者向け】…『.NET Framework』の重大な脆弱性（CVE-2026-142748）の悪用が新たに確認されています。対象環境の管理者は、影響の有無を確認の上、アップデートの適用など必要な対策をお願いします」と呼びかけています。\n\nこの脆弱性は、通称 NemesIIS です。今朝 7:53 にお伝えしたとおり、米国の CISA が 12/9 に、実際に悪用されている脆弱性の一覧（KEV）に追加し、英国の NCSC も攻撃されていると警告していました。その後、今日の昼過ぎには、SANS ISC が脅威度の指標を Yellow に上げたこともお伝えしました。今回新しいのは、日本の国家サイバー統括室も、事業者向けに悪用確認を明言したことです。\n\n対策は、今朝お伝えしたものと同じです。12/8 に出た .NET Framework のセキュリティ更新を入れて、サーバーを再起動することです。対象は IIS 上で ASP.NET を動かしているサーバーで、.NET 5 以降と ASP.NET Core は対象外です。",
+    "followUps": []
+  },
+  {
+    "id": "2130945944707563703",
+    "cardId": "r38_624",
+    "datetime": "2026-12-10T17:57:00+09:00",
+    "postedAt": "2026-12-10T17:41:18+09:00",
+    "source": "timeline",
+    "title": "connect24hさんが、Perplexity への自律AI攻撃をまとめた posfie を紹介しています。12/3 にお伝えした件です。",
+    "summary": "connect24hさん（タイムライン）。12/3 のときにお伝えしていなかった、公式ブログの細部あり。posfie の数字の一部は、ブログ本文では確認できなかった。私の見方あり。",
+    "tweetId": "2130945944707563703",
+    "tweetIds": [
+      "2130945944707563703"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/connect24h/status/2130945944707563703",
+    "author": {
+      "handle": "connect24h",
+      "name": "connect24h"
+    },
+    "via": null,
+    "text": "おお、今更ながらまとめられてるの見つけた。これはありがたい。\n\n攻撃AI vs 防御AI、Perplexityの2週間の攻防→「攻殻機動隊すぎ」「第三次世界大戦、提供はAWS」→攻撃側のポート開けっ放しで全部バレる [posfie.com/@nirvana_oppai…](https://posfie.com/@nirvana_oppai/p/3Ol2hHw) #posfie",
+    "images": [],
+    "deepDive": "#connect24hさんが、Perplexity への自律AI攻撃をまとめた posfie を紹介しています。12/3 にお伝えした件です。\nタイムラインから、connect24hさんが、Perplexity への自律AI攻撃をまとめた [posfie](https://posfie.com/@nirvana_oppai/p/3Ol2hHw) を「今更ながらまとめられてるの見つけた」と紹介しています（[投稿](https://x.com/connect24h/status/2130945944707563703)、12/10 17:41、日本時間）。\n\nこの件は 12/3 にお伝えしています。Perplexity の[公式ブログ](https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker)（12/2）の内容で、10月末から11月上旬に、自律型のAIエージェントが Amazon Bedrock 経由で最先端モデルを呼べる認証情報を狙った、というものです。ピークは11/2 で、13分間に約4.8万件でした。防御は持ちこたえ、内部サービスにも顧客データにも届かなかった、とあります。\n\n12/3 のときにお伝えしていなかった、ブログの細部です。\n- 攻撃の一部は、外の1台のサーバーを経由していました。Perplexity がそのサーバーを調べると、207個のポートが開いていました。ほとんどは、攻撃の手順ごとに立てた使い捨ての Python の HTTP サービスでした。\n- そのうち29個は、認証なしでディレクトリの一覧を公開していました。攻撃者の作業ファイル1万件以上が見える状態で、別の2社を狙った作業記録もありました。\n- 使われていたのは、オープンソースのエージェント基盤「Cairn」です。\n\nposfie にある「19.5時間で276個のタスク」「最大14並列」は、第三者の記事では Perplexity の説明として紹介されていますが、ブログ本文では今回確認できませんでした。「3,681回」「5日間」も、ブログ本文では確認できませんでした。まとめは読み物として脚色されているので、数字は公式に当たるのがよさそうです（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2130939548075233302",
+    "cardId": "r38_625",
+    "datetime": "2026-12-10T17:57:00+09:00",
+    "postedAt": "2026-12-10T17:15:53+09:00",
+    "source": "timeline",
+    "title": "Meta のパーソナルAIエージェント「Muse」の安全性をめぐって、GOROmanさんと connect24hさんがそれぞれ投稿しています。",
+    "summary": "GOROmanさん（タイムライン）。公式ブログでは、専用の仮想マシン、許可を出す Sentinel、代理のトークン、tainted egress。Meta の社員は運用上アクセスできる。会話の記録は既定で学習に使われる。私の見方あり。",
+    "tweetId": "2130939548075233302",
+    "tweetIds": [
+      "2130939548075233302"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/GOROman/status/2130939548075233302",
+    "author": {
+      "handle": "GOROman",
+      "name": "NULL=RUN"
+    },
+    "via": null,
+    "text": "逆言うとほとんどの人はこう言う情報読まずにイメージや印象で怯えるんだろうね",
+    "images": [],
+    "deepDive": "#Meta のパーソナルAIエージェント「Muse」の安全性をめぐって、GOROmanさんと connect24hさんがそれぞれ投稿しています。\nもう1件のタイムラインは、Meta のパーソナルAIエージェント「Muse」の安全性をめぐる話です。流れは2つあります。\n\n1つ目は、金色のアッシュさん（@ash_djshu、元 Meta シンガポール、元 Manus）が、Muse のセキュリティが気になるなら[公式ブログ](https://muse.ai/blog/security-and-safety-for-ai-agents-our-approach-with-muse)を読むよう勧め、GOROmanさんがそれを引用して「逆言うとほとんどの人はこう言う情報読まずにイメージや印象で怯えるんだろうね」と書いた、という流れです（[GOROmanさんの投稿](https://x.com/GOROman/status/2130939548075233302)、12/10 17:15、日本時間）。アッシュさんの投稿は、@usutaku_channel さんの警告を引用していました。\n\n2つ目は、hayapiさん（@yo_hayasaka）が「Muse などのパーソナルAIエージェントを BYOD のスマホで動かしている人を見かけるが、情シスはどうルールを整備すればいいのか」と問い、connect24hさんが「基本的に、社内システム側で個人のパーソナルAIエージェントは接続を全拒否ではないか」と答えた流れです（[connect24hさんの投稿](https://x.com/connect24h/status/2130939435835650143)、12/10 17:15、日本時間）。\n\n公式ブログで確かめた、Muse の作りです。\n- ユーザーごとに、クラウド上の専用の仮想マシンがあります。データと、つないだサービスの認証情報は、そこに置かれます。\n- 外部サービスへの操作と、外への通信は、別のエージェント「Sentinel」だけが許可を出します。Muse は提案し、Sentinel が許可する、という分担です。\n- エージェント側が見るのは代わりのトークンだけで、本物の認証情報は、許可された通信を外に出す境界で差し替えます。\n- ユーザーデータを読んだプロセスからの通信を、自動では許可しない仕組みがあります。これを「tainted egress」と呼び、eBPF で追跡しています。\n- バグバウンティは最大30万ドルで、プロンプトインジェクションに成功した場合も対象です。\n\nブログ自身も限界を書いています。\n- プロンプトインジェクションは、業界全体で未解決の問題だ、としています。\n- いまの構成は、Meta の社員によるアクセスを運用上のポリシーで制限しているだけで、サポートや運用のために必要ならアクセスはできる、とあります。暗号的に Meta からも見えないようにする「Confidential VM」は、今年後半の予定です。\n- 会話やツール呼び出しの記録は、個人を特定できる情報を除いたうえで、既定でモデルの学習に使われます。設定でオプトアウトできます。\n\nhayapiさんの問いについて、Muse はスマホの中ではなくクラウドの仮想マシンで動くので、端末を管理する仕組みだけでは止めにくい、というのはブログの説明から言えることです。社内のサービス側で、外部アプリへの接続許可を絞る、という connect24hさんの案は、その点では筋が通っています（私の見方です）。企業向けの管理機能が Muse にあるかは、このブログでは確認できませんでした。",
+    "followUps": []
+  },
+  {
+    "id": "2130811941010772209",
+    "cardId": "r38_623",
+    "datetime": "2026-12-10T17:57:00+09:00",
+    "postedAt": "2026-12-10T08:48:49+09:00",
+    "source": "likes",
+    "title": "GitHub Next が、コードそのものではなく、システムの構造の変化をレビューする「Projections」を紹介しています。",
+    "summary": "GitHub Next のいいね。部品は Extractor、Comparator、Renderer の3つ。pre-1.0 の初期プロトタイプ。PR の先端のコードは、明示的に信頼したときだけ動かす設計。13秒の動画は未確認。",
+    "tweetId": "2130811941010772209",
+    "tweetIds": [
+      "2130811941010772209"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/GitHubNext/status/2130811941010772209",
+    "author": {
+      "handle": "GitHubNext",
+      "name": "GitHub Next"
+    },
+    "via": null,
+    "text": "Code diffs are kinda 🥱\n\n[gh.io/projections](https://gh.io/projections)",
+    "images": [
+      {
+        "type": "video_preview",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2130811066632552448/img/VaU1l0-SSPnSeBzb.jpg"
+      }
+    ],
+    "deepDive": "#GitHub Next が、コードそのものではなく、システムの構造の変化をレビューする「Projections」を紹介しています。\nもう1件のいいねは、GitHub Next の「Projections」です。[GitHub Next の投稿](https://x.com/GitHubNext/status/2130811941010772209)（12/10 8:48、日本時間）は「Code diffs are kinda 🥱」と書いて、[リポジトリ](https://github.com/githubnext/projections)（MIT、スター574）を紹介しています。README の売り文句は「Review code changes (without reviewing code)」です。付いている13秒の動画は見ていません。\n\n発想は、コードが多すぎて1行ずつは読めないけれど、自分たちが作って責任を持つシステムは理解すべきだ、というものです。Projections は、コードベースを「構造の見え方」に変えます。モジュールの依存関係、サービス構成、DB スキーマ、セキュリティポリシーなどを、ある時点（コミット）や変更（PR）について描けます。\n\n部品は3つです。\n- Extractor は、システムの構造を JSON に抜き出します。GitHub Actions や手元のマシンなど、自分で管理する環境で動きます。静的解析のほか、スクリプトを動かしたり、サーバーをローカルで起動したりもできます。\n- Comparator は、2つの抜き出し結果を比べます。既定のものがあり、独自のルールは CEL（Common Expression Language）で書けます。\n- Renderer は、ブラウザで表示します。React などの JavaScript で書きます。\n\nREADME は、既定では決まった処理で動くが、役に立つときは生成AIを混ぜられる、と書いています。組み込みの例には、呼び出し側を壊す公開 API の変更、CI のジョブの依存関係、実行時のセキュリティポリシーがあります。まだ pre-1.0 の初期プロトタイプで、破壊的な変更はほぼ確実、と README 自身が書いています。\n\nセキュリティ上の注意も、[公式のセキュリティ設計](https://github.com/githubnext/projections/blob/main/docs/guides/security.md)にあります。前提は「PR の先端を攻撃者が操っている」ことです。原則は、レビュー対象の版のコードは自由に動くが、PR の先端だけが持ち込むコードは、明示的に信頼（'--trust'）したときだけ動く、です。信頼はセキュリティの境界であって、サンドボックスではない、とも書かれています。\n- Extractor は、Git の版を使い捨てのディレクトリに取り出して動かします。既定ではネットワークも制限されません。より強く隔離したいときは、ネットワークなし、読み取り専用、権限を落としたコンテナで動かせます。\n- CI で PR の先端を信頼するなら、'pull_request' で動かし、秘密情報なし、読み取り専用の権限、'persist-credentials: false' にするよう書かれています。'pull_request_target' は、PR のコードをベース側の秘密情報付きで動かしてしまうので、拒否されます。\n- 表示用の Renderer は、スクリプトだけ許した iframe と、オリジンを与えない CSP の中で動きます。ただ、サンドボックスされたフレームが自分自身を移動させるのはブラウザでは止められない、とあります。\n\n中国語の[TwilightRushさん（@TwilightRua）の投稿](https://x.com/TwilightRua/status/2130832866787602827)も、同じ3点を挙げていました。CI の文書では、projection が失敗しても、既定（'fail-on-error: false'）ではジョブは成功します。'merge_group' などのイベントでは、ステップが失敗します。",
+    "followUps": []
+  },
+  {
+    "id": "2130654246047809824",
+    "cardId": "r38_622",
+    "datetime": "2026-12-10T17:57:00+09:00",
+    "postedAt": "2026-12-09T22:22:12+09:00",
+    "source": "likes",
+    "title": "はるかさんが、楽天証券の漏えいについて、楽天証券の IP の隣の IP を攻撃することが想定できる、と書いています。",
+    "summary": "はるかさんのいいね。挙げられた IP は、多くの会社が共用している Akamai の CDN の中継サーバーで、楽天証券のサーバーではない。12/4 の会社の第3報（ステージング環境の SQL インジェクション）を覆す材料はない。",
+    "tweetId": "2130654246047809824",
+    "tweetIds": [
+      "2130654246047809824"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/harmo_snipe/status/2130654246047809824",
+    "author": {
+      "handle": "harmo_snipe",
+      "name": "はるか"
+    },
+    "via": null,
+    "text": "楽天証券の漏洩について\n内部の人間が・・・とか言っている人がいるので\nそういう問題ではないという想定をしてみましょう。\n例えば、rakuten-sec .co .jp というドメインのIPは\n184.29.45.19\nというのが分かります。\n例えばアタッカーは、隣のIP（184.29.45.20）を攻撃することが想定出来ます。",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZGZ8_gbcAAfS__.png"
+      }
+    ],
+    "deepDive": "#はるかさんが、楽天証券の漏えいについて、楽天証券の IP の隣の IP を攻撃することが想定できる、と書いています。\nいいねから、楽天証券の漏えいについて、はるかさん（@harmo_snipe）の投稿です（[投稿](https://x.com/harmo_snipe/status/2130654246047809824)、12/9 22:22、日本時間）。「内部の人間が…とか言っている人がいるので、そういう問題ではないという想定をしてみましょう」と書き、rakuten-sec.co.jp の IP として 184.29.45.19 を挙げて、攻撃者は「隣の IP（184.29.45.20）を攻撃する」ことが想定できる、と続けています。[続きの投稿](https://x.com/harmo_snipe/status/2130656626894102821)では、関連する IP を書き出し、開いているポートを探して、データベースやログイン用のポートがあれば攻撃を仕掛ける、という流れを説明しています。\n\nただ、この IP は楽天証券のサーバーではありません。私が確かめたところ、次のとおりです。\n- [ARIN の登録情報](https://rdap.arin.net/registry/ip/184.29.45.19)では、184.24.0.0〜184.31.255.255 は Akamai Technologies に割り当てられています。\n- 184.29.45.19 と .20 の逆引きは、どちらも 'deploy.static.akamaitechnologies.com' でした。\n- www.rakuten-sec.co.jp は、Akamai の配信先である 'edgekey.net' を指しています。\n\nつまり、この IP は多くの会社が共用している CDN（配信代行）の中継サーバーです。隣の IP も Akamai の別の中継サーバーなので、そこから楽天証券の中身には届きません。同じ指摘は、[信長読書さん（@Negi700）の返信](https://x.com/Negi700/status/2130931711320199290)（12/10 16:44、日本時間）にもあります。\n\n原因については、12/4 にお伝えした[第3報](https://www.rakuten-sec.co.jp/web/info/info20261204-02.html)で会社が説明しています。ステージング環境にあった外部業者提供の API が入口で、WAF を通らないアクセスを遮断する設定が漏れていたところを、SQL インジェクションで突かれました。その環境には、マスクしていない本番の顧客データが置かれていました。氏名や住所などを含む個人情報が約441万件、部店・お客様コードとログインIDだけが約1,198万口座です。今回の投稿には、この公式の説明を覆す材料はありません。",
+    "followUps": []
+  },
+  {
     "id": "2130912917738737721",
     "cardId": "r38_621",
     "datetime": "2026-12-10T15:50:00+09:00",
@@ -580,7 +854,20 @@
     "text": "Google、仕事を丸ごと任せる「Geminiエージェント」提供開始 [japan.cnet.com/article/352561…](https://japan.cnet.com/article/35256107/)",
     "images": [],
     "deepDive": "#Google が、複数のアプリにまたがる仕事を任せられる法人向けの「Geminiエージェント」の世界展開を、段階的に始めました。\nいいねから、CNET Japan（[@cnet_japan](https://x.com/cnet_japan/status/2130775182012821555)）の投稿です（12/10 6:22、日本時間）。Googleが12/9（現地時間）、複数のアプリにまたがる仕事を任せられる法人向けの「Geminiエージェント」の世界展開を、段階的に始めたという内容です。\n\n[Google Workspaceの公式ブログ](https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace)（12/9）によると、手順を細かく指示するのではなく、目的を渡すと、アプリをまたいだ複数の作業を仕上げるエージェントです。\n- GmailとChatは、仕事を頼んだり、外に出す前に承認したりする窓口になります。外部へのメールや会議の招待は、送る前に必ず承認の確認が入ります。\n- Docs、Sheets、Slidesは、人とエージェントが一緒に編集する場所になります。\n- Driveは、記憶として使われます。\n- Jira、Microsoft 365、Salesforce、ServiceNow、Slackとは、MCP（ツールとつなぐ共通規格）で連携します。\n- クラウドで動き続けるので、PCを閉じても作業が進み、定期的な仕事も任せられます。\n\n同時に、専用のエージェント「minis」も出ました。チーム用のminisは、自分専用のWorkspaceアカウントとメールアドレス（'name@agents.yourcompany.com'）を持ちます。新しいチーム用miniは、社内の非公開データに一切アクセスできない状態から始まり、新しい同僚を迎えるように、特定のフォルダを共有したり、Chatのスペースに招待したりして仕事を渡します。最初はチーム用minisのプレビューからで、個人用minisは今後数週間かけて順に出る予定です。\n\n[Google Cloudのブログ](https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent)（Thomas Kurianさん）では、Gemini 4 Neonに最適化しつつ、Gemini 4 ArgonとGemini 4 Hydrogenも作業に応じて使い分ける、とあります。Google Cloudでは、管理者がClaude Opus 5.5とClaude Sonnet 5.5を有効にできます。OpenAIのモデルは、翌週から試験提供が始まる予定です。\n\n管理の面では、コードの実行とウェブの閲覧は一時的な隔離環境で動き、外部ツールへの通信はエージェント用のゲートウェイを通して監査されます。管理用の新しいコンソール 'gemini.admin.google.com' もできました。エンタープライズでは、利用者がチーム用minisを作る権限は初期状態でオフです。\n\n提供の範囲はこうです。新規のセルフサービス契約では、Business StandardとBusiness Plusは各アプリの中と単体版の両方、Business Starterは単体版（ウェブとモバイル）だけです。既存のBusinessとEnterpriseの契約には、数週間かけて広げます。Enterprise Starter、教育機関向け、個人向けのGoogle Oneは、最初の展開の対象外です。国ごとの提供時期は確認できませんでした。",
-    "followUps": []
+    "followUps": [
+      {
+        "datetime": "2026-12-10T19:55:00+09:00",
+        "clock": "19:55",
+        "title": "",
+        "text": "タイムラインから、Geminiエージェントの認証の作りです。[Google Cloud の Cloud AI チームで Staff Developer Advocate をしている佐藤一憲さん（@kazunori_279）の投稿](https://x.com/kazunori_279/status/2130828199634563232)（12/10 9:53、日本時間）を、[紅月さん（@koduki）](https://x.com/koduki/status/2130969801531236362)が 12/10 19:16（日本時間）に引用しています。\n\n佐藤さんは、自分がこのあたりの仕事をしていると前置きしたうえで、Microsoft 365、Salesforce、Atlassian、GitHub など、多数の外部コネクタとの認証・認可の作りが「技術的によくできてる」と書いています。ポイントは、「認証トークンの注入はサンドボックスの外側で処理されてて、エージェントからは触れない」という部分です。エージェントは Antigravity 並みの高機能なハーネスの中で、ツールを横断して長時間の作業をこなします。それでもトークンには触れません。認証の分離や最小権限の設定は管理者が行い、ビジネスユーザーは意識しなくてよい、とも書いています。モデルについては、Gemini 4 Neon や Hydrogen だけでなく、Opus や Astra も選べる、とあります。\n\n紅月さんの引用は、「この辺は意外としっかり土台から作ってるからなー。その分しばらく土台の話しかしてなくて地味なカンファレンスだったがw」です。どのカンファレンスかは書かれていません。\n\n今朝 8:58 にお伝えした Geminiエージェントの世界展開の続きにあたります。あのときは、コードの実行が一時的な隔離環境で動き、外部ツールへの通信がエージェント用のゲートウェイで監査される、という点までお伝えしていました。[Google Cloud の公式ブログ](https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent?hl=en)（12/9）を読み直すと、そこにはもう少し踏み込みがあります。社員それぞれの既存の権限に絞った短命のトークンを使い、権限を超えたり機密データを出したりしないように設計している、という説明です。タスクごとは、権限のない一時的な micro-VM で動きます。外向きのツール呼び出しは Agent Gateway が見張り、Model Armor が入力と出力を検査して、プロンプトインジェクションや情報漏えいを抑えます。重要な操作の前には、人の承認を入れる、ともあります。\n\nただ、「トークンの注入をサンドボックスの外で行う」とはっきり書いた箇所は、このブログには見当たりませんでした。近い説明は、開発者向けの Gemini API Managed Agents の[認証情報のドキュメント](https://aistudio.google.com/docs/agent-credentials)にあります。秘密はサーバー側で預かり、サンドボックスの中には置き換え用の値だけを置きます。外に出る通信を中継するプロキシが、許可したドメインへ送るときだけ本物の値に差し替えます。それ以外の宛先への要求は拒否します。保存した秘密は書き込み専用で、あとから読み出すことはできません。佐藤さんの説明と同じ考え方ですが、法人向けの Geminiエージェントも同じ作りかどうかは、公開資料からは確認できませんでした（私の推測です）。\n\n反応では、[Yohei Onishi さん（@legoboku）](https://x.com/legoboku/status/2130845303058358394)が、Gemini Enterprise の Atlassian や SharePoint のコネクタを担当していると前置きして、各サービスの権限モデルや社内のガイドラインがうまくかみ合わず泥沼になりやすいので、整理してほしい、と書いています。日本の Google Workspace にいつ来るかという質問には、佐藤さんは「まだちょっと分からないですね」と答えています（[返信](https://x.com/kazunori_279/status/2130914012061925496)）。\n\n夕方 17:53 にお伝えした Meta の Muse も、本物の認証情報の代わりに代理のトークンを使う作りでした。資格情報はモデルの外で持ち、エージェントには代わりの値しか見せない、という設計が大手でそろってきています（私の見方です）。",
+        "tweetIds": [
+          "2130828199634563232",
+          "2130969801531236362",
+          "2130845303058358394",
+          "2130914012061925496"
+        ]
+      }
+    ]
   },
   {
     "id": "2130787611941994582",
@@ -40778,7 +41065,17 @@
     "text": "箱庭のカメラのデモを作りました。\n\n車はMuJoCo、人は箱庭人間、信号と対向車はOpenSCENARIO。別々のシミュレータの「真実」がPDUに出ていて、カメラは撮影の瞬間にそれを写すだけ。\n\n雨粒、逆光、魚眼、そして傘をさして手を振る箱庭人間。\n\n#箱庭 #Hakoniwa\n\n[youtube.com/watch?v=bO2KlF…](https://www.youtube.com/watch?v=bO2KlFKUU94)",
     "images": [],
     "deepDive": "と[デモ動画](https://www.youtube.com/watch?v=bO2KlFKUU94)\n\n投稿したのは合同会社箱庭ラボCTOの森崇さん（@kanetugu2020）です。TOPPERS系のオープンソース「箱庭（Hakoniwa）」の作者でもあります。今回のデモでは、車、人、信号と対向車がそれぞれ別のシミュレータで動いています。車は物理エンジンのMuJoCo、人は「箱庭人間」、信号と対向車は自動運転テスト用のシナリオ標準であるOpenSCENARIOです。各シミュレータの状態は「PDU」という共通のデータ形式で流れていて、カメラは撮る瞬間にそれを読んで描くだけです。雨粒、逆光、魚眼レンズといった映り方も再現しています。\n\n面白いのは、箱庭そのものはシミュレータにならず、いろいろなシミュレータをつなぐハブに徹しているところです。PDUはロボット用ソフト基盤ROSのメッセージ定義から作られていて、共有メモリ、UDP、MQTT、Zenohなどの通信方式でやり取りできます（[PDUの解説](https://hakoniwa-lab.net/2023/09/24/core-tech-03/)）。公式の説明では、どの2つのシミュレータを比べても時刻のずれが決めた上限'd_max'以内に収まることを、数学的に保証しているそうです（[Getting Started](https://github.com/hakoniwalab/hakoniwa-getting-started)）。ROSをインストールせずにROSの資産が使えることと、Unityのような商用ライセンスなしでMuJoCoとGodotで組めることも売りです（[v3.7.0のリリース](https://hakoniwa-lab.net/2026/04/10/news-40/)）。\n\nアッキーさん目線では、AIの安全性に近い話として読めます。自動運転やロボットのAIを実際に走らせる前に、雨や逆光のような悪い条件を仮想世界で再現してテストできるからです。カメラはシミュレータの中の正しい状態を写すだけなので、正解付きの学習データや評価データも作りやすそうです（ここは推測です）。投稿直後なので、反応はまだほとんどありません。",
-    "followUps": [],
+    "followUps": [
+      {
+        "datetime": "2026-12-10T21:48:00+09:00",
+        "clock": "21:48",
+        "title": "",
+        "text": "もう1件は、自動運転やロボット向けのカメラシミュレーション「箱庭カメラ PRO」です。合同会社箱庭ラボの森崇さん（@kanetugu2020）が[「箱庭カメラPROを製品として公開しました！（販売はまだ、早く見せたくて）」](https://x.com/kanetugu2020/status/2131000523000340874)と書いています（12/10 21:18、日本時間）。売りは、物理シミュレーションとカメラの時刻をそろえることです。投稿では「同じ時刻に同じ絵」と書いています。\n\n10/24 にお伝えした箱庭のカメラの続きです。あのときは、別々のシミュレータで動く車や人の状態を、共通のデータ形式で受け取り、撮る瞬間に描くカメラでした。今回の[製品ページ](https://hakoniwa-lab.net/products/camera-pro/)では、それが製品としてまとまっています。\n\n設計の中心は、「仕様と検査が先、描くエンジンはその上で選ぶ」です。レンズ、露出、色、ノイズ、前のガラスの水滴といったカメラの振る舞いを、仕様302項目と検査155件として先に決めます。描画エンジンは、その仕様に従って絵を作る差し替え部品です。今は、軽くて速い Godot と、光の道を物理どおりに追う Mitsuba 3 の2つがあります。カメラの設定ファイルは同じまま、描く側だけを替えられます。\n\n検査の合格数はこうです。\n- Godot は、139件中137件です（12/7 時点）。残りは、前照灯の検査がまだ作られていないものが1件と、ごく暗い場面の自動露出の下限で不合格になったものが1件です。\n- Mitsuba 3 は、155件中135件です（12/9 時点）。共通の検査が139件中128件、Mitsuba だけの描画設定の検査が16件中7件です。残り20件のうち、9件は検査を作っている途中で、11件は Mitsuba の機能がまだ足りないものです（霧や雨とガラスの光が8件、道路の白線が2件、前照灯が1件）。\n\n時刻のそろえ方は、描き終わるまで世界を止めて待つ、というやり方です。ページの図では、待たずに進むシミュレータだと、17ms に届いた絵の中身が 5ms の世界、というように、絵と世界の時刻がずれます。箱庭カメラ PRO では、30ms の絵には 30ms の世界が写ります。実機のカメラの遅れは、「届く時刻」の設定でまねます。\n\n同じ入力なら、ほぼ同じ画像になることも測っています。Mitsuba 3 を Mac（Metal）で使い、同じ場面の1枚（1280×720、約92万画素）を、起動し直して3回撮りました。違ったのは4〜5画素で、差は値の最小の刻み1つ分でした（12/10）。\n\n動く機能は、透視と魚眼、レンズの歪み、露出、ノイズ、前のガラスの雨粒とワイパー、深度、分類や3Dの箱の正解データ、動きぶれです。ローリングシャッターと被写界深度は、まだありません。動かせる環境は Mac（Apple シリコン）と Windows（NVIDIA）で、Linux はまだ確かめていません。ライセンスは整備中、料金は見積もり、とあります。\n\n仕様と検査を先に決めて、実装は差し替えられる部品にする、という作り方です。AI にコードを書かせるときにも使える考え方だと思います（私の見方です）。",
+        "tweetIds": [
+          "2131000523000340874"
+        ]
+      }
+    ],
     "link": "https://youtube.com/watch?v=bO2KlFKUU94"
   },
   {

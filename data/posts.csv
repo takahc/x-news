@@ -1,4 +1,41 @@
 id,datetime,source,author,url,text,summary
+2130998313088348633,2026-12-10T21:48:00+09:00,timeline,trending_repos,https://x.com/trending_repos/status/2130998313088348633,"Trending repository of the day 📈
+
+hindsight
+
+Hindsight: Agent Memory That Learns
+
+Last 24h: 2,236 ⭐
+Total: 69,042 ⭐️
+[github.com/hindsightai/hi…](https://github.com/hindsightai/hindsight)",Trending GitHub Repositories（タイムライン）。記憶は4種類、操作は retain、recall、reflect。LongMemEval の成績は開発元自身の主張。私の見方あり。
+2130990825178062878,2026-12-10T20:51:00+09:00,timeline,lumin,https://x.com/lumin/status/2130990825178062878,"ヤギもmodでRCE CVE-2026-149029 CVSSv4 9.3
+[hardzone.es/noticias/juego…](https://hardzone.es/noticias/juegos/goat-simulator-steam-fallo-critico-mods-windows/)",luminさん（タイムライン）。CVSS v4 9.3。mod から呼べる URL を開く機能で、UnrealScript のサンドボックスを抜け出す。悪用や修正版の情報は見当たらなかった。私の見方あり。
+2130981892036149510,2026-12-10T20:51:00+09:00,timeline,siyukat,https://x.com/siyukat/status/2130981892036149510,知らなかったんだけど、Claude CodeのチャットにそのままAPIキーを貼り付けると非表示になるらしい,siyukatuさん（タイムライン）。公式の変更履歴には記載なし。画面で伏せられても、モデルに送られないことまでは意味しない。私の見方あり。
+2130962229994705255,2026-12-10T18:56:00+09:00,timeline,GithubProjects,https://x.com/GithubProjects/status/2130962229994705255,"From a binary you can't read to plain C you can ask about.
+
+Zword decompiles whole binaries in seconds and plugs into your AI agent, so you can ask what any function does.",GitHub Projects Community（タイムライン、非公式）。速度や読みやすさの数字は作者自身の測定。Issue #50 では、20MB 超のバイナリで Ghidra との出力に差があったという報告。私の見方あり。
+2130957902026600603,2026-12-10T18:56:00+09:00,timeline,GOROman,https://x.com/GOROman/status/2130957902026600603,"“Hey! Even”(でEven G2のAI起動)
+↓
+“今から下に行くとオータニのMuseに伝えて”(Museに届く)
+
+でオータニのMuseに連絡行くので便利
+
+Muse間通信は秘書間通信みたいな感じだ",GOROmanさん（タイムライン）。写真3枚では、送信結果に「Chamu」と出ている。Muse どうしの伝言が Meta の公式機能かは確認できなかった。私の推測あり。
+2130950659579236466,2026-12-10T18:56:00+09:00,timeline,cyber_forecast,https://x.com/cyber_forecast/status/2130950659579236466,【事業者向け】2026年12月9日、Microsoft社から月例セキュリティ更新プログラムが公開されています。「.NET Framework」の重大な脆弱性（CVE-2026-142748）の悪用が新たに確認されています。対象環境の管理者は、影響の有無を確認の上、アップデートの適用など必要な対策をお願いします。,国家サイバー統括室（タイムライン）。今朝 7:53 にお伝えした CISA の KEV 追加と、昼の SANS ISC の Yellow に続く、日本の公的機関の呼びかけ。対策は同じで、12/8 のセキュリティ更新と再起動。
+2130945944707563703,2026-12-10T17:57:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2130945944707563703,"おお、今更ながらまとめられてるの見つけた。これはありがたい。
+
+攻撃AI vs 防御AI、Perplexityの2週間の攻防→「攻殻機動隊すぎ」「第三次世界大戦、提供はAWS」→攻撃側のポート開けっ放しで全部バレる [posfie.com/@nirvana_oppai…](https://posfie.com/@nirvana_oppai/p/3Ol2hHw) #posfie",connect24hさん（タイムライン）。12/3 のときにお伝えしていなかった、公式ブログの細部あり。posfie の数字の一部は、ブログ本文では確認できなかった。私の見方あり。
+2130939548075233302,2026-12-10T17:57:00+09:00,timeline,GOROman,https://x.com/GOROman/status/2130939548075233302,逆言うとほとんどの人はこう言う情報読まずにイメージや印象で怯えるんだろうね,GOROmanさん（タイムライン）。公式ブログでは、専用の仮想マシン、許可を出す Sentinel、代理のトークン、tainted egress。Meta の社員は運用上アクセスできる。会話の記録は既定で学習に使われる。私の見方あり。
+2130811941010772209,2026-12-10T17:57:00+09:00,likes,GitHubNext,https://x.com/GitHubNext/status/2130811941010772209,"Code diffs are kinda 🥱
+
+[gh.io/projections](https://gh.io/projections)",GitHub Next のいいね。部品は Extractor、Comparator、Renderer の3つ。pre-1.0 の初期プロトタイプ。PR の先端のコードは、明示的に信頼したときだけ動かす設計。13秒の動画は未確認。
+2130654246047809824,2026-12-10T17:57:00+09:00,likes,harmo_snipe,https://x.com/harmo_snipe/status/2130654246047809824,"楽天証券の漏洩について
+内部の人間が・・・とか言っている人がいるので
+そういう問題ではないという想定をしてみましょう。
+例えば、rakuten-sec .co .jp というドメインのIPは
+184.29.45.19
+というのが分かります。
+例えばアタッカーは、隣のIP（184.29.45.20）を攻撃することが想定出来ます。",はるかさんのいいね。挙げられた IP は、多くの会社が共用している Akamai の CDN の中継サーバーで、楽天証券のサーバーではない。12/4 の会社の第3報（ステージング環境の SQL インジェクション）を覆す材料はない。
 2130912917738737721,2026-12-10T15:50:00+09:00,timeline,GithubProjects,https://x.com/GithubProjects/status/2130912917738737721,"A bigger codebase is not a better one, especially when an agent has to read all of it.
 
 nanolize has your coding agent rewrite a repo to half the code while passing frozen behavior checks.
