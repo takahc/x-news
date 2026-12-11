@@ -1,4 +1,25 @@
 id,datetime,source,author,url,text,summary
+2131299870556479781,2026-12-11T17:52:00+09:00,timeline,seratch_ja,https://x.com/seratch_ja/status/2131299870556479781,"ぜひご覧ください 🎥
+
+CyberZ: 絵コンテから仕上げまで、Codex と進める映像制作 | Codex 導入事例
+[youtu.be/6CyQSFHs3g8?si…](https://youtu.be/6CyQSFHs3g8?si=4o22hhovwaDWGmkz)",瀬良さん（タイムライン）。動画（1分22秒）は見ておらず、概要欄と字幕で確認。指示と確認にかけたのは1〜2時間ほど、と話している。
+2131281895103385616,2026-12-11T16:49:00+09:00,timeline,poteto,https://x.com/poteto/status/2131281895103385616,introducing software factories as code,laurenさん（タイムライン）。QR の中身は、AI エージェントを並べた「ソフトウェア工場」を大げさに描いた風刺。前日に Warp が Open Factory Spec を公開している。私の推測・見方あり。
+2131277629382938965,2026-12-11T15:48:00+09:00,timeline,wataru9871,https://x.com/wataru9871/status/2131277629382938965,"Excited to release MT-Sidon! Our new Joint speech restoration and extraction model!
+
+Now you can extract up to eight speakers from a conversation mixture individually!!
+[arxiv.org/abs/2612.16446](https://arxiv.org/abs/2612.16446)",tookさん（タイムライン）。東京大学と産総研の論文。モデルとデモのライセンスは CC BY-NC 4.0 で、商用利用はできない。私の見方あり。
+2131233815121306084,2026-12-11T13:55:00+09:00,timeline,ShougoMatsu,https://x.com/ShougoMatsu/status/2131233815121306084,"[github.com/Shougo/dtty](https://github.com/Shougo/dtty)
+
+自分が使うためのシンプルな端末を自作しました。
+パフォーマンスは頑張ってチューニングしています。",Shougo さん（タイムライン）。Ghostty の端末処理を切り出した libghostty-vt を Go から使う。プログラムの状態を知らせる OSC 7501 に対応。Linux のみ。私の見方あり。
+2131084695077290190,2026-12-11T13:55:00+09:00,likes,bei351009016,https://x.com/bei351009016/status/2131084695077290190,"Anthropic最近出了不少好文章。
+
+这个是我个人感觉最实用的，Anthropic 内部工程师谈AI写作。
+
+难怪我装了那么多“去 AI 味”的 skill，
+
+写出来的东西还是一眼 假 😂",傲慢さんのいいね。AI っぽさを消す道具を足しても偽物っぽさが残るのは、足りないのが中身のほうだから、という受け取り方。ブックマークがいいねより多い。
+2130198795678015606,2026-12-11T13:28:00+09:00,,addyosmani,https://x.com/addyosmani/status/2130198795678015606,[x.com/i/article/2130…](https://x.com/i/article/2130096228415455232),アッキーさんが送ったリンクの深掘り。良い文章の3条件は「役に立つ・分かりやすい・あなたのもの」。他人の記事に貼っても通じる段落は水増し、というチェック法。私の見方あり。
 2131219651334205910,2026-12-11T12:46:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2131219651334205910,"眠れる獅子が目覚めた。
 MicrosoftのLLMがコーディング性能でフロンティアレベルに　「GPT-6.2 Astra並み」でコストは約10分の1 - ITmedia AI＋ [itmedia.co.jp/aiplus/article…](https://www.itmedia.co.jp/aiplus/article/2612/11/2000003940/)","connect24hさん（タイムライン）。Coding Agent Index で53点。1タスクあたり約1,000万トークンで、Astra の約2倍。点数はエージェントとの組み合わせの結果。"
 2131212212463341870,2026-12-11T11:47:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2131212212463341870,"どうやったんだ？許可されているレンジを悪用したのか？
