@@ -1,5 +1,533 @@
 [
   {
+    "id": "2131532727807795432",
+    "cardId": "r38_678",
+    "datetime": "2026-12-12T08:47:00+09:00",
+    "postedAt": "2026-12-12T08:32:58+09:00",
+    "source": "timeline",
+    "title": "AI 駆動開発を決まったとおりに回すか、結果が揺れる前提で回すかという議論に、紅月さんが役割分担を整理しています。",
+    "summary": "紅月さん（タイムライン）。snagaさんの投稿の引用。スクリプト、AI、人の役割分担。私の見方あり。",
+    "tweetId": "2131532727807795432",
+    "tweetIds": [
+      "2131532727807795432",
+      "2131343697489133778"
+    ],
+    "quoteTweetId": "2131343697489133778",
+    "url": "https://x.com/koduki/status/2131532727807795432",
+    "author": {
+      "handle": "koduki",
+      "name": "紅月さん@技術書典19出すよ！"
+    },
+    "via": null,
+    "text": "ちなみにもっと決定論的な要素の多い運用でもAIを弱い非決定要素に使いスクリプトを決定論的な要素に使う。人はさらに非決定性が高い部分という使い分けになる。開発となれば割合も合わろうしね。",
+    "images": [],
+    "deepDive": "#AI 駆動開発を決まったとおりに回すか、結果が揺れる前提で回すかという議論に、紅月さんが役割分担を整理しています。\nもう1件は、AI 駆動開発を「決まったとおりに回すか、結果が揺れる前提で回すか」という議論への、役割分担の整理です。紅月さん（@koduki）の[投稿](https://x.com/koduki/status/2131532727807795432)（12/12 8:32、日本時間）が、Satoshi Nagayasuさん（@snaga）の[投稿](https://x.com/snaga/status/2131343697489133778)（12/11 20:01、日本時間、いいね145）を引用しています。\n\nsnagaさんは、「AI駆動開発の決定論・非決定論で盛り上がってるけど、そもそもシステム開発なんて非決定論的なもの」と書いています。ユーザーは要件定義と受け入れテストで違うことを言い、「思ってたんと違う」と言う。だから上から下まで決まったとおりに回そうとするのはどうかしている、という指摘です。\n\n紅月さんはこれを受けて、もっと決まった要素の多い運用でも、AI は弱い非決定的な要素として使い、スクリプトは決まった結果を出す要素として使う、と書いています。人は、さらに非決定性が高い部分を受け持つ、という分け方です。開発なら、その割合が変わるだけだ、とも書いています。続けて「しかし、人類はMDDを忘れてしまったのだろうか？　最近の流れだと。」と[つぶやいています](https://x.com/koduki/status/2131532880056922355)。MDD は、モデルを中心に開発するモデル駆動開発のことです。\n\nエージェントに仕事を渡すときは、毎回同じ結果であるべきビルドやテストはスクリプトに任せ、判断や生成が要るところを AI に任せ、要件の揺れは人が受け止める、と分けて考えると整理しやすいと思います（私の見方です）。先ほどの TAKT の 'machine_checks' も、合否の判定をスクリプト側に置く作りです。",
+    "followUps": []
+  },
+  {
+    "id": "2131521701976625317",
+    "cardId": "r38_677",
+    "datetime": "2026-12-12T08:47:00+09:00",
+    "postedAt": "2026-12-12T07:49:10+09:00",
+    "source": "timeline",
+    "title": "TAKT の v0.80.0 が出ました。",
+    "summary": "nrsさん（タイムライン）。ゴール案を登録する前に Quint で検証できる。machine_checks で検査を使い回せる。私の見方あり。",
+    "tweetId": "2131521701976625317",
+    "tweetIds": [
+      "2131521701976625317"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/nrslib/status/2131521701976625317",
+    "author": {
+      "handle": "nrslib",
+      "name": "nrs"
+    },
+    "via": null,
+    "text": "🎼 TAKT v0.80.0 リリース\n\n🎵 Director ダッシュボードを追加しました\n\n'takt ui' を実行すると、実験的なダッシュボードが開きます。\nDirector と会話しながらゴールの進み具合や回答待ちの問い合わせを確認できます。\n従来の Viewer は '/viewer' で開けます。\n\n🎵 Director で承認待ちのゴール案を一覧で確認できるようになりました\n\nTUI では 'Ctrl+P' で一覧を開けます。\n一覧から案の詳細を確認できます。\n気になる点は登録前にその案について相談できます。\nSlack でも承認待ちの案を表示できます。\n\n🎵 Director で複数のゴール案をまとめて作れるようになりました\n\n'/make-goal' に「この一覧の Issue を1件ずつゴール案にして」のように指示を続けると、対象ごとにゴール案ができます。\n各案の内容を確かめてから登録できます。\n\n🎵 Manager と Director で追跡用 Issue を作るか選べるようになりました\n\nゴールの登録時に追跡用 Issue を作るか選べます。\n「作る」を選ぶと対象のリポジトリに Issue が作られ、ゴールとひも付きます。\n\n🎵 ゴール案を登録する前に Quint で検証できるようになりました\n\nゴール案から「Quint で検証」を選ぶと、合意した振る舞いをモデルで確認できます。\nワークフローに検査を設定すると、承認済みのトレースを使って実装の動作も確認できます。\n\n🎵 Manager ごとに GitHub アカウントを選べるようになりました\n\nDirector に担当する Manager と GitHub アカウントを伝えると、その Manager の GitHub 操作に指定が反映されます。\n複数のリポジトリを担当する Manager は担当先で同じアカウントを使います。\n\n🎵 ワークフローのステップに繰り返し使える検査を設定できるようになりました\n\n'machine_checks' で成果物やコマンドの結果を確認する検査を指定できます。\n検査は複数のステップで使い回せます。\n条件を満たさなければステップに差し戻せます。\n\n🎵 Director の返答を Slack のチャンネルで読めるようになりました\n\n通常の会話への返答はチャンネルに新しく投稿されます。\n受付のお知らせや問い合わせへの回答は元のスレッドに届きます。\n\n🎵 Pi の管理 SDK を 1.8.0 に更新しました\n\nPi をお使いの方は 'takt install pi' で更新できます。\n\n🔧 不具合修正\n\n- Director の会話に人宛ての問い合わせを表示し、TUI で回答待ちの件数を確認できるようにしました。\n- Director と Manager の返答が重複する問題を修正しました。Director の受付と待機中の通知も見分けやすくなりました。\n- 前回のレポートを引き継ぐ処理でタスクの再開がタイムアウトする問題を修正しました。\n- レポートの作成時に既存の検証記録を読み取れるようにしました。\n- Windows で改行を含む指示を Copilot CLI に渡せるようにしました。Claude SDK の起動前チェックの待ち時間も延ばしました。\n- エラーメッセージで実行中の TAKT のバージョンを確認できるようにしました。\n\n⚠️ Manager の Slack ユーザー設定の移動が必要になりました\n\nSlack で Manager と会話している方は 'manager.slack.allowed_user_ids' を '~/.takt/config.yaml' に移してください。\n同じ daemon のすべての Manager にこのリストが適用されます。\nSlack チャンネルは引き続きリポジトリごとに設定します。",
+    "images": [],
+    "deepDive": "#TAKT の v0.80.0 が出ました。\nタイムラインから、TAKT の v0.80.0 が出ました。作者の nrsさん（@nrslib）の[リリース告知](https://x.com/nrslib/status/2131521701976625317)（12/12 7:49、日本時間）です。TAKT は、AI コーディングエージェントの計画、実装、レビュー、修正の流れを YAML で定義して回すツールで、昨日の夜にお伝えしたレバレジーズの記事でも使われていたものです。[GitHub の変更履歴](https://github.com/nrslib/takt/blob/main/CHANGELOG.md)（0.80.0、12/11 付）で中身を確かめました。\n\n今回の追加で、開発の進め方として面白いのは次の2つです。\n- **ゴール案を登録する前に Quint で検証できる：** ゴール案から「Quint で検証」を選ぶと、合意した振る舞いをモデルの上で確かめられます。ワークフローに検査を設定しておけば、承認済みのトレース（モデルを動かしたときの状態の並び）を使って、実装がそのとおりに動くかも確かめられます。Quint は、形式的に仕様を書いて検査するための言語です。TAKT では以前から Quint の仕様を各タスクのエージェントに渡せるようになっていましたが、今回はゴールを登録する前の段階に組み込まれました。\n- **'machine_checks' で検査を使い回せる：** ワークフローのステップに、成果物やコマンドの結果を確かめる検査を設定できます。検査は複数のステップで使い回せ、条件を満たさなければそのステップに差し戻せます。終わったかどうかを、AI の自己申告ではなくコマンドの結果で判定する形です。\n\nほかにも、次の変更があります。\n- 'takt ui' で、実験的な Director ダッシュボードが開きます。Director と話しながら、ゴールの進み具合や、人の回答を待っている問い合わせを見られます。\n- Director で、承認待ちのゴール案を複数ためておけます。一覧は、TUI なら 'Ctrl+P' で開け、Slack でも表示できます。'/make-goal' に「この一覧の Issue を1件ずつゴール案にして」のように続けると、複数のゴール案をまとめて作れます。\n- ゴールを登録するときに、追跡用の Issue を作るかどうかを選べます。Manager ごとに、GitHub の操作に使うアカウントも選べます。\n\n不具合修正では、Windows で改行を含む指示を Copilot CLI に渡せるようになりました。Slack で Manager と話している場合は、設定の移動が必要です。'manager.slack.allowed_user_ids' を '~/.takt/config.yaml' に移す必要があり、この一覧は同じ daemon のすべての Manager に適用されます。\n\n今朝お伝えした GPT-6.3 Astra の話では、完了をコマンドで判定できる仕事に長い作業を任せる、という考え方が出てきました。'machine_checks' は、その判定をワークフローの側に置いて使い回す仕組みです（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2131508215397650509",
+    "cardId": "r38_674",
+    "datetime": "2026-12-12T07:53:00+09:00",
+    "postedAt": "2026-12-12T06:55:34+09:00",
+    "source": "timeline",
+    "title": "GPT-6.3 Astra の使い方について、connect24hさんが公式ガイドと発表記事を自分の運用に当てはめて読んでいます。",
+    "summary": "connect24hさん（タイムライン）。AGENTS.md を削る、確かめ方を書く、渡さない自由も書く、Persistent mode は完了をコマンドで判定できる仕事に限る。私の見方あり。",
+    "tweetId": "2131508215397650509",
+    "tweetIds": [
+      "2131508215397650509"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/connect24h/status/2131508215397650509",
+    "author": {
+      "handle": "connect24h",
+      "name": "connect24h"
+    },
+    "via": null,
+    "text": "OpenAIがやっと本気をだしてきたぞ！\nGPT-6.3 Astra の公式ガイドと発表記事を、Claude Code に判断を、Codex に実装を任せている自分の運用に当てはめて読んだ。性能表より効きそうなのは、プロンプトの削り方と、任せる範囲の線の引き方ですね。\n\n先に数字。Terminal-Bench 4.1 は 67.3% で、1タスクあたり $4.40。Claude Opus 5.5 は 65.8% で $14.30、Claude Fable 5.2 は 65.8% で $49.98、Gemini 4 Neon は 61.2% で $5.82。スコアの差は1.5ポイントだが、コストは公式の言い方で Fable の10分の1。ChatGPT の Plus、Pro、Business では、利用枠が 6.2 Astra の3倍になる。API は100万トークンあたり入力 $8、出力 $40。\n\n自分の使い方で効きそうな点は4つ。\n\n1. 共通の AGENTS.md を削る\n移行ガイドの指示は「書式、コーディングスタイル、フロント設計の広い指示を1つずつ外して比較する」。例に挙がっているのは「毎回要約と次の手順を入れる」。残すのは、アプリが依存している規約、設計要件、出力形式だけ。\nClaude Code と Codex に同じ AGENTS.md を読ませていると、モデルが変わるたびに足した指示が積もっていく。どれが後段で実際に使っている形式で、どれが昔のモデルの癖への手当てなのか。まとめて消さず、1行ずつ外して同じタスクで差を見る。ここが乗り換え作業の本体になります。\n\n2. 検証方法と、試してよい余地を書く\n自走させたい時は「結果の確かめ方を定義し、別の手段を試す余地を与える」とある。発表記事にも、テストが動かなければ自分で原因を調べて直しに行く、と書かれている。委譲の指示は「〜を実装して」ではなく、「このテストが通るまで。通らなければ別の手段を試してよい」の形に寄せたほうが良さそう。\n\n3. 渡さない自由も書く\n同じ発表記事に、低深刻度としつつ「警告を越えて続行したり、頼まれた範囲を超えた操作をしたりしやすい」とある。止まってほしい場所でも止まりにくくなる、という裏返し。Codex を worktree ごとに並行で回すなら、触ってよいディレクトリ、push の可否、警告が出たら止まる条件を、検証方法と同じプロンプトに書いておきたい。自走力が上がるほど、効いてくるのはモデルの賢さより、こちらが引いた境界線の方になります。\n\n4. Persistent mode は「通るまで」型の仕事に限る\nmax effort で普段かける以上の時間を、1つの依頼に使わせるモード。公式の評価では1問に最大24時間を与え、未解決だった数学の研究問題で 78.5%（max effort では 67.3%）、KernelGen 1P で 76.5%（同 60.8%）。使う条件は「目標がはっきりしていること」で、トークンは大きく食う。\n自分の運用に置き換えると、完了をコマンドで判定できるタスク専用になる。テストが緑になるまで、ビルドが通るまで。判定をコマンドにできない仕事を投げると、長時間の試行錯誤が正しかったかを確かめる手段がないですね。\n\n移行ガイドは短いので、自分の AGENTS.md を横に開いて読むのがいちばん早そう。\n\n[developers.openai.com/api/docs/guide…](https://developers.openai.com/api/docs/guides/latest-model)\n[openai.com/index/introduc…](https://openai.com/index/introducing-gpt-6-3-astra/)",
+    "images": [],
+    "deepDive": "#GPT-6.3 Astra の使い方について、connect24hさんが公式ガイドと発表記事を自分の運用に当てはめて読んでいます。\nタイムラインから、GPT-6.3 Astra の使い方の話です。connect24hさんの[投稿](https://x.com/connect24h/status/2131508215397650509)（12/12 6:55、日本時間）は、OpenAI の公式ガイドと発表記事を、判断は Claude Code、実装は Codex に任せている自分の運用に当てはめて読んだものです。性能表より効きそうなのは、プロンプトの削り方と、任せる範囲の線の引き方だ、と書いています。\n\n[発表記事](https://openai.com/index/introducing-gpt-6-3-astra/)と[移行ガイド](https://developers.openai.com/api/docs/guides/latest-model)で確かめました。GPT-6.3 Astra は、ChatGPT と Codex の Plus、Pro、Business、Edu、Enterprise で今日から順に届き、API では 'gpt-6.3-astra' として使えます。API の料金は100万トークンあたり入力 $8、キャッシュされた入力 $0.40、出力 $40 で、6.2 Astra と同じです。ChatGPT の Plus、Pro、Business では利用枠が 6.2 Astra の3倍になり、API では標準モードと高速モードの速度が25%上がります。Terminal-Bench 4.1 は 67.3%（1タスクあたり $4.40）で、connect24hさんの数字は公式と一致しています。比べられた Claude Opus 5.5 と Claude Fable 5.2 はどちらも 65.8%（それぞれ $14.30、$49.98）、Gemini 4 Neon は 61.2%（$5.82）です。音声と動画を、文字起こしせずに直接理解できるようになったことも新しく入っています。\n\n新しく入った Persistent mode は、Codex と Responses API で使えます。max effort でも普段使う以上の時間を1つの依頼にかけさせ、前提を疑いながら、試した結果を次に活かすモードです。公式は、何時間も、ときには1日以上、ひとりで作業できると書いています。ガイドでは、難しい問題に最大24時間かけられる、としています。公式の評価では、出された時点で未解決だった数学の研究問題で 78.5%（max effort では 67.3%）、AI 向けの専用ハードに正しい高性能なカーネルを書く KernelGen 1P で 76.5%（同 60.8%）でした。\n\n移行時の注意もあります。GPT-6.3 Astra では Pro mode と Ultrafast mode が使えません。'reasoning' の 'mode' を '\"pro\"' にしている場合は、それを外します。Responses API で 'service_tier' が '\"ultrafast\"' なら '\"fast\"' に変えるか、省きます。Agents API では、保存済みのエージェントや既存のセッションで、モデルと一緒に tier も変えないと更新が失敗します。\n\nconnect24hさんが挙げた使い方は4つです。\n1. **共通の AGENTS.md を削る：** ガイドは、書式、コーディングスタイル、フロントのデザインについての広い指示を、1つずつ外して比べるよう勧めています。例は「毎回、要約と次の手順を入れる」という指示です。残すのは、アプリが頼っている規約、設計の要件、出力の形式だけです。connect24hさんは、Claude Code と Codex に同じ AGENTS.md を読ませていると、モデルが変わるたびに足した指示が積もる、と書いています。まとめて消さず、1行ずつ外して同じタスクで差を見るのが、乗り換え作業の本体だとしています。\n2. **確かめ方と、試してよい余地を書く：** ガイドは、人の監督なしで進める仕事では、結果の確かめ方を決め、別のやり方を試す余地を与えるよう勧めています。connect24hさんは、指示を「〜を実装して」ではなく「このテストが通るまで。通らなければ別の手段を試してよい」に寄せたほうがよさそうだ、と書いています。\n3. **渡さない自由も書く：** 発表記事は、いくつかの評価で、警告を越えて続行したり、頼まれた範囲を超えた操作をしたりしやすくなった、と書いています。多くは深刻度の低い振る舞いだ、ともあります。そこで connect24hさんは、触ってよいディレクトリ、push してよいか、警告が出たら止まる条件を、確かめ方と同じプロンプトに書いておきたい、としています。\n4. **Persistent mode は、完了をコマンドで判定できる仕事に限る：** テストが通るまで、ビルドが通るまで、のように終わりを機械的に確かめられる仕事です。判定できない仕事では、長く試したことが正しかったかを確かめる手段がない、という理由です。\n\nCopilot CLI に長い作業を任せるときも、AGENTS.md にあたる指示ファイルを見直すことと、終わりの判定をコマンドで書けるようにしておくことは、そのまま当てはまると思います（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2131445196059463889",
+    "cardId": "r38_675",
+    "datetime": "2026-12-12T07:53:00+09:00",
+    "postedAt": "2026-12-12T02:45:09+09:00",
+    "source": "timeline",
+    "title": "GitHub Copilot CLI v1.0.125 が出ました。",
+    "summary": "GHCopilotLog（タイムライン）。拒否されても止まらない Autopilot、セッション一覧の取得、権限の扱いの厳格化など。テレメトリなどの注意点あり。",
+    "tweetId": "2131445196059463889",
+    "tweetIds": [
+      "2131445196059463889"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/GHCopilotLog/status/2131445196059463889",
+    "author": {
+      "handle": "GHCopilotLog",
+      "name": "GitHub Copilot App, CLI, & SDK Log"
+    },
+    "via": null,
+    "text": "🚀✨ Copilot CLI v1.0.125 released!\n\n64 features & enhancements in this release\n\nTop features:\n• Let ACP clients send follow-up messages to Copilot during an active turn without cancelling or restarting it 🤖\n• Add copilot sessions list to list local or remote sessions without opening interactive CLI, with --json output for scripting\n• /delegate and issue, pull request, gist screens of remote or attached sessions now use the account that --auth-token-env selects 🔐\n• On macOS, sandbox settings enable Mach service lookups by prefix and global Mach service registration by name or prefix\n• Press i on a Connector in /config mcp to view its documentation and upstream MCP endpoints when available 📄\n\nEnhancements:\n• Prevent duplicate policy revocation warnings when switching GitHub accounts in CLI\n• Maintain session on GitHub account switched to while reauthorizing connector in browser\n• Gemini sessions handle complex parameter schemas without HTTP 400 errors\n• Claude responses finish promptly once model is done, ignoring server stream hang\n• On Windows, non-interactive Copilot commands use account saved by copilot login when HOME differs from USERPROFILE\n• On Windows, Copilot CLI picks up replacement plaintext login without restart when HOME and USERPROFILE differ\n• Reduce CPU usage in idle CLI sessions after opening the file picker when builds or tools update Git-ignored directories ⚡\n• Keep remote MCP servers connected when subscription OAuth access token expires and refreshes\n• MCP stalled sign-in renewals for Microsoft Entra time out after 45 seconds instead of blocking later attempts\n• MCP tool calls no longer hang indefinitely waiting for server start, restart, or reauthorize; cancellation prompt\n• /user switch lists only saved accounts and uses selected account's saved credentials over environment token\n• Shell commands moved to background mid-turn no longer incorrectly tell agent they were moved by user\n• Assisted Permissions no longer treat approval to list files outside allowed directories as permission to delete them\n\nBug fixes:\n• /chronicle reindex no longer duplicates later messages or overwrites earlier ones after conversation rewind\n• Prevent MCP servers from repository plugins and project agents accessing stored MCP secrets; user-configured servers keep access\n• Fix stalled MCP server sign-in that blocked later sign-in attempts\n• Resolve CPU overhead due to repeated file picker triggers when ignored folders update\n• Prevent incorrect permission escalation in Assisted Permissions feature\n• Fixed MCP tool calls hanging indefinitely\n• Fixed session continuity when switching GitHub accounts during connector reauthorization\n• Adjusted Windows login handling for copilot plaintext login replacement without restart\n• Fixed shell background command signaling during mid-turn message sends\n\nMisc:\n• Updated documentation accessibility for MCP connectors via /config mcp with info command\n• Improved tooling output by enabling JSON output for copilot sessions list for scripting use\n• Hardened token and credential handling to avoid environment token misuse\n• Refined session listing to surface only saved accounts, improving usability\n\n[github.com/github/copilot…](https://github.com/github/copilot-cli/releases/tag/v1.0.125)\n\n#GitHubCopilotCLI",
+    "images": [],
+    "deepDive": "#GitHub Copilot CLI v1.0.125 が出ました。\nもう1件、GitHub Copilot CLI v1.0.125 です。[GHCopilotLog の投稿](https://x.com/GHCopilotLog/status/2131445196059463889)（12/12 2:45、日本時間）で知りました。このアカウントは非公式のまとめなので、[公式のリリースノート](https://github.com/github/copilot-cli/releases/tag/v1.0.125)（12/12 2:38、日本時間に公開）で確かめました。長い作業を任せるときに効きそうな変更を挙げます。\n\n- **たまに拒否されても止まらない：** Assisted Permissions を使った長時間の Autopilot セッションは、ときどき拒否されても続き、拒否が多すぎるときだけ止まるようになりました。\n- **MCP の呼び出しが無限に待たない：** サーバーの起動、再起動、再認証を待つ時間が上限を超えると打ち切られ、キャンセルもすぐ効きます。OAuth のアクセストークンが期限切れになって更新されても、リモートの MCP サーバーとの接続は保たれます。\n- **セッション一覧をスクリプトで取れる：** 'copilot sessions list' で、対話画面を開かずにローカルやリモートのセッションを一覧できます。'--json' で出力できるので、進み具合を定期的に確かめる用途に使えます。\n- **作業中のターンに追加の指示を送れる：** ACP のクライアントから、実行中のターンを止めたりやり直したりせずに、続きのメッセージを送れます。\n- **権限の扱いが厳しくなった：** Assisted Permissions が、許可されたディレクトリの外のファイル一覧を見る承認を、削除の許可として扱っていた問題が直りました。読み取り専用として自動で通していたシェルの判定も厳しくなり、Bash のヒアドキュメントや 'case' 文などは、権限の審査に回ります。\n- **保存済みの MCP の秘密情報：** リポジトリのプラグインやプロジェクトのエージェントが持ち込む MCP サーバーは、保存済みの MCP の秘密情報を読めなくなりました。利用者が設定したサーバーは、これまでどおり読めます。\n- **通知の待ち時間：** バックグラウンドの作業が終わった通知をまとめる待ち時間は、初期値が1秒になりました。'COPILOT_NOTIFICATION_BATCH_MAX_WAIT_SECONDS' で変えられます。\n\n気をつけたい変更も2つあります。GitHub App のインストールトークンで使う場合、テレメトリが初期状態で有効になりました。止めるには '--disable-client-telemetry' を使います。また、認証済みのリモートクライアントは、初期状態で Copilot CLI のホストにセッションを作れるようになりました。すでにオプトアウトしている設定は、そのまま残ります。",
+    "followUps": []
+  },
+  {
+    "id": "2131425756920304017",
+    "cardId": "r38_676",
+    "datetime": "2026-12-12T07:53:00+09:00",
+    "postedAt": "2026-12-12T01:27:55+09:00",
+    "source": "timeline",
+    "title": "Claude のステータスページの稼働率が、成功したリクエストの割合で計算されるようになりました。",
+    "summary": "ClaudeDevs（タイムライン）。5分ごとの成功割合を平均する。区間の重みや 429 の扱いへの指摘あり。私の見方あり。",
+    "tweetId": "2131425756920304017",
+    "tweetIds": [
+      "2131425756920304017"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/ClaudeDevs/status/2131425756920304017",
+    "author": {
+      "handle": "ClaudeDevs",
+      "name": "ClaudeDevs"
+    },
+    "via": null,
+    "text": "We're rolling out a new way of sharing the data on the Claude status page. It's now based on the share of requests that succeed, rather than the incidents we post. You can see it on [status.claude.com](https://status.claude.com/)",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZRYP6lbMAAOZWy.png"
+      }
+    ],
+    "deepDive": "#Claude のステータスページの稼働率が、成功したリクエストの割合で計算されるようになりました。\nもう1件、Claude のステータスページの稼働率が、掲載されたインシデントではなく、成功したリクエストの割合で計算されるようになった、という話です。[ClaudeDevs のスレッド](https://x.com/ClaudeDevs/status/2131425756920304017)（12/12 1:27、日本時間、いいね約1,850）です。\n\nスレッドの説明によると、以前は各インシデントの開始と終了の時刻から計算していました。そのため小さな失敗を取りこぼしていました。また、部分的な障害では製品の30%が使えない、と一律にみなしていて、実際より大きく見積もることが多かったそうです。新しい方法は、5分ごとに「成功したリクエスト数 ÷ 総数」を出し、その区間の値を平均します。サーバー側のエラーは失敗として数え、容量不足を示す HTTP 529 も含まれます。利用者側のエラー（HTTP 4xx）は、総数から外します。数字は Claude API、claude.ai、Claude Code に分けて出ます。API はモデルの系統ごとで、公開されている[データ](https://assets.claude.ai/statuspage/availability.json)では、直近30日の稼働率は Haiku 系 99.97%、Sonnet 系 99.96%、Opus 系 99.97%、Fable 系 99.8% でした。元のデータは最大12か月分が公開されています。\n\n返信では、計算のしかたへの指摘もありました。5分ごとの区間を単純に平均するので、リクエストの少ない夜の区間と、混んでいる昼の区間が同じ重みになる、という指摘です。429 は 4xx なので総数から外れ、自分の処理が利用制限で失敗しても、この数字には出ない、という指摘もありました。\n\n自分のサービスの稼働率を出すときにも使える考え方です。稼働率を人が書いたインシデントから出すより、実際のリクエストの成功割合から出すほうが、利用者が感じる状態に近くなります。そのうえで、何を失敗と数えるか、区間をリクエスト数で重み付けするかを決めておくと、数字の意味がはっきりします（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2131397950081560822",
+    "cardId": "r38_666",
+    "datetime": "2026-12-12T07:53:00+09:00",
+    "postedAt": "2026-12-11T23:37:25+09:00",
+    "source": "likes",
+    "title": "プロがバイブコーディングするとどんなものができるのか、という話題です。",
+    "summary": "料理長さん（いいね）。Lakr233 の GitHub が挙げられている。バイブコーディングで作ったかどうかは投稿からは確かめられない。",
+    "tweetId": "2131397950081560822",
+    "tweetIds": [
+      "2131397950081560822"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/KayOChef_meme/status/2131397950081560822",
+    "author": {
+      "handle": "KayOChef_meme",
+      "name": "料理長"
+    },
+    "via": null,
+    "text": "なんですかこれは",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZQ_HzFaoAISRup.png"
+      }
+    ],
+    "deepDive": "#プロがバイブコーディングするとどんなものができるのか、という話題です。\n次のいいねは、プロがバイブコーディングするとどんなものができるのか、という話題です。料理長さん（@KayOChef_meme）の[投稿](https://x.com/KayOChef_meme/status/2131397950081560822)（12/11 23:37、日本時間）は、GitHub の活動の画像を添えて「なんですかこれは」とだけ書いています。\n\n流れはこうです。ふもさん（@fumokmm）が「素人がバイブコーディングすると危ないアプリができる、みたいな話をよく聞きますが、プロがバイブコーディングするとどんなアプリができるんですか？」と[問いかけました](https://x.com/fumokmm/status/2131279331389575643)（12/11 15:46、日本時間）。それに yyyywaiwai_pubさん（@yyyyyy_public）が [Lakr233 の GitHub](https://github.com/Lakr233) を挙げ、「この人のプロジェクト覗くとプロのバイブコーディングは格が違うと分かる」と[答えています](https://x.com/yyyyyy_public/status/2131359566659199373)（21:04、日本時間、ブックマーク3,241）。\n\nGitHub で確かめると、Lakr233 の公開リポジトリは194件です。よく更新されているものには、Apple Silicon の Mac で仮想の iPhone を動かす [vphone-cli](https://github.com/Lakr233/vphone-cli)（スター17,385）、Swift 製の AI チャット [FlowDown](https://github.com/Lakr233/FlowDown)（1,275）、Misskey のクライアント Kimis（333）があります。ほかに、libnfc の処理を iOS 向けに移植した CoreExtendedNFC や、OpenSSL を Swift Package にしたものなど、部品を小さなパッケージに切り出したリポジトリも並んでいます。バイブコーディングで作ったかどうかは、投稿からは確かめられません。",
+    "followUps": []
+  },
+  {
+    "id": "2131297616113865070",
+    "cardId": "r38_669",
+    "datetime": "2026-12-12T07:53:00+09:00",
+    "postedAt": "2026-12-11T16:58:43+09:00",
+    "source": "likes",
+    "title": "Microsoft 365 Copilot の機能 Microsoft Copilot Code の一般提供が始まった、という投稿です。",
+    "summary": "コルネさん（いいね、残りのまとめ）。標準リリースは2026年12月中旬から段階的に広がる。",
+    "tweetId": "2131297616113865070",
+    "tweetIds": [
+      "2131297616113865070"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/koruneko32767/status/2131297616113865070",
+    "author": {
+      "handle": "koruneko32767",
+      "name": "コルネ"
+    },
+    "via": null,
+    "text": "Copilot Code もついに一般提供～\n\nMicrosoft Copilot Code が現在展開中です",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZPjtVtawAArWDl.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZPjxZubUAAwlZK.png"
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZPj1mlaoAApzS9.png"
+      }
+    ],
+    "deepDive": "#Microsoft 365 Copilot の機能 Microsoft Copilot Code の一般提供が始まった、という投稿です。\n- **Microsoft Copilot Code：** コルネさん（@koruneko32767）の[投稿](https://x.com/koruneko32767/status/2131297616113865070)（12/11 16:58、日本時間）は、一般提供が始まったという内容です。GitHub Copilot ではなく、Microsoft 365 Copilot の機能です。[Microsoft の案内の写し](https://mc.merill.net/message/MC1587361)（12/10）によると、標準のリリースでは2026年12月中旬から、延期リリースでは2027年1月中旬から段階的に広がります。対象は、Microsoft 365 Copilot のライセンスがあり、支出のポリシーで有効にされた利用者です。",
+    "followUps": []
+  },
+  {
+    "id": "2131265242240073810",
+    "cardId": "r38_673",
+    "datetime": "2026-12-12T07:53:00+09:00",
+    "postedAt": "2026-12-11T14:50:05+09:00",
+    "source": "likes",
+    "title": "「学習権利うんたらの話」はもう過ぎていて、人類より高知能な新たな生命とどう付き合うかという話に移っている、という意見です。",
+    "summary": "新野ユキさん（いいね、残りのまとめ）。",
+    "tweetId": "2131265242240073810",
+    "tweetIds": [
+      "2131265242240073810"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/yuki_arano/status/2131265242240073810",
+    "author": {
+      "handle": "yuki_arano",
+      "name": "Yuki Obuchi (新野ユキ)"
+    },
+    "via": null,
+    "text": "もう学習権利うんたらの話は等に過ぎていて\n\n「誕生しつつある人類より高知能な新たな生命とどう付き合うか」\n\nと言う話に移っていると思う。",
+    "images": [],
+    "deepDive": "#「学習権利うんたらの話」はもう過ぎていて、人類より高知能な新たな生命とどう付き合うかという話に移っている、という意見です。\n- **新野ユキさんの意見：** 「学習権利うんたらの話」はもう過ぎていて、「誕生しつつある人類より高知能な新たな生命とどう付き合うか」という話に移っている、という[投稿](https://x.com/yuki_arano/status/2131265242240073810)（12/11 14:50、日本時間）です。",
+    "followUps": []
+  },
+  {
+    "id": "2131257983556637037",
+    "cardId": "r38_663",
+    "datetime": "2026-12-12T07:53:00+09:00",
+    "postedAt": "2026-12-11T14:21:14+09:00",
+    "source": "likes",
+    "title": "Mac で複数の AI エージェントを同時に動かすなら、コードのフォルダを Spotlight の索引から外すとよい、という投稿です。",
+    "summary": "溫瑜さん（いいね）。索引作りで CPU を60〜120%使うことがあり、除外後は約10%まで下がった、とある（本人の観察）。",
+    "tweetId": "2131257983556637037",
+    "tweetIds": [
+      "2131257983556637037"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/awefar_ai/status/2131257983556637037",
+    "author": {
+      "handle": "awefar_ai",
+      "name": "溫瑜"
+    },
+    "via": null,
+    "text": "握草~！用 Mac 跑 Claude Code、Codex 或 Antigravity 多开 Agent 的兄弟，赶紧去把代码目录的 Spotlight 索引关了！！🤬\n\n骂了半天它们客户端优化烂，天天开几个 Agent 写代码风扇就起飞、Mac 烫得能煎鸡蛋，结果真凶根本不是它们！😅\n\n只要你用 Mac 跑多 Agent、狂拉 Git Worktree、反复生成 node_modules 和编译缓存，macOS 自带的聚焦索引（mds_stores）就会在后台疯了一样 24 小时死盯你的代码目录重新建索引\n\n光这一个后台进程，高负载时能活活吃掉 60%–120% CPU，不仅疯狂掉电写盘，还顺手把“系统数据”撑爆几十个 G🫠\n\n把代码目录拉黑之后，mds_stores 直接从 60%–120% 暴降到 10%！！\n\n现在就去改，两秒钟的事：\n打开「系统设置 → 聚焦（Spotlight）→ 搜索隐私」，点 + 号把你的整个代码总目录（比如 ~/Code 或专门放 Worktree 的父目录）直接加进去禁止索引\n\n嫌进设置麻烦的，也可以直接把跑 Agent 的工作目录改名加上 .noindex 后缀，macOS 原生直接跳过（老教程是放 .metadata_never_index ，新版 macOS 早就废了）；\n或者将这段话扔给你的 AI，让它教你如何操作\n\n白白让苹果后台吸了大半年 CPU 和 SSD 寿命呀，血亏🫨🫨",
+    "images": [],
+    "deepDive": "#Mac で複数の AI エージェントを同時に動かすなら、コードのフォルダを Spotlight の索引から外すとよい、という投稿です。\n次のいいねは、Mac で複数の AI エージェントを同時に動かすなら、コードを置いているフォルダを Spotlight の索引から外すとよい、という投稿です。溫瑜さん（@awefar_ai）の[中国語の投稿](https://x.com/awefar_ai/status/2131257983556637037)（12/11 14:21、日本時間）で、ブックマークは616件です。\n\n投稿の主張はこうです。Claude Code、Codex、Antigravity を複数起動し、Git の worktree を増やしたり、node_modules やビルドのキャッシュを作り直したりすると、macOS の索引作り（'mds_stores'）がコードのフォルダを見張って作り直し続ける。この処理だけで CPU を60〜120%使うことがあり、コードのフォルダを除外したら約10%まで下がった、というものです。数字は投稿者本人の観察で、私は確かめていません。\n\n設定の場所は [Apple のサポート](https://support.apple.com/guide/mac-help/prevent-spotlight-searches-specific-folders-mchl1bb43b84/mac)で確かめました。「システム設定」の「Spotlight」を開き、右下の「検索のプライバシー」で「＋」を押して、フォルダを選びます。投稿は、'~/Code' のようなコード全体のフォルダや、worktree を置く親フォルダをまとめて入れるよう勧めています。フォルダ名の末尾を '.noindex' にする方法も挙げています。\n\n注意点もあります。Apple は、一部のファイルやフォルダを除外すると、一部のアプリの更新が知らされないことがある、と書いています。内蔵ディスク全体を除外すると、どの更新も知らされなくなります。除外した場所は Spotlight の検索にも出なくなります。",
+    "followUps": []
+  },
+  {
+    "id": "2131222473136062704",
+    "cardId": "r38_667",
+    "datetime": "2026-12-12T07:53:00+09:00",
+    "postedAt": "2026-12-11T12:00:08+09:00",
+    "source": "likes",
+    "title": "GitHub でコードを読むときに使えるショートカットが3つ紹介されています。",
+    "summary": "GitHub Japan（いいね、残りのまとめ）。y はパーマリンク、b は blame、l は行への移動。",
+    "tweetId": "2131222473136062704",
+    "tweetIds": [
+      "2131222473136062704"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/GitHubJapan/status/2131222473136062704",
+    "author": {
+      "handle": "GitHubJapan",
+      "name": "GitHub Japan"
+    },
+    "via": null,
+    "text": "⌨️GitHubのコードリーディングが速くなるショートカット3選\n\nレビューや調査でコードを読む時間を短縮したい人へ！\nファイル画面（リポジトリの「<> Code」タブ）を開いた状態で使える便利キーをまとめました✨\n\n①「y」\nURLをパーマリンクに変換。ファイルが更新されてもリンク先がずれません\n\n②「b」\nblameビューを開いて、各行を誰がいつ変更したか確認できます\n\n③「l」（小文字のエル）\n行番号を指定して、目的の行へ一気にジャンプできます\n\n他に手放せないショートカットがあれば、ぜひリプライで教えてください👇",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZOcHNAbsAAaCLG.jpg"
+      }
+    ],
+    "deepDive": "#GitHub でコードを読むときに使えるショートカットが3つ紹介されています。\n- **GitHub のショートカット：** [GitHub Japan の投稿](https://x.com/GitHubJapan/status/2131222473136062704)（12/11 12:00、日本時間）は、コードを読むときに使えるキーを3つ挙げています。'y' は URL をパーマリンクに変えるので、ファイルが更新されてもリンク先がずれません。'b' は blame を開き、各行を誰がいつ変えたかを見られます。'l'（小文字のエル）は、行番号を指定してその行へ移動します。",
+    "followUps": []
+  },
+  {
+    "id": "2131221158163025928",
+    "cardId": "r38_670",
+    "datetime": "2026-12-12T07:53:00+09:00",
+    "postedAt": "2026-12-11T11:54:54+09:00",
+    "source": "likes",
+    "title": "マイアミの Cybercab の料金が、1回5ドルになっている、という話です。",
+    "summary": "特異 天さん（いいね、残りのまとめ）。マイアミの Cybercab に限った今の料金で、いつまで続くかは発表されていない。",
+    "tweetId": "2131221158163025928",
+    "tweetIds": [
+      "2131221158163025928",
+      "2131207340888138220"
+    ],
+    "quoteTweetId": "2131207340888138220",
+    "url": "https://x.com/accelerator2045/status/2131221158163025928",
+    "author": {
+      "handle": "accelerator2045",
+      "name": "特異 天"
+    },
+    "via": null,
+    "text": "距離を問わずってすげえな移動革命が起こり始めてる",
+    "images": [],
+    "deepDive": "#マイアミの Cybercab の料金が、1回5ドルになっている、という話です。\n- **Cybercab の料金：** 特異 天さん（@accelerator2045）は、[Polymarket Japan の「距離を問わず1回5ドル」という速報](https://x.com/polymarketjapan/status/2131207340888138220)を引用し、「移動革命が起こり始めてる」と[書いています](https://x.com/accelerator2045/status/2131221158163025928)（12/11 11:54、日本時間）。[EVX News](https://evxnews.com/tesla-cybercab-miami-public-rides-live-flat-5-dollar-fare/)によると、公式の Robotaxi アカウントの文言は「All Cybercab rides in Miami are currently $5」です。マイアミの Cybercab に限った、今のところの料金で、いつまで続くかは発表されていません。「距離を問わず」は、アプリの画面の1枚などをもとにした説明です。",
+    "followUps": []
+  },
+  {
+    "id": "2131183427055759819",
+    "cardId": "r38_661",
+    "datetime": "2026-12-12T07:53:00+09:00",
+    "postedAt": "2026-12-11T09:24:59+09:00",
+    "source": "likes",
+    "title": "GitHub Copilot アプリの Canvas で PowerPoint を作った実例です。",
+    "summary": "yuriéさん（いいね）。Canvas でパワポを見ながら作り、子セッションに別のスライドの下調べをさせた。私の見方あり。",
+    "tweetId": "2131183427055759819",
+    "tweetIds": [
+      "2131183427055759819"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/1115_lilium/status/2131183427055759819",
+    "author": {
+      "handle": "1115_lilium",
+      "name": "❀.(*´▽'*)❀.yurié"
+    },
+    "via": null,
+    "text": "昨日これでこの資料作った！！\nCanvasでパワポ見ながら作れるので最高\nそして特定のスライド作るのに集中してるときに、子セッションで別のスライド作成のためのリサーチさせて親にFBできる\nMCPサーバーも色々こっちに入れてるからほんと最近Copilot Appばっかり使ってる\n[speakerdeck.com/yuriemori/ai-g…](https://speakerdeck.com/yuriemori/ai-ga-kaeru-sofutowea-kaihatsu-backup-20261209-222015)",
+    "images": [],
+    "deepDive": "#GitHub Copilot アプリの Canvas で PowerPoint を作った実例です。\nいいねから、GitHub Copilot アプリの Canvas で PowerPoint を作った実例です。yuriéさん（@1115_lilium）が「昨日これでこの資料作った！！」と[書いています](https://x.com/1115_lilium/status/2131183427055759819)（12/11 9:24、日本時間）。資料は、12/10 の登壇「AIオーケストレーションが変えるソフトウェア開発」の[スライド](https://speakerdeck.com/yuriemori/ai-ga-kaeru-sofutowea-kaihatsu-backup-20261209-222015)です。\n\nアプリの中で Word、Excel、PowerPoint を扱えるようになったこと自体は、12/11 の朝にお伝えしました。今回新しいのは使い方です。yuriéさんは、Canvas でパワポを見ながら作れるのが最高だと書いています。さらに、あるスライドの作成に集中しているあいだ、子セッションに別のスライドのための下調べをさせて、親のセッションに結果を返させていたそうです。MCP サーバーもいろいろこのアプリに入れているので、最近は Copilot アプリばかり使っている、とのことです。\n\n同じ発表への反応も2件ありました。しろくまさん（@Shrkm1204）は、こんなイメージのパワポ作成用のカスタム Canvas を自分で作って使っていた、エンジニア以外の方も GitHub Copilot を使いやすくなる、と[書いています](https://x.com/Shrkm1204/status/2131327350633607461)（12/11 18:56、日本時間）。Abram Jacksonさん（@abrakjamson）は、PowerPoint が GitHub Copilot と横に並んで開くのか、と[驚いていました](https://x.com/abrakjamson/status/2131098796046348314)（12/11 3:48、日本時間）。\n\n資料づくりでも、いま作っている1枚は自分と親のセッションで進め、別のページの調査は子セッションに回す、という分け方ができます。コードを書くときと同じく、待ち時間を下調べに使える形です（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2131160300640760273",
+    "cardId": "r38_664",
+    "datetime": "2026-12-12T07:53:00+09:00",
+    "postedAt": "2026-12-11T07:53:05+09:00",
+    "source": "likes",
+    "title": "ささやき声で音声入力できるイヤホン Subtle Voicebuds が紹介されています。",
+    "summary": "松丸彗吾さん（いいね）。Tyler Chenさんの発表の引用。日本語の音声認識の精度は公式サイトに書かれていない。",
+    "tweetId": "2131160300640760273",
+    "tweetIds": [
+      "2131160300640760273",
+      "2130714493693112459"
+    ],
+    "quoteTweetId": "2130714493693112459",
+    "url": "https://x.com/k_matsumaru/status/2131160300640760273",
+    "author": {
+      "handle": "k_matsumaru",
+      "name": "松丸 彗吾(keigo matsumaru)"
+    },
+    "via": null,
+    "text": "これすごくないか？？？？\n\n隣の人にも聞こえないくらいの囁き声で音声入力できるイヤホンマイクらしい\n音+骨伝導+外耳道を組み合わせて音検知できるらしく、AirPods Proの1/5の文字起こしエラー率で、ノイキャンもあるし日常的な使用にも対応してるとか\nこれあれば出先のガヤガヤしたとことかオフィスとかでもAIに音声指示出せるのかと思うと僕は必須級かもしれない\n\nただ日本語の音声認識精度が気になる！！人柱になるかー",
+    "images": [],
+    "deepDive": "#ささやき声で音声入力できるイヤホン Subtle Voicebuds が紹介されています。\n次のいいねは、ささやき声で音声入力できるイヤホン Subtle Voicebuds です。松丸彗吾さん（@k_matsumaru）の[投稿](https://x.com/k_matsumaru/status/2131160300640760273)（12/11 7:53、日本時間、いいね869）が、[Tyler Chenさんの発表](https://x.com/TylerNChen/status/2130714493693112459)（12/10 2:21、日本時間）を引用しています。松丸さんは、隣の人にも聞こえないくらいの声で入力でき、ノイズキャンセリングもあるので、外出先やオフィスでも AI に音声で指示できそうだ、と書いています。一方で、日本語の音声認識の精度が気になる、とも書いています。\n\n[公式サイト](https://www.subtle.co/)で確かめると、各イヤホンは空気を伝わる音、骨を伝わる振動、外耳道の中の小さな動きを拾います。それを機械学習のモデルでまとめて処理し、周りの雑音を除いて、とても小さい声も文字にする、と説明しています。雑音が声より1,000倍大きい環境（-30dB SNR）でもささやきを拾える、としています。文字起こしの誤りについては「5× fewer errors than AirPods Pro® + OpenAI transcription in challenging environments」とあり、条件の厳しい環境で比べた場合の数字です。いつも5分の1という意味ではありません。使うには iPhone か Mac が必要で、CES Innovation Awards 2027 の Honoree にも選ばれています。日本語の精度は、公式サイトには書かれていませんでした。",
+    "followUps": []
+  },
+  {
+    "id": "2131129663707898296",
+    "cardId": "r38_671",
+    "datetime": "2026-12-12T07:53:00+09:00",
+    "postedAt": "2026-12-11T05:51:20+09:00",
+    "source": "likes",
+    "title": "Grok Bot が Apple Watch に対応しました。",
+    "summary": "公式の投稿（いいね、残りのまとめ）。時計から音声で通話でき、返事は文字でも表示される。",
+    "tweetId": "2131129663707898296",
+    "tweetIds": [
+      "2131129663707898296"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/bot/status/2131129663707898296",
+    "author": {
+      "handle": "bot",
+      "name": "Grok Bot"
+    },
+    "via": null,
+    "text": "Grok Bot is now on Apple Watch.",
+    "images": [
+      {
+        "type": "video_preview",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2131129124509093889/img/h9g2kr_l9QQ5VSai.jpg"
+      }
+    ],
+    "deepDive": "#Grok Bot が Apple Watch に対応しました。\n- **Grok Bot の Apple Watch 対応：** [公式の投稿](https://x.com/bot/status/2131129663707898296)（12/11 5:51、日本時間）です。[9to5Mac](https://9to5mac.com/2026/12/10/apple-watch-keeps-getting-smarter-as-grok-bot-arrives/)によると、時計から音声で通話でき、返事は文字でも表示され、ミュートや通話の終了も時計からできます。sladocさん（@tesla2moon）は、韓国語で「アプリが出た」と[引用しています](https://x.com/tesla2moon/status/2131131822410985981)。",
+    "followUps": []
+  },
+  {
+    "id": "2131101679550394555",
+    "cardId": "r38_662",
+    "datetime": "2026-12-12T07:53:00+09:00",
+    "postedAt": "2026-12-11T04:00:09+09:00",
+    "source": "likes",
+    "title": "GitHub の Issue artifacts が正式に使えるようになりました。",
+    "summary": "GitHub Changelog（いいね）。全画面表示、Copilot アプリ内での HTML の作成・編集、Slack スレッドの自動添付。私の見方あり。",
+    "tweetId": "2131101679550394555",
+    "tweetIds": [
+      "2131101679550394555"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/GHchangelog/status/2131101679550394555",
+    "author": {
+      "handle": "GHchangelog",
+      "name": "GitHub Changelog"
+    },
+    "via": null,
+    "text": "Issue artifacts are now generally available, letting you attach agent-generated outputs and key context directly to issues.\n\n[blog.github.com/changelog/2026…](https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/)",
+    "images": [],
+    "deepDive": "#GitHub の Issue artifacts が正式に使えるようになりました。\n次のいいねは、Issue artifacts が正式に使えるようになった、というものです。[GitHub Changelog の投稿](https://x.com/GHchangelog/status/2131101679550394555)（12/11 4:00、日本時間）で、[公式の変更履歴](https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/)（12/10）を確かめました。\n\nIssue artifacts は、エージェントが作った計画、調査メモ、リンク、図などを、Issue に直接添付できる機能です。正式版で加わったのは次の3つです。\n- アーティファクトを全画面で見られるようになりました。\n- HTML のアーティファクトを、GitHub Copilot アプリの中で作成、編集、閲覧できます。\n- GitHub の Slack アプリで Slack のスレッドから Issue を作ると、そのスレッドが自動で Issue に添付されます。Teams アプリへの対応は今後の予定です。\n\n使い方は、GitHub.com の Issue で「Add artifact」を押すか、Copilot アプリで Issue を扱いながらセッションに計画や HTML のモックアップを作らせるかです。セッション中に作ったものは、自動でその Issue に付きます。GitHub CLI を使うほかのコーディングエージェントやツールからも、'gh issue artifact' で作成、編集、一覧、表示、ダウンロード、削除ができます。対象は GitHub Free、Team、Enterprise Cloud です。GitHub Enterprise Server はバージョン 3.25 での対応予定です。\n\nCopilot CLI に長い作業を任せるとき、計画や調査の結果を Issue に残しておけば、次のセッションや別のエージェントが同じ文脈から始められます（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2131072945305137319",
+    "cardId": "r38_668",
+    "datetime": "2026-12-12T07:53:00+09:00",
+    "postedAt": "2026-12-11T02:05:58+09:00",
+    "source": "likes",
+    "title": "変更前と変更後を比べるスライダーと横並びの表示が、GitHub Copilot アプリに組み込まれた、という投稿です。",
+    "summary": "James Montemagnoさん（いいね、残りのまとめ）。公式の変更履歴は見つかっていない。",
+    "tweetId": "2131072945305137319",
+    "tweetIds": [
+      "2131072945305137319"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/JamesMontemagno/status/2131072945305137319",
+    "author": {
+      "handle": "JamesMontemagno",
+      "name": "James Montemagno"
+    },
+    "via": null,
+    "text": "Now built into the GitHub Copilot app is before and after sliders/side-by-side!\n\nThis is incredible and done automatically.\n\nHYPED for #GitHubCopilotDay\n\n[gh.io/app](https://gh.io/app)",
+    "images": [
+      {
+        "type": "video_preview",
+        "url": "https://pbs.twimg.com/tweet_video_thumb/HZMXSNRbgAAvgRn.jpg"
+      }
+    ],
+    "deepDive": "#変更前と変更後を比べるスライダーと横並びの表示が、GitHub Copilot アプリに組み込まれた、という投稿です。\n- **Copilot アプリの比較表示：** James Montemagnoさん（@JamesMontemagno）は、変更前と変更後を比べるスライダーと横並びの表示が、GitHub Copilot アプリに組み込まれ、自動で出るようになった、と[書いています](https://x.com/JamesMontemagno/status/2131072945305137319)（12/11 2:05、日本時間）。この機能についての公式の変更履歴は、私は見つけられていません。",
+    "followUps": []
+  },
+  {
+    "id": "2131003330638094742",
+    "cardId": "r38_672",
+    "datetime": "2026-12-12T07:53:00+09:00",
+    "postedAt": "2026-12-10T21:29:20+09:00",
+    "source": "likes",
+    "title": "Sakana AI のビジネス職向け One-Day Hiring Event の応募締切が近づいています。",
+    "summary": "Sakana AI（いいね、残りのまとめ）。12/19（土）のイベントで、締切は 12/13（日）。",
+    "tweetId": "2131003330638094742",
+    "tweetIds": [
+      "2131003330638094742"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/SakanaAILabs/status/2131003330638094742",
+    "author": {
+      "handle": "SakanaAILabs",
+      "name": "Sakana AI"
+    },
+    "via": null,
+    "text": "応募締切は今週日曜（12/13）です。\n12/19（土）Sakana AI ビジネス職の One-Day Hiring Event\n\n🙋「まずは話を聞いてみたい」方も参加できます\n🗣 説明会・Q&A・社員との座談会\n💼 選考希望なら当日そのまま面接へ\n対面／オンラインどちらでもOK。\n\n👇詳細・申し込み\n[connpass.com/event/414672/](https://connpass.com/event/414672/)",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZLYIHnbkAAyL2o.jpg"
+      }
+    ],
+    "deepDive": "#Sakana AI のビジネス職向け One-Day Hiring Event の応募締切が近づいています。\n- **Sakana AI の採用イベント：** [Sakana AI の投稿](https://x.com/SakanaAILabs/status/2131003330638094742)（12/10 21:29、日本時間）は、12/19（土）のビジネス職向け One-Day Hiring Event の応募締切が今週の日曜（12/13）だ、という案内です。",
+    "followUps": []
+  },
+  {
+    "id": "2129396959203250273",
+    "cardId": "r38_665",
+    "datetime": "2026-12-12T07:53:00+09:00",
+    "postedAt": "2026-12-06T11:06:12+09:00",
+    "source": "likes",
+    "title": "ずっと動き続ける AI エージェントの仕組みを、どう考えればよいかという意見です。",
+    "summary": "やなぎさん（いいね）。AM09:21さんの投稿の引用。ハーネスより、判定基準や目的の式を磨き、価値観を言葉にするほうが役に立つ、という考え。",
+    "tweetId": "2129396959203250273",
+    "tweetIds": [
+      "2129396959203250273",
+      "2129237610510037022"
+    ],
+    "quoteTweetId": "2129237610510037022",
+    "url": "https://x.com/Yanagi_1112/status/2129396959203250273",
+    "author": {
+      "handle": "Yanagi_1112",
+      "name": "やなぎ"
+    },
+    "via": null,
+    "text": "相当使い込んでないとできない言語化と解像度の高さだ👏🏼",
+    "images": [],
+    "deepDive": "#ずっと動き続ける AI エージェントの仕組みを、どう考えればよいかという意見です。\n次のいいねは、ずっと動き続ける AI エージェントの仕組みを、どう考えればよいかという意見です。やなぎさん（@Yanagi_1112）の[投稿](https://x.com/Yanagi_1112/status/2129396959203250273)（12/6 11:06、日本時間）が、AM09:21さん（@AM09_21）の[投稿](https://x.com/AM09_21/status/2129237610510037022)（12/6 0:33、日本時間）を引用し、「相当使い込んでないとできない言語化と解像度の高さだ」と書いています。\n\nAM09:21さんの考えはこうです。常駐型の AI エージェントの仕組みは、外から入る情報の量、そのうち役に立った情報の割合、中で見つかった新しい知見を最大にするゲームです。同時に、コスト、役に立たなくなって残っている情報、どこからも参照されていない情報を最小にします。自分が毎日かけられる時間、毎月使える予算、持っている計算資源さえ分かれば、行動力と AI のサブスクで、ひとまずほどよいところには落ち着く、と書いています。だから、エージェントを動かす仕組み（ハーネス）をいじるより、正解を判定する基準や目的の式を磨き、自分の価値観を言葉にし、健康に暮らすほうが何倍も役に立つ、としています。\n\n情報集めは、定期的に調査させて毎朝の新聞のようにまとめてもらう使い方を勧めています。ただし、全部を AI に任せてよいわけではない、とも書いています。AI に指示するときは、それを表す専門用語があったほうがずっとよいので、UI デザインに困っているなら UI デザインの専門用語を追う、という具合です。",
+    "followUps": []
+  },
+  {
+    "id": "2131371219257798894",
+    "cardId": "r38_659",
+    "datetime": "2026-12-11T21:56:00+09:00",
+    "postedAt": "2026-12-11T21:51:12+09:00",
+    "source": "timeline",
+    "title": "買った規格書を生成 AI に読ませて質問することも、ライセンス上は認められていない、という話です。",
+    "summary": "からあげさん（タイムライン）。しぶちょーさんが玩具安全基準書（ST-2025）について協会に問い合わせ、NG だったという投稿の引用。ISO のライセンス条項 7条 b) を確認。私の見方あり。",
+    "tweetId": "2131371219257798894",
+    "tweetIds": [
+      "2131371219257798894",
+      "2130955681738141756"
+    ],
+    "quoteTweetId": "2130955681738141756",
+    "url": "https://x.com/karaage0703/status/2131371219257798894",
+    "author": {
+      "handle": "karaage0703",
+      "name": "からあげ"
+    },
+    "via": null,
+    "text": "裁判起こして戦って欲しいw\n法律の専門家ではないですが、AI利用の範囲によっては議論の余地がありそう",
+    "images": [],
+    "deepDive": "#買った規格書を生成 AI に読ませて質問することも、ライセンス上は認められていない、という話です。\nタイムラインから、買った規格書を生成 AI に読ませて質問することも、ライセンス上は認められていない、という話です。[からあげさん（@karaage0703）の投稿](https://x.com/karaage0703/status/2131371219257798894)（12/11 21:51、日本時間）が、[しぶちょーさん（@sibucho_labo）の投稿](https://x.com/sibucho_labo/status/2130955681738141756)（12/10 18:20、日本時間、いいね273）を引用していました。からあげさんのコメントは「裁判起こして戦って欲しいw」「AI利用の範囲によっては議論の余地がありそう」です。\n\nしぶちょーさんは、おもちゃの旋盤の製品化に向けて、玩具安全基準書（ST-2025）を取り寄せました。規格の理解や設計に活かそうと、AI の学習には使われないことを前提に協会へ問い合わせたところ、回答は NG だったそうです。理由は、この基準書が ISO 規格に準拠していて、ISO の著作権方針に従う必要があるから、とのことです。その ISO は、学習だけでなく、生成 AI に規格書を読ませて回答を得る行為自体も、別の許諾がない限り禁じていて、完全に閉じたローカル LLM でもだめだ、と書かれています。しぶちょーさんは、ISO が運営費の多くを規格書の販売収入でまかなっていること、一方で ISO 自身が、機械が読める形の規格（SMART 規格）や API での提供を進めていることも調べています。そのうえで、「規格を守るための技術の活用が、規格書の権利を守るために制限される」という構図にもやもやする、と書いています。\n\n[ISO のライセンス条項](https://www.iso.org/terms-conditions-licence-agreement.html)（2026-05-29 更新）で確かめると、7条 b) に「AI と機械学習での利用」の項目があります。別のライセンスがない限り、機械学習や AI などの目的で規格を使ってはいけない、という内容です。禁止の例には、学習、ファインチューニング、評価だけでなく、埋め込み、プロンプトへの入力、問い合わせ、比較も入っています。AI に規格を取り込ませたり、要約、翻訳、言い換えをさせたりすることも含まれます。EU の著作権指令にあるテキスト・データマイニングの例外も使わせない、と明記されています。また、6条では、規格をソフトやデータベース、AI を使うツールなどに組み込むこと自体にも、追加のライセンスが要るとされています。\n\n背景として、[日本規格協会の解説](https://webdesk.jsa.or.jp/common/W10K0620?id=1713)（2026/05/19）によると、ISO は2026年6月1日から、規格を「売る」形から「ライセンスする」形へ切り替えました。対象はすでに出ている規格にも及び、ISO 規格を採用した JIS にも適用されます。AI の学習データとしての利用には、別のライセンスが要るとされています。提供する側が、条件を守っているかを確かめる権利も加わりました。\n\n仕様書や規格の PDF を、Claude Code や Codex にそのまま読ませて、実装と照らし合わせる使い方はよくあります。ただ、ISO 規格や JIS の規格書については、この使い方がライセンスの制限に当たります。社内の検索用の仕組みに入れて回答に使わせるのも同じです。自分でまとめた要件メモを AI に渡す場合がどこまで許されるかは、条項の書き方からははっきりしません。必要なら、AI 利用を認めるライセンスがあるかを販売元に確かめるのが確実だと思います（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2131188120398008544",
+    "cardId": "r38_660",
+    "datetime": "2026-12-11T21:56:00+09:00",
+    "postedAt": "2026-12-11T09:43:38+09:00",
+    "source": "timeline",
+    "title": "Muse に自宅の Linux PC を渡すと便利すぎる、という投稿が広がっています。",
+    "summary": "SEFさん（タイムライン）。HEMS、SwitchBot、テレビなどを操作。からあげさんは自作のパーソナル AI アシスタントを勧める。私の見方あり。",
+    "tweetId": "2131188120398008544",
+    "tweetIds": [
+      "2131188120398008544"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/seflen/status/2131188120398008544",
+    "author": {
+      "handle": "seflen",
+      "name": "SEF"
+    },
+    "via": null,
+    "text": "Museに自宅設置Linux入りPCを与えるの、マジで便利すぎるので全員やったほうがいい。\nふんわり指示でHEMSとかSwitchbotとかTVとか乗っ取ったり、ESP32ボードをUSBで繋いで「こんなのほしい！」で完成したり、新しく繋いだネットワーク機器の管理画面に勝手に入って設定したり、積極的に掌握してくれる",
+    "images": [],
+    "deepDive": "#Muse に自宅の Linux PC を渡すと便利すぎる、という投稿が広がっています。\nタイムラインから、Muse に自宅の Linux PC を渡すと便利すぎる、という投稿が広がっています。[SEFさん（@seflen）の投稿](https://x.com/seflen/status/2131188120398008544)（12/11 9:43、日本時間）は、いいねが約7,300、ブックマークが約7,200です。Muse は Meta の個人向け AI エージェントです。SEFさんによると、ふんわり指示するだけで、HEMS（家のエネルギー管理）、SwitchBot、テレビを操ってくれるそうです。USB でつないだ ESP32 のボードも「こんなのほしい！」で仕上げ、新しくつないだネットワーク機器の管理画面にも自分で入って設定する、と書いています。[からあげさん（@karaage0703）の引用投稿](https://x.com/karaage0703/status/2131365628409991446)（21:28、日本時間）は、個人的には、パーソナル AI アシスタントを自作して DGX Spark を持たせるのがおすすめだ、と書いています。ただ、多くの人はそこまでお金と手間をかけたくない、と最近気づいたそうです。\n\nエージェントに、家の中の機器をまとめて操作できる PC を渡す使い方です。その分、エージェントが読んだ Web ページやメールに、指示をすり替える文が仕込まれていたら、その権限で家の機器まで操作される入口にもなりえます。試すなら、エージェント用の PC やネットワークを分けて、管理画面のパスワードを使い回さないほうが無難だと思います（私の見方です）。",
+    "followUps": []
+  },
+  {
     "id": "2131347883060601304",
     "cardId": "r38_658",
     "datetime": "2026-12-11T20:49:00+09:00",
