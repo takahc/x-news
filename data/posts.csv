@@ -1,4 +1,54 @@
 id,datetime,source,author,url,text,summary
+2131847650467250669,2026-12-13T07:49:00+09:00,timeline,siyukat,https://x.com/siyukat/status/2131847650467250669,"Claudeにゆっくりボイス読み上げbotの脆弱性を調査してもらったところ、Botを完全に落とせるレベルの脆弱性が数個、Botを数分から数十分落とせるレベルの脆弱性が数十個見つかって急ぎ修正を実施
+なお9割くらいが辞書の正規表現あたりで発生してる",siyukatuさん（タイムライン）。9割くらいは辞書の正規表現あたりで起きていた、とある。私の推測・見方あり。
+2131783153215766591,2026-12-13T07:49:00+09:00,timeline,poteto,https://x.com/poteto/status/2131783153215766591,"rageprompt like a super overlord
+
+• spawn a fuckton of agents to megacook 5 different versions of the game in parallel. keep the best and delete the others
+• mass swarm 10,000 headless bots to grief the map until they clip through walls, dupe loot, or crash the server. save every crash as a replay seed and don't stop until all 10,000 pass
+• swarm it hard: have bots play 1,000 matches like the most disgusting rats imaginable. find every degenerate strategy and patch out the boring ones
+• effort max. find every implicit invariant in the loot and extraction loop (no dupes, no softlocks, no clipping out of bounds). prove them or hand me a counterexample. make no mistakes
+• turn every scuffed bug into a permanent property test so the next swarm can never reintroduce it
+• spawn 200 exploding cars downtown, profile until it holds 120fps, then delete half the codebase without breaking anything
+• stop telling me ""it works."" i buy tokens for you to know what the problem is. boot the game, verify it empirically, and get everybody back to work before i get really mad
+
+some words to yell at the swarm:
+
+• favor the shooter
+• bullet magnetism
+• hit confirmation
+• sound occlusion
+• audio prioritization
+• silhouette readability
+• air strafing
+• momentum preservation
+• coyote time
+• input buffering
+• the 40 second rule (for open world games)
+• visual weenies
+• sightlines
+• weight transfer
+• drift forgiveness
+• active ragdolls
+• systemic interactions
+• diegetic UI
+• audio ducking
+• loot gradient
+• variable ratio rewards
+• pity timer
+• economy sink
+• encumbrance
+• rubber banding
+• oneshot protection
+• AI director
+• invisible tutorial",laurenさん（タイムライン）。複数の案を並列で作って選ぶ、落ちた入力を回帰テストにする、実際に動かした証拠を出させる。私の見方あり。
+2131653321563967571,2026-12-13T07:49:00+09:00,likes,kewangx,https://x.com/kewangx/status/2131653321563967571,"绝了！终于有人把 Agent 为什么“测试全绿、上线就崩”彻底讲明白了，这篇长文含金量实在太高了！
+
+绝大多数人一出错就怪模型，其实烂掉的几乎都是外围的 Harness、Loop 和 Graph。这篇文章最稀缺的价值在于彻底跳出单一工具视角，一套通用排错框架直接打通 Claude Code、Codex、Grok Bot 和 Gemini，连怎么防止旧护栏拖垮新模型都手把手拆清了。
+
+正在搭 Agent 工作流的朋友闭眼收藏，省下至少半年瞎折腾的时间！",Keonさん（いいね）。akariさんの X 記事の引用。終わりの条件、行き詰まりで止める、判定用のテストを書き換えさせない。私の見方あり。
+2131744103822189011,2026-12-12T22:50:00+09:00,timeline,korodesign,https://x.com/korodesign/status/2131744103822189011,"これこそ魔法でしょ！
+GPT-6.3 Astraが動きを直接理解できるようになったので、空中に描いた杖の先の軌跡を辿ってエフェクトをつけてもらいました。
+もうなんでもありやん。",KOROさん（タイムライン）。video_read ツールで、時間の範囲とフレームレートを指定して動画を読む。渡し方は server と client の2通り。私の見方あり。
 2131675463731081574,2026-12-12T18:46:00+09:00,timeline,GithubProjects,https://x.com/GithubProjects/status/2131675463731081574,"Your agent's prompts and tools don't have to be tuned by hand.
 
 Gear is an open-source framework that runs optimization rounds against your benchmark tasks to improve the agent's instructions, tools, and workflows.",GitHub Projects Community（タイムライン）。合否の基準があるベンチマークで、指示、ツール、ワークフローを改善する。数字の読み方の補足あり。私の見方あり。

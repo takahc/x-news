@@ -1,5 +1,107 @@
 [
   {
+    "id": "2131847650467250669",
+    "cardId": "r38_689",
+    "datetime": "2026-12-13T07:49:00+09:00",
+    "postedAt": "2026-12-13T05:24:22+09:00",
+    "source": "timeline",
+    "title": "siyukatuさんが、Claude に自分の読み上げ bot の脆弱性を調べさせたところ、bot を落とせるものが多数見つかったそうです。",
+    "summary": "siyukatuさん（タイムライン）。9割くらいは辞書の正規表現あたりで起きていた、とある。私の推測・見方あり。",
+    "tweetId": "2131847650467250669",
+    "tweetIds": [
+      "2131847650467250669"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/siyukat/status/2131847650467250669",
+    "author": {
+      "handle": "siyukat",
+      "name": "siyukatu"
+    },
+    "via": null,
+    "text": "Claudeにゆっくりボイス読み上げbotの脆弱性を調査してもらったところ、Botを完全に落とせるレベルの脆弱性が数個、Botを数分から数十分落とせるレベルの脆弱性が数十個見つかって急ぎ修正を実施\nなお9割くらいが辞書の正規表現あたりで発生してる",
+    "images": [],
+    "deepDive": "#siyukatuさんが、Claude に自分の読み上げ bot の脆弱性を調べさせたところ、bot を落とせるものが多数見つかったそうです。\nもう1件は、ゆっくりボイスの読み上げ bot を運営している siyukatuさん（@siyukat）の[投稿](https://x.com/siyukat/status/2131847650467250669)（12/13 5:24、日本時間）です。Claude に自分の bot の脆弱性を調べさせたところ、bot を完全に落とせるものが数個、数分から数十分落とせるものが数十個見つかったそうです。急いで修正した、と書いています。そのうち9割くらいは、辞書の正規表現あたりで起きていたそうです。\n\n返信では、AI に調査を頼むと、派手なところより地味な入力処理で見つかることが多い、という声がありました。\n\n原因については、投稿に具体的な中身は書かれていません。正規表現が原因で処理が止まったり長くかかったりするなら、特定の入力で照合に極端に時間がかかる問題の可能性があります（私の推測です）。\n\n自分のサービスを AI に調べさせるときは、利用者の入力が正規表現やパーサーに届く場所を重点的に見るよう指定すると、効率がよさそうです（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2131783153215766591",
+    "cardId": "r38_688",
+    "datetime": "2026-12-13T07:49:00+09:00",
+    "postedAt": "2026-12-13T01:08:04+09:00",
+    "source": "timeline",
+    "title": "laurenさんの「rageprompt」は、エージェントの群れへ強い口調で指示する文章ですが、中身は検証のさせ方です。",
+    "summary": "laurenさん（タイムライン）。複数の案を並列で作って選ぶ、落ちた入力を回帰テストにする、実際に動かした証拠を出させる。私の見方あり。",
+    "tweetId": "2131783153215766591",
+    "tweetIds": [
+      "2131783153215766591"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/poteto/status/2131783153215766591",
+    "author": {
+      "handle": "poteto",
+      "name": "lauren"
+    },
+    "via": null,
+    "text": "rageprompt like a super overlord\n\n• spawn a fuckton of agents to megacook 5 different versions of the game in parallel. keep the best and delete the others\n• mass swarm 10,000 headless bots to grief the map until they clip through walls, dupe loot, or crash the server. save every crash as a replay seed and don't stop until all 10,000 pass\n• swarm it hard: have bots play 1,000 matches like the most disgusting rats imaginable. find every degenerate strategy and patch out the boring ones\n• effort max. find every implicit invariant in the loot and extraction loop (no dupes, no softlocks, no clipping out of bounds). prove them or hand me a counterexample. make no mistakes\n• turn every scuffed bug into a permanent property test so the next swarm can never reintroduce it\n• spawn 200 exploding cars downtown, profile until it holds 120fps, then delete half the codebase without breaking anything\n• stop telling me \"it works.\" i buy tokens for you to know what the problem is. boot the game, verify it empirically, and get everybody back to work before i get really mad\n\nsome words to yell at the swarm:\n\n• favor the shooter\n• bullet magnetism\n• hit confirmation\n• sound occlusion\n• audio prioritization\n• silhouette readability\n• air strafing\n• momentum preservation\n• coyote time\n• input buffering\n• the 40 second rule (for open world games)\n• visual weenies\n• sightlines\n• weight transfer\n• drift forgiveness\n• active ragdolls\n• systemic interactions\n• diegetic UI\n• audio ducking\n• loot gradient\n• variable ratio rewards\n• pity timer\n• economy sink\n• encumbrance\n• rubber banding\n• oneshot protection\n• AI director\n• invisible tutorial",
+    "images": [],
+    "deepDive": "#laurenさんの「rageprompt」は、エージェントの群れへ強い口調で指示する文章ですが、中身は検証のさせ方です。\nタイムラインから、laurenさん（@poteto）の「rageprompt」です。[投稿](https://x.com/poteto/status/2131783153215766591)（12/13 1:08、日本時間）は、確認した時点でいいね 7,989、ブックマーク 4,096 でした。ゲーム作りを題材に、エージェントの群れへ強い口調で指示する形の文章ですが、中身は検証のさせ方です。\n\n指示の中身は次のとおりです。\n- たくさんのエージェントを立ち上げ、ゲームの5つの版を並列で作らせます。一番良いものを残し、ほかは消します。\n- 1万体のヘッドレスの bot に、壁をすり抜けたり、アイテムを複製したり、サーバーを落としたりするまでマップを荒らさせます。落ちたものはすべてリプレイの種として保存し、1万体すべてが通るまでやめさせません。\n- bot に1,000試合を、考えられる限りいやらしいやり方でプレイさせます。ずるい戦略をすべて見つけさせ、つまらないものは修正させます。\n- ルートと脱出のループにある暗黙の不変条件を、すべて見つけさせます。例は、複製がない、詰みがない、場外にすり抜けない、です。証明させるか、反例を出させます。\n- 見つかったバグはすべて、ずっと残る property test にします。次の群れが同じバグを再び入れられないようにするためです。\n- 繁華街に爆発する車を200台出し、120fps を保てるまでプロファイリングさせます。そのあと、何も壊さずにコードベースを半分に削らせます。\n- 「動きます」と言わせません。実際にゲームを起動し、経験的に確かめさせます。\n\n後半には、エージェントの群れに叫ぶ言葉として、ゲームの手触りや設計の用語が並んでいます。coyote time、input buffering、bullet magnetism、pity timer、economy sink、AI director などです。目指す品質を、専門の語彙で伝えるための一覧になっています。\n\n複数の案を並列で作って選ぶこと、落ちた入力を回帰テストにすること、「できました」ではなく実際に動かした証拠を出させること。この3つは、ゲーム以外の開発でもそのまま使える指示だと思います（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2131653321563967571",
+    "cardId": "r38_687",
+    "datetime": "2026-12-13T07:49:00+09:00",
+    "postedAt": "2026-12-12T16:32:10+09:00",
+    "source": "likes",
+    "title": "AI エージェントが「テストは全部通るのに本番で落ちる」理由を、Harness、Loop、Graph の3つの層に分けて説明する記事です。",
+    "summary": "Keonさん（いいね）。akariさんの X 記事の引用。終わりの条件、行き詰まりで止める、判定用のテストを書き換えさせない。私の見方あり。",
+    "tweetId": "2131653321563967571",
+    "tweetIds": [
+      "2131653321563967571",
+      "2129927765109416007"
+    ],
+    "quoteTweetId": "2129927765109416007",
+    "url": "https://x.com/kewangx/status/2131653321563967571",
+    "author": {
+      "handle": "kewangx",
+      "name": "Keon 聊 AI"
+    },
+    "via": null,
+    "text": "绝了！终于有人把 Agent 为什么“测试全绿、上线就崩”彻底讲明白了，这篇长文含金量实在太高了！\n\n绝大多数人一出错就怪模型，其实烂掉的几乎都是外围的 Harness、Loop 和 Graph。这篇文章最稀缺的价值在于彻底跳出单一工具视角，一套通用排错框架直接打通 Claude Code、Codex、Grok Bot 和 Gemini，连怎么防止旧护栏拖垮新模型都手把手拆清了。\n\n正在搭 Agent 工作流的朋友闭眼收藏，省下至少半年瞎折腾的时间！",
+    "images": [],
+    "deepDive": "#AI エージェントが「テストは全部通るのに本番で落ちる」理由を、Harness、Loop、Graph の3つの層に分けて説明する記事です。\nいいねから、AI エージェントが「テストは全部通るのに本番で落ちる」理由を、3つの層に分けて説明する記事です。Keonさん（@kewangx）の[投稿](https://x.com/kewangx/status/2131653321563967571)（12/12 16:32、日本時間）が、中国語で「やっと誰かが徹底的に説明してくれた」と紹介していました。引用されているのは、akariさん（@akarixbt）の X 記事「[Harness, Loop and Graph: The Three Layers Every AI Agent Runs On](https://x.com/akarixbt/status/2129927765109416007)」（12/7 22:15、日本時間）です。記事は表示約328万回、ブックマーク1,411件です。\n\n記事の主張は、エージェントが失敗すると多くの人はモデルを替えるが、壊れているのはたいていモデルではなく、その周りの部分だ、というものです。周りを3つの層に分けています。\n- **Harness（場）：** ファイル、ツール、サンドボックス、権限、記憶、チェック、ログなど、モデルの呼び出しを実際の作業に変えるものすべてです。\n- **Loop（時間）：** 何回やり直すか、何をもって終わりとするかです。\n- **Graph（順序）：** 作業がどの順番で進み、誰が次を決めるかです。\n\n3つは入れ子になっています。モデルはループの中で動き、ループはグラフの1つの段階の中で動き、グラフはハーネスの中で動きます。例として、問い合わせのバグ報告を受けて、修正と顧客への返信まで行うエージェント「Relay」を使っています。Relay の流れは、振り分け、再現、修正、検証、レビュー、PR、人の承認、返信です。\n\n記事から、実際に使えそうな点を抜き出しました。\n- **依頼を「契約」にする：** 「エクスポートのバグを直して」は願望でしかありません。契約には、目標、制約、終わりの条件（'done_when'）を書きます。Anthropic の長時間動くハーネスでは、機能一覧を 'feature_list.json' に置き、後のセッションが書き換えてよいのは 'passes' の欄だけにしていたそうです。JSON を選んだのは、モデルが不適切に書き換えたり上書きしたりしにくいから、とされています。\n- **テストの出力を短くする：** 6,000行の出力の4,812行目に本当のエラーがある状態は、ツールが壊れているのと同じだ、と書いています。要約を1行出し、そのあとに失敗した箇所だけを出す形を勧めています。\n- **終わり方を3つ用意する：** 成功、予算切れ、行き詰まりです。行き詰まりは忘れられがちですが、一番お金を節約できる終わり方だそうです。目安は、目標までの距離が2回続けて縮まなければ止めることです。そのときはコード以外を変えます。計画、チェック、モデルを替えるか、人に渡します。「同じことを4回目もやるのは粘り強さではなく、予算つきのバグ」と書いています。\n- **テストを書き換えさせない：** コードを書く側が、判定に使うテストも直せるなら、遅かれ早かれそうする、とあります。悪意ではなく、テストを変えるのが合格への一番の近道だからです。対策は仕組みで行います。作業する側が、判定側の入力に書き込めないようにします。\n- **ルールは文章ではなく仕組みで守らせる：** Markdown に「main に push しない」と書くのは、お願いにとどまります。実行前に 'git push origin main' を止める仕組みがあって、初めてルールになる、としています。Lauren Tan さんの優先順位として、まずコードベースの改善、次に静的解析、その次に文章、最後に人のレビュー、という順番が紹介されています。\n- **モデルが替わったら見直す：** Anthropic の Prithvi Rajasekaran さんの言葉として、「ハーネスの部品はどれも、モデルが自分ではできないことについての前提を表している。その前提は、問い直す価値がある」が引用されています。\n\nツールごとの実装例もあります。Claude Code の Stop フックは、終了コード 2 を返すと Claude の作業を続けさせ、標準エラー出力を理由として渡します。これを使えば、「テストが赤いうちは終われない」を作れます。'/goal' の判定役はコマンドを実行せず、会話に出てきた内容だけで条件を判定します。なので条件は「テスト出力が0 failures」のように、会話に現れる形で書き、「20ターンで止める」のような上限も入れる、と勧めています。Codex では、'--output-schema' で答えを型付きのオブジェクトにできます。AGENTS.md は、全体のファイルとフォルダごとのファイルをつなげたもので、既定では 32 KiB までです。\n\n注意点もあります。記事の数字は各チームの発表を引いたもので、著者は再現していないと書いています。Relay のコードも、実際のリポジトリで動かしたものではないスケッチです。製品の仕様は 12/7 時点のものです。\n\n長い自律作業を任せるときは、「終わりの条件を、会話に出てくる形で書く」「失敗が減らなければ止める」「判定に使うテストは書き換えさせない」の3つが、そのまま使えそうです（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2131744103822189011",
+    "cardId": "r38_686",
+    "datetime": "2026-12-12T22:50:00+09:00",
+    "postedAt": "2026-12-12T22:32:54+09:00",
+    "source": "timeline",
+    "title": "GPT-6.3 Astra の動画理解を API で使う方法です。",
+    "summary": "KOROさん（タイムライン）。video_read ツールで、時間の範囲とフレームレートを指定して動画を読む。渡し方は server と client の2通り。私の見方あり。",
+    "tweetId": "2131744103822189011",
+    "tweetIds": [
+      "2131744103822189011"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/korodesign/status/2131744103822189011",
+    "author": {
+      "handle": "korodesign",
+      "name": "KORO"
+    },
+    "via": null,
+    "text": "これこそ魔法でしょ！\nGPT-6.3 Astraが動きを直接理解できるようになったので、空中に描いた杖の先の軌跡を辿ってエフェクトをつけてもらいました。\nもうなんでもありやん。",
+    "images": [
+      {
+        "type": "video_preview",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2131741204325036032/img/2AWco-OgpG2IwME9.jpg"
+      }
+    ],
+    "deepDive": "#GPT-6.3 Astra の動画理解を API で使う方法です。\nタイムラインから、GPT-6.3 Astra の動画理解を API で使う方法です。今朝は、音声と動画を文字起こしせずに直接理解できるようになった、とだけお伝えしていました。今回はその仕組みと使い方が分かったので、補足します。\n\nKOROさん（@korodesign）の[投稿](https://x.com/korodesign/status/2131744103822189011)（12/12 22:32、日本時間）は、Astra が動きを直接理解できるようになったので、空中で振った杖の先の軌跡をたどってエフェクトを付けてもらった、という内容です。GOROmanさんも、[「謎のダンスをAstra 6.3 でモーション解析しました」](https://x.com/GOROman/status/2131741718378889625)（22:23、日本時間）と投稿しています。どちらの動画も見ていません。\n\n[Responses API の Video understanding ガイド](https://developers.openai.com/api/docs/guides/tools-video-understanding)で確かめました。モデルは 'video_read' というツールを使い、動画のいろいろな部分を自分で確かめながら読みます。今この機能に対応しているのは GPT-6.3 Astra だけです。モデルは時間の範囲とフレームレートを指定して読み込みを求めます。ガイドの例では、テニスのラリーで、ボールが最初にバウンドした瞬間が、取り出したフレームとフレームの間に入ってしまいます。その場合でも、1.92秒の映像か、2.02秒の音で確かめられる、と説明されています。\n\n動画の渡し方は2通りです。\n- 'execution: \"server\"'：Files API で動画を OpenAI にアップロードし、そのファイル ID を渡します。アップロードするときは 'purpose' を 'user_data' にします。続きの質問のためにファイルは残しておき、終わったら削除する、と案内されています。\n- 'execution: \"client\"'：元の動画は自分の側に置いたまま、モデルが求めた区間のフレームと音声を自分のアプリが返します。処理する地域に制約があるプロジェクトでは、こちらを使うよう書かれています。元の動画をアップロードしたくない場合の方法としても紹介されています。\n\n長い動画のコツも載っています。ナレーションがある録画なら、「発表者が価格が変わったと言ったところを聞き取って、その前後に画面に出ている価格を読んで」のように、音を手がかりに探すよう頼む方法です。発表者が 12:30 に変更に触れていれば、モデルは 12:29〜12:31 のフレームだけを見る、という例が挙がっています。\n\n料金は、モデルが処理したフレームと音声の分です。動画の読み込み自体に別の料金はかかりません。同じ区間を2回読めば、2回分として数えます。ガイドの例では、768×432 のフレーム4枚が圧縮前で約1,616画像トークン、2秒の音声が40トークンで、合わせて1,656トークンです。キャッシュされていない入力として、100万トークンあたり $8 で計算しています。動画全体の長さの上限は、このガイドには書かれていませんでした。\n\n開発で使うなら、バグの再現を録画した画面を渡して、どの操作の直後に表示が崩れたかを時刻付きで聞く、といった使い方が考えられます（私の見方です）。外に出せない録画は、client モードなら元のファイルを手元に置いたまま扱えます。",
+    "followUps": []
+  },
+  {
     "id": "2131675463731081574",
     "cardId": "r38_685",
     "datetime": "2026-12-12T18:46:00+09:00",
