@@ -1,5 +1,112 @@
 [
   {
+    "id": "2131586174162718780",
+    "cardId": "r38_682",
+    "datetime": "2026-12-12T12:48:00+09:00",
+    "postedAt": "2026-12-12T12:05:21+09:00",
+    "source": "timeline",
+    "title": "GPT-6.3 Astra は最初の1回はとても良いのに、やり取りを重ねて直させると崩れる、という使用感です。",
+    "summary": "connect24hさん（タイムライン）。Joshさん（@jjpcodes）の感想の引用。回避策は2人で逆向き。私の見方あり。",
+    "tweetId": "2131586174162718780",
+    "tweetIds": [
+      "2131586174162718780",
+      "2131536359139737890"
+    ],
+    "quoteTweetId": "2131536359139737890",
+    "url": "https://x.com/connect24h/status/2131586174162718780",
+    "author": {
+      "handle": "connect24h",
+      "name": "connect24h"
+    },
+    "via": null,
+    "text": "そもそも、Astraは計画に専念させてsolとopusを配下にしたらそこまでキモくならんが。(慣れてるだけかもしれん",
+    "images": [],
+    "deepDive": "#GPT-6.3 Astra は最初の1回はとても良いのに、やり取りを重ねて直させると崩れる、という使用感です。\nタイムラインから、GPT-6.3 Astra は最初の1回はとても良いのに、やり取りを重ねて直させると崩れる、という使用感の話です。connect24hさんの[投稿](https://x.com/connect24h/status/2131586174162718780)（12/12 12:05、日本時間）が引用していたのは、Joshさん（@jjpcodes）の[使ってみた感想](https://x.com/jjpcodes/status/2131536359139737890)（12/12 8:47、日本時間、いいね520）です。どちらも一人の体験で、測った数字ではありません。\n\nJoshさんが挙げた弱点は次のとおりです。\n- 最初のターンはとても印象的ですが、10回目、20回目のターンになると悪くなります。\n- 何を作るか合意したのに、まったく違うものを長い時間かけて作り続けることがあります。\n- 文章の初稿は見た目が良い一方で、論の筋より細部や例に寄りすぎて、つながりに欠ける文の連続になるそうです。指摘すると同意するのに、同じ間違いを繰り返す、とあります。\n- 自分の失敗や、どこが悪かったかを見つけるのはとても上手です。ただ、それを直したり、失敗から立て直したりするのはまったく得意ではない、と書いています。\n- 調べ物の多い依頼をすると、ほとんど作業しないまま早めに切り上げます。昔の GPT と同じ癖だそうです。\n\n再現の仕方も[書いています](https://x.com/jjpcodes/status/2131566764857118965)（10:48、日本時間）。何でもよいので Web サイトを作らせると、1版目はかなり印象的で個性もあるが完璧ではない、そうです。そこで気に入らない点を5つ挙げて直させると、ページが極端に長くなり、デザインが崩れていく、とあります。自分の例では、フィードバックに応じて、頼んでいない項目をたくさん足し、ページの長さが3倍になったそうです。「X で1回で作るデモには向いているが、それ以外にはあまり向かない」という評価です。\n\n一方で、良い点も[挙げています](https://x.com/jjpcodes/status/2131568229474603187)（10:54、日本時間）。地頭は Opus 5.5、Fable、Neon より上に感じるそうです。3D モデリング、システム設計、法務、動画のレンダリングのような抽象的な仕事では、細かく導かなくても筋をつかむ、とあります。ポッドキャストの文字起こしから切り出す場面を選ぶ一発勝負の課題では、ほかのモデルより明らかに良かったそうです。入札情報を集めるパイプラインの設計も一度でかなり良いものを出した一方、それを作ることはまったくできなかった、とも書いています。返答は250語ほどで要点がはっきりしていて、読みやすいそうです。ただ、最初の2〜3ターンを過ぎると手がつけられない、というのが結論です。\n\n回避策は2人で逆向きです。Joshさんは、[Opus か Fable を監督役にして、Astra を細かく見張らせる](https://x.com/jjpcodes/status/2131565350395187295)やり方が今のところ一番良い、としています。頭が必要なときだけ、Claude 側が Astra のサブエージェントを1回だけ呼ぶ、という形です。「一応動くが、パターンとしてはかなり変」とも書いています。connect24hさんは逆に、Astra を計画に専念させて、その下で Sol や Opus に実装させると、そこまで変にはならない、と書いています。ただ「慣れているだけかもしれない」とも添えています。\n\n最初の案や設計を出す役に置き、何度も直していく作業は別のモデルか新しいセッションに回す、という分け方が合いそうです（私の見方です）。「できました」という申告は、テストやコマンドで確かめておくと、早めに切り上げる癖への対策になります。",
+    "followUps": []
+  },
+  {
+    "id": "2131552150849536035",
+    "cardId": "r38_681",
+    "datetime": "2026-12-12T10:47:00+09:00",
+    "postedAt": "2026-12-12T09:50:09+09:00",
+    "source": "timeline",
+    "title": "GPT-6.3 Astra が GitHub Copilot で一般提供になりました。",
+    "summary": "GitHub（タイムライン）。Copilot Pro+、Max、Business、Enterprise が対象。料金は定価での従量課金。私の見方あり。",
+    "tweetId": "2131552150849536035",
+    "tweetIds": [
+      "2131552150849536035"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/github/status/2131552150849536035",
+    "author": {
+      "handle": "github",
+      "name": "GitHub"
+    },
+    "via": null,
+    "text": "GPT-6.3 Astra from @OpenAIDevs is now generally available in GitHub Copilot. 🚀\n\nIn early testing, GPT-6.3 Astra solved terminal tasks at the same level as or better than GPT-6.2 Astra while using significantly fewer tokens and steps. In code review, it caught nearly twice as many real issues as GPT-6.1 Sol.\n\nTry it for agentic coding, long-running tasks, and terminal work. Now available in the Copilot app, CLI, and @code.\n[blog.github.com/changelog/2026…](https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/)",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZTK-B9acAAgSNw.jpg"
+      }
+    ],
+    "deepDive": "#GPT-6.3 Astra が GitHub Copilot で一般提供になりました。\nタイムラインから、今朝お伝えした GPT-6.3 Astra が GitHub Copilot で一般提供になった、という話です。GitHub の[投稿](https://x.com/github/status/2131552150849536035)（12/12 9:50、日本時間）で知り、[GitHub Changelog](https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/)（12/11）で確かめました。Changelog は、このモデルをエージェント的なコーディング、長時間のタスク、ターミナル作業向けとしています。\n\nGitHub の初期テストでは、ターミナルのタスクを GPT-6.2 Astra と同じかそれ以上の成績で解き、使ったトークン数とステップ数はかなり少なかったそうです。コードレビューでは、実際の問題を GPT-6.1 Sol のほぼ2倍見つけた、とあります。どちらも GitHub の社内評価で、詳しい条件は公開されていません。\n\n使えるのは Copilot Pro+、Max、Business、Enterprise です。対象の一覧に Pro と Free は載っていません。モデルピッカーで選べるのは、VS Code、Visual Studio、Copilot CLI、Copilot coding agent、Copilot アプリ、github.com、GitHub Mobile、JetBrains、Xcode、Eclipse です。順に展開しているので、まだ表示されない場合は少し待つ必要があります。料金は従量課金で、提供元の定価で請求されます。Business と Enterprise では、管理者がモデルのポリシーで有効・無効を切り替えられます。初期設定では、新しいモデルは自動で有効になります。\n\nコードレビューで問題を見つけた数がほぼ2倍、という数字があるので、実装は普段のモデルにして、レビューだけこのモデルに任せる使い分けも考えられます（私の見方です）。定価での従量課金なので、長時間のタスクを回すときは、使ったトークンがそのまま料金になります。",
+    "followUps": []
+  },
+  {
+    "id": "2131537288031256844",
+    "cardId": "r38_680",
+    "datetime": "2026-12-12T09:49:00+09:00",
+    "postedAt": "2026-12-12T08:51:06+09:00",
+    "source": "timeline",
+    "title": "Sakana AI と日立製作所が、サイバーセキュリティとソブリン AI で戦略的な提携を結びました。",
+    "summary": "Sakana AI（タイムライン）。Sakana Fugu Cyber と日立の OT の知見を組み合わせる。修復を適用するかは専門家が最終判断する。私の見方あり。",
+    "tweetId": "2131537288031256844",
+    "tweetIds": [
+      "2131537288031256844"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/SakanaAILabs/status/2131537288031256844",
+    "author": {
+      "handle": "SakanaAILabs",
+      "name": "Sakana AI"
+    },
+    "via": null,
+    "text": "@Hitachi @hitachi_it Hitachi and Sakana AI: A Strategic Alliance in Cybersecurity and Sovereign AI\n[sakana.ai/hitachi-sakana…](https://sakana.ai/hitachi-sakanaai/#English)",
+    "images": [],
+    "deepDive": "#Sakana AI と日立製作所が、サイバーセキュリティとソブリン AI で戦略的な提携を結びました。\nタイムラインから、Sakana AI と日立製作所が、サイバーセキュリティとソブリン AI で戦略的な提携を結んだ、という発表です。Sakana AI の[投稿](https://x.com/SakanaAILabs/status/2131537288031256844)（12/12 8:51、日本時間）で知りました。[Sakana AI の発表](https://sakana.ai/hitachi-sakanaai/)（12/11）で確かめました。狙いは、フィジカル AI を社会インフラや産業の現場に安全に入れることだ、としています。\n\nサイバー防御では、セキュリティに特化した LLM の基盤「Sakana Fugu Cyber」と、日立の OT（工場や設備を動かす制御システム）の知見を組み合わせます。脆弱性の発見から、影響の分析、修復までを高度にするのが目標です。修復を実際のシステムに適用するかどうかは、事業や設備への影響を踏まえて、専門家が最終的に判断する、と明記されています。\n\nサイバー防御で得た知見を、AI モデルや AI エージェントのガードレールに継続して反映する仕組みも作る、としています。共同創業者で CEO のデイビッド・ハさんは、「AIでシステムを守り、そこで得た知見によってAIをさらに安全にする」循環を作りたい、とコメントしています。検証は、日立が持つ鉄道、エネルギー、製造などの社会インフラの環境で行うそうです。\n\nソブリン AI の基盤では、Sakana AI が事前学習から自社で手がける「Sakana Sawara」など、国内で開発、適応、維持されるモデルを使います。小規模なモデルは、2027年春に公開する予定です。\n\nAI に脆弱性の発見から修復まで任せるとしても、実際に適用するかは人が決める、という線がはっきり書かれているのが特徴です（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2131420700456239283",
+    "cardId": "r38_679",
+    "datetime": "2026-12-12T09:49:00+09:00",
+    "postedAt": "2026-12-12T01:07:49+09:00",
+    "source": "likes",
+    "title": "GitHub の社内リポジトリ約4,300件が盗まれた件について、GitHub が最終報告を出しました。",
+    "summary": "Cyber Security News（いいね）。入口は VS Code 拡張 Nx Console の悪意ある自動更新。5月の発表の約3,800件から上方修正。",
+    "tweetId": "2131420700456239283",
+    "tweetIds": [
+      "2131420700456239283"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/The_Cyber_News/status/2131420700456239283",
+    "author": {
+      "handle": "The_Cyber_News",
+      "name": "Cyber Security News"
+    },
+    "via": null,
+    "text": "‼️ Breaking: GitHub Confirms Hackers Stole 4,300 Internal Repos and Customer Information\n\nDetails: [cybersecuritynews.com/github-data-br…](https://cybersecuritynews.com/github-data-breach-customer/)\n\nGitHub confirmed that an attacker copied approximately 4,300 private repositories owned by the company in May 2026. Some of those repositories held customer information, including names and business contact details.\n\nGitHub said it found no evidence that the attacker accessed customer enterprises, organizations, repositories, or data stored in them. The information came from files GitHub kept in its own repositories, not from customer accounts.\n\nIn its December 10 incident update, GitHub raised the count from the roughly 3,800 repositories cited in its initial assessment, which Cybersecurity News covered in its original GitHub breach report.\n\n#CybersecurityNews",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZRTi7gaoAAXRQc.jpg"
+      }
+    ],
+    "deepDive": "#GitHub の社内リポジトリ約4,300件が盗まれた件について、GitHub が最終報告を出しました。\nいいねから、GitHub の社内リポジトリ約4,300件が盗まれた件の最終報告です。Cyber Security News（@The_Cyber_News）の[投稿](https://x.com/The_Cyber_News/status/2131420700456239283)（12/12 1:07、日本時間、いいね597）が伝えています。GitHub は誰もが使う大手で、入口が VS Code 拡張の自動更新だったサプライチェーンの件なので、[GitHub の最終報告](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/)（12/10）で確かめました。\n\n**何が起きたか**\n2026年5月18日、GitHub の社員のノート PC に入っていた VS Code 拡張 Nx Console が、悪意のある版 v18.95.0 に自動で更新されました。この版は、Nx という開発ツール一式を狙ったサプライチェーン攻撃の一部として公開されたものです。拡張は、その社員の GitHub CLI の OAuth トークンを集め、攻撃者に送りました（15:21 UTC、日本時間 5/19 0:21）。\n\n攻撃者は数分のうちに、そのトークンで社内リポジトリに GitHub Actions のワークフローを push しました。ワークフローに、使えるシークレットを出力させ、そのあと実行履歴を消してログを隠しています。その後も、最初のトークンと、そこから得たボットの認証情報で同じことを繰り返し、対象は社内リポジトリ11件になりました。16:48〜17:47 UTC（日本時間 5/19 1:48〜2:47）には、社内の非公開リポジトリ3,566件をアーカイブとしてダウンロードし、さらにクローンもしています。ボットの認証情報でのクローンも合わせ、合計は約4,300件です。5月の発表では約3,800件だったので、上方修正されました。\n\n5月19日と20日には、漏れた認証情報の一部を使い、社内の GitHub API や Slack でさらにシークレットを探しています。ここで、触られると警報が鳴るおとりの認証情報（カナリアトークン）が反応しました。\n\n**影響**\nGitHub は、顧客の Enterprise、Organization、リポジトリや、その中のデータに攻撃者がアクセスした証拠はない、としています。一方、GitHub 自身の社内リポジトリに、顧客から提供された情報が少し含まれていました。主に運用や管理のための情報で、場合によっては氏名やビジネス上の連絡先などの個人情報も入っていました。対象の Enterprise 顧客には、12/10 に直接連絡しています。社数は書かれていません。\n\nコピーされたリポジトリの1つには、GitHub Enterprise Server の更新パッケージに署名する秘密鍵も入っていました。GitHub は、通常のパッチの周期を待たずにこの鍵を差し替えています。\n\n**気づいた経緯と対応**\n自動検知は、ワークフローの実行履歴の削除と、リポジトリの大量ダウンロードの組み合わせをとらえました。最初の侵害から約85分後の 16:45 UTC です。実行ログは消されていましたが、各ワークフローの実行に渡されたシークレットの記録が監査ログに残っていたため、どのシークレットが漏れたかを特定できました。\n\n漏れた可能性のあるシークレットは、実際に使われたかを確かめる前に、すべて侵害されたものとして扱っています。権限の強いものから順に差し替え、そのあいだ本番へのデプロイを約8時間止めました。封じ込めを確認したのは5月23日です。\n\n**変えること**\n- 社員の端末で使える VS Code 拡張を許可リストで制限し、自動更新も制御します。\n- ワークフローの実行を削除しても、調査に使う記録が消えないようにします。\n- 新しい場所からの大量クローンなど、不審な動きをしたトークンを自動で失効させる仕組みを作ります。\n- 約1,950の社内リポジトリで、第三者の Actions を完全なコミット SHA に固定しました。6月10日からポリシーで強制しています。\n\nGitHub 自身が挙げている教訓は2つです。1つは、開発ツールやエディタの拡張は、開発者本人と同じ権限で動くので、コードの依存パッケージと同じ厳しさで扱うこと。もう1つは、Slack アプリを無効にしたり、設定から「再インストール」したりしても、その OAuth トークンは変わらないことです。トークンを差し替えるには、ワークスペースからアプリを完全にアンインストールして、入れ直す必要があります。\n\nNx Console を使ったことがある場合は、v18.95.0 が入っていなかったかを確かめるよう、GitHub は案内しています。入っていた場合は Nx の勧告に従い、そのマシンから使えた認証情報を差し替えるよう求めています。",
+    "followUps": []
+  },
+  {
     "id": "2131532727807795432",
     "cardId": "r38_678",
     "datetime": "2026-12-12T08:47:00+09:00",

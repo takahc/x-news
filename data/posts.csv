@@ -1,4 +1,24 @@
 id,datetime,source,author,url,text,summary
+2131586174162718780,2026-12-12T12:48:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2131586174162718780,そもそも、Astraは計画に専念させてsolとopusを配下にしたらそこまでキモくならんが。(慣れてるだけかもしれん,connect24hさん（タイムライン）。Joshさん（@jjpcodes）の感想の引用。回避策は2人で逆向き。私の見方あり。
+2131552150849536035,2026-12-12T10:47:00+09:00,timeline,github,https://x.com/github/status/2131552150849536035,"GPT-6.3 Astra from @OpenAIDevs is now generally available in GitHub Copilot. 🚀
+
+In early testing, GPT-6.3 Astra solved terminal tasks at the same level as or better than GPT-6.2 Astra while using significantly fewer tokens and steps. In code review, it caught nearly twice as many real issues as GPT-6.1 Sol.
+
+Try it for agentic coding, long-running tasks, and terminal work. Now available in the Copilot app, CLI, and @code.
+[blog.github.com/changelog/2026…](https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/)",GitHub（タイムライン）。Copilot Pro+、Max、Business、Enterprise が対象。料金は定価での従量課金。私の見方あり。
+2131537288031256844,2026-12-12T09:49:00+09:00,timeline,SakanaAILabs,https://x.com/SakanaAILabs/status/2131537288031256844,"@Hitachi @hitachi_it Hitachi and Sakana AI: A Strategic Alliance in Cybersecurity and Sovereign AI
+[sakana.ai/hitachi-sakana…](https://sakana.ai/hitachi-sakanaai/#English)",Sakana AI（タイムライン）。Sakana Fugu Cyber と日立の OT の知見を組み合わせる。修復を適用するかは専門家が最終判断する。私の見方あり。
+2131420700456239283,2026-12-12T09:49:00+09:00,likes,The_Cyber_News,https://x.com/The_Cyber_News/status/2131420700456239283,"‼️ Breaking: GitHub Confirms Hackers Stole 4,300 Internal Repos and Customer Information
+
+Details: [cybersecuritynews.com/github-data-br…](https://cybersecuritynews.com/github-data-breach-customer/)
+
+GitHub confirmed that an attacker copied approximately 4,300 private repositories owned by the company in May 2026. Some of those repositories held customer information, including names and business contact details.
+
+GitHub said it found no evidence that the attacker accessed customer enterprises, organizations, repositories, or data stored in them. The information came from files GitHub kept in its own repositories, not from customer accounts.
+
+In its December 10 incident update, GitHub raised the count from the roughly 3,800 repositories cited in its initial assessment, which Cybersecurity News covered in its original GitHub breach report.
+
+#CybersecurityNews","Cyber Security News（いいね）。入口は VS Code 拡張 Nx Console の悪意ある自動更新。5月の発表の約3,800件から上方修正。"
 2131532727807795432,2026-12-12T08:47:00+09:00,timeline,koduki,https://x.com/koduki/status/2131532727807795432,ちなみにもっと決定論的な要素の多い運用でもAIを弱い非決定要素に使いスクリプトを決定論的な要素に使う。人はさらに非決定性が高い部分という使い分けになる。開発となれば割合も合わろうしね。,紅月さん（タイムライン）。snagaさんの投稿の引用。スクリプト、AI、人の役割分担。私の見方あり。
 2131521701976625317,2026-12-12T08:47:00+09:00,timeline,nrslib,https://x.com/nrslib/status/2131521701976625317,"🎼 TAKT v0.80.0 リリース
 
