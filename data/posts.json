@@ -1,5 +1,54 @@
 [
   {
+    "id": "2131943121965711365",
+    "cardId": "r38_691",
+    "datetime": "2026-12-13T11:54:00+09:00",
+    "postedAt": "2026-12-13T11:43:44+09:00",
+    "source": "timeline",
+    "title": "GPT-6.3 Astra の Persistent mode と /goal の違いを説明するスレッドが紹介されています。",
+    "summary": "瀬良さん（タイムライン）。Charlie Guoさんのスレッドの引用。API では reasoning.experimental.persistent.deadline を 24h にする。私の見方あり。",
+    "tweetId": "2131943121965711365",
+    "tweetIds": [
+      "2131943121965711365",
+      "2131872357224681683"
+    ],
+    "quoteTweetId": "2131872357224681683",
+    "url": "https://x.com/seratch_ja/status/2131943121965711365",
+    "author": {
+      "handle": "seratch_ja",
+      "name": "Kazuhiro Sera (瀬良)"
+    },
+    "via": null,
+    "text": "このスレッド、日本語に翻訳してぜひ最後まで読んでみてください！",
+    "images": [],
+    "deepDive": "#GPT-6.3 Astra の Persistent mode と /goal の違いを説明するスレッドが紹介されています。\nタイムラインから、GPT-6.3 Astra の Persistent mode と '/goal' の違いを説明するスレッドです。瀬良さん（@seratch_ja）の[投稿](https://x.com/seratch_ja/status/2131943121965711365)（12/13 11:43、日本時間）が「日本語に翻訳してぜひ最後まで読んでみてください」と紹介していたのは、Charlie Guo さん（@charlierguo）の[スレッド](https://x.com/charlierguo/status/2131872357224681683)（12/13 7:02、日本時間）です。リリースから1日で広がった誤解を正す内容で、確認した時点でブックマーク290件でした。Persistent mode の概要は 12/12 の朝にお伝えしたので、ここでは新しい点に絞ります。\n\n**'/goal' との違い**\nCharlie さんは、'/goal' は Codex に「続けて」と何度も促す仕組みだ、と書いています。6.3 Astra はそれだけ促されなくても続けられるほどになった、というのが Persistent mode です。作業の途中で何度も追加の指示を受けても、脱線しにくくなった、とも書いています（[該当ポスト](https://x.com/charlierguo/status/2131872365437145594)）。\neric provencher さん（@pvncher）の[説明](https://x.com/pvncher/status/2131512081845493999)では、Goal mode はモデルがターンを終えたあとに、外側から続けさせるループです。Persistent mode は、モデル自身の能力とハーネス側の工夫で、やることが残っている限りターンを終えずに続けます。jason さん（@jxnlco）は、Persistent は Max の上にもう一段ある推論レベルではなく、テスト時の計算量を時間に合わせて決める別のやり方だ、と書いています（[投稿](https://x.com/jxnlco/status/2131467472536781021)）。\n\n**API での使い方**\n[公式ガイド](https://developers.openai.com/api/docs/guides/persistent-reasoning)によると、Persistent reasoning は Responses API のベータです。指定は次のとおりです。\n- 'reasoning.experimental.persistent.deadline' を '\"24h\"' にします。今選べる値はこれだけです。\n- ホスト側の 'clock' ツールを付けます。\n- 'effort' は指定しません。固定の推論レベルと Persistent は、同じリクエストでは併用できません。\n\nガイドは、高い推論レベルはバグの原因を調べるなど1回の推論にトークンを多く使わせるものだ、と説明しています。Persistent は、締め切りまでに修正を何度も試し、その修正を確かめる時間をモデル自身に割り振らせるものだ、としています。特に向いているのは、デザインを詰める、予定の衝突を解消する、制約ごとに解を確かめる、のように、モデルが自分で進み具合を評価できる仕事です。\n\n細かい挙動も書かれています。\n- 'background: true' で投げた場合、キューで待った時間も24時間に含まれます。\n- WebSocket なら 'response.steer' で作業中に指示を足せます。途中で送った指示で締め切りは延びません。\n- 締め切りを延ばしたいときは、ツールの結果のあとに 'configuration_update' を送ります。\n- アプリ側のツールの結果が締め切りを過ぎてから返ると、HTTP 400 になります。\n- トークン使用量とコストが増えることがあるので、本格的に使う前に、推論レベルを指定した場合と品質・トークン量を比べるよう勧めています。\n\n**そのほかの訂正と補足**\n- Astra は Sora のような動画生成モデルではありません。OpenAI の「made with Astra」の動画は、Blender、WebGPU、ときには自作のレンダラーを動かすコードを書かせて作ったものだそうです（[該当ポスト](https://x.com/charlierguo/status/2131872358478815379)）。\n- Charlie さん自身の感覚では、Persistent は Max よりトークンを多く使い、Ultra よりは少ないそうです。本人も「人による」と断っています（[該当ポスト](https://x.com/charlierguo/status/2131872368515780842)）。\n- Ultrafast の枠は出ませんでしたが、API の Standard と Fast はどちらも25%速くなったそうです（[該当ポスト](https://x.com/charlierguo/status/2131872370520637795)）。この速度の話は 12/12 の朝にお伝えしています。\n- 開始用のプロンプトと、実際にどう作ったかは、[公式ショーケース](https://developers.openai.com/showcase)にまとまっているそうです。\n\n返信には、説明と自分の体験が正反対だ、という声もありました。Persistent mode が合わなかった場合は、うまくいかなかったスレッドで '/feedback' を実行し、その ID を送ってほしい、と Charlie さんは返しています。\n\n長く任せるなら、テストやチェックスクリプトのように、モデルが自分で合否を確かめられる条件を先に用意しておくとよさそうです。コストが読めないうちは、同じ仕事を 'effort' 指定でも回して比べるのが安全だと思います（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2131849099510988917",
+    "cardId": "r38_690",
+    "datetime": "2026-12-13T09:46:00+09:00",
+    "postedAt": "2026-12-13T05:30:07+09:00",
+    "source": "likes",
+    "title": "GitHub Copilot で、判定専用のモデル（decision models）をプログラムから呼べるようになりました。",
+    "summary": "GitHub Changelog（いいね）。はい/いいえ、選択肢、点数を確率つきで返す。Copilot SDK と copilot -p --decision から使える。パブリックプレビュー。私の見方あり。",
+    "tweetId": "2131849099510988917",
+    "tweetIds": [
+      "2131849099510988917"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/GHchangelog/status/2131849099510988917",
+    "author": {
+      "handle": "GHchangelog",
+      "name": "GitHub Changelog"
+    },
+    "via": null,
+    "text": "Decision models are now available in public preview for programmatic use across the Copilot SDK and clients.\n• Ask up to 32 structured yes-no, multiple-choice, or scoring questions in one request via RPC\n\n[blog.github.com/changelog/2026…](https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/)",
+    "images": [],
+    "deepDive": "#GitHub Copilot で、判定専用のモデル（decision models）をプログラムから呼べるようになりました。\nいいねから、GitHub Copilot で判定専用のモデル（decision models）をプログラムから呼べるようになった、という発表です。GitHub Changelog（@GHchangelog）の[投稿](https://x.com/GHchangelog/status/2131849099510988917)（12/13 5:30、日本時間）で、詳しくは公式の [Decision models in GitHub Copilot](https://github.blog/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/)（12/12付け）にあります。\n\n判定専用のモデルは、文章で答える代わりに、はい/いいえ、選択肢、点数といった決まった形の答えを、それぞれの確率つきで返します。公式は、エージェントや自動化で、チャットの1ターンを丸ごと使わずに、速く分類や振り分けをしたい場面向けだと説明しています。例として挙がっているのは、Issue をエスカレーションすべきかの確認、使うツールやワークフローの選択、出力の採点です。\n\n使い方は2つあります。\n- **Copilot SDK：** 'decisions.ask' という呼び出しで、同じ文脈について最大32問を1回で聞けます。使えるモデルは 'models.list' で調べられ、例として 'gpt-6-luna-decisions' と 'microsoft-decision-1-1' が挙がっています。\n- **コマンドライン：** 'copilot -p' に '--decision' を付けて、画面なしで呼びます。こちらは、はい/いいえか選択肢です。判定したい内容は標準入力から渡し、結果は短いテキストか JSONL で返るので、スクリプトやスキル、ワークフローに組み込めます。\n\nすべての Copilot プランでパブリックプレビューです。プログラムからの利用が前提なので、対話画面のモデル選択には出てきません。料金については、公式ページに書かれていませんでした。\n\n返信では、Johannes Vink さんが、判定モデルがある用途に向くかを気軽に試せる、と書いています。ほかに、コミットしようとしているコードに認証情報や個人情報が入っていないかを、素早く確かめられないか、とも提案していました。\n\nCopilot CLI で長く作業を回すなら、各ステップの終わりに「テストは全部通っているか」「変更が依頼の範囲を超えていないか」をはい/いいえで判定させ、だめなら止める関所として使えそうです。確率が返るので、「低いときは人に回す」といったしきい値も決めやすいと思います（私の見方です）。今朝お伝えした Harness/Loop/Graph の記事でいう、終わりの判定をモデルの自己申告ではなくチェックに任せる部分にあたります。プレビュー中なので、大事な判断はしばらく人の確認と組み合わせるのが安全です。",
+    "followUps": []
+  },
+  {
     "id": "2131847650467250669",
     "cardId": "r38_689",
     "datetime": "2026-12-13T07:49:00+09:00",

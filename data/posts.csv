@@ -1,4 +1,9 @@
 id,datetime,source,author,url,text,summary
+2131943121965711365,2026-12-13T11:54:00+09:00,timeline,seratch_ja,https://x.com/seratch_ja/status/2131943121965711365,このスレッド、日本語に翻訳してぜひ最後まで読んでみてください！,瀬良さん（タイムライン）。Charlie Guoさんのスレッドの引用。API では reasoning.experimental.persistent.deadline を 24h にする。私の見方あり。
+2131849099510988917,2026-12-13T09:46:00+09:00,likes,GHchangelog,https://x.com/GHchangelog/status/2131849099510988917,"Decision models are now available in public preview for programmatic use across the Copilot SDK and clients.
+• Ask up to 32 structured yes-no, multiple-choice, or scoring questions in one request via RPC
+
+[blog.github.com/changelog/2026…](https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/)",GitHub Changelog（いいね）。はい/いいえ、選択肢、点数を確率つきで返す。Copilot SDK と copilot -p --decision から使える。パブリックプレビュー。私の見方あり。
 2131847650467250669,2026-12-13T07:49:00+09:00,timeline,siyukat,https://x.com/siyukat/status/2131847650467250669,"Claudeにゆっくりボイス読み上げbotの脆弱性を調査してもらったところ、Botを完全に落とせるレベルの脆弱性が数個、Botを数分から数十分落とせるレベルの脆弱性が数十個見つかって急ぎ修正を実施
 なお9割くらいが辞書の正規表現あたりで発生してる",siyukatuさん（タイムライン）。9割くらいは辞書の正規表現あたりで起きていた、とある。私の推測・見方あり。
 2131783153215766591,2026-12-13T07:49:00+09:00,timeline,poteto,https://x.com/poteto/status/2131783153215766591,"rageprompt like a super overlord
