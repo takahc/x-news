@@ -1,4 +1,56 @@
 id,datetime,source,author,url,text,summary
+2132013392701333880,2026-12-13T16:47:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2132013392701333880,"あたらめてCSIRT視点でまとめてみた。「WAFを入れた」と「WAFを通っている」は別の話だった。図式化したので参考になれば幸いです。情報量多すぎで文字が小さくて申し訳ない。
+
+楽天証券の12/11会見で映された経緯図の穴は4つ。①WAF迂回 ②外部業者APIのSQLi ③STGの外部接続FW ④マスキングなしの本番データ。
+
+①の中身は、2023年にステージングへWAFを入れた際、要件定義の段階で「CDNを通らずオリジンへ直接届く通信を遮断する」が抜け、手順書にも作業にも落ちなかったというもの。質疑では「社内限定はWAFに関係なくFWでやるもの」「許可を絞らず、ざっくり許可していた」とも答えている。WAFのルールが弱かったのではなく、WAFの外側に道が残っていた。
+
+そこから外部業者の投信検索APIにSQLi、WebShellを足場に同じFWを越えてテストDBへ。10/27の攻撃開始から11/16に週次チェックで気づくまで約3週間、ステージングにはEDRもなかった。
+
+自分なら、WAF配下のオリジンにCDN以外のIPから届かないかを外から叩いて確かめるよね。ステージングも、ベンダー製品の置き場も含めて。
+
+ただ、この複雑な経路を突破できるのもAIペネトレ基盤ならではかな。人間ではなかなか気づけないと思う。
+
+[youtube.com/watch?v=RsUgK_…](https://www.youtube.com/watch?v=RsUgK_cKxU0)","connect24hさん（タイムライン）。漏えいは合計約1,639万件。WAF を通らずオリジンに届く経路、マスキングしていない本番データなど。"
+2132005589186437185,2026-12-13T16:47:00+09:00,timeline,riita10069,https://x.com/riita10069/status/2132005589186437185,"自分がやってるk8sのコントローラーくらいの話だと、
+モデル検査器が反例を見つけてくれるより前に、モデリングと不変条件を厳密に書こうとする過程で考慮漏れに気付くことがほとんどだなぁ。
+
+多くの場合、検査は副産物で、本質は設計時の厳密な仕様化にあると思ってる。",りいたさん（タイムライン）。モデルと不変条件を厳密に書く途中で考慮漏れに気づく、という経験。私の見方あり。
+2131992274443874623,2026-12-13T15:51:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2131992274443874623,"/healthだけを登録しても、/HEALTHが認証なしで通る構成がある。
+Cloudflare Accessのpublic path overrideを使った検証では、未認証の/HEALTHと/%68ealthは200。末尾にスラッシュを足した/health/はログイン画面への302だった。
+ワイルドカードを途中に置くと、どこまで一致するか。その応答の違いも検証表に出ている。
+公開範囲は、設定に書いたパスに未認証のリクエストが実際にどこまで一致するかで決まる。
+
+[dev.classmethod.jp/articles/cloud…](https://dev.classmethod.jp/articles/cloudflare-access-public-path-overrides/)",connect24hさん（タイムライン）。大文字小文字を区別しない、途中の * が複数階層にまたがる、など。対策も。
+2131991634623754498,2026-12-13T15:51:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2131991634623754498,"TensorFlowを本番で使うチーム、今後の更新は守り一本になる。
+2.22と今後のリリースでリソースを向けるのは、重大なバグ修正と依存関係の更新だけ。実質メンテナンスモード。
+ただし、開発終了の告知ではない。本番向けの安定性は提供を続ける方針で、2.22はPython 3.14にも対応した。
+一方、生成AIの新規開発で勧めているのはKeras 3、JAX、TorchTPU。
+TensorFlow Liteの利用者には、LiteRTへの移行も促している。
+稼働中の基盤の保守と、次に作るものの土台選びは、分けて判断する段階。
+
+[developers.googleblog.com/whats-new-in-t…](https://developers.googleblog.com/whats-new-in-tensorflow-222/)",connect24hさん（タイムライン）。2.22 以降は重大なバグ修正と依存関係の更新が中心。新しい開発には Keras 3、JAX などを推奨。私の見方あり。
+2131989112240693732,2026-12-13T14:50:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2131989112240693732,"数か月の仕事をAIに任せると、最初に伝えた優先順位も途中で変わる。
+Metaの長期エージェント評価「PSIVal」で、Metaが示した6条件のうち平均通過率の最高はMuse Wonder Full（max）の27.6％。数週間から数か月の生活を模した評価で、タスクの完了に加えて、本人への確認にかかる負担も採点に入る。
+この設計が効いてくるのが、13週間の遠隔介護シナリオ。本人以外の関係者もそれぞれの予定で動くなか、どの判断を本人に戻すかで、任せたあとの負担が変わる。
+長期委任は、目標達成率と、途中のどの判断で人の手が必要になったかで測る。
+
+[ai.nexsight.co/articles/2026/…](https://ai.nexsight.co/articles/2026/12/12/psival-personal-superintelligence/)",connect24hさん（タイムライン）。数週間から数か月の生活を模擬する37シナリオ。Meta 自身の報告値。私の見方あり。
+2131984399331991764,2026-12-13T14:50:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2131984399331991764,"相場を聞いたAIが、半数以上の試行で検索語に金額を入れた。
+きっかけは、シアトル周辺のセラピストの時給の95パーセンタイルをChatGPTに聞いたこと。回答は250ドル。その後の実験では、1,075回中579回で、金額入りの検索が少なくとも一度あった。
+検索語に金額が入ると、その額に近い事例ばかり拾う可能性がある。思考レベル別の表は、試行ごとに数えるか、検索1件ごとに数えるかで見え方が変わる。
+調査AIのレビューでは、採用した根拠と、それを拾った検索語がセットだ。
+
+[danshapiro.com/blog/2026/12/s…](https://www.danshapiro.com/blog/2026/12/search-smuggling/)","connect24hさん（タイムライン）。Dan Shapiro さんの「Search Smuggling」。1,075回中579回で検索語に金額が入っていた。私の見方あり。"
+2131984006732562627,2026-12-13T14:50:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2131984006732562627,"AIの指示文をトレースに載せると、ログ基盤でも読めるようになる。
+Claude Code v2.1.346の実機検証では、OpenTelemetryの 'OTEL_LOG_SYSTEM_PROMPTS' を扱っている。設定名だけでは見えない、どの指示文がスパンの収集対象になるかが読みどころ。
+社内の作業ルールをシステム指示に書いているなら、その文面もログの閲覧範囲に入るかで、収集を有効にする判断は変わる。
+指示文の収集範囲は、トレースを誰が読めるかまで含めて決まる。
+
+[dev.classmethod.jp/articles/20261…](https://dev.classmethod.jp/articles/20261212-cc-updates-v2-1-346/)",connect24hさん（タイムライン）。OTEL_LOG_SYSTEM_PROMPTS は既定で無効。同じリリースの修正や破壊的変更も。
+2131971564229021815,2026-12-13T13:48:00+09:00,timeline,tszzl,https://x.com/tszzl/status/2131971564229021815,not gonna pretend I understand any of this but it’s fascinating that oai and ant have gotten ERH via totally different mathematical tech trees,roonさん（タイムライン）。ウォータールー大の検証ではすべてのチェックが通った。定理文が元の主張を言っているかは別問題。私の見方あり。
+2131945968484679876,2026-12-13T12:56:00+09:00,timeline,oreilly_japan,https://x.com/oreilly_japan/status/2131945968484679876,"11月に『AI時代のWebパフォーマンス・エンジニアリング』が刊行、12/25(金)には『エフェクティブ・ソフトウェアエンジニア』が発売の著者Addy OsmaniとTim O'Reillyの対談をまとめた公式記事です。マルチエージェントの協調などをテーマにAI時代の開発者の役割を論じます。
+[oreilly.com/radar/what-dev…](https://www.oreilly.com/radar/what-developers-actually-need-to-know-right-now/)",O'Reilly Japan（タイムライン）。計画を書くこと、AI 生成の PR をマージする基準、トークン代の測り方など。私の見方あり。
 2131943121965711365,2026-12-13T11:54:00+09:00,timeline,seratch_ja,https://x.com/seratch_ja/status/2131943121965711365,このスレッド、日本語に翻訳してぜひ最後まで読んでみてください！,瀬良さん（タイムライン）。Charlie Guoさんのスレッドの引用。API では reasoning.experimental.persistent.deadline を 24h にする。私の見方あり。
 2131849099510988917,2026-12-13T09:46:00+09:00,likes,GHchangelog,https://x.com/GHchangelog/status/2131849099510988917,"Decision models are now available in public preview for programmatic use across the Copilot SDK and clients.
 • Ask up to 32 structured yes-no, multiple-choice, or scoring questions in one request via RPC
