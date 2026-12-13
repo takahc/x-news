@@ -1,4 +1,37 @@
 id,datetime,source,author,url,text,summary
+2131745257251545472,2026-12-13T19:53:00+09:00,likes,NikolaiHri60143,https://x.com/NikolaiHri60143/status/2131745257251545472,"今天（12 月 12 日）继续霸榜 GitHub Trending、总星标干到 209.5k 的神级插件 —— Ponytail，刚刚放出了从零重写的 v5 大版本。
+
+它的核心理念只有一句话，却戳中了所有用 AI 写代码的人的肺管子：
+“让你的 AI 像办公室里最懒的资深老程序员一样思考——最好的代码，就是你根本没写出来的代码。”
+
+平时你让 AI 加个日期选择框，它恨不得给你装 3 个第三方库、写一套抽象层加几百行封装；装上 Ponytail 之后，它直接给你甩一行原生 '<input type=""date"">' 搞定收工。
+
+看一眼 Ponytail 5 在 Claude Code（Opus 5.5，39 个真实项目任务）上的实测对比：
+- 代码量直接暴降 53%
+- 开发耗时减少 41%
+- Token 消耗立省 45%，总费用省 26%
+- 更离谱的是：高风险逻辑自带测试的比例，居然从 68% 暴涨到了 98%！
+
+它不是靠把 AI 嘴堵上省字数，而是逼 AI 写代码前先走一遍“7 级极简阶梯”：
+需要写吗？（不需要直接砍）→ 项目里已有现成的？（直接复用）→ 标准库/浏览器原生能做？（别造轮子）→ 最后才写最小必要代码——但明确铁律：绝不削减校验、错误处理和安全逻辑。
+
+零成本白嫖安装（MIT 开源，全主流 Agent 通用）：
+- Claude Code：依次发 '/plugin marketplace add DietrichGebert/ponytail' 和 '/plugin install ponytail@ponytail'
+- Codex：'codex plugin marketplace add DietrichGebert/ponytail' + 'codex plugin add ponytail@ponytail'
+- Gemini CLI：'gemini extensions install [github.com/DietrichGebert…](https://github.com/DietrichGebert/ponytail)'
+
+⚠️ 顺手排个安全雷：
+作者专门标红提醒，只从官方 GitHub 或 npm（'@dietrichgebert/ponytail'）装，项目永远不包含 '.exe' 或 '.dll' 文件，网上一堆带安装包后缀的仿冒仓库全是木马！
+
+GitHub：[github.com/DietrichGebert…](https://github.com/DietrichGebert/ponytail)
+
+用 AI 写代码时，你最受不了它动不动给你过度设计写几百行废话吗？👇",Nikolai Hristovさん（いいね）。7段のはしごで、書く前に既存のもので済まないか確かめる。作者のベンチマークではコード53%減。私の見方あり。
+2132046533562675305,2026-12-13T18:49:00+09:00,timeline,karaage0703,https://x.com/karaage0703/status/2132046533562675305,"Leanが話題なのでAIと相談しながらソフト開発に活用する方法を考えていたのですが、何一つうまくいかなくて
+「（自分）数学の証明のようにはうまくいかないね、そんなもんかね？」
+「（AI）そうです、そんなもんですよ！」
+みたいな感じで安易に結論付けていましたが、TL上で賢い人たちがめっちゃLeanを活用してて、自分の浅慮を反省しています。
+
+ちゃんと理屈を自分が理解して、やりたいことができる可能性があるか自分で仮説を立てて、その仮説を粘り強く検証していくことが必要だって思った今日このごろ。冬休みの宿題にします",からあげさん（タイムライン）。ちょまどさんの Zennfes Autumn 2026 の Lean 入門記事も紹介。私の見方あり。
 2132013392701333880,2026-12-13T16:47:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2132013392701333880,"あたらめてCSIRT視点でまとめてみた。「WAFを入れた」と「WAFを通っている」は別の話だった。図式化したので参考になれば幸いです。情報量多すぎで文字が小さくて申し訳ない。
 
 楽天証券の12/11会見で映された経緯図の穴は4つ。①WAF迂回 ②外部業者APIのSQLi ③STGの外部接続FW ④マスキングなしの本番データ。
