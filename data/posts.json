@@ -1,5 +1,130 @@
 [
   {
+    "id": "2132234106272354667",
+    "cardId": "r38_706",
+    "datetime": "2026-12-14T08:56:00+09:00",
+    "postedAt": "2026-12-14T07:00:00+09:00",
+    "source": "timeline",
+    "title": "松尾研究所が、スライドと文章を評価する自作の Evals の取り組みを記事にしています。",
+    "summary": "松尾研究所（タイムライン）。自分の判断を約12時間分集めた。評価器はまだ物差しになっていない、とも書いている。",
+    "tweetId": "2132234106272354667",
+    "tweetIds": [
+      "2132234106272354667"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/MatsuoInstitute/status/2132234106272354667",
+    "author": {
+      "handle": "MatsuoInstitute",
+      "name": "(株)松尾研究所"
+    },
+    "via": null,
+    "text": "＼ 松尾研究所 Advent Calendar 2026 ／\n新記事「Evalsって具体的に何？スライドと文章を13時間評価してみた」を公開しました。よく聞くワード、Evals。でも実際なにをどうやって構築していくのだろう。実例を交えてこちらの疑問を紐解いていく内容となっています。執筆者は大岡さんです！\n\n[zenn.dev/mkj/articles/b…](https://zenn.dev/mkj/articles/building-evals-for-writing-and-slides)",
+    "images": [],
+    "deepDive": "#松尾研究所が、スライドと文章を評価する自作の Evals の取り組みを記事にしています。\nタイムラインから、松尾研究所の記事「Evalsって具体的に何？スライドと文章を12時間評価してみた」です。松尾研究所の[ポスト](https://x.com/MatsuoInstitute/status/2132234106272354667)（12/14 7:00、日本時間）が、[Zenn の記事](https://zenn.dev/mkj/articles/building-evals-for-writing-and-slides)を紹介していました。筆者は、データサイエンスチームのマネージャーの大岡さんです。ポストの題は「13時間」ですが、記事の題と本文は12時間です。\n\nスライドと文章の生成を題材に、自作のアプリで自分の判断を集めました。気になる箇所を矩形で囲んで理由を書く方法と、2案のどちらを使いたいかを選ぶ方法です。11/7 から 12/7 までに、実務の原本と合成データの両方で1,120件集まり、回答時間から見積もった手間は約12時間でした。内訳は文章が7.2時間、スライドが5.1時間です。\n\n集めたコメントをもとに、エージェントに判定用の Skill と、スライド生成用の Skill を作らせました。Opus 5.5（high）が作った架空のラーメン店のスライドを組み直させると、ぱっと見で違いが分かるくらい良くなった、とあります。\n\n一方で、評価器はまだ物差しになっていない、とも正直に書いています。画像を読むモデル（VLM）が指摘した箇所と、ランダムに選んだ箇所を、どちらで選ばれたかを伏せて見せ、「少し気になるが、このままでよい」以上と答えた割合を比べました。VLM の指摘は38か所中12か所、ランダムは28か所中9か所で、どちらも約32%でした。評価方法を変えても、自分の感覚を高く再現する指標は見つからなかったそうです。Opus 5.5（low）では、Skill を変えたあとに指摘数が減りましたが、それが好みから見て改善なのかは、状況証拠にとどまる、としています。\n\n効率の工夫も書かれています。指定した箇所の違和感に答える時間の中央値は、文章が6.1秒、スライドが3.8秒でした。2案比較は53.2〜235.1秒かかっています。判断が分かれそうな境界の近くの例は、合成データで補っています。\n\n費用の比較もあります。スライドを1枚組み直す平均で、Opus 5.5（xhigh）に Opus 5.5（xhigh）用の Skill を使った場合が $2.30 でした。Opus 5.5（low）は、同じ Skill のままで $0.81、low 向けに調整すると $0.70 です。GPT-6.2 Sol（xhigh）は $0.64 と $0.66 です。同じモデルと推論量なら、Skill を調整しても生成費は大きく変わらなかった、とあります。",
+    "followUps": []
+  },
+  {
+    "id": "2132202069406994826",
+    "cardId": "r38_705",
+    "datetime": "2026-12-14T08:56:00+09:00",
+    "postedAt": "2026-12-14T04:52:42+09:00",
+    "source": "timeline",
+    "title": "Thariq さんが、複雑な新規開発をエージェントで進める手順を書いています。",
+    "summary": "Thariqさん（タイムライン）。詳しい仕様、インタビュー、操作できる HTML モック、少しずつ作らせる。反対のやり方の返信も。",
+    "tweetId": "2132202069406994826",
+    "tweetIds": [
+      "2132202069406994826"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/trq212/status/2132202069406994826",
+    "author": {
+      "handle": "trq212",
+      "name": "Thariq"
+    },
+    "via": null,
+    "text": "I think the best way to build complex new projects with agents is to:\n\n- write a detailed spec, ask the model to interview you\n- make interactive html mockups that cover the core flows, design, etc (iterate until it feels good)\n- give the agent that context and break down the work,  build it piece by piece\n- iterate as needed\n- if you end up diverging too much, throw it out and start again with the new information you've learned\n\none shotting from a spec (or even worse, a prompt) is still bad, and I usually regret it, even if the models can do it",
+    "images": [],
+    "deepDive": "#Thariq さんが、複雑な新規開発をエージェントで進める手順を書いています。\nタイムラインから、複雑な新規開発をエージェントで進める手順についての、Thariq さん（@trq212）の[ポスト](https://x.com/trq212/status/2132202069406994826)です（12/14 4:52、日本時間）。プロフィールには「at your service @openai, formerly Claude Code @anthropicai」とあります。確認した時点で、いいね8,195件、ブックマーク8,518件です。\n\n挙げている手順は次のとおりです。\n- 詳しい仕様を書き、モデルに自分をインタビューさせる\n- 主要な流れやデザインを押さえた、操作できる HTML モックを作り、しっくりくるまで繰り返す\n- その文脈をエージェントに渡し、作業を分けて少しずつ作らせる\n- 必要に応じて繰り返す\n- ずれが大きくなったら捨てて、分かったことを踏まえて最初からやり直す\n\n仕様から、ましてやプロンプトだけから一発で作らせるのは、モデルにできても大抵後悔する、とも書いています。\n\nスレッドでは補足しています。ここで言う仕様は「よく考えたプロンプト」の意味で、不確実性が高いタスクほど長いプロンプトが要る、と[書いています](https://x.com/trq212/status/2132248324430610777)。「脆弱性を探して」「このコードベースを Rust に移植して」のように短く言えない仕事では、欲しいものをずっと多く書くつもりでいるべきだ、としています。一方で、仕様は古くなるので、リポジトリには置かないほうだ、とも[書いています](https://x.com/trq212/status/2132229260370989078)。フロントエンドでは、モックやデザインも仕様の一種だ、と[しています](https://x.com/trq212/status/2132229579259744603)。\n\nサブエージェントやスウォームについては、1つのタスクを細かく分けるのにはあまり役立たず、メインのスレッドでできる、と[書いています](https://x.com/trq212/status/2132210603976782300)。別の返信では、アンチパターンだ、とまで[言っています](https://x.com/trq212/status/2132203562897973462)。役立つのは、計画のセッションから子セッションを2つ作って、キャラクターごとに実装させるような、作業の筋を分けるときだそうです。\n\n反対のやり方もあります。lauren さん（@poteto）は、仕様を持たずに流動的に繰り返し、触れるものが出てきた最初の時点で批評する、と返信しています。ThePrimeagen さんは、仕様は頭の中に置き、作りながら製品の中で繰り返す、と引用しています。",
+    "followUps": []
+  },
+  {
+    "id": "2132173879925735888",
+    "cardId": "r38_707",
+    "datetime": "2026-12-14T08:56:00+09:00",
+    "postedAt": "2026-12-14T03:00:41+09:00",
+    "source": "timeline",
+    "title": "牛尾剛さんの「僕らの職場ではコーディングエージェントブームは数ヶ月前に去っているんです」という話が紹介されています。",
+    "summary": "はちさん（タイムライン）。並列に書かせるやり方は落ち着き、クラウド基盤への移行が進む。自社固有の知見の言語化が資産。",
+    "tweetId": "2132173879925735888",
+    "tweetIds": [
+      "2132173879925735888"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/PassionateHachi/status/2132173879925735888",
+    "author": {
+      "handle": "PassionateHachi",
+      "name": "はち🐝 Newbee 代表"
+    },
+    "via": null,
+    "text": "「僕らの職場ではコーディングエージェントブームは数ヶ月前に去っているんです」\n— 牛尾剛さん（マイクロソフト）\n\n牛尾剛さんは、世間で盛り上がるローカル環境でのエージェント並列実行は、現場では運用負担やセキュリティリスクから既に落ち着いたと話し…\n\n続きはこちら\n[passport.newbee.co.jp/learn/2026-08-…](https://passport.newbee.co.jp/learn/2026-08-18-btxfjgrj9tk?utm_source=x&utm_medium=social&utm_campaign=card_2026-12-14)",
+    "images": [],
+    "deepDive": "#牛尾剛さんの「僕らの職場ではコーディングエージェントブームは数ヶ月前に去っているんです」という話が紹介されています。\nタイムラインから、牛尾剛さんの「僕らの職場ではコーディングエージェントブームは数ヶ月前に去っているんです」という話です。Newbee 代表のはちさんの[ポスト](https://x.com/PassionateHachi/status/2132173879925735888)（12/14 3:00、日本時間）が、2026年8月18日配信の動画の[記事版](https://passport.newbee.co.jp/learn/2026-08-18-btxfjgrj9tk)を紹介していました。牛尾さんは、マイクロソフトのシニアソフトウェアエンジニアです。\n\n記事によると、ローカルでエージェントを複数立ち上げて並列に書かせるやり方は、徹底して使った結果、運用の負担やセキュリティのリスクから落ち着いたそうです。日常のコーディング補助としては定着した一方で、今はサーバー側で統制されたクラウド基盤への移行が進んでいる、としています。\n\n一番の資産としては、LLM が学べない自社固有の知見や暗黙知を、指示文や定義ファイルとして少しずつ言語化しておくこと、を挙げています。システムが変わっても引き継げる、という理由です。\n\n並列にできるのは、脳の負荷が低い軽い作業だからだ、とも話しています。そうした作業はいずれ自動化されるので、人間は並列にできない設計や思考に時間を使うべきだ、という話です。\n\n「ビフォーアフターでいいエンジニアって変わんないんですよ」という言葉も引かれています。エージェントを使いこなす技術は短期間で身につくので、AI の提案の良し悪しを素早く見極める力の差が、そのまま成果に出る、という趣旨です。",
+    "followUps": []
+  },
+  {
+    "id": "2132185039572029905",
+    "cardId": "r38_704",
+    "datetime": "2026-12-14T07:52:00+09:00",
+    "postedAt": "2026-12-14T03:45:02+09:00",
+    "source": "timeline",
+    "title": "古いアプリを証拠からモダナイズする手順を、Copilot のエージェントスキルにする方法が紹介されています。",
+    "summary": "GitHub 公式（タイムライン）。いま動いているかの証拠を集め、変更が小さい順に検討する。PiggyMetrics の例あり。",
+    "tweetId": "2132185039572029905",
+    "tweetIds": [
+      "2132185039572029905"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/github/status/2132185039572029905",
+    "author": {
+      "handle": "github",
+      "name": "GitHub"
+    },
+    "via": null,
+    "text": "Before you pick a new framework, find out what still works. 💡\n\nHere's an evidence-first way to choose your next safe modernization step, and how to encode it in a GitHub Copilot agent skill. ⬇️\n[blog.github.com/ai-and-ml/gith…](https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/?utm_source=application-modernization-social-media-promotion-x&utm_medium=social&utm_campaign=application-modernization-dec-2026)",
+    "images": [],
+    "deepDive": "#古いアプリを証拠からモダナイズする手順を、Copilot のエージェントスキルにする方法が紹介されています。\nタイムラインから、古いアプリを証拠からモダナイズする手順を、Copilot のエージェントスキルにする方法です。GitHub 公式の[ポスト](https://x.com/github/status/2132185039572029905)（12/14 3:45、日本時間）が、[ブログ記事](https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/)を紹介していました。記事は Sam Quakenbush さんによるもので、日付は 11/25 です。\n\n出発点は、新しいフレームワークを選ぶ前に「いま何が動いているか」の証拠を集めることです。集めるのは、マニフェストやロックファイル、実際に通ったインストール・ビルド・テストのコマンド、コンテナや CI でのランタイムの固定、API・データベース・ファイル形式といった外部との約束事などです。確からしさは documented、inferred、unverified の3段階で記録し、分からないことは unknown として残します。\n\nまだ必要な機能については、変更が小さい順に検討します。残す、アップグレードする、差し替える、ラップする、書き直す、の順です。「コードが古い」だけでは、より大きく変える理由にならない、と記事は書いています。\n\n次の問いは、古いアプリが証拠を出せる程度には動くかどうかです。時間を区切って、依存のインストール、ビルド、起動、意味のあるテストを1つ以上試します。動くなら、外から見える振る舞いを記録してからアップグレードします。変えないと動かないなら、いちばん細い業務の流れを先に新しい技術へ移して確かめ、そこから広げます。回帰を防ぐ強さは、L0（使える回帰の網がない）から L4（CI のゲートで lint、ユニット、振る舞い、E2E がそろう）までの5段階で、正直に宣言します。\n\n例の PiggyMetrics は、Java 8 と Spring Boot 2.0.3 を使っていて、全面的な作り直しが要るように見えました。ところが時間を区切って試すと、account-service のテスト14件のうち9件のエラーは、組み込み MongoDB のダウンロードが HTTP 403 になることが原因でした。そこで、そのテスト用の依存を Testcontainers に替え、今の構成のままテストが通る基準を先に作る、という一手に絞れています。そのあとで Java 21 と Spring Boot 3.3 へ上げる計画です。\n\nこの手順は、'.github/skills/doc-and-modernize/' のエージェントスキルとして公開されています。記事は、スキルに入れるのは手順で、使ってよいランタイム、許容できるリスク、承認する人といった組織の方針は人が決める、と線を引いています。GitHub CLI の 'gh skill' コマンドはパブリックプレビュー中です。",
+    "followUps": []
+  },
+  {
+    "id": "2132145024397877470",
+    "cardId": "r38_703",
+    "datetime": "2026-12-14T07:52:00+09:00",
+    "postedAt": "2026-12-14T01:06:01+09:00",
+    "source": "timeline",
+    "title": "コーディングエージェントに IDE と同じシンボル操作を持たせる MCP ツールキット「Serena」が紹介されています。",
+    "summary": "GitHub Projects Community（タイムライン）。言語サーバーや JetBrains プラグインで、定義・参照の検索やリネームをエージェントに渡す。",
+    "tweetId": "2132145024397877470",
+    "tweetIds": [
+      "2132145024397877470"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/GithubProjects/status/2132145024397877470",
+    "author": {
+      "handle": "GithubProjects",
+      "name": "GitHub Projects Community"
+    },
+    "via": null,
+    "text": "Your coding agent can't really refactor code because it only sees text, not symbols.\n\nSerena gives agents IDE-level symbol tools over MCP, so cross-file renames and refactors happen safely.\n\nExplore it here:\n[osp.fyi/serena](https://osp.fyi/serena)",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZbmmata4AA-eaS.png"
+      }
+    ],
+    "deepDive": "#コーディングエージェントに IDE と同じシンボル操作を持たせる MCP ツールキット「Serena」が紹介されています。\nタイムラインから、コーディングエージェントに IDE と同じシンボル操作を持たせる MCP ツールキット「Serena」です。GitHub Projects Community（@GithubProjects）の[ポスト](https://x.com/GithubProjects/status/2132145024397877470)（12/14 1:06、日本時間）が紹介していました。\n\nコーディングエージェントは、ふだんコードを文字列として扱います。そのため、複数ファイルにまたがるリネームやリファクタでは、検索と置換を繰り返すことになりがちです。[Serena](https://github.com/oraios/serena)（oraios）は、言語サーバーや JetBrains のプラグインを使って、シンボルの定義や参照の検索、リネーム、シンボル単位の編集をエージェントに渡します。README によると、ファイルやディレクトリの移動、インライン化は JetBrains プラグインの側だけで使えます。本体は GPL-3.0-or-later で、同梱の SolidLSP は MIT です。GitHub API で確かめたスターは32,200でした。\n\nREADME の冒頭には、新しい REPL ベースのエージェント向けインターフェースを載せた Serena v2 が出た、とあります。リリースは v2.0.0 が 10/13、v2.1.0 が 10/20 でした（日本時間）。\n\n評価も README に載っています。約20件のよくあるコーディング作業を、エージェント自身に評価させたものです。Claude Code の Opus 4.6 は、複数ファイルのリネーム、移動、参照の検索が、8〜12手の慎重で間違えやすい手順から1回の呼び出しになる、と答えています。Copilot CLI の GPT 5.4 も、シンボルを意識した移動、複数ファイルのリファクタ、モノレポでの依存先への移動で役立つ、と答えつつ、小さなテキスト編集やコード以外の作業では、もともと持っている道具を使う、と付け加えています。開発元自身による評価です。",
+    "followUps": []
+  },
+  {
     "id": "2131745257251545472",
     "cardId": "r38_702",
     "datetime": "2026-12-13T19:53:00+09:00",

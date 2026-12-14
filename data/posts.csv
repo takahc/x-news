@@ -1,4 +1,34 @@
 id,datetime,source,author,url,text,summary
+2132234106272354667,2026-12-14T08:56:00+09:00,timeline,MatsuoInstitute,https://x.com/MatsuoInstitute/status/2132234106272354667,"＼ 松尾研究所 Advent Calendar 2026 ／
+新記事「Evalsって具体的に何？スライドと文章を13時間評価してみた」を公開しました。よく聞くワード、Evals。でも実際なにをどうやって構築していくのだろう。実例を交えてこちらの疑問を紐解いていく内容となっています。執筆者は大岡さんです！
+
+[zenn.dev/mkj/articles/b…](https://zenn.dev/mkj/articles/building-evals-for-writing-and-slides)",松尾研究所（タイムライン）。自分の判断を約12時間分集めた。評価器はまだ物差しになっていない、とも書いている。
+2132202069406994826,2026-12-14T08:56:00+09:00,timeline,trq212,https://x.com/trq212/status/2132202069406994826,"I think the best way to build complex new projects with agents is to:
+
+- write a detailed spec, ask the model to interview you
+- make interactive html mockups that cover the core flows, design, etc (iterate until it feels good)
+- give the agent that context and break down the work,  build it piece by piece
+- iterate as needed
+- if you end up diverging too much, throw it out and start again with the new information you've learned
+
+one shotting from a spec (or even worse, a prompt) is still bad, and I usually regret it, even if the models can do it",Thariqさん（タイムライン）。詳しい仕様、インタビュー、操作できる HTML モック、少しずつ作らせる。反対のやり方の返信も。
+2132173879925735888,2026-12-14T08:56:00+09:00,timeline,PassionateHachi,https://x.com/PassionateHachi/status/2132173879925735888,"「僕らの職場ではコーディングエージェントブームは数ヶ月前に去っているんです」
+— 牛尾剛さん（マイクロソフト）
+
+牛尾剛さんは、世間で盛り上がるローカル環境でのエージェント並列実行は、現場では運用負担やセキュリティリスクから既に落ち着いたと話し…
+
+続きはこちら
+[passport.newbee.co.jp/learn/2026-08-…](https://passport.newbee.co.jp/learn/2026-08-18-btxfjgrj9tk?utm_source=x&utm_medium=social&utm_campaign=card_2026-12-14)",はちさん（タイムライン）。並列に書かせるやり方は落ち着き、クラウド基盤への移行が進む。自社固有の知見の言語化が資産。
+2132185039572029905,2026-12-14T07:52:00+09:00,timeline,github,https://x.com/github/status/2132185039572029905,"Before you pick a new framework, find out what still works. 💡
+
+Here's an evidence-first way to choose your next safe modernization step, and how to encode it in a GitHub Copilot agent skill. ⬇️
+[blog.github.com/ai-and-ml/gith…](https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/?utm_source=application-modernization-social-media-promotion-x&utm_medium=social&utm_campaign=application-modernization-dec-2026)",GitHub 公式（タイムライン）。いま動いているかの証拠を集め、変更が小さい順に検討する。PiggyMetrics の例あり。
+2132145024397877470,2026-12-14T07:52:00+09:00,timeline,GithubProjects,https://x.com/GithubProjects/status/2132145024397877470,"Your coding agent can't really refactor code because it only sees text, not symbols.
+
+Serena gives agents IDE-level symbol tools over MCP, so cross-file renames and refactors happen safely.
+
+Explore it here:
+[osp.fyi/serena](https://osp.fyi/serena)",GitHub Projects Community（タイムライン）。言語サーバーや JetBrains プラグインで、定義・参照の検索やリネームをエージェントに渡す。
 2131745257251545472,2026-12-13T19:53:00+09:00,likes,NikolaiHri60143,https://x.com/NikolaiHri60143/status/2131745257251545472,"今天（12 月 12 日）继续霸榜 GitHub Trending、总星标干到 209.5k 的神级插件 —— Ponytail，刚刚放出了从零重写的 v5 大版本。
 
 它的核心理念只有一句话，却戳中了所有用 AI 写代码的人的肺管子：
