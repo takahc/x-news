@@ -1,5 +1,82 @@
 [
   {
+    "id": "2132457324350427236",
+    "cardId": "r38_720",
+    "datetime": "2026-12-14T21:54:00+09:00",
+    "postedAt": "2026-12-14T21:46:59+09:00",
+    "source": "timeline",
+    "title": "社内の AI エージェントに、SaaS をユーザー本人の権限で呼ばせる構成の検証です。",
+    "summary": "connect24hさん（タイムライン）。クラスメソッドの記事。AgentCore Gateway を MCP Gateway として使い、本人のトークンで GitHub を呼ぶ。",
+    "tweetId": "2132457324350427236",
+    "tweetIds": [
+      "2132457324350427236"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/connect24h/status/2132457324350427236",
+    "author": {
+      "handle": "connect24h",
+      "name": "connect24h"
+    },
+    "via": null,
+    "text": "同じAIに同じ質問をしても、返していい情報はユーザーの権限で変わる。\nAmazon Bedrock AgentCore Gatewayの検証では、社内AIからGitHubを本人のOAuth権限で呼ぶ構成を組んでいる。Gatewayへのログインから、GitHubへのアクセスに本人が同意するまでの流れに、権限委譲の設計が出ている。\n本番導入の判断材料は、同じMCPツールを権限の異なる2人が呼んだとき、非公開リポジトリの情報が閲覧権限のある人にだけ返るかどうか。\n\n[dev.classmethod.jp/articles/agent…](https://dev.classmethod.jp/articles/agentcore-gateway-as-mcp-gateway-with-user-permissions/)",
+    "images": [],
+    "deepDive": "#社内の AI エージェントに、SaaS をユーザー本人の権限で呼ばせる構成の検証です。\nタイムラインから、社内の AI エージェントに、SaaS をユーザー本人の権限で呼ばせる構成の検証です。connect24h さん（@connect24h）の[ポスト](https://x.com/connect24h/status/2132457324350427236)（12/14 21:46、日本時間）が、「同じAIに同じ質問をしても、返していい情報はユーザーの権限で変わる」と書いて、クラスメソッドの記事「[Amazon Bedrock AgentCore GatewayをMCP Gatewayとして使えるか、本人の権限でSaaSを呼ぶ構成で検証してみた](https://dev.classmethod.jp/articles/agentcore-gateway-as-mcp-gateway-with-user-permissions/)」（Kitano Yuichi さん、12/14）を紹介しています。\n\n記事は、AI エージェントと、SaaS の MCP サーバーや REST API のあいだに、AgentCore Gateway を会社の入口として置く構成です。題材は GitHub です。認証を入口と出口に分けています。入口では、エージェントが企業の IdP の発行したユーザーの JWT を付けて Gateway を呼びます。出口では、Gateway がそのユーザー本人のトークンで SaaS を呼びます。SaaS の認証情報は Gateway 側に置き、エージェントには持たせません。JWT で呼べるので、AWS の外で動くエージェントからも使えます。\n\n本人のトークンは、次の流れで用意します。\n- ユーザーは、使い始める前に一度だけ、AWS がホストする consent portal で SaaS に同意します。この画面は 2026年9月に追加されたものです。\n- 発行されたトークンは、AgentCore Identity の token vault に、そのユーザーに紐づけて保管されます。\n- 以後の呼び出しでは、Gateway が保管済みのトークンを取り出して使います。エージェントは SaaS のトークンに触れません。\n\n検証では、連携済みのユーザーと同じ Gateway の同じツールを、未連携のユーザーも呼びました。連携済みのユーザーには、非公開リポジトリの数のような、本人しか見られない項目を含む、本人の GitHub の情報が返りました。未連携のユーザーには、ほかの人の連携は使われず、自分用の同意用 URL が返りました。この URL は、MCP の URL elicitation という仕組みで返ります。公式ドキュメントでは、URL を使う elicitation には MCP のバージョン 2025-11-25 以降が必要で、クライアント側の対応も要る、とされています。\n\n記事が挙げている注意点です。\n- ユーザーは、JWT の 'iss' と 'sub' の組で見分けます。IdP によっては、アプリケーションごとに違う 'sub' を出す設定があります。ポータル用とエージェント用で 'sub' が変わると、同じ人でも別人として扱われ、保管したトークンが使われない可能性があります。\n- Gateway の入口の認証は JWT にする必要があり、IAM は使えません。1つの Gateway が受け付けられる IdP は1つです。社員は Entra ID、協力会社は Okta、のように IdP が複数ある場合は、Cognito を中継役にしてまとめる方法が紹介されています。\n- OpenAPI の定義は、書いた操作がそのままツールになります。全部つなぐとツールが増えすぎ、書き込みや削除まで公開してしまうので、使わせたい操作だけに絞った定義を作るのが現実的、としています。\n- 要件の大半はマネージドの機能で満たせます。作り込みが必要なのは、特定の MCP サーバーに対する日次や月次の回数上限と、DLP の細かい制御で、interceptor の Lambda で埋められる範囲と見ています。API キーしかない SaaS を本人の権限で呼ぶことだけは、大きな作り込みが必要で、現実的には厳しい、と判断しています。\n- 応答側の検査では、データの更新は止められません。検査するのはツールを実行したあとなので、書き込み系のツールは、リクエスト側の検査やポリシーで止める必要があります。機密情報を伏せて AI に渡しても、ログに元の値が残ることがあるので、ログの出力先と閲覧権限も DLP の対象に含める、と書いています。\n\nconnect24h さんは、本番に入れるかの判断材料として、同じ MCP ツールを権限の違う2人が呼んだとき、非公開リポジトリの情報が、閲覧権限のある人にだけ返るかどうか、を挙げています。",
+    "followUps": []
+  },
+  {
+    "id": "2132439099218788545",
+    "cardId": "r38_719",
+    "datetime": "2026-12-14T20:54:00+09:00",
+    "postedAt": "2026-12-14T20:34:34+09:00",
+    "source": "timeline",
+    "title": "耐量子暗号を有効にすると、HTTP/3 が利用者に気づかれないまま失敗するかもしれない、という記事です。",
+    "summary": "catatsuyさん（タイムライン）。APNIC Blog の記事。ClientHello が大きくなり、最初の Initial パケットが複数に分かれる。確認方法も。",
+    "tweetId": "2132439099218788545",
+    "tweetIds": [
+      "2132439099218788545"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/catatsuy/status/2132439099218788545",
+    "author": {
+      "handle": "catatsuy",
+      "name": "健康"
+    },
+    "via": null,
+    "text": "この記事を見てから、PQCは古いミドルボックスを破壊しそうだし、思いがけない壊れ方をしそうでワクワクしています💣️\n[blog.apnic.net/2026/12/09/wha…](https://blog.apnic.net/2026/12/09/what-south-koreas-pqc-pilots-could-teach-asia-pacific-operators-about-quic/)",
+    "images": [],
+    "deepDive": "#耐量子暗号を有効にすると、HTTP/3 が利用者に気づかれないまま失敗するかもしれない、という記事です。\nタイムラインから、耐量子暗号を有効にすると、HTTP/3 が利用者に気づかれないまま失敗するかもしれない、という記事です。catatsuy さん（@catatsuy）の[ポスト](https://x.com/catatsuy/status/2132439099218788545)（12/14 20:34、日本時間）が、「PQCは古いミドルボックスを破壊しそうだし、思いがけない壊れ方をしそうでワクワクしています」と書いて、[APNIC Blog の記事](https://blog.apnic.net/2026/12/09/what-south-koreas-pqc-pilots-could-teach-asia-pacific-operators-about-quic/)（12/9）を紹介しています。書いたのは Mayank Hete さんです。\n\n記事は、韓国が本番のネットワークで耐量子暗号の試験をしている話から入ります。科学技術情報通信部と KISA が、実際のシステムの移行試験に費用を出していて、今年は通信、金融、交通、防衛、宇宙が対象で、分野ごとに約9億ウォン、としています。公開されている記録を見る限り、韓国が QUIC そのものを監査しているわけではない、とも書いています。\n\nQUIC は TLS 1.3 のハンドシェイクを自分のパケットの中で運ぶので、主要なブラウザが使い始めたハイブリッド鍵交換 X25519MLKEM768 は、TCP のときと同じように動きます。Cloudflare によると、耐量子の鍵交換に対応したクライアントは、2024年初めの3%未満から、2026年2月には60%超に増えました。\n\n違うのは、ハンドシェイクが大きくなったときの振る舞いです。\n- ML-KEM-768 の鍵で、ClientHello が約1.2KB 大きくなります。そのため、QUIC の最初の Initial パケット1つに収まらず、複数のパケットに分かれます。最初のパケットから SNI（接続先のホスト名）を読んで振り分けるロードバランサーやファイアウォールは、接続を間違った先に送ったり、捨てたりするおそれがあります。TCP 版の同じ問題は、[tldr.fail](https://tldr.fail) というページができるほどよく起きている、と書いています。\n- QUIC には、相手のアドレスを確かめるまで、受け取った量の3倍までしか送れない、という増幅攻撃対策のルールがあります。2022年の測定調査では、従来の証明書でも、サーバーの証明書の35%がこの上限を超えていて、往復が1回余分に必要になっていました。ML-DSA の証明書になると、証明書チェーンはさらに大きくなります。\n\nやっかいなのは、これが大きな障害として見えないことです。HTTP/3 が失敗すると、ブラウザは HTTP/2（TCP）に切り替えます。利用者はほとんど気づかず、ダッシュボードでは HTTP/3 の割合が少し下がるだけに見える、と記事は書いています。\n\n記事が勧めている確認は次のとおりです。\n- CDN、ロードバランサー、オリジンのどこで UDP/443 を受けているかと、それぞれが使っている TLS や QUIC のライブラリを把握する。\n- 'openssl s_client -groups X25519MLKEM768' で、TCP でハイブリッド鍵交換が通るかを確かめる。ただし、これでは HTTP/3 は分からないので、QUIC に対応したクライアントで別に試す。\n- UDP のロードバランサーやファイアウォールが、複数パケットに分かれた Initial を組み立て直してから SNI を読むのかを、ベンダーに聞き、自分でも確かめる。\n- HTTP/3 の割合と、サーバーが最初に送るデータの大きさと増幅対策の上限との関係を、時間を追って見る。耐量子暗号をどこかで有効にしたあと、HTTP/3 の割合が理由なく下がったら、黙って切り替わっている最初のサインになりやすい、としています。",
+    "followUps": []
+  },
+  {
+    "id": "2132421101695463693",
+    "cardId": "r38_718",
+    "datetime": "2026-12-14T19:46:00+09:00",
+    "postedAt": "2026-12-14T19:23:03+09:00",
+    "source": "timeline",
+    "title": "Linux で Apple のシミュレーターを動かすコマンドラインツール「simbox」が紹介されています。",
+    "summary": "GitHub Projects Community（タイムライン）。Mac なしで iOS などのシミュレーターを x86_64 の Linux で動かす、としている。README は Apple の規約上のリスクも警告。",
+    "tweetId": "2132421101695463693",
+    "tweetIds": [
+      "2132421101695463693"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/GithubProjects/status/2132421101695463693",
+    "author": {
+      "handle": "GithubProjects",
+      "name": "GitHub Projects Community"
+    },
+    "via": null,
+    "text": "simbox lets you boot and test Apple apps on a Linux laptop without owning a Mac.\n\nExplore it here:\n[osp.fyi/simbox](https://osp.fyi/simbox)",
+    "images": [
+      {
+        "type": "video_preview",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2132421088563154944/img/uIqlxa8Eee7rQUTw.jpg"
+      }
+    ],
+    "deepDive": "#Linux で Apple のシミュレーターを動かすコマンドラインツール「simbox」が紹介されています。\nタイムラインから、Linux で Apple のシミュレーターを動かすコマンドラインツール「simbox」です。GitHub Projects Community（@GithubProjects）の[ポスト](https://x.com/GithubProjects/status/2132421101695463693)（12/14 19:23、日本時間）が、「Mac を持っていなくても、Linux のノート PC で Apple のアプリを起動してテストできる」と紹介しています。付いている動画は見ていません。\n\n[リポジトリ](https://github.com/anshpay/simbox)は 12/8 に作られ、ライセンスは MIT です。確認した時点で、スターは 3,254、フォークは 301 でした。PyPI の版は 0.1.1 です。README によると、中身は既存の [x86sim](https://github.com/x86sim/x86sim)、[reims-vgpu](https://github.com/steelbrain/reims-vgpu)、[xtool](https://github.com/xtool-org/xtool) を、1つの CLI から使えるようにしたものです。\n\nできるとうたっていることは、大きく2つです。\n- macOS の仮想マシンなしで、改変していない ARM64 の iOS、iPadOS、watchOS、tvOS、visionOS 27.2 のシミュレーターを、x86_64 の Linux で動かします。描画は、Metal を Vulkan の上で動かす方式です。\n- SwiftUI、XCTest、React Native、Flutter のビルドを、Mac なしで回す、としています。別に、KVM で macOS 26 と 27 の仮想マシンを起動する機能もあります。macOS 26 は、待機からの復帰の中央値が 316 ミリ秒、としています。\n\nデモとベンチマークは、Ryzen 7 5800H、メモリ 15 GiB、内蔵の Radeon Vega の Linux ノート PC 1台で測った、と README にあります。iPhone 18 Pro Max のウォームブートは 30.46 秒、SwiftUI の差分ビルドは 1.16 秒、iOS 27.2 の XCTest は 8.30 秒、としています。GPU については、NVIDIA、AMD の RADV、Intel の ANV、GPU なしのソフトウェア描画 lavapipe を、対応表に挙げています。\n\nREADME は冒頭で、規約上のリスクを自分で警告しています。Apple は Xcode と SDK の利用を、macOS が動く Apple 製のハードウェアに限っていて、Apple 以外のマシンで macOS を動かすことも禁じている、という内容です。この制限はローカルのテストにも及ぶ、としています。違反すると、アプリのリジェクトや削除、証明書の失効、Developer Program の会員資格の停止につながりうる、と書いています。一方で [NOTICE](https://github.com/anshpay/simbox/blob/main/NOTICE.md) は、simbox を使っただけでアプリや開発者が自動的に禁止される、という公開された Apple の規則は見つからなかった、とも書いています。リポジトリ自体には、macOS、Xcode、SDK、シミュレーターのランタイムは含まれていない、としています。数値もデモも、作者側の報告です。",
+    "followUps": []
+  },
+  {
     "id": "2132397189829923190",
     "cardId": "r38_717",
     "datetime": "2026-12-14T17:50:00+09:00",
@@ -8853,6 +8930,27 @@
           "2131688198309113862",
           "2131688268874100860",
           "2131689579443065011"
+        ]
+      },
+      {
+        "datetime": "2026-12-14T18:47:00+09:00",
+        "clock": "18:47",
+        "title": "",
+        "text": "タイムラインから、新野ユキさん（Yuki Obuchi、@yuki_arano）の自律研究エージェント「ETRIEL」の続きです。新野さんの[投稿](https://x.com/yuki_arano/status/2132410457332056382)（12/14 18:40、日本時間）は、「OpenAIの超線形下界定理にに依存しない一般回路での超線形下界 Ω(n(log n)^γ), γ > 0 を得ました。」という内容です。12/12 にお伝えした[投稿](https://x.com/yuki_arano/status/2131686967670984804)では、同じ言い方で Ω(n(loglog n)^γ) でした。\n\nlog n は loglog n よりずっと速く増えるので、主張としては強くなっています。ただし、n(log n) の何乗か、という形の下界そのものは、12/12 の時点で新野さん自身が「[下界としては n(logn)^εが達成されているのでそっちの方が強いです](https://x.com/yuki_arano/status/2131697018393497680)」と書いていました。そのときは、OpenAI の結果から導かれた下界を指していました。今回の違いは、OpenAI の定理に依存しない、という点です（私の見方です）。\n\n今回の投稿に付いているのは、式を書いた画像1枚だけです。ただ、その約2時間前の 12/14 16:27（日本時間）に、新野さんは X の記事「[Ω(n(loglog n)^ε) without OpenAI's superlinear theorem](https://x.com/yuki_arano/status/2132377023029141554)」を出しています。冒頭には「人間用ではなくAI用です。100%厳密な証明は入りきらないですが、貴方の手元のAIがこの情報から十分に復元できるはずです」とあり、記号を詰めた証明の骨子が続いています。最後は、入力数 n の明示的な問題について、扇形2以下のブール回路の大きさが Ω(n(lg lg n)^ε) になる、という結論です。記事の主張は loglog n のほうで、18:40 の log n の主張に対応する証明の骨子は、この記事にはありません。\n\nどちらも、まだ本人の主張の段階です。Lean による検証や、第三者による確認は見当たりません。正しいかどうかは、今のところ判断できません。",
+        "tweetIds": [
+          "2132410457332056382",
+          "2131686967670984804",
+          "2131697018393497680",
+          "2132377023029141554"
+        ]
+      },
+      {
+        "datetime": "2026-12-14T19:46:00+09:00",
+        "clock": "19:46",
+        "title": "",
+        "text": "さっきお伝えした、新野ユキさんの回路下界の続きです。新野さんは、Ω(n(log n)^γ) の投稿への返信で、[「残念ながらγ=10^(-16)とか」](https://x.com/yuki_arano/status/2132414477060678055)（12/14 18:56、日本時間）と書いています。\n\nγ が 10 のマイナス16乗ほどなら、(log n)^γ は n が大きくなってもほとんど増えません。なので、式の形は n(log n)^γ でも、下界としての強さは、ほぼ n に比例する程度にとどまります（私の見方です）。それでも、n より速く増える、という意味での超線形かどうかは、γ が正である限り変わりません。この log n の主張に対応する証明は、引き続き公開されていません。",
+        "tweetIds": [
+          "2132414477060678055"
         ]
       }
     ]

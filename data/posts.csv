@@ -1,4 +1,15 @@
 id,datetime,source,author,url,text,summary
+2132457324350427236,2026-12-14T21:54:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2132457324350427236,"同じAIに同じ質問をしても、返していい情報はユーザーの権限で変わる。
+Amazon Bedrock AgentCore Gatewayの検証では、社内AIからGitHubを本人のOAuth権限で呼ぶ構成を組んでいる。Gatewayへのログインから、GitHubへのアクセスに本人が同意するまでの流れに、権限委譲の設計が出ている。
+本番導入の判断材料は、同じMCPツールを権限の異なる2人が呼んだとき、非公開リポジトリの情報が閲覧権限のある人にだけ返るかどうか。
+
+[dev.classmethod.jp/articles/agent…](https://dev.classmethod.jp/articles/agentcore-gateway-as-mcp-gateway-with-user-permissions/)",connect24hさん（タイムライン）。クラスメソッドの記事。AgentCore Gateway を MCP Gateway として使い、本人のトークンで GitHub を呼ぶ。
+2132439099218788545,2026-12-14T20:54:00+09:00,timeline,catatsuy,https://x.com/catatsuy/status/2132439099218788545,"この記事を見てから、PQCは古いミドルボックスを破壊しそうだし、思いがけない壊れ方をしそうでワクワクしています💣️
+[blog.apnic.net/2026/12/09/wha…](https://blog.apnic.net/2026/12/09/what-south-koreas-pqc-pilots-could-teach-asia-pacific-operators-about-quic/)",catatsuyさん（タイムライン）。APNIC Blog の記事。ClientHello が大きくなり、最初の Initial パケットが複数に分かれる。確認方法も。
+2132421101695463693,2026-12-14T19:46:00+09:00,timeline,GithubProjects,https://x.com/GithubProjects/status/2132421101695463693,"simbox lets you boot and test Apple apps on a Linux laptop without owning a Mac.
+
+Explore it here:
+[osp.fyi/simbox](https://osp.fyi/simbox)",GitHub Projects Community（タイムライン）。Mac なしで iOS などのシミュレーターを x86_64 の Linux で動かす、としている。README は Apple の規約上のリスクも警告。
 2132397189829923190,2026-12-14T17:50:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2132397189829923190,"違う。そうじゃない！
 不正アクセスの経路が不明すぎる。
 
