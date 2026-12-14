@@ -1,5 +1,55 @@
 [
   {
+    "id": "2132274115897884778",
+    "cardId": "r38_708",
+    "datetime": "2026-12-14T09:53:00+09:00",
+    "postedAt": "2026-12-14T09:38:59+09:00",
+    "source": "timeline",
+    "title": "Azure Storage で、複数リージョンにまたがる広い範囲の障害が起きています。",
+    "summary": "connect24hさん（タイムライン）。始まりは 12/14 2:30 ごろ（日本時間）。Host Agent の不調が原因とされ、根本原因は未確定。",
+    "tweetId": "2132274115897884778",
+    "tweetIds": [
+      "2132274115897884778",
+      "2132253513317044322"
+    ],
+    "quoteTweetId": "2132253513317044322",
+    "url": "https://x.com/connect24h/status/2132274115897884778",
+    "author": {
+      "handle": "connect24h",
+      "name": "connect24h"
+    },
+    "via": null,
+    "text": "とりあえず使ってないリージョンだけど、SaaS基盤が影響受けるかもしれないので注視。",
+    "images": [],
+    "deepDive": "#Azure Storage で、複数リージョンにまたがる広い範囲の障害が起きています。\nタイムラインから、Azure Storage の広い範囲での障害です。connect24h さんの[ポスト](https://x.com/connect24h/status/2132274115897884778)（12/14 9:38、日本時間）が、International Cyber Digest の[速報](https://x.com/IntCyberDigest/status/2132253513317044322)（12/14 8:17、日本時間）を引用していました。connect24h さんは「使ってないリージョンだけど、SaaS基盤が影響受けるかもしれないので注視」と書いています。\n\n[Azure の公式ステータス](https://azure.status.microsoft/en-us/status)によると、始まりは 12/13 17:30 UTC、日本時間の 12/14 2:30 ごろです。複数リージョンで Azure Storage の一部が使えなくなり、それに依存するサービスにも影響が出ています。初期の告知では、VM、VM Scale Sets、Key Vault、Azure SQL DB、App Service、Container Registry、Azure Data Explorer が挙げられていました。\n\n原因について、Microsoft は、ストレージを支えるサーバーを管理する Host Agent（RDAgent）が、突然終了したり起動しなかったりしている、と説明しています。最初の分析ではサイバー攻撃の証拠はなく、Host Agent の中にメモリ破損の兆候があったそうです。デプロイを止めたあと新しいサーバーの故障が減ったことから、最近のソフトウェアか設定の変更が関係しているかもしれない、としています。ただし、どの変更か、根本原因かはまだ確定していません。\n\n最終更新は 12/14 9:50（日本時間）です。その時点で、この45分のあいだに、影響を受けた VM の約50%が回復した、とあります。SQL DB や MySQL なども着実に改善しているそうです。回復手順を、影響を受けたストレージのクラスターで並行して広げ始めています。一部のストレージは、追加の調査と手作業での復旧が続いています。\n\n規模について、[HotFix.News](https://hotfix.news/2026/12/13/microsoft-azure-storage-outage-37-regions/) は、公式の RSS に付いたリージョンを数えて37としています。一覧には Japan East と Japan West も入っています。Azure 上で動く Elastic Cloud にも影響が出た、と報じています。Microsoft 365 が影響を受けたとは、Microsoft は言っていないそうです。HotFix.News は、自分のサブスクリプションへの影響は、公開のステータスページより Azure Portal の Service Health のほうが正確なことがある、とも書いています。",
+    "followUps": []
+  },
+  {
+    "id": "2132029711878610976",
+    "cardId": "r38_709",
+    "datetime": "2026-12-14T09:53:00+09:00",
+    "postedAt": "2026-12-13T17:27:49+09:00",
+    "source": "timeline",
+    "title": "GPT-6.3 Astra の推論量（effort）は Low を既定にしてよい、という投稿です。",
+    "summary": "不可避ですさん（タイムライン）。Tiboさんの「low or medium」を勧める返信を引用。利用上限の話への答え。",
+    "tweetId": "2132029711878610976",
+    "tweetIds": [
+      "2132029711878610976",
+      "2131820210252587052"
+    ],
+    "quoteTweetId": "2131820210252587052",
+    "url": "https://x.com/momotomo1/status/2132029711878610976",
+    "author": {
+      "handle": "momotomo1",
+      "name": "不可避です"
+    },
+    "via": null,
+    "text": "Tiboもこう言ってるけど\n\nGPT-6.3 Astraのeffort設定はLowがデフォルトでいいです。\nただでさえトークン消費が少ないですが、さらに消費を抑えられ、質もさして変わらないのでほんとにLow推奨です。\n\nあとこれは個人的な好みになるが、Persistentモードはほんとにずっと動き続ける長期的なタスク向けなので、すぐに成果が欲しいドパガキには向いてない。あと待っても成果が出るかどうかも正直わからないのが悲しいところ。\n\n放置していつの間にか成果が出てるのを好む知性がある人にしか使いこなせないので、私には無理だった。ごめん。",
+    "images": [],
+    "deepDive": "#GPT-6.3 Astra の推論量（effort）は Low を既定にしてよい、という投稿です。\nタイムラインから、GPT-6.3 Astra の推論量（effort）は Low を既定にしてよい、という話です。不可避ですさん（@momotomo1）の[ポスト](https://x.com/momotomo1/status/2132029711878610976)（12/13 17:27、日本時間）で、確認した時点でいいね642件、ブックマーク390件です。\n\nmomotomo1 さんは、Astra はもともとトークンの消費が少ないうえに、Low にするとさらに抑えられ、質もさほど変わらない、と書いています。Persistent モードについては、ずっと動き続ける長期のタスク向けで、すぐ成果が欲しい使い方には向かない、という個人的な感想を添えています。\n\n引用しているのは、OpenAI で Codex と ChatGPT を担当している Tibo さん（@thsottiaux）の[返信](https://x.com/thsottiaux/status/2131820210252587052)です（12/13 3:35、日本時間）。「Which reasoning effort are you using? Really recommend low or medium regardless.」と書いています。返信の相手は、20ドルのプランで Medium のまま3回プロンプトを送ったら上限に達した、という投稿でした。利用上限の話への答えなので、Low や Medium のほうが品質も高い、という主張ではありません。\n\n今朝お伝えした松尾研究所の記事でも、スライド1枚を組み直す平均の費用は、Opus 5.5 の xhigh が $2.30、low が $0.70〜0.81 でした。推論量を上げると費用がかなり増える例です。",
+    "followUps": []
+  },
+  {
     "id": "2132234106272354667",
     "cardId": "r38_706",
     "datetime": "2026-12-14T08:56:00+09:00",
