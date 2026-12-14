@@ -1,5 +1,278 @@
 [
   {
+    "id": "2132616929240309832",
+    "cardId": "r38_728",
+    "datetime": "2026-12-15T08:53:00+09:00",
+    "postedAt": "2026-12-15T08:21:12+09:00",
+    "source": "timeline",
+    "title": "Anthropic が、Claude に2週間ステージング環境を負荷試験させ、壊れたところを直させた「カオスループ」の記事です。",
+    "summary": "ClaudeDevs（タイムライン）。Claude Docs の公開前後の取り組み。元に戻しにくい変更だけ人の承認を取る。",
+    "tweetId": "2132616929240309832",
+    "tweetIds": [
+      "2132616929240309832"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/ClaudeDevs/status/2132616929240309832",
+    "author": {
+      "handle": "ClaudeDevs",
+      "name": "ClaudeDevs"
+    },
+    "via": null,
+    "text": "Three weeks before launch, Claude Docs was a proof of concept on a single node. Six days after, people had created over 4.6M docs.\n\nClaude spent two weeks hammering our staging environment and fixing what broke.\n\nHow we built it, and how to run your own: [claude.dev/blog/chaos-loo…](https://claude.dev/blog/chaos-loop-claude-docs-launch/)",
+    "images": [],
+    "deepDive": "#Anthropic が、Claude に2週間ステージング環境を負荷試験させ、壊れたところを直させた「カオスループ」の記事です。\nタイムラインから、Anthropic が Claude に2週間ステージング環境を負荷試験させ、壊れたところを直させた「カオスループ」の記事です。@ClaudeDevs の[ポスト](https://x.com/ClaudeDevs/status/2132616929240309832)（12/15 8:21、日本時間）は、「公開の3週間前、Claude Docs は1台で動く試作品だった。公開から6日後には、460万を超えるドキュメントが作られていた」と書いています。\n\n[ブログ](https://claude.dev/blog/chaos-loop-claude-docs-launch/)（Vivek Nair さん、11/17）によると、9/16の公開から9/22までに460万を超えるドキュメントが作られ、20億リクエストのうちサーバーエラーは60件で、ロールバックは一度もなかったそうです。サービス全体は、メモリ重視の約50ポッドで動いていました。9月中の本番への反映は629回で、こちらもロールバックはゼロでした。\n\nやり方は、Claude Code のセッションをまとめ役として置きっぱなしにするものです。「シナリオを選ぶ、試験を回す、テレメトリを読む、修正案を出す、ステージングに出す」を繰り返しました。まとめ役は作業のほとんどをサブエージェントに任せ、いちばん忙しかった週は、ふだん約11、最大30のサブエージェントが同時に動いていました。シナリオは、1日に1,000万件のドキュメント作成、2.2万の接続が一斉に再接続、何百人も見ている1つのドキュメント、読み込み中にサーバーを落とす、データベースを止める、といった意地悪なものです。テレメトリは Datadog の MCP で読み、修正案は選択肢と推奨を短くまとめて出させました。\n\n人が関わる線引きも、始める前に決めていました。データベースのスキーマやキーの配置、ドキュメントの保存の仕方の変更など、元に戻しにくいものだけは、人の承認を取るルールです。そのときは、たいてい推奨つきで聞いてきて、著者はそれを承認することが多かったそうです。ループの間は、2つの条件も守らせました。履歴の長いものでもドキュメントがほぼすぐ開くこと、サーバーが編集を受け付けたら、その編集が残っていることをテストで確かめられることです。\n\nもう一つの柱は、Claude が原因を追いやすい作りにすることです。データベースのクエリごとに、名前と、何行スキャンして何行返したかを記録させ、悪いクエリを見つけて書き直せるようにしました。また、ガベージコレクションのように、メモリや処理時間の動きを自分のコードで制御しにくいランタイムは避けています。サービスは Rust で書き、依存ライブラリは最小限にして、どうしても必要なものはコードを取り込んで自分たちで読めるようにしました。\n\n効果の例として、メモリの話が載っています。最初は、1つの大きなドキュメントが1ポッドで約3GBを使っていました。Claude は最初、自分たちのキャッシュを小さくしましたが、次の試験で、メモリは依存ライブラリの中の別のキャッシュにあると分かり、その変更を取り消しました。細かく計測しながら絞り込み、結局、キーを打つたびにドキュメントがいくつかのデータ構造へコピーされていたことが分かりました。そこで、書き込むまでコピーを遅らせる方式に変えました。約3日で、そのドキュメントのメモリは約180MBまで下がり、公開に必要と見ていたポッド数は、500超から約50に減りました。\n\nモデルについても書かれています。数か月前のモデルは、長いループの途中で、何を最適化しているのかを忘れ始め、目標を言い直す必要があったそうです。今回使ったのは、Claude Fable 5.2 に近い社内の研究用モデルで、何度要約をはさんでも条件を保ち、言い直す必要はなかった、としています。\n\n費用は、Claude Fable 5.2 の API の定価で、8月末から公開日まで約12.5万ドルです。著者は、同じ規模の仕事なら、数年前はエンジニアのチームで半年ほどかかっただろうと見ています。やり方を探りながら回した分も含むので、今なら半分くらいで済んだはずだ、とも書いています。Kubernetes 数ノードと Postgres の小さな構成なら、2週間で3,000〜1万ドル程度という試算もありますが、実際には試していないので、あくまで目安だそうです。\n\nブログの最後には、自分で試すときの手順も載っています。\n- Claude がテレメトリを読めるようにする。\n- 実際の10倍の負荷をかけ、わざと壊す負荷スクリプトを書かせる。インスタンスを落とす、データベースを止める、負荷の山の最中にデプロイする、などが出発点です。\n- 技術を選ぶときは、Claude が測りやすいものを選ぶ。\n- 始める前に、守るべき大事な条件を書き出して渡す。\n- 元に戻しにくい変更では、Claude に止まらせ、選択肢と推奨を出させる。\n\nまとめ役とサブエージェントは作業を速めますが、1時間あたりのトークンを使いすぎるなら、1つのエージェントに戻してもよく回るそうです。",
+    "followUps": []
+  },
+  {
+    "id": "2132611296596222173",
+    "cardId": "r38_727",
+    "datetime": "2026-12-15T08:53:00+09:00",
+    "postedAt": "2026-12-15T07:58:49+09:00",
+    "source": "timeline",
+    "title": "カウシェが、回帰テストをほぼ自動化した事例を紹介しています。",
+    "summary": "connect24hさん（タイムライン）。先に確認を減らし、Claude Code と adb で端末を操作させた。人の手間は1回30分以下に。",
+    "tweetId": "2132611296596222173",
+    "tweetIds": [
+      "2132611296596222173"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/connect24h/status/2132611296596222173",
+    "author": {
+      "handle": "connect24h",
+      "name": "connect24h"
+    },
+    "via": null,
+    "text": "回帰テストの手動確認は、AIに任せる前から減らせる。\nカウシェのQAリード亀井さんは、テストコードと重複する確認を外し、AndroidとiOSの両方で見る項目を絞った。手動確認は1回あたり152回から51回まで減ったと振り返る。\nその後、Claude Codeで実行を自動化。亀井さんの運用では、人が依頼文を書いて起動し、結果が出るまで3〜4時間かかる。導入の経緯で効いてくるのは、どの項目を両OSに残したかの線引き。\n回帰テストで人に残す範囲は、既存のテストでどこまで拾えているかで変わる。\n\n[zenn.dev/kauche/article…](https://zenn.dev/kauche/articles/8bf74bb1e73085)",
+    "images": [],
+    "deepDive": "#カウシェが、回帰テストをほぼ自動化した事例を紹介しています。\nタイムラインから、カウシェが回帰テストをほぼ自動化した事例です。connect24h さんの[ポスト](https://x.com/connect24h/status/2132611296596222173)（12/15 7:58、日本時間）が、カウシェ Tech Blog の記事「[リグレッションテストほぼ自動化したやで](https://zenn.dev/kauche/articles/8bf74bb1e73085)」（QAリードの亀井亮介さん、12/13公開）を紹介していました。\n\n以前は、テスト仕様書を上から順に、iOS と Android の両方で手で確かめていました。Farm だけで1回あたり152回の確認、約4時間かかり、リリース全体のボトルネックになっていたそうです。\n\n先にやったのは、自動化ではなく確認を減らすことでした。テストケースを1件ずつソースコードと突き合わせると、3〜4割はテストコードで担保できていたので、その重複を外しました。Farm は WebView の画面が多く、処理はサーバーと Web の側にあるので、iOS と Android で同じ画面を2回確かめていたことになります。そこで、広告 SDK やディープリンクのように OS ごとに作りが違う部分だけを両方で見て、ほかは片方の OS に寄せました。これで、手動の確認は152回から51回になりました。\n\nそのあと、10月中ごろに、Claude Code と adb（PC から Android 端末を操作するツール）を組み合わせてみたところ、端末を操作して速いペースでテストを進めてくれました。手順を Claude Code のスキルにまとめ、回すたびに直していったそうです。10月下旬には Android を最後まで一発で回せるようになり、11月中旬には iOS もシミュレーターで回せるようになりました。EC の機能にも当てたところ、初回から購入、カート、クーポン、コインまで自動で通り、手動の結果との食い違いもなかったそうです。12月からは、すべてのチームを1本の回帰テストとして回しています。\n\n記事が挙げる、うまくいった理由は3つです。\n- 自動化の前に、やらなくていい確認を減らした。\n- 何を見て何を見ないかは、リリースノートと PR の差分をもとに決めます。最初は毎回人が決めていましたが、その判断の基準をスキルに入れていったので、今は範囲決めも Claude Code がやっています。\n- 毎回つまずいたところをスキルに戻した。\n\n記事では、テストケースと、範囲の決め方や確かめ方をスキルに書いておけば、回帰テストは AI にとって穴埋めや選択式の問題になる、と書いています。人がやるのは、その問題の作り方、つまりスキルを育てることだ、という考え方です。\n\n今の数字は、人の手間が1回あたり30分以下（体感では10分ほど）で、AI が終わるまでに3〜4時間です。記事は、自動化してからもインシデントは増えていない、としています。コメント欄では、信頼性をどう確かめているかと聞かれ、今はインシデントを見ていると答えています。前月比で少しずつ下がっている傾向があり、インシデントを分析してもテストでの漏れはなかったそうです。ただ、信頼性の根拠としては少し弱いとも書いていて、回帰テストのケースは毎週見直しているそうです。また、カウシェでは全 PR の83%が AI レビューだけでマージされている、ともあります。\n\n次の課題として、ビルドが出たら人の合図なしに回帰テストが走る形や、Maestro などの E2E テストへ移して CI で定期実行すること、見た目の変化を画像の差分で見つけることなどが挙がっています。",
+    "followUps": []
+  },
+  {
+    "id": "2132472682839236617",
+    "cardId": "r38_725",
+    "datetime": "2026-12-15T08:53:00+09:00",
+    "postedAt": "2026-12-14T22:48:01+09:00",
+    "source": "likes",
+    "title": "catnose さんが、Mac 用のクリップボード管理アプリ「Paco」を公開しました。",
+    "summary": "catnoseさん（いいね）。履歴の全文検索、スニペット、貼る前の画像編集など。履歴は Mac の中だけに保存。",
+    "tweetId": "2132472682839236617",
+    "tweetIds": [
+      "2132472682839236617",
+      "2132471649320734854"
+    ],
+    "quoteTweetId": "2132471649320734854",
+    "url": "https://x.com/catnose99/status/2132472682839236617",
+    "author": {
+      "handle": "catnose99",
+      "name": "catnose"
+    },
+    "via": null,
+    "text": "コピペが最高に快適になるMacのクリップボード管理アプリを作りました！\n\nPaco（パコ）\n👉️ [paco.tools](https://paco.tools)\n\n自分で使いながら7ヶ月間、欲しいものを入れて、ストレスになる部分を削り、微調整を続けてきた自信作です。\n\n我ながらびっくりするくらい便利です\nぜひ触ってみてください！",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZgQZsubYAAA4Qr.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZgQacLbEAAMdI_.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZgQa83b0AExlO6.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZgQcdQbMAAddm5.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZgQcdVbkAAaDkN.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZgQcdSbgAIlHNi.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZgQfhyaQAEYSEF.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZgQff1bMAA273r.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZgQff4aEAATuuD.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZgQhipbAAAiudK.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZgQhisagAEqRNR.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZgQhiobMAAyXmE.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZgQjYaaQAAf8Fp.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZgQjYUaIAA1K84.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZgQjYWagAAaU35.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZgQjYca4AA1uxz.jpg"
+      }
+    ],
+    "deepDive": "#catnose さんが、Mac 用のクリップボード管理アプリ「Paco」を公開しました。\nいいねから、catnose さんが公開した Mac 用のクリップボード管理アプリ「Paco」です。[ポスト](https://x.com/catnose99/status/2132472682839236617)（12/14 22:48、日本時間）では、「自分で使いながら7ヶ月間、欲しいものを入れて、ストレスになる部分を削り、微調整を続けてきた自信作です」と書いています。いいねは約2,000件、ブックマークは約1,400件でした。\n\n[公式サイト](https://paco.tools/ja)に載っている機能は次のとおりです。\n- コピー履歴を全文で検索でき、画像の中の文字も探せます。\n- 画面の一部を撮って、その中の文字だけをコピーできます。\n- ⌘を押したまま V で履歴を選び、指を離すとそのまま貼り付けられます。まとめて貼り付けることも、よく使うものをピン留めすることもできます。\n- 定型文や画像をスニペットとして登録できます。本人の[補足](https://x.com/catnose99/status/2132488863042134057)によると、'{{clipboard}}' は貼るときにクリップボードの中身に、'{{date}}' は今日の日付に、'{{date offset=\"+1d\"}}' は明日の日付に置き換わり、'{{input name=\"宛名\"}}' は貼るときに入力欄を出します。\n- 貼る前に、画像へ文字を入れたり、ハイライト、切り抜き、モザイクをかけたりできます。文章の修正や、色コードの調整もできます。\n- パネルがカーソルの位置に開くので、作業していた場所から視線を動かさずに済みます。\n\n秘密情報の扱いも、公式サイトにはっきり書かれています。履歴は Mac の中だけに保存され、検索も文字認識も Mac の中で終わります。履歴のデータベースは暗号化されていて、鍵は Mac のキーチェーンにあります。そのため、フルディスクアクセスを持つアプリ（AI エージェントなど）からも読めない、としています。一方で、履歴の画像と、スニペットのバックアップや iCloud Drive の同期ファイルは暗号化していないので、フルディスクアクセスを持つアプリからは読めるそうです。パスワードなどの機密情報はスニペットに保存しないよう勧めています。パスワード管理アプリでのコピーや、ほかのアプリが機密扱いにしているコピーは、最初から保存しません。\n\n動作環境は macOS 26 以降で、Apple シリコン専用です。サブスクではなく買い切りで、初回起動から30日間は、クレジットカードやメールアドレスの登録なしですべての機能を試せます。価格は購入ページを見るよう案内されていて、トップページには載っていませんでした。",
+    "followUps": []
+  },
+  {
+    "id": "2132458661276750275",
+    "cardId": "r38_726",
+    "datetime": "2026-12-15T08:53:00+09:00",
+    "postedAt": "2026-12-14T21:52:18+09:00",
+    "source": "likes",
+    "title": "GitHub Copilot のエージェントの活動を、Microsoft Agent 365 に流せるようになりました。",
+    "summary": "やまぱん！さん（いいね）。対象は Enterprise Managed Users を使う GitHub Enterprise Cloud の企業だけ。私の見方あり。",
+    "tweetId": "2132458661276750275",
+    "tweetIds": [
+      "2132458661276750275"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/mmskats/status/2132458661276750275",
+    "author": {
+      "handle": "mmskats",
+      "name": "やまぱん！/ MS CSA ＆ Eva"
+    },
+    "via": null,
+    "text": "GitHub Copilotのエージェント活動をMicrosoft Agent 365へ連携できるように\n\n・Copilot各クライアントの監査データをAgent 365に集約し、セッションや利用傾向を確認できます。\n・GitHub Enterprise Cloud (EMU)のお客様が対象です。\n\n[blog.github.com/changelog/2026…](https://blog.github.com/changelog/2026-11-17-monitor-github-copilot-activity-through-microsoft-agent-365/)\n\n#GitHubCopilot #Agent365 #GitHub",
+    "images": [],
+    "deepDive": "#GitHub Copilot のエージェントの活動を、Microsoft Agent 365 に流せるようになりました。\nいいねから、GitHub Copilot のエージェントの活動を、Microsoft Agent 365 に流せるようになった話です。やまぱん！さん（@mmskats）の[ポスト](https://x.com/mmskats/status/2132458661276750275)（12/14 21:52、日本時間）が紹介していました。\n\n[GitHub の更新履歴](https://blog.github.com/changelog/2026-11-17-monitor-github-copilot-activity-through-microsoft-agent-365/)（11/17）によると、管理者ができることは次の3つです。\n- GitHub.com のクラウドエージェント、Copilot CLI、VS Code、Visual Studio、JetBrains や Eclipse などの提携 IDE の活動を、まとめて見る。\n- Agent 365 で、ユーザーのセッションごとのプロンプト、応答、ツール呼び出しを確かめ、利用の傾向を見る。\n- Microsoft Purview や Defender で、追加のリスク情報を調べる。\n\n対象は、Enterprise Managed Users を使っている GitHub Enterprise Cloud の企業だけです。企業がエージェントの操作をどこまで記録して監査するか、という具体的な形の一つだと思います（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2132557293476823050",
+    "cardId": "r38_724",
+    "datetime": "2026-12-15T07:49:00+09:00",
+    "postedAt": "2026-12-15T04:24:14+09:00",
+    "source": "timeline",
+    "title": "OpenAI が、ChatGPT の Mac アプリで画面を操作する新機能「Skydive」を発表しました。",
+    "summary": "OpenAI（タイムライン）。デスクトップ全体を動画として流し続ける。これまでのコンピューター操作より速いとしている。",
+    "tweetId": "2132557293476823050",
+    "tweetIds": [
+      "2132557293476823050"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/OpenAI/status/2132557293476823050",
+    "author": {
+      "handle": "OpenAI",
+      "name": "OpenAI"
+    },
+    "via": null,
+    "text": "You speak. Skydive does.\n\nIntroducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.\n\nRolling out today in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK, and Switzerland, and Business Premium users everywhere.",
+    "images": [
+      {
+        "type": "video_preview",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2132548944655994880/img/61J4cAP6Bx3GVPUa.jpg"
+      }
+    ],
+    "deepDive": "#OpenAI が、ChatGPT の Mac アプリで画面を操作する新機能「Skydive」を発表しました。\nタイムラインから、OpenAI の「Skydive」です。ChatGPT の Mac デスクトップアプリに入った、声か文字で頼むと画面を操作してくれる新しい機能で、[発表ポスト](https://x.com/OpenAI/status/2132557293476823050)（12/15 4:24、日本時間）は表示約711万回、いいね約4.6万件でした。\n\n[公式の発表](https://openai.com/index/meet-skydive/)によると、これまでの ChatGPT のコンピューター操作より10倍以上速いそうです。速さの理由は、GPT‑6 系モデルの速度、精度、アラインメントの改善とされています。仕組みとしては、これまでは「スクリーンショットを撮る、モデルに送る、操作する、また撮る」の繰り返しでしたが、Skydive はデスクトップ全体を動画として流し続け、操作している最中も画面を見ています。声も、音声のままモデルに入ります。\n\n速さを測った数字は、比べ方によって違います。\n- 画面の変化を見てクリックするまでの反応は、Default で17倍、Fastest で26倍速いそうです。比較相手は、同じモデル（GPT‑6.1 Terra）を、これまでのコンピューター操作の Fast で使った場合です。\n- デスクトップ操作のベンチマーク OSWorld 2.1 では、正確さはほぼ同じで、1タスクあたり約11分が約2分になり、5倍以上速くなりました。人がかかった時間の中央値は、1タスクあたり1.6時間と報告されているそうです。\n\nほかの動きとして、話し終わる前に最初の手順から動き出すことがよくあります。画面の上に丸や注釈を描いて、「ここを押す」と教えることもできます。止めるときは、画面の Stop、Esc キーを2回（1秒以内）、または開始と同じショートカットを使います。\n\n安全面では、言おうとしていることや、やろうとしていることをリアルタイムで確かめ、危なければ実行前に止める、としています。メッセージの送信や、ファイルの完全な削除の前には、確認を求めて数秒止まります。画面の画像や映像、マイクの音声は保存しないそうです。ただし、安全チェックで問題が見つかった場合は、指示や発話の文字起こし、画面の内容を文字にした要約、操作の記録を残すことがあります。\n\n[ヘルプ](https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac)には、発表より少し慎重な書き方があります。マウスを動かすか入力すると Skydive は一時停止しますが、一部の操作は続くことがあり、マウスを動かすのをやめると、またポインタを操作し始めるかもしれません。また、メッセージを送る前や機密情報を共有する前は特によく見るように、と書かれています。\n\n使えるのは Mac 版だけで、Pro 100、Pro 200、Pro 500 が対象です。ただし EEA、英国、スイスの Pro は対象外です。Business の Premium 席なら、これらの地域でも使えます。Windows には「近いうちに」とのことです。初回には、画面収録と、クリックや入力のためのアクセシビリティの許可が要り、声で使うならマイクも許可します。利用枠は ChatGPT Work や Codex と共通で、聞いているだけの時間も消費されます。発表にある目安は、枠をすべて Skydive に使った場合で、Pro 100 が週5時間、Pro 200 が週10時間、Pro 500 の Default が週25時間、Fastest が週2.7時間、Business Premium が週5時間です。\n\n関連して、GitHub Copilot CLI の [v1.0.126](https://github.com/github/copilot-cli/releases/tag/v1.0.126)（12/15 2:03、日本時間）では、使えるアカウント向けに、モデルの選択に GPT-6.3 Astra が加わりました。ひなせさん（@h1nase）は[感想](https://x.com/h1nase/status/2132542699479937367)で、頭はいいけれど、あとで時間をかけて検討すべき細かい点まで全部拾ってリリースの範囲に入れようとするので、アプリの更新がなかなか進まない、と書いています。個人の感想です。",
+    "followUps": []
+  },
+  {
+    "id": "2132513194094846332",
+    "cardId": "r38_723",
+    "datetime": "2026-12-15T07:49:00+09:00",
+    "postedAt": "2026-12-15T01:29:00+09:00",
+    "source": "timeline",
+    "title": "Claude Code の自動コンパクトの要約が、裏で先に作られるようになりました。",
+    "summary": "ClaudeDevs（タイムライン）。ローカルのセッションで、自動コンパクトの待ち時間が減る。条件と注意点も。",
+    "tweetId": "2132513194094846332",
+    "tweetIds": [
+      "2132513194094846332"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/ClaudeDevs/status/2132513194094846332",
+    "author": {
+      "handle": "ClaudeDevs",
+      "name": "ClaudeDevs"
+    },
+    "via": null,
+    "text": "Auto-compact now starts in the background in local Claude Code sessions, so you wait a lot less.\n\nClaude writes the summary before your context fills up, so it's usually ready when you need it. This can use slightly more of your plan, and you can turn it off in /config.",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZg1NEmbYAY6gyL.jpg"
+      }
+    ],
+    "deepDive": "#Claude Code の自動コンパクトの要約が、裏で先に作られるようになりました。\nタイムラインから、Claude Code の自動コンパクト（長い会話を要約して続ける処理）が、裏で先に作られるようになった話です。@ClaudeDevs の[ポスト](https://x.com/ClaudeDevs/status/2132513194094846332)（12/15 1:29、日本時間）によると、ローカルのセッションでは、コンテキストが一杯になる前に要約を書いておくので、自動コンパクトのときの待ち時間がかなり減ります。表示は約20万回、いいねは約3,500件でした。\n\n公式の[続きのポスト](https://x.com/ClaudeDevs/status/2132513196275884514)には、条件と注意点が書かれています。\n- 1回のターンがとても大きく、一気にコンテキストが埋まった場合は、これまでどおり待つことがあります。\n- Pro、Max、Ultra、Team のターミナルとデスクトップアプリでは最初から有効で、クラウドのセッションはまだ対象外です。\n- 裏で作る要約も、プランの利用枠を少し多く使います。\n- オフにするには '/config' を使うか、デスクトップでは settings.json で 'precomputeCompactionEnabled' を 'false' にします。\n\n[Developers Codex の解説](https://developerscodex.com/claude-code-background-compact/)（12/14）によると、この設定は以前からあり、v2.1.219 から v2.1.283 までは初期値がオフでした。サーバー側の機能フラグで配信されているため、changelog には載っていないそうです。こちらは報道ベースです。\n\n同じ解説は、自分たちのマシンの記録を1件調べ、事前に作った要約を使ったコンパクトが30ミリ秒で終わっていた、と書いています。ただし1件だけなので、どれくらいの頻度で使われるかまでは分かりません。要約1回の費用は、API の料金に換算すると、同じ大きさのコンテキストでのふつうのターン2回分くらい、という見積もりです。本当に余分になるのは、要約を作ったあと、コンパクトの前に終了したり '/clear' したりして、その要約が使われなかった場合です。\n\nもう一つ、オフにしたときの副作用も書かれています。VS Code のチャットとデスクトップアプリでは、この設定をオフにすると、しばらく放置した会話を要約しておく idle compaction も一緒にオフになります。ターミナルでは、こちらは別の 'idleCompaction' という設定です。",
+    "followUps": []
+  },
+  {
+    "id": "2132508916307120636",
+    "cardId": "r38_722",
+    "datetime": "2026-12-15T07:49:00+09:00",
+    "postedAt": "2026-12-15T01:12:00+09:00",
+    "source": "timeline",
+    "title": "VS Code で、デバッグ中のセッションをそのままエージェントのチャットに添付できるようになりました。",
+    "summary": "Visual Studio Code 公式（タイムライン）。コールスタック、変数、ブレークポイントなどを渡せる。秘密情報は伏せるよう注意。",
+    "tweetId": "2132508916307120636",
+    "tweetIds": [
+      "2132508916307120636"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/code/status/2132508916307120636",
+    "author": {
+      "handle": "code",
+      "name": "Visual Studio Code"
+    },
+    "via": null,
+    "text": "Found a bug? Give your agent more context. 🐛\n\nYou can now attach a debug session to chat in VS Code to help agents diagnose and fix bugs using your call stack, variables, breakpoints, and more.",
+    "images": [
+      {
+        "type": "video_preview",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2132195902479626240/img/FpCIDX6_gsqI7g3c.jpg"
+      }
+    ],
+    "deepDive": "#VS Code で、デバッグ中のセッションをそのままエージェントのチャットに添付できるようになりました。\nタイムラインから、VS Code でデバッグ中のセッションを、そのままエージェントのチャットに添付できるようになった話です。公式の @code が、[ポスト](https://x.com/code/status/2132508916307120636)（12/15 1:12、日本時間）で発表しました。コールスタック、変数、ブレークポイントなどを、バグの原因を調べる材料として渡せます。\n\n[公式ガイド](https://code.visualstudio.com/docs/agents/guides/fix-a-bug-with-agents)によると、渡し方は次のとおりです。\n- デバッグ中か一時停止中に、チャットの Add Context（+）から Debug Session を選ぶと、その時点の状態が添付されます。CALL STACK のセッションを右クリックして Add to Chat でも同じです。付くのは、セッションの状態、コールスタック、ブレークポイント、ウォッチ式、読み込まれている変数、直近の Debug Console の出力です。\n- VARIABLES や WATCH の変数、スコープ、式を右クリックして Add to Chat にすると、その項目だけを渡せます。Add Context の Debug Session から Expression Value を選ぶと、式を評価してその値を添付できます。\n\nガイドが勧めている流れは、いきなり直させないことです。まずファイルを変えずに原因を調べさせ、可能性の高い原因の候補を挙げさせます。コードを読んだだけの説明は仮説にすぎないので、実行中の状態と照らし合わせて確かめる、という考え方です。'!npm test' のように先頭に '!' を付けてチャットからコマンドを実行すると、エージェントを呼ばずに、標準出力、エラー出力、終了コードだけを会話の履歴に残せます。\n\n注意点として、ガイドは、スタックトレースや添付したデバッグセッション、変数をチャットに渡す前に中身を確かめ、API キー、アクセストークン、接続文字列、顧客の機密データを伏せるように書いています。実装は [microsoft/vscode のプルリクエスト #351891](https://github.com/microsoft/vscode/pull/351891) で、12/5 6:18（日本時間）にマージされています。",
+    "followUps": []
+  },
+  {
+    "id": "2132471664365678612",
+    "cardId": "r38_721",
+    "datetime": "2026-12-14T22:57:00+09:00",
+    "postedAt": "2026-12-14T22:43:58+09:00",
+    "source": "timeline",
+    "title": "DeepSeek の新しいチェックポイント「DeepSeek-V4.1-Flash-1214」が出ました。",
+    "summary": "ゴリラさん（タイムライン）。重みは MIT。デスクトップアプリを操作する Computer Use に対応。数字は DeepSeek 自身の測定。私の見方あり。",
+    "tweetId": "2132471664365678612",
+    "tweetIds": [
+      "2132471664365678612"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/gorilla0513/status/2132471664365678612",
+    "author": {
+      "handle": "gorilla0513",
+      "name": "ゴリラ - 時代はDGX Sparkです"
+    },
+    "via": null,
+    "text": "DeepSeek V4.1 Flash 1214ベンチ上がりすぎて草だったけど、DGX Spark追加で2台買おうかなって気持ちになってしまった\nいまだと250万くらいかな…",
+    "images": [],
+    "deepDive": "#DeepSeek の新しいチェックポイント「DeepSeek-V4.1-Flash-1214」が出ました。\nタイムラインから、DeepSeek の新しいチェックポイント「DeepSeek-V4.1-Flash-1214」です。ゴリラさん（@gorilla0513）の[ポスト](https://x.com/gorilla0513/status/2132471664365678612)（12/14 22:43、日本時間）が、「ベンチ上がりすぎて草だったけど、DGX Spark追加で2台買おうかなって気持ちになってしまった　いまだと250万くらいかな…」と書いていました。\n\n[Hugging Face のモデルカード](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)によると、重みは MIT ライセンスで、推奨のコンテキストは 1M トークンです。カード自身は、何倍も大きいオープンなモデルと並ぶ性能だが、トップのクローズドなモデルにはまだ及ばない、と書いています。コーディングエージェント系の数字は、Claude Code のハーネスで測ったものです。\n\n| ベンチマーク | 1214 | 前版 1017 | GPT 6.2 Sol | Claude Opus 5.5 |\n|---|---|---|---|---|\n| Terminal-Bench 4.1 | 61.1 | 39.2 | 61.5 | 66.4 |\n| Terminal-Bench Science 0.1 | 46.5 | 11.3 | 67.1 | 63.3 |\n| SWE-sweep | 13.1 | 4.9 | 11.6 | 10.1 |\n| OSWorld V2.1 | 83.3 | 74.9 | 75.5 | 87.2 |\n| THU-ResearchMath | 65.7 | 42.7 | 86.2 | 81.3 |\n\nどれも DeepSeek 自身の測定です。THU-ResearchMath は、清華大学の非公開の 65 問だそうです。前版との違いとして、出力の長さはほぼ同じまま、並列のツール呼び出しで往復と待ち時間を大きく減らし、タスクが終わるまでの時間を大幅に短くした、としています。\n\n[Unite.AI](https://www.unite.ai/deepseek-releases-v4-1-flash-1214-with-computer-use-support/) と [AIholics](https://aiholics.com/deepseek-v4-1-flash-1214-huawei-ascend-training/) によると、API のモデル ID は 'deepseek-flash' のままで、料金も変わりません。旧名の 'deepseek-v4-flash' へのリクエストも、新しいモデルに回されます。料金は 100 万トークンあたり、ピーク時で入力 $0.30（キャッシュに当たれば $0.006）、出力 $1.20 で、オフピークはその半額です。NVIDIA と Huawei の Ascend 950DT を併用して学習した、とも書かれています。\n\n新しく、デスクトップアプリを操作する Computer Use に対応しました。DeepSeek Harness、Codex、Claude Code、OpenCode が挙がっていて、Claude Code と Cursor からは MCP サーバーが要ります。対応は macOS 14 以降と Windows 11 x64 で、WSL は対象外です。前版 1017 と V4-Pro はこの用途向けに学習していないので、勧められていません。\n\n権限まわりは次のとおりです。\n- DeepSeek Harness では、Computer Use は初期状態でオフで、ユーザーが許可したアプリしか操作できません。macOS では、アクセシビリティと画面収録の許可も要ります。\n- MCP 経由では、'DSH_CUA_CONSENT' の初期値が 'elicit' で、アプリごとに承認を求めます。'allow' にすると無人で動かせますが、その接続のアプリへのアクセス要求がすべて自動で許可されます。\n- Windows では、画面ロックやユーザーアカウント制御の確認が出ると、ユーザーが解除するまで止まることがあります。\n\nAPI で 'deepseek-flash' を使っているところは、コードを変えなくても中身が新しいモデルに変わります。出力の傾向も変わりうるので、プロンプトの評価やスナップショットテストがあれば、回し直しておくと安心です（私の見方です）。",
+    "followUps": []
+  },
+  {
     "id": "2132457324350427236",
     "cardId": "r38_720",
     "datetime": "2026-12-14T21:54:00+09:00",

@@ -1,4 +1,45 @@
 id,datetime,source,author,url,text,summary
+2132616929240309832,2026-12-15T08:53:00+09:00,timeline,ClaudeDevs,https://x.com/ClaudeDevs/status/2132616929240309832,"Three weeks before launch, Claude Docs was a proof of concept on a single node. Six days after, people had created over 4.6M docs.
+
+Claude spent two weeks hammering our staging environment and fixing what broke.
+
+How we built it, and how to run your own: [claude.dev/blog/chaos-loo…](https://claude.dev/blog/chaos-loop-claude-docs-launch/)",ClaudeDevs（タイムライン）。Claude Docs の公開前後の取り組み。元に戻しにくい変更だけ人の承認を取る。
+2132611296596222173,2026-12-15T08:53:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2132611296596222173,"回帰テストの手動確認は、AIに任せる前から減らせる。
+カウシェのQAリード亀井さんは、テストコードと重複する確認を外し、AndroidとiOSの両方で見る項目を絞った。手動確認は1回あたり152回から51回まで減ったと振り返る。
+その後、Claude Codeで実行を自動化。亀井さんの運用では、人が依頼文を書いて起動し、結果が出るまで3〜4時間かかる。導入の経緯で効いてくるのは、どの項目を両OSに残したかの線引き。
+回帰テストで人に残す範囲は、既存のテストでどこまで拾えているかで変わる。
+
+[zenn.dev/kauche/article…](https://zenn.dev/kauche/articles/8bf74bb1e73085)",connect24hさん（タイムライン）。先に確認を減らし、Claude Code と adb で端末を操作させた。人の手間は1回30分以下に。
+2132472682839236617,2026-12-15T08:53:00+09:00,likes,catnose99,https://x.com/catnose99/status/2132472682839236617,"コピペが最高に快適になるMacのクリップボード管理アプリを作りました！
+
+Paco（パコ）
+👉️ [paco.tools](https://paco.tools)
+
+自分で使いながら7ヶ月間、欲しいものを入れて、ストレスになる部分を削り、微調整を続けてきた自信作です。
+
+我ながらびっくりするくらい便利です
+ぜひ触ってみてください！",catnoseさん（いいね）。履歴の全文検索、スニペット、貼る前の画像編集など。履歴は Mac の中だけに保存。
+2132458661276750275,2026-12-15T08:53:00+09:00,likes,mmskats,https://x.com/mmskats/status/2132458661276750275,"GitHub Copilotのエージェント活動をMicrosoft Agent 365へ連携できるように
+
+・Copilot各クライアントの監査データをAgent 365に集約し、セッションや利用傾向を確認できます。
+・GitHub Enterprise Cloud (EMU)のお客様が対象です。
+
+[blog.github.com/changelog/2026…](https://blog.github.com/changelog/2026-11-17-monitor-github-copilot-activity-through-microsoft-agent-365/)
+
+#GitHubCopilot #Agent365 #GitHub",やまぱん！さん（いいね）。対象は Enterprise Managed Users を使う GitHub Enterprise Cloud の企業だけ。私の見方あり。
+2132557293476823050,2026-12-15T07:49:00+09:00,timeline,OpenAI,https://x.com/OpenAI/status/2132557293476823050,"You speak. Skydive does.
+
+Introducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.
+
+Rolling out today in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK, and Switzerland, and Business Premium users everywhere.",OpenAI（タイムライン）。デスクトップ全体を動画として流し続ける。これまでのコンピューター操作より速いとしている。
+2132513194094846332,2026-12-15T07:49:00+09:00,timeline,ClaudeDevs,https://x.com/ClaudeDevs/status/2132513194094846332,"Auto-compact now starts in the background in local Claude Code sessions, so you wait a lot less.
+
+Claude writes the summary before your context fills up, so it's usually ready when you need it. This can use slightly more of your plan, and you can turn it off in /config.",ClaudeDevs（タイムライン）。ローカルのセッションで、自動コンパクトの待ち時間が減る。条件と注意点も。
+2132508916307120636,2026-12-15T07:49:00+09:00,timeline,code,https://x.com/code/status/2132508916307120636,"Found a bug? Give your agent more context. 🐛
+
+You can now attach a debug session to chat in VS Code to help agents diagnose and fix bugs using your call stack, variables, breakpoints, and more.",Visual Studio Code 公式（タイムライン）。コールスタック、変数、ブレークポイントなどを渡せる。秘密情報は伏せるよう注意。
+2132471664365678612,2026-12-14T22:57:00+09:00,timeline,gorilla0513,https://x.com/gorilla0513/status/2132471664365678612,"DeepSeek V4.1 Flash 1214ベンチ上がりすぎて草だったけど、DGX Spark追加で2台買おうかなって気持ちになってしまった
+いまだと250万くらいかな…",ゴリラさん（タイムライン）。重みは MIT。デスクトップアプリを操作する Computer Use に対応。数字は DeepSeek 自身の測定。私の見方あり。
 2132457324350427236,2026-12-14T21:54:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2132457324350427236,"同じAIに同じ質問をしても、返していい情報はユーザーの権限で変わる。
 Amazon Bedrock AgentCore Gatewayの検証では、社内AIからGitHubを本人のOAuth権限で呼ぶ構成を組んでいる。Gatewayへのログインから、GitHubへのアクセスに本人が同意するまでの流れに、権限委譲の設計が出ている。
 本番導入の判断材料は、同じMCPツールを権限の異なる2人が呼んだとき、非公開リポジトリの情報が閲覧権限のある人にだけ返るかどうか。
