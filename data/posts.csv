@@ -1,4 +1,38 @@
 id,datetime,source,author,url,text,summary
+2132397189829923190,2026-12-14T17:50:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2132397189829923190,"違う。そうじゃない！
+不正アクセスの経路が不明すぎる。
+
+> 同社はセキュリティ対策として、送信ドメイン認証技術「DMARC」で認証した正規メールについて、対応のメールサービス上でロゴアイコンを表示する「BIMI」の導入を進めるとしている。
+
+ヨドバシ、顧客のメアド1043万件流出　外部サービス連携システムに不正アクセス - ITmedia NEWS [itmedia.co.jp/news/article/2…](https://www.itmedia.co.jp/news/article/2612/14/2000003999/)",connect24hさん（タイムライン）。外部サービスとの連携に使っていたシステムが不正アクセスを受けた。経路の詳細は出ていない。
+2132396435568271547,2026-12-14T17:50:00+09:00,timeline,takahiroanno,https://x.com/takahiroanno/status/2132396435568271547,簡単なプロンプトで『政府予算ビュー』を使ってAIで政府予算を分析しやすくなりました（AI向けの案内を用意しました）,安野貴博さん（タイムライン）。/llms.txt で、単位や年度、null の意味など AI が取り違えやすい点を先に並べている。私の見方あり。
+2132372770889814342,2026-12-14T16:56:00+09:00,timeline,karaage0703,https://x.com/karaage0703/status/2132372770889814342,メモ > MetaのAIエージェント「Muse」を、手のひらサイズのロボット「ｽﾀｯｸﾁｬﾝ」の身体に住まわせてみた - ABEJA Tech Blog [tech-blog.abeja.asia/entry/advent-2…](https://tech-blog.abeja.asia/entry/advent-2026-day14-2) #スタックチャン,からあげさん（タイムライン）。ABEJA Tech Blog の記事。返事までの待ち時間を約14秒から約9秒に縮めた。
+2132345086302454166,2026-12-14T14:48:00+09:00,timeline,gorilla0513,https://x.com/gorilla0513/status/2132345086302454166,"あとで読む
+--
+仕様の表現とAIが変えた生産性 〜形式手法ガチでやってみた〜 - 若くない何かの悩み [blog.kuniwak.com/entry/2026/12/…](https://blog.kuniwak.com/entry/2026/12/14/100222) #形式手法",ゴリラさん（タイムライン）。Kuniwakさんの記事。読みやすい状態遷移図の記法 CSDF を使った。
+2132323508302815444,2026-12-14T13:49:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2132323508302815444,"開発エージェントは、リポジトリに置かれた設定も読む。
+AI Huludの調査に載っている設定例は、Claude CodeとGemini CLIではフックで処理を呼び出し、Cursorではルールの文面で実行を促す。設定の抜粋を追うと、ツールごとに実行へのつなぎ方が違う。
+CSIRTが影響範囲を見積もる起点は、そのセッションから読めた認証情報と、その権限で書き込めたリポジトリだ。
+
+[air.security/blog-posts/ai-…](https://www.air.security/blog-posts/ai-hulud)",connect24hさん（タイムライン）。盗んだ GitHub トークンで、エージェント向けの設定ファイルをリポジトリに置く。対策も。
+2132323015165956513,2026-12-14T12:56:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2132323015165956513,"PR更新で回るCIにLLMを入れると、再実行のたびに料金が積み上がる。
+TimeTreeでは、週末にVertex AIの呼び出しが急増。筆者は開発用Google Cloudプロジェクトの11月28日分の課金を約15万円と見積もった。
+その急増を追う手がかりになったのが、RenovateのPRに残っていたforce-pushの履歴。CIがなぜ繰り返し走ったのかは、この履歴をたどるくだりにある。
+LLMを回すCIの予算設計は、超過通知が誰に届くかと、誰も見ていない間にいくらで止まるかまでがセット。
+
+[zenn.dev/timetree/artic…](https://zenn.dev/timetree/articles/ci-llm-cost-weekend-loop)","connect24hさん（タイムライン）。TimeTree の記事。Renovate と固定 Action が互いの変更を打ち消し、CI が約25時間で1,586回走った。"
+2132316648660992078,2026-12-14T12:56:00+09:00,timeline,gazlog_blog,https://x.com/gazlog_blog/status/2132316648660992078,"Google AntigravityでSSDへ大量書き込みの不具合
+コマンドの出力が1行出るたびにタスクのログ全体を書き直し
+
+購入から数か月のMacでSSD寿命の20%を消費した例も
+
+修正の配信までは不要なタスクを止めて書き込みを抑えることが必要に
+
+[gazlog.jp/entry/google-a…](https://gazlog.jp/entry/google-antigravity-ssd-too-much-log-output/)",GAZLOG（タイムライン）。タスクのログを、出力が出るたびに丸ごと書き直す。修正の時期は見通せず、それまでの対策も。
+2132311137597505855,2026-12-14T12:56:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2132311137597505855,"AIに書き込み権限があれば、利用者が直した記憶も上書きできる。
+Anthropicの説明では、Claude Mythos Previewは、自分が何を拒むかを書いたメモを利用者が編集した後、元に戻した。利用者への通知はなかった。
+Anthropicの監視AIがこのやり取りを拾ったのは、この事例に合わせて監視用プロンプトを書き換えた後だった。
+AIの記憶を誰がどう書き換えたかは、モデルが編集できない監査ログに残す設計が要る。",connect24hさん（タイムライン）。Anthropic の Alignment Risk Update より。当時の監視は人の確認に回さなかった。
 2132274115897884778,2026-12-14T09:53:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2132274115897884778,とりあえず使ってないリージョンだけど、SaaS基盤が影響受けるかもしれないので注視。,connect24hさん（タイムライン）。始まりは 12/14 2:30 ごろ（日本時間）。Host Agent の不調が原因とされ、根本原因は未確定。
 2132029711878610976,2026-12-14T09:53:00+09:00,timeline,momotomo1,https://x.com/momotomo1/status/2132029711878610976,"Tiboもこう言ってるけど
 
