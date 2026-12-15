@@ -1,4 +1,37 @@
 id,datetime,source,author,url,text,summary
+2132810025533935980,2026-12-15T21:51:00+09:00,timeline,trending_repos,https://x.com/trending_repos/status/2132810025533935980,"Trending repository of the day 📈
+
+hyperframes
+
+Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
+
+Last 24h: 3,188 ⭐
+Total: 105,778 ⭐️
+[github.com/heygen-com/hyp…](https://github.com/heygen-com/hyperframes)",Trending GitHub Repositories（タイムライン）。HTML で動画を書き、MP4 にする。Apache 2.0。私の見方あり。
+2132775598833668147,2026-12-15T19:50:00+09:00,timeline,GOROman,https://x.com/GOROman/status/2132775598833668147,"マカオに入国しました
+Muse使ってフェリーチケット買ってもらってeSIMも買ってもらった。eSIMは163円だったw",GOROmanさん（タイムライン）。一度は売り切れと言われたが、4分後には買えた。私の見方あり。
+2132744002000838733,2026-12-15T19:50:00+09:00,likes,FuSheng_0306,https://x.com/FuSheng_0306/status/2132744002000838733,"Skydive 发布当天，就有人用它逆向出了开源版，30 分钟。
+
+这就是 Agent 时代的扩散速度：大厂刚把交互做成产品，开源社区当天就把它拆成零件。以后拼的不是谁先做出来，是谁先占领用户。",傅盛さん（いいね）。Walidさんが Skydive を解析して30分で作った、と本人は主張。macOS 14 以降向け、MIT。
+2132720472072847399,2026-12-15T19:50:00+09:00,likes,FueGadget,https://x.com/FueGadget/status/2132720472072847399,まじでこれ、法律にして欲しい。,ふえさん（いいね）。カーソルの動く向きを三角形で判定する、Amazon のメニューの解決策を紹介。私の見方あり。
+2132538796960883035,2026-12-15T19:50:00+09:00,likes,NikCharlebois,https://x.com/NikCharlebois/status/2132538796960883035,GitHub Copilot meets Microsoft IQ! [devblogs.microsoft.com/microsoft365de…](https://devblogs.microsoft.com/microsoft365dev/github-copilot-meets-microsoft-iq/),Nik Charleboisさん（いいね）。Work IQ の MCP サーバーと workiq スキルをプラグインで入れる。私の見方あり。
+2132534213522149429,2026-12-15T19:50:00+09:00,likes,claudeai,https://x.com/claudeai/status/2132534213522149429,"Make your own Home Screen widgets with Claude.
+
+Describe what you want to see, like notes for your next meeting or a pickleball scoreboard, and Claude builds it. Widgets can pull from an app you connect and stay up to date.
+
+Now in beta on iOS and Android.",Claude 公式（いいね）。iPhone、iPad、Android 向けのベータ。Pro、Max、Ultra のプランが対象。
+2132774005157543953,2026-12-15T18:47:00+09:00,timeline,golden_lucky,https://x.com/golden_lucky/status/2132774005157543953,"在庫が復活したので書きました：
+Leanを学ぶとは ― 『ゼロから始めるLean言語入門』の読み方（私論） - golden-luckyの日記 [golden-lucky.hatenablog.com/entry/2026/12/…](https://golden-lucky.hatenablog.com/entry/2026/12/15/184448)
+#はてなブログ",鹿野さん（タイムライン）。Lean で証明する作業を、定式化とタクティクによる変形の2つに分けて説明。
+2132494294317518912,2026-12-15T18:47:00+09:00,likes,tegnike,https://x.com/tegnike/status/2132494294317518912,え、何このUX、初めて見たすご,ニケちゃんさん（いいね）。システム設定の一覧の近くにアイコンを出し、ドラッグで追加させる案内。同じ仕組みのオープンソースのライブラリも紹介。私の見方あり。
+2132755337203925124,2026-12-15T17:58:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2132755337203925124,"これ将棋の千日手やクイズとか置いておくと永遠に足止めできるのでは。
+AIがハッキングを中断して「テトリス」に没頭　ゲームによる攻撃妨害実験の結果 [japan.cnet.com/article/352563…](https://japan.cnet.com/article/35256303/) @cnet_japanより",connect24hさん（タイムライン）。NetHack を置いた場合、達成した目標は21%減り、所要時間は2.7倍に。攻撃そのものは止まっていない。私の見方あり。
+2132746368368406924,2026-12-15T17:58:00+09:00,timeline,nrslib,https://x.com/nrslib/status/2132746368368406924,"本日の『AI推進の力学――兼務のタスクフォースを動かす、熱量と影響力の設計』の講演資料です
+よろしくお願いします！！
+
+[speakerdeck.com/nrslib/the-dyn…](https://speakerdeck.com/nrslib/the-dynamics-of-ai-adoption)
+
+#AIE2026_findy",nrsさん（タイムライン）。予算も命令する権限もない兼務の AI 推進チームが、どうやって周りを動かすか。スライドの文字を読んだもの。
 2132741370423243087,2026-12-15T16:50:00+09:00,timeline,Dstudio_ai,https://x.com/Dstudio_ai/status/2132741370423243087,"GPT-6.3 Astra × Tripo
 
 3DダンスMV作ってみました！まーじで楽しい！！！
