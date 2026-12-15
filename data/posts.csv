@@ -1,4 +1,76 @@
 id,datetime,source,author,url,text,summary
+2132741370423243087,2026-12-15T16:50:00+09:00,timeline,Dstudio_ai,https://x.com/Dstudio_ai/status/2132741370423243087,"GPT-6.3 Astra × Tripo
+
+3DダンスMV作ってみました！まーじで楽しい！！！
+作業時間は3時間ぐらい！！
+めっちゃ驚き屋やけど、これはさすがに一段階違うと言わざるを得ない…！
+
+エフェクト・ステージ・カメラワーク・口パクなどなど、ガチでほとんどAstraに作ってもらった。
+
+自分がやったのはシェーダーの調整とフィードバックぐらいかな～。
+ただ、指示はちょっと専門的かも。
+「どういう風に作業を進めるか？」は自分が思いつかないといけない。（それでもほとんど曖昧な指示）
+
+なんか、100ショットぐらいかかってた作業が2ショットになったイメージ。
+爆速！！
+お任せできる範囲も大分増えた感じ。
+
+背景アセットはTripo製。Tripo Studio MCPをAstraに使わせました。
+今はエージェントにTripo持たせるのが3D製作において最強な気がする。好みはあるだろうけど！
+キャラクターだけもともときゃらくる（Charakuru）で作ってあったキャラを流用。（モデル生成自体はTripo）
+
+一番ビビったのがダメ元で頼んだ口周りの修正。
+きゃらくるでもFableでも難しかった工程をワンショットでとんでもないクオリティで納品してきた！！！
+口パクで歌ってるのでぜひ見てみてください。リプ欄に口の比較も貼っときます。
+
+さすがにまだ気になるところはある。
+もちろんプロが作ったレベルではないと思うけど、それでもここまでできるんなら十分楽しい！！",ナノさん（タイムライン）。作業は3時間ほど。きゃらくるで壊れた口の修正を1回の指示で仕上げてきた、と書いている。動画は見ていない。
+2132690899771556201,2026-12-15T13:54:00+09:00,timeline,GHCopilotLog,https://x.com/GHCopilotLog/status/2132690899771556201,"🚀✨ GitHub Copilot App v1.8.0 released!
+
+37 features & enhancements in this release
+
+Top features:
+• MCP Apps are now enabled by default, allowing interactive app interfaces in the app 🧩
+• Connector details show Learn more links and provider MCP endpoint URLs including regional endpoints 🌐
+• Customize resources from GitHub are now available to all users by default
+• Library groups can be collapsed and expanded, with item counts displayed on each group heading
+
+Enhancements:
+• Canvas menu and command palette now offer Create a canvas and Discover more canvases options instead of gist/URL and repo import
+• Terminals open faster on Windows ⚡
+• Keyboard focus moves to terminal when opened via command palette or /terminal command
+• Returning to a Project restores conversation scroll position
+• Enable Save when editing a prompt's model, reasoning effort, or context window
+• Issue and pull request tabs update open/closed/merged status in the background without requiring hover
+• Skills selected at prompt start appear as linked references in prompts
+• Selecting text in Changes tab while editing a diff and pressing Backspace deletes selection
+
+Bug fixes:
+• Fixed macOS freezes and 100% CPU usage, especially when browsing Customize 🛠️
+• After rebasing a local worktree session onto a new branch, Changes view no longer shows unrelated files
+• Choosing This computer for a remote-only repo shows Cloning... in environment picker instead of Cloud
+• Deleting the first session in an expanded sidebar group no longer triggers unexpected sidebar scroll
+• Dismissing notification toasts via keyboard keeps focus visible
+• Fixed dev servers like Vite returning 403 errors for worktrees with long branch names on Windows
+• Fixed sessions appearing idle during message sending when background command/agent requests time out
+• Open pull request prompt card now truncates long branch names instead of overflowing conversation
+• Working indicator no longer overlaps running tool rows when new turns start after replies
+• Embedded images from private repo files in comments now load correctly instead of broken
+• Images sent from canvases display previews in conversation including after reload
+• Reconnect checkout works for repos moved outside GitHub (e.g. GitLab, Bitbucket, local-only)
+• Renaming files/folders changing only letter case works on Windows and macOS
+• Saved SSH hosts no longer get stuck reconnecting; error shown and Connect available after retries
+• Setup, Archive, and Run scripts no longer hang when background processes keep output open; Stop reliably ends scripts on Windows and Unix
+
+Misc:
+• Updated UX to show push changes count and branch ahead badge correctly excluding commits on base branch
+• Improved documentation links via provider Connector details
+• Fixed chat command palette options to improve discovery and creation of canvases
+
+[github.com/github/app/rel…](https://github.com/github/app/releases/tag/v1.8.0)
+
+#GitHubCopilotApp","GitHub Copilot App, CLI, & SDK Log（タイムライン）。MCP Apps が初期状態で有効に。macOS で CPU が100%になる問題などが直った。"
+2132685573051843012,2026-12-15T13:54:00+09:00,timeline,poteto,https://x.com/poteto/status/2132685573051843012,build apps with bot!,laurenさん（タイムライン）。公式の発表を引用。クラウドのエージェントがある有料プランが対象。裏で Vercel が動いているという話は公式には確認されていない。
 2132681149717815441,2026-12-15T12:46:00+09:00,timeline,korodesign,https://x.com/korodesign/status/2132681149717815441,"今日公開のSkydive 、取り急ぎ午前中触り倒した結果報告です🫡
 
 スケジュールや資料整理、調査、買い物など日常タスクなら超便利！革命です…。
