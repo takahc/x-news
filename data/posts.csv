@@ -1,4 +1,36 @@
 id,datetime,source,author,url,text,summary
+2132681149717815441,2026-12-15T12:46:00+09:00,timeline,korodesign,https://x.com/korodesign/status/2132681149717815441,"今日公開のSkydive 、取り急ぎ午前中触り倒した結果報告です🫡
+
+スケジュールや資料整理、調査、買い物など日常タスクなら超便利！革命です…。
+
+しかし、制作面では精度ガタ落ちしました。。
+
+web制作や3D制作などになると、意図を汲み取らず全然違う編集をしたり、クオリティもドンドンさがる。。
+リファレンスもドラッグ&ドロップできないから逆に手間だし。。
+
+キャプチャ確認じゃなく動画認識だからSkydiveのモデルは6.3だと思ったんだけど違うんかな？
+一応ガチャ的に何度も指示したらリファレンス通りにしたけど、速さも噂通りではなかったです。
+
+取り急ぎ結果報告でした🙌",KOROさん（タイムライン）。日常の作業は便利、制作では意図と違う編集も。GOROmanさんは声だけでモデリングから 3D プリントまでできた。
+2132675682765553769,2026-12-15T12:46:00+09:00,timeline,publickey,https://x.com/publickey/status/2132675682765553769,"Webサイトをアプリ化する「インストール」ボタンを簡単に作れる「Web Install API」がChrome/Edgeで利用可能に
+[publickey1.jp/blog/26/webweb…](https://www.publickey1.jp/blog/26/webweb_install_apichromeedge.html)",Publickey（タイムライン）。<install> 要素か navigator.install() で入れる。勝手にインストールされることはない。
+2132652765755359386,2026-12-15T10:46:00+09:00,timeline,SakanaAILabs,https://x.com/SakanaAILabs/status/2132652765755359386,"Introducing Sakana Code & Fugu Max v2: Toward Co-Evolving Harnesses and Models.
+
+We’re releasing Sakana Code, our open-source (Apache 2.0) coding agent, with Fugu Max v2 to redefine the cost-performance frontier.
+
+Code: [sakana.ai/code/](https://sakana.ai/code/)
+Fugu: [sakana.ai/fugu/](https://sakana.ai/fugu/) 🐡",Sakana AI 公式（タイムライン）。ハーネスを広く差し替えられる。数字は Sakana 自身の評価で、第三者の検証はまだ。
+2132642546551816543,2026-12-15T10:46:00+09:00,timeline,MacopeninSUTABA,https://x.com/MacopeninSUTABA/status/2132642546551816543,"「Metaに、あなたの人生を預けていいのか。」が有益。
+
+Museが使わない人まで巻き込む仕組みから、使う人に責任を負わせる規約、日本の規約の責任上限までを学べる。
+
+常時稼働エージェントを使う前に必読すべき教科書。
+
+こちら👉
+[teleport.jp/dataiscity/fea…](https://teleport.jp/dataiscity/feature-meta-muse-2/)",かずなりさん（タイムライン）。Teleport の平野友康さんによる論説。事例と日本の補足規約の整理。私の見方あり。
+2132635379463537078,2026-12-15T09:49:00+09:00,timeline,ClaudeDevs,https://x.com/ClaudeDevs/status/2132635379463537078,"We're making it easier to build your own code review evals.
+
+/eval-builder in Claude Code turns your past pull requests into an eval. It runs /code-review on PRs with known bugs and shows you which bugs it caught and which it missed.",ClaudeDevs（タイムライン）。過去の PR からテストセットを作り、/code-review が見つけたバグと見逃したバグを示す。私の見方あり。
 2132616929240309832,2026-12-15T08:53:00+09:00,timeline,ClaudeDevs,https://x.com/ClaudeDevs/status/2132616929240309832,"Three weeks before launch, Claude Docs was a proof of concept on a single node. Six days after, people had created over 4.6M docs.
 
 Claude spent two weeks hammering our staging environment and fixing what broke.

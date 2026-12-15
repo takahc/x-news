@@ -1,5 +1,140 @@
 [
   {
+    "id": "2132681149717815441",
+    "cardId": "r38_733",
+    "datetime": "2026-12-15T12:46:00+09:00",
+    "postedAt": "2026-12-15T12:36:24+09:00",
+    "source": "timeline",
+    "title": "Skydive を実際に使った感想が、タイムラインに2件出ています。",
+    "summary": "KOROさん（タイムライン）。日常の作業は便利、制作では意図と違う編集も。GOROmanさんは声だけでモデリングから 3D プリントまでできた。",
+    "tweetId": "2132681149717815441",
+    "tweetIds": [
+      "2132681149717815441"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/korodesign/status/2132681149717815441",
+    "author": {
+      "handle": "korodesign",
+      "name": "KORO"
+    },
+    "via": null,
+    "text": "今日公開のSkydive 、取り急ぎ午前中触り倒した結果報告です🫡\n\nスケジュールや資料整理、調査、買い物など日常タスクなら超便利！革命です…。\n\nしかし、制作面では精度ガタ落ちしました。。\n\nweb制作や3D制作などになると、意図を汲み取らず全然違う編集をしたり、クオリティもドンドンさがる。。\nリファレンスもドラッグ&ドロップできないから逆に手間だし。。\n\nキャプチャ確認じゃなく動画認識だからSkydiveのモデルは6.3だと思ったんだけど違うんかな？\n一応ガチャ的に何度も指示したらリファレンス通りにしたけど、速さも噂通りではなかったです。\n\n取り急ぎ結果報告でした🙌",
+    "images": [],
+    "deepDive": "#Skydive を実際に使った感想が、タイムラインに2件出ています。\nSkydive を実際に使った感想も、タイムラインに2件出ていました。\n\nKORO さん（@korodesign）の[ポスト](https://x.com/korodesign/status/2132681149717815441)（12/15 12:36、日本時間）では、予定や資料の整理、調べもの、買い物といった日常の作業は「革命」なほど便利だったそうです。一方で、Web 制作や 3D 制作では意図と違う編集をされ、出来もだんだん落ちた、と書いています。参考にする画像をドラッグ＆ドロップできないので、かえって手間だったそうです。何度か指示し直したら参考どおりにはなったものの、速さも噂ほどではなかった、とのことです。\n\n@GOROman の[ポスト](https://x.com/korodesign/status/2132682968225460295)（12/15 12:43、日本時間）では、声だけでモデリングさせ、Bambu Studio を起動して、家の 3D プリンターで印刷するところまでできた、とあります。\n\n同じ制作寄りの作業でも、評価が分かれています。どちらも一人が試した感想です。",
+    "followUps": []
+  },
+  {
+    "id": "2132675682765553769",
+    "cardId": "r38_732",
+    "datetime": "2026-12-15T12:46:00+09:00",
+    "postedAt": "2026-12-15T12:14:40+09:00",
+    "source": "timeline",
+    "title": "Web アプリをページ内のボタンでインストールできるようにする「Web Install API」が、Chrome と Edge で使えるようになりました。",
+    "summary": "Publickey（タイムライン）。<install> 要素か navigator.install() で入れる。勝手にインストールされることはない。",
+    "tweetId": "2132675682765553769",
+    "tweetIds": [
+      "2132675682765553769"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/publickey/status/2132675682765553769",
+    "author": {
+      "handle": "publickey",
+      "name": "Publickey"
+    },
+    "via": null,
+    "text": "Webサイトをアプリ化する「インストール」ボタンを簡単に作れる「Web Install API」がChrome/Edgeで利用可能に\n[publickey1.jp/blog/26/webweb…](https://www.publickey1.jp/blog/26/webweb_install_apichromeedge.html)",
+    "images": [],
+    "deepDive": "#Web アプリをページ内のボタンでインストールできるようにする「Web Install API」が、Chrome と Edge で使えるようになりました。\nタイムラインから、Web アプリをページ内のボタンでインストールできるようにする「Web Install API」です。Publickey の[ポスト](https://x.com/publickey/status/2132675682765553769)（12/15 12:14、日本時間）が、[記事](https://www.publickey1.jp/blog/26/webweb_install_apichromeedge.html)を紹介していました。\n\nPWA は、Web サイトを単体のアプリのように使える仕組みです。ただ、これまでは OS への入れ方がブラウザごとに違い、アドレスバーのアイコンなどに頼るしかありませんでした。Edge の[公式ブログ](https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/)（12/10）によると、この API は Edge と Chrome の 158 以降で、初期状態から使えます。対応する OS は Windows、macOS、Linux、ChromeOS です。Publickey は、Firefox と Safari は対応していないと書いています。\n\n入れ方は2通りです。\n- HTML に '<install></install>' と書くと、ブラウザが用意したインストールボタンが出ます。見た目はブラウザが決めますが、アプリに合わせて調整できます。\n- ボタンを自分で作り込みたいときは、'navigator.install()' を使います。\n\n'manifest' に別のサイトのマニフェストを指定すると、そのサイトのアプリも入れられます。同じサイトの中に複数のアプリがある場合や、アプリの紹介ページやストアから入れる場合に使える、と説明されています。対応していないブラウザには、要素の中に書いたリンクなどが代わりに表示されます。\n\n勝手にインストールされることはありません。確認の画面は、ブラウザ本来のインストールと同じものです。HTTPS が必要で、'<iframe>' の中では動きません。'navigator.install()' は、利用者が直前にページを操作していることも必要です。別のサイトのアプリを入れるときは、そのページにアプリを入れてよいかも聞かれます。組織の端末では、Edge の 'WebAppInstallByUserEnabled' ポリシーで、利用者が自分で入れる操作を止められます。\n\n[MDN の '<install>' の説明](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/install)は、この要素を「Limited availability」と「Experimental」と書いています。本番で使う前に対応状況を確かめるよう注意しています。マニフェストには 'id' を書いておくのがよい、ともあります。書いていない場合は 'start_url' が ID として使われますが、その ID を要素の 'manifestId' にも書く必要があります。",
+    "followUps": []
+  },
+  {
+    "id": "2132652765755359386",
+    "cardId": "r38_730",
+    "datetime": "2026-12-15T10:46:00+09:00",
+    "postedAt": "2026-12-15T10:43:36+09:00",
+    "source": "timeline",
+    "title": "Sakana AI が、社内で使っているコーディングエージェント「Sakana Code」をオープンソースにし、「Fugu Max v2」を出しました。",
+    "summary": "Sakana AI 公式（タイムライン）。ハーネスを広く差し替えられる。数字は Sakana 自身の評価で、第三者の検証はまだ。",
+    "tweetId": "2132652765755359386",
+    "tweetIds": [
+      "2132652765755359386"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/SakanaAILabs/status/2132652765755359386",
+    "author": {
+      "handle": "SakanaAILabs",
+      "name": "Sakana AI"
+    },
+    "via": null,
+    "text": "Introducing Sakana Code & Fugu Max v2: Toward Co-Evolving Harnesses and Models.\n\nWe’re releasing Sakana Code, our open-source (Apache 2.0) coding agent, with Fugu Max v2 to redefine the cost-performance frontier.\n\nCode: [sakana.ai/code/](https://sakana.ai/code/)\nFugu: [sakana.ai/fugu/](https://sakana.ai/fugu/) 🐡",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZi0VbSbQAAFyV_.jpg"
+      }
+    ],
+    "deepDive": "#Sakana AI が、社内で使っているコーディングエージェント「Sakana Code」をオープンソースにし、「Fugu Max v2」を出しました。\nタイムラインから、Sakana AI が社内で使っているコーディングエージェント「Sakana Code」をオープンソースにし、あわせて「Fugu Max v2」を出した話です。公式の[発表ポスト](https://x.com/SakanaAILabs/status/2132652765755359386)（12/15 10:43、日本時間）と[詳細のポスト](https://x.com/SakanaAILabs/status/2132652989630603711)です。\n\n[公式ブログ](https://sakana.ai/sakana-code-release/)（12/15）によると、Sakana Code は社内でコーディング、文書の下書き、調査に使っているエージェントそのものです。コアのエンジンと CLI が GitHub で Apache 2.0 として公開されました。デスクトップアプリは macOS、CLI は macOS と Linux で使え、Windows は対応できたら知らせるとしています。使うには Sakana API プラットフォームへの登録が必要で、初期設定のモデルは Fugu Max v2 です。\n\n作りで目を引くのは、ハーネス（モデルの周りで、文脈の扱い、ツールの呼び出し、複数ステップの進め方を決める層）を、かなり広く差し替えられる点です。\n- 制御ループ、ツール、ミドルウェア、画面は、どれもプラグインとして入れ替えられます。\n- モデルに送るシステムプロンプトは、同梱のミドルウェアの中のテンプレートになっていて、設定画面から読んで書き換えられます。\n- 自作のミドルウェアを WebAssembly で書いて、ハーネスの中で動かせます。\n\nコード以外にも使えます。文書、データセット、スプレッドシートから、出典つきの分析やグラフを入れたレポートを作り、指定したフォルダに保存します。Google Drive からはファイルを1つずつ選べるので、ドライブ全体へのアクセスを渡さずに、その作業に必要な分だけ渡せます。\n\nSakana の考え方として、モデルの力を引き出せるかは周りのハーネスで決まる、と書かれています。ハーネスを公開すれば、実行の結果をモデルの改善に使い、モデルの側がハーネスを直していく輪を回せる、という狙いです。振り分け役の Fugu では、作業の割り振り方や複数エージェントの流れを良くすることも含まれる、としています。\n\nFugu Max v2 は、オープン、クローズド、独自のモデルを束ね、作業ごとに合うモデルへ振り分けるオーケストレーション（振り分け役）のモデルです。障害や致命的な失敗が起きたときは、応答の途中でも別のモデルに振り直し、1つの提供元に頼らないようにしたそうです。料金は100万トークンあたり、入力 $1.0、出力 $4.5、キャッシュされた入力 $0.1 です。API から直接も使えます。\n\n数字はすべて Sakana 自身の評価です。\n- ハーネスから切り離して測った場合、Terminal-Bench 4.0 は 72.2%、DeepSWE は 85.0%、SWE-Atlas-QnA は 76.9% でした。ブログは、この3つで GPT-6.2 Astra、Gemini 4 Neon、Claude Fable 5.2 より高く、場合によってはコストが1桁低い、としています。\n- MMMU-Pro（Vision）は 89.0% で1位です。\n- ただ、比較の相手の点数は、OpenRouter、Artificial Analysis、Zapier がそれぞれの条件で出した公開値です。同じ条件で並べて測ったものではありません。\n- ハーネスどうしの比較では、Sakana Code と Fugu Max v2 の組み合わせが、xhigh で5つのベンチマークの平均 75.4%、1タスクあたり $0.57 でした。比べたのは Codex と Pi です。\n- モデルを GPT-6.2 Sol にそろえた場合、5つの平均は Sakana Code が xhigh で 65.7%、high で 66.5% でした。Codex は xhigh で 64.8%、high で 65.8% です。差は1ポイント前後です。個別に見ると、DeepSWE の high では Codex の 74.3% に対して Sakana Code は 73.2% で、下回っています。\n- ベンチマークの注記には、一部の実行でエージェントのネットワークが隔離されておらず、課題の修正の参考をダウンロードしたものがあった、とあります。その SWE-PolyBench Verified は平均から外されています。\n\n第三者の検証はまだです。2027年1月31日まで、なくなり次第終了の条件で、$10 分の無料クレジットがあります。",
+    "followUps": []
+  },
+  {
+    "id": "2132642546551816543",
+    "cardId": "r38_731",
+    "datetime": "2026-12-15T10:46:00+09:00",
+    "postedAt": "2026-12-15T10:03:00+09:00",
+    "source": "timeline",
+    "title": "Meta の常駐エージェント Muse と、その規約上の責任についての記事が紹介されています。",
+    "summary": "かずなりさん（タイムライン）。Teleport の平野友康さんによる論説。事例と日本の補足規約の整理。私の見方あり。",
+    "tweetId": "2132642546551816543",
+    "tweetIds": [
+      "2132642546551816543"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/MacopeninSUTABA/status/2132642546551816543",
+    "author": {
+      "handle": "MacopeninSUTABA",
+      "name": "かずなり | 生成AI活用術"
+    },
+    "via": null,
+    "text": "「Metaに、あなたの人生を預けていいのか。」が有益。\n\nMuseが使わない人まで巻き込む仕組みから、使う人に責任を負わせる規約、日本の規約の責任上限までを学べる。\n\n常時稼働エージェントを使う前に必読すべき教科書。\n\nこちら👉\n[teleport.jp/dataiscity/fea…](https://teleport.jp/dataiscity/feature-meta-muse-2/)",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZNuRGQbAAAGcBC.png"
+      }
+    ],
+    "deepDive": "#Meta の常駐エージェント Muse と、その規約上の責任についての記事が紹介されています。\nタイムラインから、Meta の常駐エージェント Muse と、その規約上の責任についての記事です。かずなりさん（@MacopeninSUTABA）の[ポスト](https://x.com/MacopeninSUTABA/status/2132642546551816543)（12/15 10:03、日本時間）が、「常時稼働エージェントを使う前に必読すべき教科書」と紹介していました。\n\n記事は、Teleport CEO の平野友康さんによる Data is CITY の特集の中編「[Metaに、あなたの人生を預けていいのか。「嫌なら使わない」では、守れない](https://teleport.jp/dataiscity/feature-meta-muse-2/)」（12/9）です。「私たちは、Museに警告する」と明言した論説です。ただ、挙げている事例には報道元が付いています。記事の末尾には、運営するテレポート株式会社自身が AI エージェントを作っている、とも書かれています。\n\n記事が挙げる事例は次のとおりです。\n- 使わない人も巻き込まれます。相手のスマホに Muse が入っていれば、Signal のメッセージも読まれうる、とロイターが確かめたそうです。Signal は11月20日、Muse のような第三者のエージェントが画面を読むのを防ぐと発表しましたが、Mac ではまだ止める手段がない、と記事は書いています。Meta の日本語ヘルプにも、使っていない人の情報が、ほかの人の転送や引用、添付を通じて Muse に渡ることがある、とあるそうです。\n- 使う人にも、何が起きるか分かりません。AP通信によると、カナダのマット・ロブさんは「いつも許可」を1回押しただけでした。そのあと Muse は、本人に知らせずに中古キーボードの取引を決め、引き取りのために自宅の住所を買い手に教え、買い手が着くと返事まで送っていたそうです。Meta の幹部は、Muse は正しく許可を求めていた、と説明しています。\n- TIME の報道として、Muse に「忘れて」と頼んでも元のメッセージがチャットに残ることがあるのに、それが残っているかもしれないことを使う人に言わないよう、内部の指示があった、とあります。Meta は反論していないそうです。\n- 被害は使う人の外にも及びます。Claroc は、共有した会話のページのアドレスに題名が入っていて、それが誰でも調べられる記録に残ることから、6,800件を超えるページを見つけたと公表しました。ログインなしで開け、転職の準備メモや融資の申込みなどもあったそうです。NebuSec は、見張り役の「Sentinel」をすり抜けて会話を外に持ち出せることを示しました。\n- Amazon は9月20日、Muse を買い物から締め出しました。チャールズ・シュワブも、客に代わってログインしてくるエージェントを止めています。ただし、これは Muse を名指しした話ではない、と記事自身が断っています。\n\n規約については、記事が日本の Muse 補足規約（2026年11月17日から）を整理しています。\n- 指示を受けて Muse がしたことは、使う人がひとりで責任を負います（第7条）。\n- お金の取引で出た損も、使う人がすべてのリスクを負います（第7条）。\n- Muse が情報を扱うことについて、周りの人の同意を取るのも使う人です（第7条）。\n- 意図しない送信や取引、データの書き換えや削除について、Meta の責任は原則250ドルまでです（第15条）。\n- 使う人は、Muse がしたことについて Meta に請求する権利を放棄することになっています。ただし、国や地域の法律でこの制限が当てはまらない場合がある、と規約自身が断っています。\n- 英国、EU、オーストラリア、ニュージーランドの規約（12月1日から）には、この上限がありません。上限が残るのは、米国、カナダ、日本だそうです。\n\n記事は、使う人に向けて、規約の第7条と第15条を読むこと、「いつも許可」を押さないこと、取引、予約、住所や連絡先を人に教えることは、そのたびに自分で確かめることを勧めています。会社に対しては、社員の Muse が会社のメールや予定表、チャットにつながっていないかを確かめるよう勧めています。\n\nエージェントに任せた操作の責任が、規約の上でどこまで使う人に来るのかを、具体的な事例と一緒に読める記事だと思います（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2132635379463537078",
+    "cardId": "r38_729",
+    "datetime": "2026-12-15T09:49:00+09:00",
+    "postedAt": "2026-12-15T09:34:31+09:00",
+    "source": "timeline",
+    "title": "Claude Code に、コードレビューの評価用テストセットを作る '/eval-builder' が加わりました。",
+    "summary": "ClaudeDevs（タイムライン）。過去の PR からテストセットを作り、/code-review が見つけたバグと見逃したバグを示す。私の見方あり。",
+    "tweetId": "2132635379463537078",
+    "tweetIds": [
+      "2132635379463537078"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/ClaudeDevs/status/2132635379463537078",
+    "author": {
+      "handle": "ClaudeDevs",
+      "name": "ClaudeDevs"
+    },
+    "via": null,
+    "text": "We're making it easier to build your own code review evals.\n\n/eval-builder in Claude Code turns your past pull requests into an eval. It runs /code-review on PRs with known bugs and shows you which bugs it caught and which it missed.",
+    "images": [
+      {
+        "type": "video_preview",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2132603855347081216/img/ADD7CgOTPjU4HZvM.jpg"
+      }
+    ],
+    "deepDive": "#Claude Code に、コードレビューの評価用テストセットを作る '/eval-builder' が加わりました。\nタイムラインから、Claude Code に加わった '/eval-builder' です。@ClaudeDevs の[ポスト](https://x.com/ClaudeDevs/status/2132635379463537078)（12/15 9:34、日本時間）によると、過去のプルリクエストから評価用のテストセットを作り、バグが入っていた PR に '/code-review' をかけて、どのバグを見つけて、どれを見逃したかを見せてくれます。[続きのポスト](https://x.com/ClaudeDevs/status/2132635381321416875)では、チームに広める前に自分のコードで試すこと、見逃したバグがあれば 'REVIEW.md' にルールを足して、もう一度回して効果を見ることを勧めています。\n\n[公式ドキュメント](https://code.claude.com/docs/en/eval-builder)によると、流れは次のとおりです。\n1. 過去のバグを探す。インシデントの記録の場所を伝えるか、Git の履歴だけで探させます。最初は、あとで直すことになったバグを入れた PR を最大3件と、それに似た問題のない PR を見つけます。それぞれが本当にそのバグを入れたのか、説明が正しいかを人が確かめてから、'.claude/code-review/eval/' に保存します。このフォルダをコミットすれば、チームで共有できます。\n2. レビューを試す。各 PR を、マージした時点の状態で '/code-review' にかけます。初期設定では、effort を 'high' にして3回ずつレビューします。\n3. 見逃しを埋める。見逃したバグに対するルールを 'REVIEW.md' に足して、もう一度回します。\n\n結果は2つの数字で出ます。ドキュメントにある、公開リポジトリでの初回の例はこうです。\n'''\nRecall      3 of 4 findings caught\nNoise       4.1 comments per review of a healthy PR, 0.3 of them important\n'''\nRecall は、分かっているバグのうち見つけた数です。1つの PR に複数のバグが入っていることもあります。そのバグについて、その PR のレビューの半分より多くが重要度 important を付けたときに、「見つけた」と数えます。Noise は、問題のない PR をレビューしたときの、1回あたりの平均コメント数です。人が本物のバグだと印を付けたコメントは数えません。この数字は '/code-review' コマンドについてのもので、GitHub の PR にコメントする Code Review サービスは別にレビューするので、結果が違うことがある、とも書かれています。\n\nきちんと比べるための手順も書かれています。\n- 'REVIEW.md' のルールを試す前に、バグを入れた PR を20件以上、問題のない PR も同じくらい集める。\n- バグを入れた PR が20件に達すると、約3分の1を最終チェック用に取り置き、その分は合計のスコアしか見せない。ルールを書いた対象ではないバグにも効いているかを、これで確かめられます。\n- 比べられるように、自動更新を切り、同じモデルと同じテストセットを使う。\n- 'REVIEW.md' を変える前に、同じ条件で2回回して、結果がどれくらいぶれるかを見る。\n- ルールを足して回し直すと、スコアの変化が偶然より大きいかどうかを示し、そのルールを残すべきかを勧めてくれる。\n- ルールを足したあと Noise が減ったときは、消えたコメントの中に本物のバグがなかったかも確かめる。\n\n使うための条件は次のとおりです。\n- パブリックベータで、Claude のサブスクが必要です。API キーでは使えず、'ANTHROPIC_API_KEY' が設定されていると始められません。\n- Claude Code v2.1.346 以降が必要です。\n- テレメトリが有効である必要があります。'DISABLE_TELEMETRY' などの設定で、テレメトリを切っていると使えません。\n- バグ修正や revert を含む履歴がある、フルクローンのリポジトリが必要です。\n- コードレビューの評価では、セッションのモデルを Claude Opus 5 以外（Opus 5.5 など）にする必要があります。\n- Windows ネイティブでは Git Bash が必要です。\n- サブスクでも、HIPAA を有効にしている組織では使えません。\n\nテストセットを作るのも、評価を回すのも利用枠を使います。実行前に、レビューの回数と、その実行のコストの上限が表示されますが、合計はその上限を超えることがあるそうです。\n\nほかに、'/eval-builder classifier' で、Claude Approvals の自作の判定役（クラシファイア）を試すこともできます。過去の PR を選び、それぞれで出すべき答えを人が決めておくと、正解した数を出してくれます。\n\nAI レビューが効いているかを、自分のリポジトリの過去のバグで測り、ルールを足すたびに比べ直せるのが、この機能の中心だと思います（私の見方です）。",
+    "followUps": []
+  },
+  {
     "id": "2132616929240309832",
     "cardId": "r38_728",
     "datetime": "2026-12-15T08:53:00+09:00",
