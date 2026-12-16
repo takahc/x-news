@@ -1,4 +1,34 @@
 id,datetime,source,author,url,text,summary
+2133042949370052829,2026-12-16T12:50:00+09:00,timeline,golden_lucky,https://x.com/golden_lucky/status/2133042949370052829,Leanを使うのをやめるやめないで盛り上がるのもいいけど、こっちもちょっと読んでほしいです,鹿野さん（タイムライン）。きっかけは cannorin さんの記事。証明が通ったことと、意図した主張になっていることは別、という指摘。私の見方あり。
+2133035991418188154,2026-12-16T12:50:00+09:00,timeline,publickey,https://x.com/publickey/status/2133035991418188154,"RISC-Vの命令セットアーキテクチャ、ISO/IEC国際標準として正式承認される
+[publickey1.jp/blog/26/risc-v…](https://www.publickey1.jp/blog/26/risc-visoiec.html)",Publickey（タイムライン）。ISO/IEC 26791-1 と 26791-2 として公開予定。国際標準として批准された唯一の ISA としている。
+2132883937605173315,2026-12-16T12:50:00+09:00,likes,GoogleWorkspace,https://x.com/GoogleWorkspace/status/2132883937605173315,"Your early holiday gift from Google Vids just arrived ✨ We’re giving everyone 6x more AI video generations – jumping from 4 to 25 videos/month – through January 31.
+
+Consider the holidays officially unlocked → [vids.new](https://vids.new) 🎁",Google Workspace（いいね）。1月31日まで。無料の利用者も含めて追加料金なし、と Jetstream の記事は書いている。
+2132868405589917869,2026-12-16T12:50:00+09:00,likes,GHchangelog,https://x.com/GHchangelog/status/2132868405589917869,"Automations can now be copied between repos and shared via links, preserving triggers, tools, and prompts.
+• Automations can read, create, and manage issue and PR artifacts to attach outputs directly to them.
+
+[blog.github.com/changelog/2026…](https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/)",GitHub Changelog（いいね）。アーティファクトの読み書きと、ブランチを切り替えるツールも追加。私の見方あり。
+2132987849926402212,2026-12-16T10:53:00+09:00,likes,github,https://x.com/github/status/2132987849926402212,"Your year in the GitHub Copilot app is here 🥳
+
+Just open the app, hit control + k or command + k, and type in 2026 to see what you accomplished.",GitHub 公式（いいね）。アプリで Ctrl+K か Cmd+K を押し、「2026」と入れる。動画は再生せず、切り出した静止画で確認。
+2132945446033133958,2026-12-16T10:53:00+09:00,likes,bot,https://x.com/bot/status/2132945446033133958,"Your Grok Bot usage now goes much further.
+
+Using code mode, we transform routines into repeatable scripts. Routines now run twice as fast and uses 30% fewer tokens on complex tasks.",Grok Bot 公式（いいね）。複雑な作業ではルーチンが2倍速くなり、使うトークンが30%減った、としている。測り方は公表されていない。
+2132868349537263904,2026-12-16T10:53:00+09:00,likes,GHchangelog,https://x.com/GHchangelog/status/2132868349537263904,"Pull requests now include an Artifacts tab for attaching Markdown or HTML evidence like analysis, demos, and visual reports tied to specific commits.
+
+[blog.github.com/changelog/2026…](https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/)",GitHub Changelog（いいね）。プルリクエストに Markdown か HTML の資料を添付し、特定のコミットに結びつけられる。私の見方あり。
+2132839360844202481,2026-12-16T10:53:00+09:00,likes,github,https://x.com/github/status/2132839360844202481,"Today is GitHub Copilot Day! To celebrate, we’re giving away $200 in GitHub Shop credit to 20 winners 🎉
+
+To enter:
+1. Create something using GitHub Copilot Fusion in the GitHub Copilot app
+2. Share your creation publicly on X or Instagram
+3. Include #CopilotFusionSweepstakes
+
+No purchase necessary. One entry per person. Enter by December 31, 2026, at 11:59 p.m. PT. 20 winners will receive $200 in GitHub Shop credit each.
+
+18+ and additional eligibility restrictions apply. See the Official Rules for details. ⬇️
+[gh.io/copilotfusions…](https://gh.io/copilotfusionsweepstakes)",GitHub 公式（いいね）。当選者20人に GitHub Shop で使える200ドル分のクレジット。日本は対象外の地域に入っていない。
 2132978369390416323,2026-12-16T08:51:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2132978369390416323,"GitHub Copilotのコード補完が1年で約75％減。
 サイバーエージェントがエンジニア約1200人を対象に、月200ドル（約3万円）のAI手当を始めて1年後に公表した数字だ。
 同社の説明では、Claude CodeやCodexのライセンス数も利用トークン数も増えた。ここで気になるのが、Copilotの契約を何席減らせたか。

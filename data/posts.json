@@ -1,5 +1,218 @@
 [
   {
+    "id": "2133042949370052829",
+    "cardId": "r38_766",
+    "datetime": "2026-12-16T12:50:00+09:00",
+    "postedAt": "2026-12-16T12:34:03+09:00",
+    "source": "timeline",
+    "title": "「Lean を使うのをやめろ」という議論について、鹿野桂一郎さんが自分の記事も読んでほしい、と書いています。",
+    "summary": "鹿野さん（タイムライン）。きっかけは cannorin さんの記事。証明が通ったことと、意図した主張になっていることは別、という指摘。私の見方あり。",
+    "tweetId": "2133042949370052829",
+    "tweetIds": [
+      "2133042949370052829",
+      "2132774005157543953"
+    ],
+    "quoteTweetId": "2132774005157543953",
+    "url": "https://x.com/golden_lucky/status/2133042949370052829",
+    "author": {
+      "handle": "golden_lucky",
+      "name": "専門性・売上・原稿"
+    },
+    "via": null,
+    "text": "Leanを使うのをやめるやめないで盛り上がるのもいいけど、こっちもちょっと読んでほしいです",
+    "images": [],
+    "deepDive": "#「Lean を使うのをやめろ」という議論について、鹿野桂一郎さんが自分の記事も読んでほしい、と書いています。\nタイムラインから、「Lean を使うのをやめろ」という議論について、ラムダノートを運営する鹿野桂一郎さん（@golden_lucky）が自分の記事も読んでほしい、と書いた投稿です。[投稿](https://x.com/golden_lucky/status/2133042949370052829)（12/16 12:34、日本時間）は、「Leanを使うのをやめるやめないで盛り上がるのもいいけど、こっちもちょっと読んでほしいです」という内容で、12/15 18:45（日本時間）の[記事の紹介](https://x.com/golden_lucky/status/2132774005157543953)を引用しています。\n\n議論のきっかけは、cannorin さんの記事「[今すぐ Lean を使うのをやめてください](https://www.cannorin.net/blog/2026-12-16-lean)」（2026.12.15）です。記事は、LLM に Lean を書かせればソフトウェアの仕様も法律の条文も形式化できる、という期待に向けられています。問うているのは、証明の中身ではなく、論理式で書かれた主張を読み書きできるかどうかです。\n\n例として、極限の ε-δ の定義を挙げ、それをすらすら読んで意味が分かるか、と聞きます。次に、Lean で書かれた2つの性質を見せます。どちらも「すべての ε」「ある δ」「ある番号以上のすべての n」といった量化が並んでいますが、記事の問いは、その並び順の違いで「δ の存在」の強さがまったく変わることに気づけるか、です。さらに、自分で定義した関数について LLM に「何か証明して」と頼んだとき、出てきた結果に意味があるのか、無意味なことをしていないか疑えるか、と問いかけます。証明がコンパイルを通っても、その定理が何を言っているかを読めなければ判断できない、という指摘です。最後は、仕様の定義を直したときに、崩れた証明をどう扱うかをチームが判断できるか、という話になり、「今すぐ Lean を使うのをやめてください．もしくは，数学を勉強してください」と結んでいます。\n\n鹿野さんの記事は「[Leanを学ぶとは ― 『ゼロから始めるLean言語入門』の読み方（私論）](https://golden-lucky.hatenablog.com/entry/2026/12/15/184448)」です。Lean を証明支援系として使うときは、問題を Lean の論理式として定式化すること、その論理式を自明な結果へ変形するプログラムをタクティクで書くことの2つが要る、と整理しています。どちらも、数学者もプログラマーも普段はやらない作業なので、新しく学んでいるのだと意識するのがよい、としています。\n\n2026年末に Lean が注目された理由として、記事は2つを挙げています。1つは、Levent Alpöge さんと Claude によるリーマン予想の証明で使われたこと。これは記事の記述で、私は確かめていません。もう1つは、コーディングエージェントの強力なハーネスとして見つかったことです。そのうえで、LLM に任せても Lean の価値はある程度得られるかもしれないが、LLM が Lean で何をしているかを理解したいなら、この2つの作業を学ぶ必要がある、と書いています。注記では、気にするべきなのは Lean の実装のバグよりも、もとの問題が正しく定式化されているか、証明の前提にした仮定が確からしいかだ、とも書いています。\n\n12/14 にお伝えしたコインチェックの事例でも、AI で形式仕様は書けるようになった一方、書かれた仕様を人が読めないことが問題になっていました。今回の2本も、証明が通ったことと、その証明が意図した主張になっていることは別だ、という点で同じところを向いています（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2133035991418188154",
+    "cardId": "r38_767",
+    "datetime": "2026-12-16T12:50:00+09:00",
+    "postedAt": "2026-12-16T12:06:24+09:00",
+    "source": "timeline",
+    "title": "RISC-V の命令セットアーキテクチャが、ISO/IEC の国際標準として承認されました。",
+    "summary": "Publickey（タイムライン）。ISO/IEC 26791-1 と 26791-2 として公開予定。国際標準として批准された唯一の ISA としている。",
+    "tweetId": "2133035991418188154",
+    "tweetIds": [
+      "2133035991418188154"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/publickey/status/2133035991418188154",
+    "author": {
+      "handle": "publickey",
+      "name": "Publickey"
+    },
+    "via": null,
+    "text": "RISC-Vの命令セットアーキテクチャ、ISO/IEC国際標準として正式承認される\n[publickey1.jp/blog/26/risc-v…](https://www.publickey1.jp/blog/26/risc-visoiec.html)",
+    "images": [],
+    "deepDive": "#RISC-V の命令セットアーキテクチャが、ISO/IEC の国際標準として承認されました。\nもう1件、タイムラインから、RISC-V の命令セットアーキテクチャが ISO/IEC の国際標準として承認された、というニュースです。[Publickey の投稿](https://x.com/publickey/status/2133035991418188154)（12/16 12:06、日本時間）が、[記事](https://www.publickey1.jp/blog/26/risc-visoiec.html)を紹介しています。\n\n[RISC-V International の発表](https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/)によると、ISO/IEC JTC 1 が、RISC-V の ISA マニュアルの Volume I（特権なしのアーキテクチャ）と Volume II（特権アーキテクチャ）を国際標準として批准しました。まもなく ISO/IEC 26791-1 と 26791-2 として公開される予定です。2つの投票は、JTC 1 の「1国1票」の方式で、どちらも100%の賛成、コメントなしで通りました。この結果、RISC-V は国際標準として批准された唯一の ISA になった、としています。\n\n背景として、RISC-V International は2025年10月に、JTC 1 の Recognized Submitter として認められました。JTC 1 は、JPEG、MPEG、C、C++ などの基礎的な IT 標準を扱う合同委員会です。この資格によって、仕様を国際標準として提出できるようになりました。\n\n発表が挙げる利点は次のとおりです。\n- 政府機関、通信事業者、自国のインフラ計画では、調達の条件に ISO/IEC 標準が求められることが多い。今後は、見積もり依頼で RISC-V を要件として指定できる。\n- 承認された RISC-V の ISA と、それに従わない派生との区別がはっきりする。\n- 仕様はこれまでどおり、誰でも無料で読める。\n\n今後は、中国語から公式の翻訳に取り組み、最近承認された拡張を国際標準の手続きに載せる作業を進める、としています。",
+    "followUps": []
+  },
+  {
+    "id": "2132883937605173315",
+    "cardId": "r38_765",
+    "datetime": "2026-12-16T12:50:00+09:00",
+    "postedAt": "2026-12-16T02:02:12+09:00",
+    "source": "likes",
+    "title": "Google Vids の AI 動画生成の月の上限が、4本から25本に増えました。",
+    "summary": "Google Workspace（いいね）。1月31日まで。無料の利用者も含めて追加料金なし、と Jetstream の記事は書いている。",
+    "tweetId": "2132883937605173315",
+    "tweetIds": [
+      "2132883937605173315"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/GoogleWorkspace/status/2132883937605173315",
+    "author": {
+      "handle": "GoogleWorkspace",
+      "name": "Google Workspace"
+    },
+    "via": null,
+    "text": "Your early holiday gift from Google Vids just arrived ✨ We’re giving everyone 6x more AI video generations – jumping from 4 to 25 videos/month – through January 31.\n\nConsider the holidays officially unlocked → [vids.new](https://vids.new) 🎁",
+    "images": [
+      {
+        "type": "video_preview",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2132883914674892800/img/qGj0XBeqjQPEHT0M.jpg"
+      }
+    ],
+    "deepDive": "#Google Vids の AI 動画生成の月の上限が、4本から25本に増えました。\n次のいいねは、Google Vids の AI 動画生成の月の上限が、4本から25本に増えたというお知らせです。[Google Workspace の投稿](https://x.com/GoogleWorkspace/status/2132883937605173315)（12/16 2:02、日本時間）によると、期間は1月31日までで、「everyone」が対象です。\n\n[Jetstream の記事](https://jetstream.blog/en/google-vids-ai-video-generation-limit-expanded-20270131/)は、無料の利用者も含めて追加料金なしで、月に最大25本まで作れると書いています。期間の終わりは2027年1月31日（日）としています。投稿では年までは書かれていません。\n\nGoogle Vids は、Gemini で動画を生成したり、画面を録画したり、プレゼンや文書を動画にしたりできる、動画の作成と編集のサービスです。Workspace のアカウントでも、個人の Google アカウントでも使えます。投稿に付いている約6秒の動画は見ていません。",
+    "followUps": []
+  },
+  {
+    "id": "2132868405589917869",
+    "cardId": "r38_764",
+    "datetime": "2026-12-16T12:50:00+09:00",
+    "postedAt": "2026-12-16T01:00:29+09:00",
+    "source": "likes",
+    "title": "GitHub Copilot の Automations で、作った自動化をほかのリポジトリへコピーしたり、リンクで共有したりできるようになりました。",
+    "summary": "GitHub Changelog（いいね）。アーティファクトの読み書きと、ブランチを切り替えるツールも追加。私の見方あり。",
+    "tweetId": "2132868405589917869",
+    "tweetIds": [
+      "2132868405589917869"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/GHchangelog/status/2132868405589917869",
+    "author": {
+      "handle": "GHchangelog",
+      "name": "GitHub Changelog"
+    },
+    "via": null,
+    "text": "Automations can now be copied between repos and shared via links, preserving triggers, tools, and prompts.\n• Automations can read, create, and manage issue and PR artifacts to attach outputs directly to them.\n\n[blog.github.com/changelog/2026…](https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/)",
+    "images": [],
+    "deepDive": "#GitHub Copilot の Automations で、作った自動化をほかのリポジトリへコピーしたり、リンクで共有したりできるようになりました。\nいいねから、GitHub Copilot の Automations で、作った自動化をほかのリポジトリへコピーしたり、リンクで共有したりできるようになった話です。[GitHub Changelog の投稿](https://x.com/GHchangelog/status/2132868405589917869)（12/16 1:00、日本時間）で、[公式の変更履歴](https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/)（12/15）で確かめました。\n\nAutomations は、プロンプト、きっかけ（トリガー）、使ってよいツールを組み合わせた作業の流れです。Copilot がクラウド上で自律的に動きますが、使えるのは許可したツールだけです。\n\n今回の変更は3つです。\n- **コピーと共有：** 書き込み権限のある別のリポジトリへ、自動化をそのままコピーできます。共有リンクを作れば、ほかの人が自分のリポジトリに取り込めます。どちらでも、トリガー、ツール、プロンプトはそのまま引き継がれます。ただしリンクは、作った時点の内容を写したものです。あとで自動化を直したら、リンクを作り直す必要があります。\n- **アーティファクトの読み書き：** Issue やプルリクエストのアーティファクトを、読んだり作ったり管理したりできます。公式の例は2つです。1つは、'bug' ラベルの付いた Issue が立つと、Copilot が再現を試し、再現手順と証拠をアーティファクトとして Issue に付けるものです。もう1つは、プルリクエストがレビュー待ちになると、ブラウザで変更を試し、動画を含む結果をプルリクエストに付けるものです。使うには、自動化に「Read issue artifacts」「Write issue artifacts」「Read PR artifacts」「Write PR artifacts」のどれかを足します。\n- **Change branch ツール：** これまでは、自動化の実行は1つのブランチに固定されていました。プルリクエストから始まった場合はそのブランチ、それ以外は既定のブランチから作った、ランダムな名前の新しいブランチです。このツールを足すと、ブランチを切り替えられます。定期実行のたびに同じ長く続くプルリクエストを更新したり、チームのブランチ命名規則に合わせたりできます。\n\n対象は、有料の Copilot プランすべてで、private と internal のリポジトリです。作ったり管理したりできるのは、github.com のリポジトリの Agents タブ、GitHub Copilot アプリの Automations タブ、VS Code の Agents ウィンドウにある Automations タブです。今朝お伝えしたプルリクエストの Artifacts タブと合わせて、エージェントが確かめた結果を Issue やプルリクエストに残す流れがそろってきた形です（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2132987849926402212",
+    "cardId": "r38_763",
+    "datetime": "2026-12-16T10:53:00+09:00",
+    "postedAt": "2026-12-16T08:55:07+09:00",
+    "source": "likes",
+    "title": "GitHub Copilot アプリの1年の振り返りが見られるようになりました。",
+    "summary": "GitHub 公式（いいね）。アプリで Ctrl+K か Cmd+K を押し、「2026」と入れる。動画は再生せず、切り出した静止画で確認。",
+    "tweetId": "2132987849926402212",
+    "tweetIds": [
+      "2132987849926402212"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/github/status/2132987849926402212",
+    "author": {
+      "handle": "github",
+      "name": "GitHub"
+    },
+    "via": null,
+    "text": "Your year in the GitHub Copilot app is here 🥳\n\nJust open the app, hit control + k or command + k, and type in 2026 to see what you accomplished.",
+    "images": [
+      {
+        "type": "video_preview",
+        "url": "https://pbs.twimg.com/media/HZnlJUrWQAEqDHs.jpg"
+      }
+    ],
+    "deepDive": "#GitHub Copilot アプリの1年の振り返りが見られるようになりました。\n次のいいねは、GitHub Copilot アプリの1年の振り返りです。[GitHub 公式の投稿](https://x.com/github/status/2132987849926402212)（12/16 8:55、日本時間）によると、アプリを開いて Ctrl+K か Cmd+K を押し、「2026」と入れると見られます。\n\n約24秒の動画は再生していないので、切り出した静止画で中身を見ました。動画の中では James Montemagno さんの記録が出ていて、ページは次のように並んでいました。\n- 「You made space for ideas」には、95日間で674セッションを始めた、とあります。\n- 「Early bird energy」には、セッションが午前8時ごろに多く、いちばん活動した曜日は金曜、とあります。よく使ったリポジトリも並び、1位の 'jamesmontemagno/tiny-clips' は132セッションです。\n- 「Your tools of choice」には、いちばん使ったモデルは GPT-5.6 Terra で164セッション、とあります。続いて Copilot Fusion が135、GPT-5.6 Sol が110でした。\n- 「You were on a roll」には、2026年7月28日に24セッションを始め、今年でいちばん多い日だった、とあります。\n- 「The deep diver」には、1つの会話で1,019メッセージを送った、とあります。\n- 最後は「You've been GitHub App'd」というまとめの画像で、始めたセッション674、活動した日95、最長の連続日数12、リポジトリ65が並びます。画像のコピーと、X や LinkedIn への共有もできます。\n\nかずきさん（@okazuki）は、[自分の結果](https://x.com/okazuki/status/2132999942725869861)（12/16 9:43、日本時間）として「189日で2,102セッション」と投稿しています。返信では、振り返りが合計の数字だけなのか、作業の傾向まで分かるのか、という[質問](https://x.com/kashif_manzer/status/2132988217507098654)がありました。静止画で見えたのは、セッション数、曜日や時間帯、モデル、リポジトリといった集計です。",
+    "followUps": []
+  },
+  {
+    "id": "2132945446033133958",
+    "cardId": "r38_761",
+    "datetime": "2026-12-16T10:53:00+09:00",
+    "postedAt": "2026-12-16T06:06:37+09:00",
+    "source": "likes",
+    "title": "Grok Bot が「code mode」で、定期実行の作業を繰り返し使えるスクリプトに変えるようになりました。",
+    "summary": "Grok Bot 公式（いいね）。複雑な作業ではルーチンが2倍速くなり、使うトークンが30%減った、としている。測り方は公表されていない。",
+    "tweetId": "2132945446033133958",
+    "tweetIds": [
+      "2132945446033133958"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/bot/status/2132945446033133958",
+    "author": {
+      "handle": "bot",
+      "name": "Grok Bot"
+    },
+    "via": null,
+    "text": "Your Grok Bot usage now goes much further.\n\nUsing code mode, we transform routines into repeatable scripts. Routines now run twice as fast and uses 30% fewer tokens on complex tasks.",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZm-SWmXUAEh2ov.jpg"
+      }
+    ],
+    "deepDive": "#Grok Bot が「code mode」で、定期実行の作業を繰り返し使えるスクリプトに変えるようになりました。\n次のいいねは、Grok Bot が「code mode」で、定期実行の作業（ルーチン）を繰り返し使えるスクリプトに変えるようになった、という発表です。[公式の投稿](https://x.com/bot/status/2132945446033133958)（12/16 6:06、日本時間）によると、複雑な作業ではルーチンが2倍速くなり、使うトークンが30%減った、としています。\n\n開発に関わっている Sam Sokolin さんは、[引用した投稿](https://x.com/SamSokolin/status/2132946951477899355)（6:12）で、code mode をこの数か月でいちばん大きい、エージェントの実行基盤の効率化だと書いています。ツールをプログラムから呼び、その出力を扱い、役に立つスクリプトを保存できるようになった、という説明です。\n\n[tao.media の記事](https://www.tao.media/grok-bot-adds-code-mode-to-turn-routines-into-reusable-scripts/)は、手順の一つひとつをモデルが判断して進めるのではなく、一連の操作をスクリプトとして書けば、途中の結果もスクリプト側で扱える、と説明しています。同記事は、Sokolin さんが自動で適用されると話した、とも伝えています。これは記事側の記述で、公式の投稿には書かれていません。[TeslaNorth](https://teslanorth.com/2026/12/15/grok-bot-code-mode-fewer-tokens/)は、利用枠が増えたわけでも料金が下がったわけでもなく、30%はどの会話や作業にも当てはまる数字ではない、と指摘しています。どの作業で測ったのかも公表されていない、としています。\n\n毎回同じ手順を踏む作業をスクリプトにして使い回せば、同じ判断を毎回モデルにさせずに済みます。ただ、速さとトークンの数字は公式の発表だけで、測り方は分かっていません。",
+    "followUps": []
+  },
+  {
+    "id": "2132868349537263904",
+    "cardId": "r38_760",
+    "datetime": "2026-12-16T10:53:00+09:00",
+    "postedAt": "2026-12-16T01:00:15+09:00",
+    "source": "likes",
+    "title": "GitHub のプルリクエストに「Artifacts」タブが付き、公開プレビューになりました。",
+    "summary": "GitHub Changelog（いいね）。プルリクエストに Markdown か HTML の資料を添付し、特定のコミットに結びつけられる。私の見方あり。",
+    "tweetId": "2132868349537263904",
+    "tweetIds": [
+      "2132868349537263904"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/GHchangelog/status/2132868349537263904",
+    "author": {
+      "handle": "GHchangelog",
+      "name": "GitHub Changelog"
+    },
+    "via": null,
+    "text": "Pull requests now include an Artifacts tab for attaching Markdown or HTML evidence like analysis, demos, and visual reports tied to specific commits.\n\n[blog.github.com/changelog/2026…](https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/)",
+    "images": [],
+    "deepDive": "#GitHub のプルリクエストに「Artifacts」タブが付き、公開プレビューになりました。\nいいねから、GitHub のプルリクエストに「Artifacts」タブが付き、公開プレビューになったという話です。[GitHub Changelog の投稿](https://x.com/GHchangelog/status/2132868349537263904)（12/16 1:00、日本時間）で、[公式の変更履歴](https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/)（12/15）と[ドキュメント](https://docs.github.com/en/pull-requests/reference/pull-request-artifacts)で確かめました。\n\nアーティファクトは、プルリクエストに添付する Markdown か HTML の資料です。Markdown には画像や動画を付けられ、HTML は操作できるレポートにできます。1つずつ特定のコミットに結びつけられるので、どの版についての証拠かが分かります。例として挙がっているのは、画面の変更前後のスクリーンショット、性能の分析、構成図、変更を説明するコードツアーです。Copilot のコードレビューは、指摘の概要をアーティファクトとして出します。変更履歴は、会話のコメントに埋もれがちな根拠を1か所に集め、エージェントが「何を確かめたか」を残せば、レビューする人がその作業を確かめられる、と説明しています。\n\n使い始めるには、右上のプロフィール画像から Feature preview を開き、「Pull Request Artifacts」を有効にします。有効にしても、レポートが自動で作られるわけではありません。公開のしかたは次のとおりです。\n- REST API の 'PUT /repos/{owner}/{repo}/pulls/{pr_number}/artifacts/{name}' で作成・更新します。\n- GitHub CLI では、'gh extension install github/gh-pr-artifact' を入れ、'gh pr-artifact publish' で出します。同じ名前で出すと、新しく作らずに既存のものを更新します。既定では、その時点の先頭コミットに結びつきます。別のコミットにするときは '--commit' に完全なコミット ID を渡します。\n- GitHub MCP Server は v2.3.0 以降で、'pull_request_artifacts' を有効にすると使えます。この機能は既定でオフです。読み取り専用モードでは、読むためのツールだけが使えます。\n\n12/12 にお伝えした Issue artifacts の、プルリクエスト版にあたります。ドキュメントは、レポートを根拠にする前に、どのコミットを対象にしたかと中身を確かめるよう書いています。エージェントが付けた検証レポートも、そのまま信じるのではなく、対象のコミットと突き合わせる前提です（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2132839360844202481",
+    "cardId": "r38_762",
+    "datetime": "2026-12-16T10:53:00+09:00",
+    "postedAt": "2026-12-15T23:05:04+09:00",
+    "source": "likes",
+    "title": "GitHub Copilot Day の懸賞が案内されています。",
+    "summary": "GitHub 公式（いいね）。当選者20人に GitHub Shop で使える200ドル分のクレジット。日本は対象外の地域に入っていない。",
+    "tweetId": "2132839360844202481",
+    "tweetIds": [
+      "2132839360844202481"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/github/status/2132839360844202481",
+    "author": {
+      "handle": "github",
+      "name": "GitHub"
+    },
+    "via": null,
+    "text": "Today is GitHub Copilot Day! To celebrate, we’re giving away $200 in GitHub Shop credit to 20 winners 🎉\n\nTo enter:\n1. Create something using GitHub Copilot Fusion in the GitHub Copilot app\n2. Share your creation publicly on X or Instagram\n3. Include #CopilotFusionSweepstakes\n\nNo purchase necessary. One entry per person. Enter by December 31, 2026, at 11:59 p.m. PT. 20 winners will receive $200 in GitHub Shop credit each.\n\n18+ and additional eligibility restrictions apply. See the Official Rules for details. ⬇️\n[gh.io/copilotfusions…](https://gh.io/copilotfusionsweepstakes)",
+    "images": [
+      {
+        "type": "video_preview",
+        "url": "https://pbs.twimg.com/tweet_video_thumb/HZleF4GXsAA0yRG.jpg"
+      }
+    ],
+    "deepDive": "#GitHub Copilot Day の懸賞が案内されています。\n次のいいねは、GitHub Copilot Day の懸賞です。[GitHub 公式の投稿](https://x.com/github/status/2132839360844202481)（12/15 23:05、日本時間）で、当選者20人に GitHub Shop で使える200ドル分のクレジットが当たります。\n\n応募の条件は、GitHub Copilot アプリで Copilot Fusion を使って何かを作り、それを X か Instagram で公開し、'#CopilotFusionSweepstakes' を付けることです。購入は不要で、応募は1人1回です。締切は2026年12月31日 23:59（太平洋時間）で、日本時間では2027年1月1日 16:59 です。\n\n[公式ルール](https://gh.io/copilotfusionsweepstakes)では、18歳以上が対象です。対象外の地域として挙がっているのは、キューバ、イラン、北朝鮮、スーダン、シリア、クリミア地域、ロシアで、日本は入っていません。投稿するアカウントは公開設定である必要があります。当選者は、期間終了後7日以内の抽選で決まり、応募した SNS のダイレクトメッセージで知らされます。\n\nCopilot Fusion は1つのモデルではなく、依頼ごとにモデルと進め方を選ぶ仕組みです。1つのモデルで済ませる、下書きを判定役が見て強いモデルに回す、複数のモデルが見直す、のどれかを選びます。[ドキュメント](https://docs.github.com/en/copilot/concepts/models/copilot-fusion)によると、有料プランでは2026年12月31日まで、Copilot Fusion を使ったときのモデルの費用が30%引きです。",
+    "followUps": []
+  },
+  {
     "id": "2132978369390416323",
     "cardId": "r38_759",
     "datetime": "2026-12-16T08:51:00+09:00",
