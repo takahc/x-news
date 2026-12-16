@@ -1,4 +1,21 @@
 id,datetime,source,author,url,text,summary
+2133114389108830450,2026-12-16T17:51:00+09:00,timeline,gorilla0513,https://x.com/gorilla0513/status/2133114389108830450,"自作AIエージェント基盤でAIの作業時間の統計を取れるようにしたんだけど、レビューの時間がかなり割合を占めていることがわかった
+体感とおも合うし、品質を落とさずに作業速度を上げるにはと色々解析しなければ…",ゴリラさん（タイムライン）。直近30日で、レビューは300件、293時間16分。私の見方あり。
+2133103090471780784,2026-12-16T16:50:00+09:00,timeline,oreilly_japan,https://x.com/oreilly_japan/status/2133103090471780784,"来週12/23(水)発売の新刊『LLM: The Hard Parts ―大規模言語モデル開発の落とし穴』、カバーの動物はアメリカドクトカゲ(学名Heloderma suspectum)。米国に自然分布する現生のトカゲのうち、唯一、毒を持つ種です。
+[amazon.co.jp/dp/4814401930](https://www.amazon.co.jp/dp/4814401930)",O'Reilly Japan（タイムライン）。表紙の動物はアメリカドクトカゲ。評価、安全性、RAG などを扱う実践ガイド。
+2133097660429353350,2026-12-16T16:50:00+09:00,timeline,kunihirotanaka,https://x.com/kunihirotanaka/status/2133097660429353350,"本日未明、さくらのレンタルサーバの緊急メンテナンスで、対象4,873台のうち37台が再起動しない状況となり、順次復旧作業中です。深くお詫び申し上げます。原因は脆弱性対応に伴う構成変更で、外部からの攻撃ではなく、データは保全されています。状況は随時更新致します。
+[support.sakura.ad.jp/mainte/maintee…](https://support.sakura.ad.jp/mainte/mainteentry.php?id=40334)","田中邦裕社長（タイムライン）。対象4,873台のうち37台。外部からの攻撃ではなく、データは保全されている、としている。"
+2133079099325526318,2026-12-16T15:51:00+09:00,timeline,yashiro_ld,https://x.com/yashiro_ld/status/2133079099325526318,"まぁ真面目には以下の様に指示を出してます👀
+
+現状のRF出力にはダミーロードを介してオシロスコープを接続しています。受信系にはシミュレータを接続しており、実機と同様の信号を受信できる構成にしています。まずはRF出力と受信コードの健全性を先に固めたいので、異常系やセーフガードなどの機能は省略した構成にしてください。現状ではどのようなIO出力を行っても安全ですが、精密なシミュレータを接続してユーザーが挙動を監視しています。実機未検証のコードが確実に動作するかコードをレビューし、コードの書き込みまでを終えてテストを行う直前まで作業を進めてください。",Yashiroさん（タイムライン）。前の投稿の「基板が燃えるとユーザーが喜びます」という冗談の続き。なぜ安全か、どこまで任せるか、どこで止めるかを先に伝えている。私の見方あり。
+2133059547875209615,2026-12-16T13:50:00+09:00,timeline,GitHubNext,https://x.com/GitHubNext/status/2133059547875209615,"DB migrations, looking smoooooooth 🎷
+
+Visualize schema changes for @prisma, @rails, EF Core (@dotnet), @djangoproject, @hibernate, & more
+
+[projections.githubnext.com/gallery/data-m…](https://projections.githubnext.com/gallery/data-model)",GitHub Next（タイムライン）。Prisma、Rails、EF Core、Django、Hibernate などのスキーマ変更を可視化。本番のデータベースにはつながない。
+2133050927569584615,2026-12-16T13:50:00+09:00,timeline,GOROman,https://x.com/GOROman/status/2133050927569584615,"マカオ→深圳入国時のイミグレ QR
+
+MuseとSkydiveで同時にやらせたけど、スマホでMuseの方が早く終わった(Skydiveはイチイチ確認が入るので止まる",GOROmanさん（タイムライン）。Skydive はいちいち確認が入るので止まる、とのこと。
 2133042949370052829,2026-12-16T12:50:00+09:00,timeline,golden_lucky,https://x.com/golden_lucky/status/2133042949370052829,Leanを使うのをやめるやめないで盛り上がるのもいいけど、こっちもちょっと読んでほしいです,鹿野さん（タイムライン）。きっかけは cannorin さんの記事。証明が通ったことと、意図した主張になっていることは別、という指摘。私の見方あり。
 2133035991418188154,2026-12-16T12:50:00+09:00,timeline,publickey,https://x.com/publickey/status/2133035991418188154,"RISC-Vの命令セットアーキテクチャ、ISO/IEC国際標準として正式承認される
 [publickey1.jp/blog/26/risc-v…](https://www.publickey1.jp/blog/26/risc-visoiec.html)",Publickey（タイムライン）。ISO/IEC 26791-1 と 26791-2 として公開予定。国際標準として批准された唯一の ISA としている。
