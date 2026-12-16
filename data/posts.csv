@@ -1,4 +1,118 @@
 id,datetime,source,author,url,text,summary
+2132978369390416323,2026-12-16T08:51:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2132978369390416323,"GitHub Copilotのコード補完が1年で約75％減。
+サイバーエージェントがエンジニア約1200人を対象に、月200ドル（約3万円）のAI手当を始めて1年後に公表した数字だ。
+同社の説明では、Claude CodeやCodexのライセンス数も利用トークン数も増えた。ここで気になるのが、Copilotの契約を何席減らせたか。
+補完件数が4分の1になっても、契約がそのままならライセンス料は浮かない。
+AI手当の予算を組むときは、既存ツールと二重に払う期間もコストに入る。
+
+[atmarkit.itmedia.co.jp/ait/articles/2…](https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news030.html)",connect24hさん（タイムライン）。エージェント活用が広がったことによる開発スタイルの変化、と説明されている。
+2132977194800681345,2026-12-16T08:51:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2132977194800681345,"AIにバグ修正を任せるなら、証明まで頼める。
+Metaが公開した「code-proof」は、AIエージェントがLeanを使って、あらゆる入力で指定した安全条件が成り立つことの証明を試みる。Metaは実際にCVEの修正にも適用した。
+で、この「指定した」が結構くせもの。
+たとえば「未ログインのユーザーは閲覧できない」を証明できても、ログイン後に他人のデータを読める穴は残りうる。
+コードレビューで人が見るべき対象に、AIに証明させた仕様そのものが加わる。
+
+[gihyo.jp/article/2026/1…](https://gihyo.jp/article/2026/12/meta-code-proof?utm_source=feed)",connect24hさん（タイムライン）。証明できるのは指定した安全条件だけ、という指摘。Apache 2.0。
+2132977109434024064,2026-12-16T08:51:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2132977109434024064,"Opusに同じ仕事を頼んで、全問正解のまま推定費用が1.63倍。
+Claude Codeで依頼内容を明確にした4課題を解かせた実験。Superpowersを入れても外しても、Opusは各12回すべて成功した。
+差がついたのは、実行時間の中央値が33.4秒から40.2秒、推定費用の中央値が0.194ドルから0.316ドルに増えたところ。
+面白いのは、比較対象に進め方を1行だけ指示する条件まで入れたこと。これもOpusは12回全問正解。
+素のモデルで満点が取れる仕事なら、スキルを足す価値は追加の時間と費用に見合う品質差で決まる。
+
+[qiita.com/suwa_nobu/item…](https://qiita.com/suwa_nobu/items/7c5f27ea730959a44770)",connect24hさん（タイムライン）。Opus 5.5 では正答率の差は出ず、費用と、作る前に聞くかどうかが違った。
+2132963443158511930,2026-12-16T07:58:00+09:00,timeline,OpenAI,https://x.com/OpenAI/status/2132963443158511930,"GPT-6 Cyber reliably achieved code execution on an NGINX test server under heavy load by adapting the exploit as it ran. The original script failed under the same conditions.
+
+We describe a new exploitation technique called dynamic weird machine programming, where a model customizes an exploit for a live target as it assesses its runtime state. This means an attacker may no longer need to create a single exploit that works across every configuration.
+
+Knowing how reliably a bug can be exploited across real deployments helps defenders decide what to patch first. We use a rough equation to estimate impact: how reliably the exploit works × how many systems are exposed × how important those systems are.
+
+If AI makes exploits faster to adapt, attackers may be able to reach more systems sooner. Defenders can use the same capabilities to test which of their systems are exposed and prioritize fixes.
+
+We outline what the NGINX test taught us about assessing real-world risk and how we helped address the vulnerability: [openai.com/index/dynamic-…](https://openai.com/index/dynamic-weird-machine-programming/)",OpenAI 公式（タイムライン）。NGINX の HTTP/2 の脆弱性 CVE-2026-123007。修正版は 1.31.9 以降と 1.30.7 以降。
+2132951643415367772,2026-12-16T07:58:00+09:00,timeline,ClaudeDevs,https://x.com/ClaudeDevs/status/2132951643415367772,"You can now have a voice conversation with Claude Code!
+
+Press the sound wave button and talk through what you want to build or change. Claude answers out loud and passes it to your session.
+
+In beta for Pro, Max, Ultra, and Team plans, on desktop and web.",ClaudeDevs（タイムライン）。ベータ。デスクトップアプリとブラウザの claude.ai/code で使える。第三者は今のベータは英語と書いている。
+2132891939620225367,2026-12-16T07:58:00+09:00,timeline,ClaudeDevs,https://x.com/ClaudeDevs/status/2132891939620225367,"Claude Code can help you build evals and hill climb on them.
+
+Learn how both techniques work and how to fix five common problems.",ClaudeDevs（タイムライン）。良い eval の条件と、train と test に分けて過学習を避ける進め方。
+2132762840343687506,2026-12-16T07:58:00+09:00,likes,qihang_zeng6688,https://x.com/qihang_zeng6688/status/2132762840343687506,"土豆姐 Lauren 直播面试AI员工，当场炒鱿鱼
+
+刚刚xAI的工程师土豆姐在直播间整了个特搞笑的活，她正经八百给一位叫Hash Brown的AI员工办了场入职面试，结果嫌人家反应太慢，当着观众面直接给开了
+
+画面里她越听越上火，直接打断对方说你说话实在太慢了，我都快急死了，要是干活都这么磨蹭咱俩肯定合作不下去，说完顺手问弹幕，大家觉得这人是留还是炒
+
+弹幕清一色刷屏让开掉，她立马宣布不好意思你被解雇了，麻烦自己出去吧，最搞笑的是对面AI脾气比真人还大，压根不客气直接先把电话挂了，把她整得一愣，顺手点了个删除
+
+别看像直播整活，其实正好戳中现在AI工具的软肋，吹再聪明都没用，真干活时稍微卡两秒、磨叽两句，连造AI的工程师自己都忍不了
+
+说白了这就跟招了个号称高材生的实习生，问句话要憋半分钟才挤出俩字，老板哪有工夫等你慢慢想，直接请出门得了
+
+以后AI员工想在人类电脑里端稳饭碗，光会答题早就没用了，谁干活又快又不磨叽，恐怕才配留在桌面上",启航さん（いいね）。元は Kaizさんのポスト。動画は見ていない。私の見方あり。
+2132589173584601582,2026-12-16T07:58:00+09:00,likes,SOU_BTC,https://x.com/SOU_BTC/status/2132589173584601582,"【速報】Google、Geminiに無料の個人向けAIエージェントを導入
+
+・店舗に電話して見積もりを比較し、予約も代行
+・商品の価格を追跡し、ユーザーの承認後にGoogle Payで購入（米国限定）
+・米国、カナダ、豪州、韓国の4カ国で順次提供開始",SOUさん（いいね）。米国、カナダ、豪州、韓国で順に開始。購入や電話は国によって違う。日本は対象に挙がっていない。
+2132588251458195635,2026-12-16T07:58:00+09:00,likes,ebi,https://x.com/ebi/status/2132588251458195635,"【Microsoft 365 Copilot】旧方式の「スケジュール済みプロンプト」は2027年1月25日で終了します
+
+Copilot Chatで定期実行の予約（例：毎朝8時に今日の予定と宿題をまとめる）を使っている人と管理者向けです。
+
+■ 何が変わるか
+・これまでの予約はPower Platform（Power Automate）の上で動いていました。新しい「スケジュール済みタスク」はPower Platformを使わず、Microsoft 365の中で動きます
+・旧方式の予約は2027年1月25日で終了し、その日以降は実行されません
+
+■ やること（利用者）
+・旧方式の予約は自動では引き継がれません。続けたい予約は1月25日までに、新しいスケジュール済みタスクとして作り直してください
+・新方式の予約はCopilotアプリのTasks（タスク）アイコン ＞ Scheduledタブで確認・編集・一時停止・削除できます
+・上限は1人あたり有効10件・合計50件です
+・過去に実行された結果はチャット履歴に残ります。消えません
+
+■ 管理者が押さえる点
+・旧方式の予約は、MicrosoftがLearnで公開しているPowerShellの手順で棚卸しできます。ただし旧方式だけが対象で、新しいタスクは一覧に出ません。0件でも「新方式も使われていない」ことにはなりません
+・新方式は「Officeの接続エクスペリエンス」ポリシーの制御対象外で、専用の個別ポリシーもありません。旧方式を止めるために接続エクスペリエンスを無効にしても、新方式は止まりません（しかもOfficeのほかの機能まで止まります）
+・Microsoftはこの終了日を当初の2026年12月31日から延ばしています。管理センターの「対応期限」の欄が12月31日のままでも、本文とLearnの日付は1月25日です
+
+出典（Microsoft Learn）：
+[learn.microsoft.com/en-us/copilot/…](https://learn.microsoft.com/en-us/copilot/manage/scheduled-prompts)
+利用者向けの手順（Microsoftサポート）：
+[support.microsoft.com/topic/29dfd5fb…](https://support.microsoft.com/topic/29dfd5fb-211a-4515-88a6-730b8074e489)",胡田さん（いいね）。続けるなら新しいスケジュール済みタスクとして作り直す必要があり、自動では引き継がれない。
+2132823019445739872,2026-12-15T22:54:00+09:00,timeline,GHCopilotLog,https://x.com/GHCopilotLog/status/2132823019445739872,"🚀✨ Copilot CLI v1.0.127 released!
+
+15 features & enhancements in this release
+
+Top features:
+• Restarting copilot --host-environment keeps projects added by connected clients available under the same IDs in the same workspace
+• Approving a tool for the session or a location dismisses other pending permission prompts covered by that approval
+• In manual permission mode, ACP sessions ask before running read-only shell commands unless approved or opted in
+• Preserve indentation and whitespace outside requested changes when Copilot edits part of a line, including Windows line endings
+
+Enhancements:
+• .NET builds with SourceLink work in sandboxed shell commands without requiring access to global Git config
+• Changing reasoning effort on newer GPT models keeps cached conversation context when supported and avoids interruptions
+• On Windows, Assisted Permissions avoids unnecessary approval prompts for eligible PowerShell commands using temporary files
+• Show why Assisted Permissions automatic reviews fail in session timeline and non-interactive prompt mode
+• Use updated time zone rules for scheduled runs and displayed quota reset times in regions with local offset changes
+
+Bug fixes:
+• Fix inflated context usage estimates after GPT's hosted tool search loads MCP tools 🛠️
+• Keep queued prompts from getting stuck when organization MCP policy refreshes while a subagent runs
+• Pending run_program calls with a description resume correctly after restarting Copilot CLI
+• Autopilot no longer stalls on plugin launch prompts when Assisted permissions are enabled
+• Non-interactive runs no longer fail if the model returns an empty final response after using tools successfully
+
+Misc:
+• When signing in with Microsoft 365 Copilot, the model picker excludes models disabled for selection
+• Hardened session prompt logic to avoid prompts on built-in file reads in manual permission mode
+
+[github.com/github/copilot…](https://github.com/github/copilot-cli/releases/tag/v1.0.127)
+
+#GitHubCopilotCLI","GitHub Copilot App, CLI, & SDK Log（タイムライン）。長く任せる実行に関わる修正や、編集と Windows の修正。私の見方あり。"
+2132701670610215242,2026-12-15T22:54:00+09:00,likes,heystefan_,https://x.com/heystefan_/status/2132701670610215242,"underrated @OpenAI Skydive move:
+mirror your iPhone and make it do stuff",Stefanさん（いいね）。返信では、同じ使い方でスマホのアプリを操作できたという人と、ミラーリングがうまく動かないという人がいる。私の見方あり。
+2132685067164242246,2026-12-15T22:54:00+09:00,likes,ytiskw,https://x.com/ytiskw/status/2132685067164242246,これがOpenAI Skydriveがこれからインターネットに与える影響です,石川さん（いいね）。動画は見ていない。返信では速さや仕組みについての感想が出ている。私の見方あり。
+2132480414854066328,2026-12-15T22:54:00+09:00,likes,0c103a,https://x.com/0c103a/status/2132480414854066328,Apple MapsのFlyoverの出来がGoogleより圧倒的に精細なことに気づいたんですね,つるたるさん（いいね）。添付は3Dの街並みのアプリ画面。両社とも飛行機から撮った写真で立体を作る。私の見方あり。
 2132810025533935980,2026-12-15T21:51:00+09:00,timeline,trending_repos,https://x.com/trending_repos/status/2132810025533935980,"Trending repository of the day 📈
 
 hyperframes

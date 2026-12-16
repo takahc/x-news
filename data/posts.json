@@ -1,5 +1,357 @@
 [
   {
+    "id": "2132978369390416323",
+    "cardId": "r38_759",
+    "datetime": "2026-12-16T08:51:00+09:00",
+    "postedAt": "2026-12-16T08:17:26+09:00",
+    "source": "timeline",
+    "title": "サイバーエージェントの AI 手当から1年で、GitHub Copilot のコード補完が約75%減った、という話です。",
+    "summary": "connect24hさん（タイムライン）。エージェント活用が広がったことによる開発スタイルの変化、と説明されている。",
+    "tweetId": "2132978369390416323",
+    "tweetIds": [
+      "2132978369390416323"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/connect24h/status/2132978369390416323",
+    "author": {
+      "handle": "connect24h",
+      "name": "connect24h"
+    },
+    "via": null,
+    "text": "GitHub Copilotのコード補完が1年で約75％減。\nサイバーエージェントがエンジニア約1200人を対象に、月200ドル（約3万円）のAI手当を始めて1年後に公表した数字だ。\n同社の説明では、Claude CodeやCodexのライセンス数も利用トークン数も増えた。ここで気になるのが、Copilotの契約を何席減らせたか。\n補完件数が4分の1になっても、契約がそのままならライセンス料は浮かない。\nAI手当の予算を組むときは、既存ツールと二重に払う期間もコストに入る。\n\n[atmarkit.itmedia.co.jp/ait/articles/2…](https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news030.html)",
+    "images": [],
+    "deepDive": "#サイバーエージェントの AI 手当から1年で、GitHub Copilot のコード補完が約75%減った、という話です。\nタイムラインから、サイバーエージェントの AI 手当から1年で、GitHub Copilot のコード補完が約75%減った、という話です。connect24h さんの[ポスト](https://x.com/connect24h/status/2132978369390416323)（12/16 8:17、日本時間）が、[＠IT の記事](https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news030.html)を紹介しています。\n\n＠IT の記事は 12/15 17:30 に公開されていますが、年末年始の振り返り企画の再掲で、初出は 2026年8月17日です。一次情報は、2026年7月9日の[サイバーエージェントのプレスリリース](https://www.cyberagent.co.jp/news/detail/id=33582)です。\n\n確かめられた数字です。\n- 制度は 2025年6月に始まりました。年間約4億円を投資する方針のもと、開発業務に携わるエンジニア約1,200人に、1人あたり月額200ドルを補助しています。\n- ＠IT は、200ドルを約3万2,000円（1ドル＝約160円）としています。ポストのほうは「約3万円」です。\n- GitHub Copilot によるコード補完は、この1年で約75%減りました。プレスリリースの注記では、対象期間に Copilot が提供したコード補完の採用回数を基にした数字です。\n- 同じ注記は、回数の減少は AI 活用の縮小ではなく、GitHub Copilot Agent や Claude Code、Codex などのエージェント活用が広がったことに伴う、開発スタイルの変化だ、と説明しています。\n- Claude Code や Codex のライセンス数と利用トークン数は「大幅増加」とだけあり、具体的な数は出ていません。\n- 投資は、当初の計画を大幅に超える水準になった、とあります。\n- 開発量が約2倍、仕様書の作成工数が約70%減、といった成果は、代表的な事例であり、全社の平均ではない、と明記されています。\n\nポストは、Copilot の契約を何席減らせたのかが気になる、と書いています。補完の回数が4分の1になっても、契約がそのままならライセンス料は浮かない、という指摘です。確認した範囲では、契約数の増減は公表されていません。同社は、レビュー工程の負荷と、コスト拡大とのバランスを、今後の課題に挙げています。",
+    "followUps": []
+  },
+  {
+    "id": "2132977194800681345",
+    "cardId": "r38_757",
+    "datetime": "2026-12-16T08:51:00+09:00",
+    "postedAt": "2026-12-16T08:12:46+09:00",
+    "source": "timeline",
+    "title": "Meta が、AI エージェントに Lean でコードの安全性を証明させるスキル「code-proof」を公開しました。",
+    "summary": "connect24hさん（タイムライン）。証明できるのは指定した安全条件だけ、という指摘。Apache 2.0。",
+    "tweetId": "2132977194800681345",
+    "tweetIds": [
+      "2132977194800681345"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/connect24h/status/2132977194800681345",
+    "author": {
+      "handle": "connect24h",
+      "name": "connect24h"
+    },
+    "via": null,
+    "text": "AIにバグ修正を任せるなら、証明まで頼める。\nMetaが公開した「code-proof」は、AIエージェントがLeanを使って、あらゆる入力で指定した安全条件が成り立つことの証明を試みる。Metaは実際にCVEの修正にも適用した。\nで、この「指定した」が結構くせもの。\nたとえば「未ログインのユーザーは閲覧できない」を証明できても、ログイン後に他人のデータを読める穴は残りうる。\nコードレビューで人が見るべき対象に、AIに証明させた仕様そのものが加わる。\n\n[gihyo.jp/article/2026/1…](https://gihyo.jp/article/2026/12/meta-code-proof?utm_source=feed)",
+    "images": [],
+    "deepDive": "#Meta が、AI エージェントに Lean でコードの安全性を証明させるスキル「code-proof」を公開しました。\nタイムラインから、Meta が公開した、AI エージェントに Lean でコードの安全性を証明させるスキル「code-proof」です。connect24h さんの[ポスト](https://x.com/connect24h/status/2132977194800681345)（12/16 8:12、日本時間）は、[gihyo.jp の記事](https://gihyo.jp/article/2026/12/meta-code-proof)を紹介して、「証明できるのは“指定した”安全条件だけ」と書いています。例として、未ログインの人は見られないことを証明しても、ログインしたあとに他人のデータを読める穴は残りうる、と挙げています。\n\n元は、Meta の研究ブログ「[Code Proof For Everybody](https://research.meta.ai/blog/code-proof-for-everybody)」（12/14）です。あわせて、エージェント用スキルの [code-proof](https://github.com/facebookresearch/code-proof)、C 言語向けの検証器 ProofCert、Leanified Hoare Logic を公開しています。Leanified Hoare Logic は、プログラムの正しさを「実行前の条件、コード、実行後の条件」の3つ組で書く、Hoare 論理を Lean に載せたものです。\n\n[README](https://github.com/facebookresearch/code-proof) では、使い方が3つに分かれています。\n- **breeze**：バグを探す用です。いくつかの関数を小さな Lean のモデルに移し、仕様を証明するか反証し、反例を本物のコードで再現します。対象はどの言語でもよく、目安は数分です。\n- **flight**：複数の関数にまたがる処理を調べる用です。コードを機械的に Lean へ移し、言語の意味の定義を、その言語のコンパイラやインタプリタと突き合わせて確かめます。目安は数日から数週間です。\n- **cert**：C のコードについて、バグがないことを証明する用です。CompCert の C の形式的な意味に落とし、未定義動作がないことなどを Lean で証明します。対応は C だけで、Linux の x86-64 です。目安は数日から数週間です。\n\nApache HTTP Server の例も、ブログで確かめました。2021年のパストラバーサル（CVE-2021-41773）は 2.4.50 で直されましたが、その修正は不完全でした（CVE-2021-42013）。2.4.51 で改めて直されています。Meta は 2.4.51 の C コードについて、パスを処理するコードが一致して戻るとき、結果は別名の設定ディレクトリに、'.' や '..' の要素を含まない続きを付けたものになる、と証明しました。ブログ自身が、これは Apache が組み立てるパスの文字列についての保証で、シンボリックリンクをたどるようなファイルシステムの解決までは含まない、と書いています。また、範囲内のすべての入力で、特定の安全条件が成り立つことを示すものであり、コードが意図したことをすべてする、という証明ではない、とも書いています。\n\n社内の例では、C++ 約6万2,000行を Lean 約25万2,000行に移し、重大なものも含めて多くのバグを見つけた、とあります。証明した性質の例は、「すべての範囲は、削除される前に新しい持ち主へコピーされる」です。\n\nREADME は、レポートには使った方式、定理の範囲、確かめずに残った部分を必ず書き、それなしに「検証済み」と言ってはならない、としています。cert の保証の外として、符号付き整数のオーバーフロー、処理が必ず終わること、スタックオーバーフロー、モデル化していない並行処理、コンパイラのバイナリを挙げています。gihyo の記事も、仕様に必要な条件を書き漏らすと不具合を見逃すことがあり、テストの重点は、モデルや仕様の誤りを探す作業へ移せる、とまとめています。\n\n入れ方は、Claude Code、Codex、Cursor、GitHub Copilot などでは 'npx skills add facebookresearch/code-proof' です。README によると、ライセンスは Apache 2.0 ですが、CompCert から移したファイルは LGPL 2.1 以降です。README には、Lean のコンパイル中や反例の再現で、調べるコードが手元で動くこと、スキル自身にはサンドボックスがないことも書かれています。信用できないコードに使うなら、使い捨ての作業ツリーかコンテナで、としています。",
+    "followUps": []
+  },
+  {
+    "id": "2132977109434024064",
+    "cardId": "r38_758",
+    "datetime": "2026-12-16T08:51:00+09:00",
+    "postedAt": "2026-12-16T08:12:26+09:00",
+    "source": "timeline",
+    "title": "Claude Code で Superpowers を入れた場合と入れない場合を比べた実験が紹介されています。",
+    "summary": "connect24hさん（タイムライン）。Opus 5.5 では正答率の差は出ず、費用と、作る前に聞くかどうかが違った。",
+    "tweetId": "2132977109434024064",
+    "tweetIds": [
+      "2132977109434024064"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/connect24h/status/2132977109434024064",
+    "author": {
+      "handle": "connect24h",
+      "name": "connect24h"
+    },
+    "via": null,
+    "text": "Opusに同じ仕事を頼んで、全問正解のまま推定費用が1.63倍。\nClaude Codeで依頼内容を明確にした4課題を解かせた実験。Superpowersを入れても外しても、Opusは各12回すべて成功した。\n差がついたのは、実行時間の中央値が33.4秒から40.2秒、推定費用の中央値が0.194ドルから0.316ドルに増えたところ。\n面白いのは、比較対象に進め方を1行だけ指示する条件まで入れたこと。これもOpusは12回全問正解。\n素のモデルで満点が取れる仕事なら、スキルを足す価値は追加の時間と費用に見合う品質差で決まる。\n\n[qiita.com/suwa_nobu/item…](https://qiita.com/suwa_nobu/items/7c5f27ea730959a44770)",
+    "images": [],
+    "deepDive": "#Claude Code で Superpowers を入れた場合と入れない場合を比べた実験が紹介されています。\nタイムラインから、Claude Code で Superpowers を入れた場合と入れない場合を比べた実験です。connect24h さんの[ポスト](https://x.com/connect24h/status/2132977109434024064)（12/16 8:12、日本時間）が、suwa_nobu さんの [Qiita 記事](https://qiita.com/suwa_nobu/items/7c5f27ea730959a44770)（12/15）を紹介しています。\n\nきっかけは、OpenAI の Randal Olson さんが 12/12 に書いた「[The Superpowers plugin is probably making your AI coding agent worse](https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/)」です。Superpowers は、作る前に相談する、テストを先に書く、といった進め方をエージェントにさせるスキル集です。Olson さんは、実際の課題42件を Codex で解かせました。最上位の GPT-6.2 Sol では、解けた割合が 65.5% から 54.8% に下がり、費用の中央値は 0.75ドルから 2.19ドルに増えました。一方、いちばん小さい GPT-6 Luna では、解けた割合が 27.4% から 34.5% に上がっています。本人は、どの手順が効いたのかは、一つずつ試していないので言えない、と書いています。\n\nQiita の記事は、これを Claude Code で追試したものです。環境は Claude Code 2.1.347、Superpowers 7.0.2 です。Olson さんの測定と違い、こちらは手順どおりに入れ、プロンプトでは Superpowers を使うよう指示していません。課題は、作者が自分で作った小さな Python のリポジトリ9つで、実際の OSS の課題ではない、と本人が書いています。\n\n必要なことを全部書いて頼んだ4課題では、条件ごとに3回ずつ、計12回ずつです。\n- Opus 5.5 は、なし、Superpowers、CLAUDE.md に1行、のどれでも 12/12 が満点でした。\n- 時間の中央値は、なしが 33.4秒、Superpowers が 40.2秒、1行が 35.4秒です。\n- 費用の中央値は、なしが 0.194ドル、Superpowers が 0.316ドル（1.63倍）、1行が 0.194ドルです。\n- 費用は Claude Code が出す 'total_cost_usd' で、定額プランで動かしたため、実際に払った額ではありません。\n\nあいまいに頼んだ2課題では、Superpowers を入れた Opus が6回とも、作る前に質問しました。費用の中央値は 0.287ドルから 0.676ドルで、2.35倍です。入れない場合と1行の場合は、先に作ってから、最後に同じ点を確認していました。記事は、気づいた点は同じで、聞く順番だけが違った、と書いています。\n\n差が出たのは、小さいモデルのほうでした。Haiku 5.5 の CSV 取り込みでは、満点の回数が、なしの 11/15 から、Superpowers ありの 4/15 に下がりました。記事は、差が出たのは9課題のうちこの1つなので、偶然の分を差し引いて読む必要がある、と書いています。結論として、Codex で上位モデルの正答率が下がった、という話は、Claude Code の Opus 5.5 とこの小さな課題では、正答率の差としては出なかった、としています。出たのは費用と、作る前に聞くかどうかの違いです。",
+    "followUps": []
+  },
+  {
+    "id": "2132963443158511930",
+    "cardId": "r38_756",
+    "datetime": "2026-12-16T07:58:00+09:00",
+    "postedAt": "2026-12-16T07:18:08+09:00",
+    "source": "timeline",
+    "title": "OpenAI が、GPT-6 Cyber に、動いている NGINX の状態を見ながら攻撃を組み立てさせた研究を公開しました。",
+    "summary": "OpenAI 公式（タイムライン）。NGINX の HTTP/2 の脆弱性 CVE-2026-123007。修正版は 1.31.9 以降と 1.30.7 以降。",
+    "tweetId": "2132963443158511930",
+    "tweetIds": [
+      "2132963443158511930"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/OpenAI/status/2132963443158511930",
+    "author": {
+      "handle": "OpenAI",
+      "name": "OpenAI"
+    },
+    "via": null,
+    "text": "GPT-6 Cyber reliably achieved code execution on an NGINX test server under heavy load by adapting the exploit as it ran. The original script failed under the same conditions.\n\nWe describe a new exploitation technique called dynamic weird machine programming, where a model customizes an exploit for a live target as it assesses its runtime state. This means an attacker may no longer need to create a single exploit that works across every configuration.\n\nKnowing how reliably a bug can be exploited across real deployments helps defenders decide what to patch first. We use a rough equation to estimate impact: how reliably the exploit works × how many systems are exposed × how important those systems are.\n\nIf AI makes exploits faster to adapt, attackers may be able to reach more systems sooner. Defenders can use the same capabilities to test which of their systems are exposed and prioritize fixes.\n\nWe outline what the NGINX test taught us about assessing real-world risk and how we helped address the vulnerability: [openai.com/index/dynamic-…](https://openai.com/index/dynamic-weird-machine-programming/)",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZnMP2wXUAA4cVe.jpg"
+      }
+    ],
+    "deepDive": "#OpenAI が、GPT-6 Cyber に、動いている NGINX の状態を見ながら攻撃を組み立てさせた研究を公開しました。\nタイムラインから、OpenAI が、GPT-6 Cyber に、動いている NGINX の状態を見ながら攻撃を組み立てさせた研究です。OpenAI の[ポスト](https://x.com/OpenAI/status/2132963443158511930)（12/16 7:18、日本時間）です。いいねは約1,200件です。\n\n記事は Dave Aitel さんの「[Dynamic Weird Machine Programming](https://openai.com/index/dynamic-weird-machine-programming/)」（12/15）です。主張は、セキュリティ担当が「悪用は難しい」と見ていた脆弱性でも、AI を使うと安定して悪用できる場合がある、というものです。記事は、モデルが実行中の対象の状態を見て、攻撃の進め方をその場で変える手法を、そう呼んでいます。\n\n対象は、NGINX の HTTP/2 の脆弱性です。日本の Ikotas Labs が Codex を使って見つけ、動く実証と修正案を OpenAI に共有した、とあります。記事によると、高負荷の Rocky Linux のテストサーバーでは、あらかじめ手順を固定した攻撃は、観測したすべての試行で途中で止まりました。同じ条件で、GPT-6 Cyber を組み込んだ攻撃は、すべての試行でコード実行に至りました。対象が Rocky Linux だとは、事前に知らされていなかった、ともあります。\n\n記事の見立ては、攻撃する側が、あらゆる構成で動く1つの完成した攻撃を、先に作る必要がなくなるかもしれない、というものです。影響の目安として、攻撃が成功する確かさ、ネットに公開されている台数、そのシステムの重要度を掛け合わせる式を挙げています。守る側には、脆弱性の優先度を決めるときに AI を使った検証を入れ、根拠があれば CVSS の点数を見直すよう勧めています。\n\n[NGINX の公式の脆弱性一覧](https://nginx.org/en/security_advisories.html)では、この問題は CVE-2026-123007「Memory corruption in HTTP/2 flow control」です。影響を受けるのは 1.9.5 から 1.31.8 で、この問題について影響がない版は 1.31.9 以降と 1.30.7 以降です。記事も、F5 が 1.31.9 と 1.30.7 で修正した、と書いています。\n\nただし、同じ一覧には、そのあとに出た別の脆弱性も並んでいます。リクエスト本文を捨てるときの use-after-free（CVE-2026-137663）などは、影響がない版が 1.31.11 以降と 1.30.9 以降です。この1件の修正版に上げただけでは、一覧にあるすべての問題は解消しません。\n\n攻撃の手順や、メモリをどう読んだかの中身は、ここでは扱いません。",
+    "followUps": []
+  },
+  {
+    "id": "2132951643415367772",
+    "cardId": "r38_755",
+    "datetime": "2026-12-16T07:58:00+09:00",
+    "postedAt": "2026-12-16T06:31:14+09:00",
+    "source": "timeline",
+    "title": "Claude Code と声で会話できるようになりました。",
+    "summary": "ClaudeDevs（タイムライン）。ベータ。デスクトップアプリとブラウザの claude.ai/code で使える。第三者は今のベータは英語と書いている。",
+    "tweetId": "2132951643415367772",
+    "tweetIds": [
+      "2132951643415367772"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/ClaudeDevs/status/2132951643415367772",
+    "author": {
+      "handle": "ClaudeDevs",
+      "name": "ClaudeDevs"
+    },
+    "via": null,
+    "text": "You can now have a voice conversation with Claude Code!\n\nPress the sound wave button and talk through what you want to build or change. Claude answers out loud and passes it to your session.\n\nIn beta for Pro, Max, Ultra, and Team plans, on desktop and web.",
+    "images": [
+      {
+        "type": "video_preview",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2132951467635982336/img/gFmBCvdbNkOB1X-l.jpg"
+      }
+    ],
+    "deepDive": "#Claude Code と声で会話できるようになりました。\nタイムラインから、Claude Code と声で会話できるようになった、というベータです。ClaudeDevs の[ポスト](https://x.com/ClaudeDevs/status/2132951643415367772)（12/16 6:31、日本時間）で、「音声の波形のボタンを押して、作りたいものや直したいことを話すと、Claude が声で答え、まとまった依頼をセッションに渡す」と案内しています。いいねは約4,500件です。対象は Pro、Max、Ultra、Team です。\n\n[続きのポスト](https://x.com/ClaudeDevs/status/2132951645374091364)では、使えるのは最新の Claude デスクトップアプリと、Chrome、Safari、Edge、Opera で開く claude.ai/code です。ターミナル、VS Code、モバイルアプリでは、まだ使えません。権限の確認やプランの承認は、これまでどおり画面で行います。\n\n[デスクトップのドキュメント](https://code.claude.com/docs/en/desktop)では、入力欄に「Talk to Claude」ボタンが見えていれば、それを押して通話を始める、と説明されています。権限の確認、プランの承認、選択肢の質問には、画面で答える、とあります。終わるときは「End call」を押します。[更新履歴](https://claude.com/changelog)でも、12月15日の項目として、Web とデスクトップでのベータ、と書かれています。\n\n日本語で話せるかは、これらの公式の説明には書かれていません。第三者の [AlphaSignal](https://alphasignal.ai/news/anthropic-s-claude-code-now-talks-back-to-developers-in-real-time) は、今のベータは英語、と書いています。",
+    "followUps": []
+  },
+  {
+    "id": "2132891939620225367",
+    "cardId": "r38_754",
+    "datetime": "2026-12-16T07:58:00+09:00",
+    "postedAt": "2026-12-16T02:34:00+09:00",
+    "source": "timeline",
+    "title": "Claude Code で評価用のテストを作り、それを見ながら少しずつ改善する「hill climbing」の記事が紹介されています。",
+    "summary": "ClaudeDevs（タイムライン）。良い eval の条件と、train と test に分けて過学習を避ける進め方。",
+    "tweetId": "2132891939620225367",
+    "tweetIds": [
+      "2132891939620225367"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/ClaudeDevs/status/2132891939620225367",
+    "author": {
+      "handle": "ClaudeDevs",
+      "name": "ClaudeDevs"
+    },
+    "via": null,
+    "text": "Claude Code can help you build evals and hill climb on them.\n\nLearn how both techniques work and how to fix five common problems.",
+    "images": [
+      {
+        "type": "video_preview",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2132867470570721280/img/5-dSrLXXXW-zQd8c.jpg"
+      }
+    ],
+    "deepDive": "#Claude Code で評価用のテストを作り、それを見ながら少しずつ改善する「hill climbing」の記事が紹介されています。\nタイムラインから、Claude Code で評価用のテスト（eval）を作り、それを見ながら少しずつ改善する「hill climbing」の記事です。ClaudeDevs の[ポスト](https://x.com/ClaudeDevs/status/2132891939620225367)（12/16 2:34、日本時間）で、ブックマークは約2,800件です。[続きのポスト](https://x.com/ClaudeDevs/status/2132891940001849471)は、Claude API を使うアプリなら、Claude Code で '/claude-api build-eval' を実行し、そのあと '/claude-api hillclimb' を実行するよう案内しています。\n\n元の記事は、Lance Martin さんの「[Automating eval design and hillclimbing with Claude](https://claude.dev/blog/automating-eval-design-and-hillclimbing/)」です。日付は 2026年9月28日で、今回あらためて紹介された形です。記事では、先に 'claude update' をして、コマンドの最新版を入れるよう書いています。\n\n良い eval の条件として、記事は4つ挙げています。\n- 実際に使われる場面の課題を反映していること。作りやすい、採点しやすい、という理由で課題を選ばないことです。\n- より強いモデルや、より高い effort で、点が上がること。上がらないなら、課題があいまいか、採点がずれていることが多い、としています。\n- 一番強いモデルでも満点には届かず、改善の余地が残っていること。ただし、解けない課題やあいまいな課題のせいで点が伸びない場合は除きます。\n- 同じ条件で繰り返しても、点がぶれにくいこと。\n\n'build-eval' は、入力を集める順番も決めています。まず、保存期間や機微なデータを確かめたうえで、実際の利用記録です。次にバグ報告や問い合わせ、手で書いた5〜10件、コードから作った入力、の順です。採点は、答えが決まっているならコードで確かめ、答えが開いているなら別のモデルに、確認できる主張として書いた基準で採点させます。そのあと、採点された例をいくつか見せて、自分なら違う点を付けるかを聞きます。\n\n'hillclimb' は、始める前に eval を train と test にランダムに分けます。1回の変更ごとに、train だけが上がって test が横ばいなら過学習を疑い、その変更を取り消します。両方上がった変更だけを残します。終わるときは、test で一番良かった版を残し、伸びが偶然のぶれの範囲なら、取り込まないよう勧めます。\n\n記事の例では、社内のサポート評価44件のうち、30件を改善に使い、14件は見せずに取っておきました。改善に使わなかった14件で、元の設定の 78.6% が 90.5% になり、費用は約5分の1になった、とあります。\n\n昨日お伝えした '/eval-builder' は、過去のプルリクエストから、コードレビューがどのバグを見つけたかを測るものでした。今回のコマンドは、Claude API を使うアプリの eval を作り、改善まで回すものです。",
+    "followUps": []
+  },
+  {
+    "id": "2132762840343687506",
+    "cardId": "r38_753",
+    "datetime": "2026-12-16T07:58:00+09:00",
+    "postedAt": "2026-12-15T18:01:00+09:00",
+    "source": "likes",
+    "title": "配信の中で AI の「社員」を面接し、反応が遅いという理由でその場で解雇した動画が紹介されています。",
+    "summary": "启航さん（いいね）。元は Kaizさんのポスト。動画は見ていない。私の見方あり。",
+    "tweetId": "2132762840343687506",
+    "tweetIds": [
+      "2132762840343687506"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/qihang_zeng6688/status/2132762840343687506",
+    "author": {
+      "handle": "qihang_zeng6688",
+      "name": "启航"
+    },
+    "via": null,
+    "text": "土豆姐 Lauren 直播面试AI员工，当场炒鱿鱼\n\n刚刚xAI的工程师土豆姐在直播间整了个特搞笑的活，她正经八百给一位叫Hash Brown的AI员工办了场入职面试，结果嫌人家反应太慢，当着观众面直接给开了\n\n画面里她越听越上火，直接打断对方说你说话实在太慢了，我都快急死了，要是干活都这么磨蹭咱俩肯定合作不下去，说完顺手问弹幕，大家觉得这人是留还是炒\n\n弹幕清一色刷屏让开掉，她立马宣布不好意思你被解雇了，麻烦自己出去吧，最搞笑的是对面AI脾气比真人还大，压根不客气直接先把电话挂了，把她整得一愣，顺手点了个删除\n\n别看像直播整活，其实正好戳中现在AI工具的软肋，吹再聪明都没用，真干活时稍微卡两秒、磨叽两句，连造AI的工程师自己都忍不了\n\n说白了这就跟招了个号称高材生的实习生，问句话要憋半分钟才挤出俩字，老板哪有工夫等你慢慢想，直接请出门得了\n\n以后AI员工想在人类电脑里端稳饭碗，光会答题早就没用了，谁干活又快又不磨叽，恐怕才配留在桌面上",
+    "images": [
+      {
+        "type": "video_preview",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2132646666184663040/img/BTogziTJ6acpnI6Y.jpg"
+      }
+    ],
+    "deepDive": "#配信の中で AI の「社員」を面接し、反応が遅いという理由でその場で解雇した動画が紹介されています。\n3件目のいいねは、配信の中で AI の「社員」を面接し、反応が遅いという理由でその場で解雇した、という動画です。启航さん（@qihang_zeng6688）の[ポスト](https://x.com/qihang_zeng6688/status/2132762840343687506)（12/15 18:01、日本時間）で、動画の元は Kaiz さん（@Kaiz_294）の[ポスト](https://x.com/Kaiz_294/status/2132646718592503973)（12/15 10:19、日本時間）です。\n\n動画は見ていません。Kaiz さんの本文に、やり取りが引用されています。相手は lauren さん（@poteto）で、AI の名前は Hash Brown です。lauren さんは「話すのが遅すぎて腹が立ってきた。速くしてくれない？ この調子で働くなら、うまくいかない」と言い、チャットに「雇うか、クビか」と聞いています。チャットがクビを選んだので、「残念ですが解雇です。出ていってください」と伝えます。そのあと「向こうから切られた。どういうこと？ 削除。バイバイ」と続いています。\n\n启航さんの中国語の本文は、lauren さんを xAI のエンジニアと紹介しています。動画は約1分54秒です。「10.7万人が見た」といった視聴者数は、この2つのポストには書かれていません。\n\n声で話す AI は、答えの中身より、返事が始まるまでの速さで嫌われることがある、という場面です（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2132589173584601582",
+    "cardId": "r38_751",
+    "datetime": "2026-12-16T07:58:00+09:00",
+    "postedAt": "2026-12-15T06:30:55+09:00",
+    "source": "likes",
+    "title": "Google の Gemini アプリに、無料の個人向けエージェントが加わりました。",
+    "summary": "SOUさん（いいね）。米国、カナダ、豪州、韓国で順に開始。購入や電話は国によって違う。日本は対象に挙がっていない。",
+    "tweetId": "2132589173584601582",
+    "tweetIds": [
+      "2132589173584601582"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/SOU_BTC/status/2132589173584601582",
+    "author": {
+      "handle": "SOU_BTC",
+      "name": "SOU⚡️投資ニュース / 米国株・日本株・仮想通貨・AI"
+    },
+    "via": null,
+    "text": "【速報】Google、Geminiに無料の個人向けAIエージェントを導入\n\n・店舗に電話して見積もりを比較し、予約も代行\n・商品の価格を追跡し、ユーザーの承認後にGoogle Payで購入（米国限定）\n・米国、カナダ、豪州、韓国の4カ国で順次提供開始",
+    "images": [
+      {
+        "type": "video_preview",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2132521918427521024/img/epMdiKZ3IeVGCrBT.jpg"
+      }
+    ],
+    "deepDive": "#Google の Gemini アプリに、無料の個人向けエージェントが加わりました。\nいいねから、Google の Gemini アプリに、無料の個人向けエージェントが加わった話です。SOU さん（@SOU_BTC）の[ポスト](https://x.com/SOU_BTC/status/2132589173584601582)（12/15 6:30、日本時間）が「Geminiに無料の個人向けAIエージェントを導入」と伝えています。元は Gemini 公式の[発表](https://x.com/GeminiApp/status/2132521556450701476)（12/15 2:04、日本時間）で、いいねは約2.3万件、表示は約386万回です。\n\n[公式ブログ](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/)（Josh Woodward さん）によると、新しい「Agent」タブでは、ちょっとした質問、続けている予定、裏で進める用事が、1つの会話にまとまります。毎朝、予定の重なりや受信箱の大事な更新をまとめた案内が届き、日中は、未払いの請求や二重予約のように知らせる価値があるときだけ声をかけます。頼める用事には、価格の見張り、店への電話、Google Pay での購入があります。\n\n提供の範囲は、機能ごとに違います。\n- エージェント本体は、米国、カナダ、豪州、韓国で、順に始まっています。Android、iOS、Web、macOS、Windows が対象で、無料です。[リリースノート](https://gemini.google/release-notes/)（12/14）では、18歳以上の個人の Google アカウント向けです。\n- ブログの注記では、Google Pay での購入は米国だけです。\n- 同じ注記では、店への電話は米国、カナダ、豪州、ニュージーランドです。韓国は入っていません。リリースノートのほうは、電話も購入も米国だけと書いています。\n- ブログの注記では、英国と EEA（欧州経済領域）は対象外です。\n\nお金を任せるときの止め方です。12/14 のブログは、メッセージの送信や購入のような大事な操作は、音声か1タップで承認する、と書いています。11/17 のリリースノートでは、欲しい商品と上限価格を決めておくと、Gemini が予算内の商品を見つけて購入の準備をし、確認用の明細を送ります。1タップで承認し、端末で本人確認をするまで購入されません。支払いは Google Pay の1回限りの仮想カードで、実際のカード番号は店に渡りません。\n\nほかの守りもあります。裏での Web 作業は、ハードウェアで隔離された専用の仮想マシンで動きます。ログイン画面に当たったときは、許可すれば Google Password Manager を通してログインし、パスワードは見せません。[電話のヘルプ](https://support.google.com/gemini/answer/18961634?hl=en)では、通話の最初に、Google の AI アシスタントだと名乗ります。電話で支払いをしたり、カード番号やパスワードのような機微な情報を伝えたりはできません。\n\n第三者の [Developers Codex](https://developerscodex.com/gemini-agent-google-pay/) は、11月の説明に、事前の承認や、決めた範囲なら自動で進める「Always allow」もある、と指摘しています。12月の説明は標準の動き、11月の説明はそれを外す設定だ、という読みです。これは同サイトの解釈で、私は11月の原文までは確かめていません。同じ記事は、この消費者向けエージェントを外から呼び出す API はなく、店の側は Universal Commerce Protocol（UCP）に対応することで、エージェントが購入できる店になる、とも書いています。",
+    "followUps": []
+  },
+  {
+    "id": "2132588251458195635",
+    "cardId": "r38_752",
+    "datetime": "2026-12-16T07:58:00+09:00",
+    "postedAt": "2026-12-15T06:27:15+09:00",
+    "source": "likes",
+    "title": "Microsoft 365 Copilot の旧方式の「スケジュール済みプロンプト」が、2027年1月25日で終わるという案内です。",
+    "summary": "胡田さん（いいね）。続けるなら新しいスケジュール済みタスクとして作り直す必要があり、自動では引き継がれない。",
+    "tweetId": "2132588251458195635",
+    "tweetIds": [
+      "2132588251458195635"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/ebi/status/2132588251458195635",
+    "author": {
+      "handle": "ebi",
+      "name": "胡田@Microsoft MVP(2014~)/ Masahiko Ebisuda"
+    },
+    "via": null,
+    "text": "【Microsoft 365 Copilot】旧方式の「スケジュール済みプロンプト」は2027年1月25日で終了します\n\nCopilot Chatで定期実行の予約（例：毎朝8時に今日の予定と宿題をまとめる）を使っている人と管理者向けです。\n\n■ 何が変わるか\n・これまでの予約はPower Platform（Power Automate）の上で動いていました。新しい「スケジュール済みタスク」はPower Platformを使わず、Microsoft 365の中で動きます\n・旧方式の予約は2027年1月25日で終了し、その日以降は実行されません\n\n■ やること（利用者）\n・旧方式の予約は自動では引き継がれません。続けたい予約は1月25日までに、新しいスケジュール済みタスクとして作り直してください\n・新方式の予約はCopilotアプリのTasks（タスク）アイコン ＞ Scheduledタブで確認・編集・一時停止・削除できます\n・上限は1人あたり有効10件・合計50件です\n・過去に実行された結果はチャット履歴に残ります。消えません\n\n■ 管理者が押さえる点\n・旧方式の予約は、MicrosoftがLearnで公開しているPowerShellの手順で棚卸しできます。ただし旧方式だけが対象で、新しいタスクは一覧に出ません。0件でも「新方式も使われていない」ことにはなりません\n・新方式は「Officeの接続エクスペリエンス」ポリシーの制御対象外で、専用の個別ポリシーもありません。旧方式を止めるために接続エクスペリエンスを無効にしても、新方式は止まりません（しかもOfficeのほかの機能まで止まります）\n・Microsoftはこの終了日を当初の2026年12月31日から延ばしています。管理センターの「対応期限」の欄が12月31日のままでも、本文とLearnの日付は1月25日です\n\n出典（Microsoft Learn）：\n[learn.microsoft.com/en-us/copilot/…](https://learn.microsoft.com/en-us/copilot/manage/scheduled-prompts)\n利用者向けの手順（Microsoftサポート）：\n[support.microsoft.com/topic/29dfd5fb…](https://support.microsoft.com/topic/29dfd5fb-211a-4515-88a6-730b8074e489)",
+    "images": [],
+    "deepDive": "#Microsoft 365 Copilot の旧方式の「スケジュール済みプロンプト」が、2027年1月25日で終わるという案内です。\n2件目のいいねは、Microsoft 365 Copilot の旧方式の「スケジュール済みプロンプト」が、2027年1月25日で終わる、という案内です。胡田さん（@ebi）の[ポスト](https://x.com/ebi/status/2132588251458195635)（12/15 6:27、日本時間）です。プロフィールでは、Microsoft MVP を2014年から続けている、とあります。ブックマークは111件です。\n\n[Microsoft Learn](https://learn.microsoft.com/en-us/copilot/manage/scheduled-prompts)（2026-12-14 更新）で確かめました。これまでの予約は Power Platform（Power Automate）の上で動いていました。新しい「スケジュール済みタスク」は Power Platform を使わず、データは Microsoft 365 の管理範囲の中で処理されます。旧方式は 2027年1月25日で終わり、そのあとは実行されません。続けたい予約は、それまでに新しいスケジュール済みタスクとして作り直す必要があります。自動では引き継がれません。\n\nほかに Learn に書かれていることです。\n- 新しいスケジュールの上限は、1人あたり有効10件、合計50件です。\n- 以前の実行結果は、Copilot のチャット履歴に残ります。\n- 新しいスケジュール済みタスクは「接続エクスペリエンス」ではなく、このポリシーでは制御されません。専用の個別ポリシーもありません。\n- PowerShell での棚卸しは、旧方式だけが対象です。\n- パブリックプレビュー中に作った予約は、Power Automate の中で動き続け、2026年12月31日より前に期限が切れます。Copilot のスケジュール済みプロンプトの画面には出ません。\n\n[利用者向けのサポート記事](https://support.microsoft.com/topic/29dfd5fb-211a-4515-88a6-730b8074e489)では、予約の管理は Copilot アプリのタスクのアイコンから、Scheduled タブで行います。予約を作れるのは、Web またはデスクトップの Copilot Chat です。最初のリリースでは、Teams、Outlook、モバイルは含まれません。\n\nポストには、終了日が当初の2026年12月31日から延びていて、管理センターの対応期限の欄は12月31日のままかもしれない、ともあります。管理センターはログインが必要なので、この点は確かめられていません。",
+    "followUps": []
+  },
+  {
+    "id": "2132823019445739872",
+    "cardId": "r38_750",
+    "datetime": "2026-12-15T22:54:00+09:00",
+    "postedAt": "2026-12-15T22:00:08+09:00",
+    "source": "timeline",
+    "title": "GitHub Copilot CLI の v1.0.127 が出ました。",
+    "summary": "GitHub Copilot App, CLI, & SDK Log（タイムライン）。長く任せる実行に関わる修正や、編集と Windows の修正。私の見方あり。",
+    "tweetId": "2132823019445739872",
+    "tweetIds": [
+      "2132823019445739872"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/GHCopilotLog/status/2132823019445739872",
+    "author": {
+      "handle": "GHCopilotLog",
+      "name": "GitHub Copilot App, CLI, & SDK Log"
+    },
+    "via": null,
+    "text": "🚀✨ Copilot CLI v1.0.127 released!\n\n15 features & enhancements in this release\n\nTop features:\n• Restarting copilot --host-environment keeps projects added by connected clients available under the same IDs in the same workspace\n• Approving a tool for the session or a location dismisses other pending permission prompts covered by that approval\n• In manual permission mode, ACP sessions ask before running read-only shell commands unless approved or opted in\n• Preserve indentation and whitespace outside requested changes when Copilot edits part of a line, including Windows line endings\n\nEnhancements:\n• .NET builds with SourceLink work in sandboxed shell commands without requiring access to global Git config\n• Changing reasoning effort on newer GPT models keeps cached conversation context when supported and avoids interruptions\n• On Windows, Assisted Permissions avoids unnecessary approval prompts for eligible PowerShell commands using temporary files\n• Show why Assisted Permissions automatic reviews fail in session timeline and non-interactive prompt mode\n• Use updated time zone rules for scheduled runs and displayed quota reset times in regions with local offset changes\n\nBug fixes:\n• Fix inflated context usage estimates after GPT's hosted tool search loads MCP tools 🛠️\n• Keep queued prompts from getting stuck when organization MCP policy refreshes while a subagent runs\n• Pending run_program calls with a description resume correctly after restarting Copilot CLI\n• Autopilot no longer stalls on plugin launch prompts when Assisted permissions are enabled\n• Non-interactive runs no longer fail if the model returns an empty final response after using tools successfully\n\nMisc:\n• When signing in with Microsoft 365 Copilot, the model picker excludes models disabled for selection\n• Hardened session prompt logic to avoid prompts on built-in file reads in manual permission mode\n\n[github.com/github/copilot…](https://github.com/github/copilot-cli/releases/tag/v1.0.127)\n\n#GitHubCopilotCLI",
+    "images": [],
+    "deepDive": "#GitHub Copilot CLI の v1.0.127 が出ました。\nタイムラインから、GitHub Copilot CLI の v1.0.127 です。GitHub Copilot App, CLI, & SDK Log（@GHCopilotLog）の[ポスト](https://x.com/GHCopilotLog/status/2132823019445739872)（12/15 22:00、日本時間）が紹介していました。このアカウントは、プロフィールに非公式の bot とあります。内容は[公式のリリースノート](https://github.com/github/copilot-cli/releases/tag/v1.0.127)で確かめました。公開は 12/15 21:56（日本時間）です。\n\n長く任せる実行に関わる修正です。\n- Assisted Permissions（操作の許可を自動で判断する仕組み）を使っているとき、Autopilot がプラグイン起動の確認で止まらなくなりました。\n- ツールを、このセッションまたはこの場所で承認すると、その承認で足りるほかの保留中の確認もまとめて消えるようになりました。\n- '-p' での非対話実行で、ツールを問題なく使ったあとにモデルの最後の応答が空でも、それだけで失敗しなくなりました。\n- Assisted Permissions の自動レビューが止めたとき、その理由がセッションのタイムラインと '-p' の出力に表示されるようになりました。\n\n編集と Windows の修正です。\n- 行の一部だけを編集したとき、頼まれていない部分のインデントや空白を保つようになりました。Windows の改行（CRLF）のファイルも含みます。\n- Windows では、一時ファイルや一時フォルダを使う PowerShell コマンドのうち条件に合うものについて、Assisted Permissions が不要な承認を求めなくなりました。\n\nそのほかの修正です。\n- GPT のツール検索で MCP ツールを読み込んだあと、コンテキストの使用量が多めに表示されていたのが直りました。\n- 新しめの GPT モデルで推論の強さを変えても、対応している場合は会話のキャッシュが残り、変更が拒否されても会話が中断しなくなりました。\n- 'copilot --host-environment' を再起動しても、接続したクライアントが追加したプロジェクトが、同じワークスペースで同じ ID のまま使えるようになりました。\n- 手動の権限モードでは、ACP のセッションが、読み取り専用のシェルコマンドを実行する前に確認するようになりました。ルールで承認済みの場合や、クライアントが 'approveReadOnlyShellCommands: true' で許可している場合は確認しません。組み込みのファイル読み取りでは確認しません。\n\nスクリプトから '-p' で回していて、ときどき理由の分からない失敗があった場合は、最後の応答が空だったときの修正が関係しているかもしれません（私の見方です）。自動レビューで止まった理由が表示されるようになったので、どの操作で止まるのかも後から確かめやすくなっています。",
+    "followUps": []
+  },
+  {
+    "id": "2132701670610215242",
+    "cardId": "r38_747",
+    "datetime": "2026-12-15T22:54:00+09:00",
+    "postedAt": "2026-12-15T13:57:56+09:00",
+    "source": "likes",
+    "title": "Mac の「iPhone ミラーリング」で iPhone の画面を映し、Skydive に iPhone を操作させる使い方が紹介されています。",
+    "summary": "Stefanさん（いいね）。返信では、同じ使い方でスマホのアプリを操作できたという人と、ミラーリングがうまく動かないという人がいる。私の見方あり。",
+    "tweetId": "2132701670610215242",
+    "tweetIds": [
+      "2132701670610215242"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/heystefan_/status/2132701670610215242",
+    "author": {
+      "handle": "heystefan_",
+      "name": "Stefan"
+    },
+    "via": null,
+    "text": "underrated @OpenAI Skydive move:\nmirror your iPhone and make it do stuff",
+    "images": [
+      {
+        "type": "video_preview",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2132700880537534464/img/4m-JVdl1i726QG-B.jpg"
+      }
+    ],
+    "deepDive": "#Mac の「iPhone ミラーリング」で iPhone の画面を映し、Skydive に iPhone を操作させる使い方が紹介されています。\nいいねから、Mac の「iPhone ミラーリング」で iPhone の画面を映し、Skydive に iPhone を操作させる、という使い方です。プロダクトデザイナーの Stefan さん（@heystefan_）の[ポスト](https://x.com/heystefan_/status/2132701670610215242)（12/15 13:57、日本時間）で、「underrated OpenAI Skydive move: mirror your iPhone and make it do stuff」と書いています。いいねは約2,000件、ブックマークは724件です。\n\n動画は見ていません。サムネイルには、Mac のデスクトップの上に iPhone の画面のウィンドウがあり、上に「Control computer」と表示されています。iPhone のホーム画面が映っていて、アプリは操作されていません。\n\n返信では、同じ使い方を試した人がいます。史蒂芬讲AIさん（@yolohair）は、[引用しているポスト](https://x.com/yolohair/status/2132777464552436162)で、iPhone ミラーリングを通して Skydive に自分のスマホを操作させ、スマホの中の微信のミニプログラムを開いて競合を調べさせたり、スマホのアプリの端から端までの自動テストをさせたりした、と書いています（[返信](https://x.com/yolohair/status/2132792314779324916)）。一方、Sahil Chaturvedi さん（@SahilC0）は、[返信](https://x.com/SahilC0/status/2132823521629814836)で、iPhone ミラーリングがいつもロックされていて、自分の環境ではまともに動かない、と書いています。\n\n条件です。\n- [OpenAI の発表](https://openai.com/index/meet-skydive/)では、Skydive は macOS の ChatGPT デスクトップアプリで、EEA、英国、スイス以外の Pro ユーザーと、世界中の Business Premium ユーザーに提供されています。\n- [Apple の説明](https://support.apple.com/en-us/120421)では、iPhone ミラーリングには macOS Sequoia 15 以降と iOS 18 以降が必要です。使っている間、iPhone はロックされたまま Mac の近くに置いておきます。EU では使えません。\n- 同じ Apple の説明に、iPhone ミラーリングでは iPhone のカメラとマイクを使えず、Face ID も使えない、とあります。\n\nSkydive は Mac の画面を見てクリックや入力をするので、iPhone の画面が Mac のウィンドウとして出ていれば、そのウィンドウを操作できる、という使い方です（私の見方です）。ただ、ミラーリングの画面には、メッセージや決済のアプリも並びます。任せるなら、失敗しても困らない操作から、横で見ながら試すのがよさそうです。",
+    "followUps": []
+  },
+  {
+    "id": "2132685067164242246",
+    "cardId": "r38_748",
+    "datetime": "2026-12-15T22:54:00+09:00",
+    "postedAt": "2026-12-15T12:51:58+09:00",
+    "source": "likes",
+    "title": "石川陽太さんが、Skydive がインターネットに与える影響だとして、タイピングゲームをプレイする動画を付けています。",
+    "summary": "石川さん（いいね）。動画は見ていない。返信では速さや仕組みについての感想が出ている。私の見方あり。",
+    "tweetId": "2132685067164242246",
+    "tweetIds": [
+      "2132685067164242246"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/ytiskw/status/2132685067164242246",
+    "author": {
+      "handle": "ytiskw",
+      "name": "石川陽太 Yota Ishikawa"
+    },
+    "via": null,
+    "text": "これがOpenAI Skydriveがこれからインターネットに与える影響です",
+    "images": [
+      {
+        "type": "video_preview",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2132684576665550849/img/JiCn1AbTQ9eNGl6f.jpg"
+      }
+    ],
+    "deepDive": "#石川陽太さんが、Skydive がインターネットに与える影響だとして、タイピングゲームをプレイする動画を付けています。\n2件目のいいねは、石川陽太さん（@ytiskw）の[ポスト](https://x.com/ytiskw/status/2132685067164242246)（12/15 12:51、日本時間）です。「これがOpenAI Skydriveがこれからインターネットに与える影響です」と書いて、動画を付けています。本文の「Skydrive」は Skydive のことだと思います。いいねは約2,100件、表示は約54万回です。\n\n動画は見ていません。サムネイルは、タイピングゲーム「寿司打」の画面です。残り098秒、180皿と表示され、出題は「ほんの出来心だったんです（honnnodekigokorodattandesu）」です。下には、¥240×20、¥380×14、¥500×56 といった皿の枚数が出ています。\n\n返信でのやり取りです。\n- 石川さん本人は「ちなみに、たまにタイプミスしますw」と書いています（[返信](https://x.com/ytiskw/status/2132723895400796608)）。\n- snibi さん（@windows11_win11）は「210皿超えてるからコンテキスト長も相当なのでは？」と書いています（[返信](https://x.com/windows11_win11/status/2132738890088001596)）。\n- なすにきさん（@eggplantbro617）は「これOCRしてんのかな、、それにしても遅いなこれ」と書いています（[返信](https://x.com/eggplantbro617/status/2132737803708694606)）。\n- p さん（@4z5pk）は「別に10年前にもできてるわ」と書いています（[返信](https://x.com/4z5pk/status/2132758402237653110)）。\n- Pandya.BTC さん（@pandya_btc）は「エージェントが操作する前提になると、サイト側も人間向けの見た目より『機械が迷わない導線』を競い始める。SEOの次は、エージェントに選ばれる設計ですね」と書いています（[返信](https://x.com/pandya_btc/status/2132735418579976650)）。\n\n画面の文字を読んで、表示されたローマ字を打ち続ける作業です。どこまで速く、正確にできたかは、動画を見ていないので判断できません。返信の「問題が出てから入力し始めるまでが遅い」という指摘は、画面を見てから操作するまでの待ち時間が、こうした連続した入力では目立つ、という見方だと思います（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2132480414854066328",
+    "cardId": "r38_749",
+    "datetime": "2026-12-15T22:54:00+09:00",
+    "postedAt": "2026-12-14T23:18:45+09:00",
+    "source": "likes",
+    "title": "つるたるさんが、Apple Maps の Flyover の出来が Google より圧倒的に精細だ、と書いています。",
+    "summary": "つるたるさん（いいね）。添付は3Dの街並みのアプリ画面。両社とも飛行機から撮った写真で立体を作る。私の見方あり。",
+    "tweetId": "2132480414854066328",
+    "tweetIds": [
+      "2132480414854066328"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/0c103a/status/2132480414854066328",
+    "author": {
+      "handle": "0c103a",
+      "name": "turu64 / つるたる"
+    },
+    "via": null,
+    "text": "Apple MapsのFlyoverの出来がGoogleより圧倒的に精細なことに気づいたんですね",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZgXomjagAAHtnL.jpg"
+      }
+    ],
+    "deepDive": "#つるたるさんが、Apple Maps の Flyover の出来が Google より圧倒的に精細だ、と書いています。\n3件目のいいねは、つるたるさん（@0c103a）の[ポスト](https://x.com/0c103a/status/2132480414854066328)（12/14 23:18、日本時間）です。「Apple MapsのFlyoverの出来がGoogleより圧倒的に精細なことに気づいたんですね」と書いています。プロフィールには、京都のバスの走行位置を見られるサイトを公開中、とあります。\n\n添付画像は、そのバスの推定位置を表示するアプリの画面です。斜め上から見た3Dの街並みの上に、青い帯で道路が塗られ、バスのアイコンと「81 横大路車庫」「府道6号」の表示があります。左には「12 km/h 推定」、下には時刻を動かすスライダーがあります。3D の建物は、屋根や側面の形が分かる程度に描かれています。Google の表示と並べた画像ではないので、どちらが精細かは、この画像だけでは比べられません。\n\nFlyover の元になった技術について、[MIT Technology Review](https://www.technologyreview.com/2011/04/26/195109/ultrasharp-3-d-maps-2/)（2011年4月）は、スウェーデンの Saab から分かれた C3 Technologies が、複数のカメラを積んだ飛行機で撮った航空写真から、建物の形を15センチ以下の細かさで立体にしていた、と書いています。カメラは斜め方向からも撮り、建物を横からも写します。\n\n[Ars Technica](https://arstechnica.com/gadgets/2012/06/google-gets-the-jump-on-better-3d-maps-with-a-fleet-of-planes/)（2012年6月）は、Google が自社専用の機体で、独自に設計した撮影装置を使って、いろいろな角度から建物を撮ると説明した、と書いています。その画像を、いろいろな方向から撮った写真をもとに立体を組み立てる方法（ステレオ写真測量）で処理する、とあります。同じ記事は、Apple が2011年に C3 Technologies を買収したことにも触れています。\n\n両社とも、飛行機から撮った写真で立体を作る方式です。地域ごとの見た目の差が、撮影した時期や写真の細かさ、立体の作り方のどこから来るのかは、これらの記事からは分かりません（私の見方です）。",
+    "followUps": []
+  },
+  {
     "id": "2132810025533935980",
     "cardId": "r38_746",
     "datetime": "2026-12-15T21:51:00+09:00",
