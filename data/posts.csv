@@ -1,4 +1,65 @@
 id,datetime,source,author,url,text,summary
+2133336120599666705,2026-12-17T08:46:00+09:00,timeline,gorilla0513,https://x.com/gorilla0513/status/2133336120599666705,"Cloudflareが各ベンダーのOIDCに対応したのか
+便利そう
+
+[developers.cloudflare.com/changelog/post…](https://developers.cloudflare.com/changelog/post/2026-12-16-federated-credential-bindings/)",ゴリラさん（タイムライン）。federated_credentials バインディング。AWS、Google Cloud、Anthropic、OpenAI に対応。
+2133275978743087178,2026-12-17T07:52:00+09:00,timeline,ClaudeDevs,https://x.com/ClaudeDevs/status/2133275978743087178,"The Anthropic Rust SDK is now in public beta 🦀
+
+ Use the full Messages API and Claude Managed Agents from Rust.
+
+ To install: 'cargo add anthropic'",ClaudeDevs（タイムライン）。Messages API と Claude Managed Agents を Rust から使える。Apache 2.0。
+2133260745257234890,2026-12-17T07:52:00+09:00,timeline,ClaudeDevs,https://x.com/ClaudeDevs/status/2133260745257234890,"OpenTelemetry tracing is now generally available on the Claude Platform, including Claude Platform on AWS and Claude Models on Google Cloud (Anthropic Managed).
+
+Send traces from the Messages API, Claude Managed Agents, and Claude Code to monitoring tools you already use and love.
+
+Docs: [platform.claude.com/docs/en/manage…](https://platform.claude.com/docs/en/manage-claude/opentelemetry)",ClaudeDevs（タイムライン）。Messages API、Claude Managed Agents、Claude Code のトレースを監視ツールへ送れる。
+2133231054593167371,2026-12-17T07:52:00+09:00,timeline,GoogleDeepMind,https://x.com/GoogleDeepMind/status/2133231054593167371,"Gemini Titanium is our frontier cybersecurity model built to outpace automated attacks.
+
+It achieves state-of-the-art performance across external benchmarks – including CWE-Bench v2 for patching code vulnerabilities and WebExploitBench v1.2 for penetration testing.",Google DeepMind（タイムライン）。一般公開はせず、審査を通った相手に限って使わせる。数字は Google 側の評価。
+2133189185603244059,2026-12-16T22:57:00+09:00,timeline,GHCopilotLog,https://x.com/GHCopilotLog/status/2133189185603244059,"🚀✨ Copilot CLI v1.0.128 released!
+
+17 features & enhancements in this release
+
+Top features:
+• Add Agent Plugins 1.1 support: portable hooks, skills, MCP profiles, and extensions 🛠️
+• Attach WAV, MP3, M4A, WebM, and Ogg recordings to prompts with GPT-6.3 Astra 🎵
+• Organizations can configure CLI sessions to prefer a user’s saved model over the org default
+• Switch automatically to an available Copilot model when current model is retired or disabled
+
+Enhancements:
+• Wait until active ! shell commands finish before responding to background task completions
+• Avoid second approval prompt for eligible shell commands accessing paths outside workspace
+• Copilot CLI saves and votes on memories even with redacted memory scopes or vote directions
+• Prevent repeated automatic context compaction when it does not free space, skip when history is low
+• Stop recurring schedules after 8 consecutive access denials or invalid requests, with warning ⚠️
+• Remote CLI sessions follow host’s approval and plugin policies instead of local machine’s
+• Copilot enters alternate screen promptly after device policy settings load in terminal hosts
+• PowerShell commands start faster on Windows 🐚
+• Assisted shell approval prompts summarize long or compound commands before user approval
+• Assisted Permissions prompts less often for eligible read-only PowerShell and Git commands
+• /model picker shows loading state and allows retry if model loading fails
+
+Bug fixes:
+• Improve pasting of non-PNG images from clipboard including Windows bitmaps
+• Terminal hosts waiting for alternate-screen entry now properly handle process exit
+• Copilot-launched PowerShell 7.6+ shells no longer support debugger attachment via default pipe
+• Removed redundant approval prompt for shell commands in Assisted Permissions
+
+Misc:
+• Replace RUNNER_LOG_LEVEL constants with standardized RunnerLogLevel values
+
+[github.com/github/copilot…](https://github.com/github/copilot-cli/releases/tag/v1.0.128)
+
+#GitHubCopilotCLI","GitHub Copilot App, CLI, & SDK Log（タイムライン）。Agent Plugins 1.1 に対応。長く動かすときの変更や、承認まわりの変更もある。"
+2133136841427829234,2026-12-16T22:57:00+09:00,timeline,peaks2314,https://x.com/peaks2314/status/2133136841427829234,"Redisを使っている人は、自動アップグレードを止めてください。
+
+12月14日、Redis技術者2人のGitHubアカウントが乗っ取られ、RediSearchやRedisJSONなど9リポジトリに、CIの秘密情報を全部吐き出すワークフローが仕込まれました。
+
+露出した可能性があるのはAWSキー、GitHub App秘密鍵、[crates.io](http://crates.io)トークン、AI APIキーです。
+
+悪性リリースは見つかっておらず、Redis公式の確認もまだです。12月14日より前の版に固定するのが安全です。
+[aikido.dev/blog/redis-git…](https://www.aikido.dev/blog/redis-github-accounts-compromised)",AI Heartland（タイムライン）。元は Aikido の記事。自動アップグレードを止め、12/14 より前の版に固定するよう勧めている。
+2133040140008431692,2026-12-16T22:57:00+09:00,likes,Majin_AppSheet,https://x.com/Majin_AppSheet/status/2133040140008431692,Gemini Agent 降臨。,まじんさん（いいね）。公式ブログでは日本向けの開始は書かれていない。返信から、Workspace の Team プランで先に出ている可能性が読める（私の推測です）。
 2133171397358764113,2026-12-16T21:48:00+09:00,likes,gihyojp,https://x.com/gihyojp/status/2133171397358764113,ニュース「GitHub、AIエージェントと開発計画を練る共有ノートブック「Noodles」のテクニカルプレビューを招待制で開始」公開 [gihyo.jp/article/2026/1…](https://gihyo.jp/article/2026/12/github-noodles-technical-preview),gihyo.jp（いいね）。決定事項を理由とともに残せる。使えるのは招待された人だけ。
 2133163613493850342,2026-12-16T20:47:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2133163613493850342,"マジで草。コマンドを1つ実行するのに、計画書と事後報告書が要る。
 しかも、このルールを作ったのはClaude自身。

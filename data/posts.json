@@ -1,5 +1,199 @@
 [
   {
+    "id": "2133336120599666705",
+    "cardId": "r38_786",
+    "datetime": "2026-12-17T08:46:00+09:00",
+    "postedAt": "2026-12-17T07:59:01+09:00",
+    "source": "timeline",
+    "title": "Cloudflare Workers が、外部 API のトークンを Worker のコードに見せずに認証する仕組みをベータで出しました。",
+    "summary": "ゴリラさん（タイムライン）。federated_credentials バインディング。AWS、Google Cloud、Anthropic、OpenAI に対応。",
+    "tweetId": "2133336120599666705",
+    "tweetIds": [
+      "2133336120599666705"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/gorilla0513/status/2133336120599666705",
+    "author": {
+      "handle": "gorilla0513",
+      "name": "ゴリラ - 時代はDGX Sparkです"
+    },
+    "via": null,
+    "text": "Cloudflareが各ベンダーのOIDCに対応したのか\n便利そう\n\n[developers.cloudflare.com/changelog/post…](https://developers.cloudflare.com/changelog/post/2026-12-16-federated-credential-bindings/)",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZsh3oha4AADQ58.png"
+      }
+    ],
+    "deepDive": "#Cloudflare Workers が、外部 API のトークンを Worker のコードに見せずに認証する仕組みをベータで出しました。\nタイムラインから、Cloudflare Workers が、外部 API のトークンを Worker のコードに見せずに認証する仕組みをベータで出した、という話です。ゴリラさん（@gorilla0513）の[投稿](https://x.com/gorilla0513/status/2133336120599666705)（12/17 07:59、日本時間）は、「Cloudflareが各ベンダーのOIDCに対応したのか 便利そう」と書いて、[公式の変更履歴](https://developers.cloudflare.com/changelog/post/2026-12-16-federated-credential-bindings/)（December 16, 2026）を紹介しています。\n\n追加されたのは 'federated_credentials' バインディングです。対応先は AWS、Google Cloud、Anthropic、OpenAI です。それ以外で OpenID Connect のワークロードアイデンティティに対応したサービス向けには、別の 'oidc_tokens' バインディングがあります。長期の API キーを置かずに済み、OIDC の JWT も、交換した短期のトークンも、Worker のコードには渡りません。\n\nこれまでの OIDC でも、固定の秘密情報は不要でした。ただ、JWT や一時的なクラウドの認証情報はアプリのメモリに載るので、ログへの書き出しミス、SSRF、乗っ取られた依存パッケージで持ち出される余地が残っていた、と Cloudflare は説明しています。今回は、Worker に渡るのがトークンの文字列ではなく、'env' 上の 'fetch()' です。Worker が 'env.<BINDING>.fetch(request)' を呼ぶと、Worker の外側で次の処理をします。\n- Cloudflare が管理する鍵で、短期の OIDC JWT に署名します。\n- キャッシュになければ、その JWT をプロバイダーのトークン発行先で一時的な認証情報と交換します。\n- その認証情報は、Worker の外にある隔離されたランタイムのメモリにだけ置きます。\n- 送り先はプロバイダーごとに許可したホストに限り、AWS STS や Google Cloud IAM Credentials のように、認証情報を新しく発行できる先へのアクセスは止めます。\n- 認証を付けたリクエストをプロバイダーへ送り、応答を Worker に返します。\n\n発行元の URL も分けています。'federated_credentials' は 'https://oidc.cloudflare.com/accounts/<ACCOUNT_ID>/federated'、'oidc_tokens' の 'getToken()' は '/federated' のない URL です。クラウド側のロールが '/federated' の発行元だけを信頼していれば、Worker をデプロイできる人でも、'oidc_tokens' を足して 'getToken()' を呼び、認証情報を取り出すことはできない、と書かれています。\n\n設定は 'cloudflare.config.ts'、または Wrangler の設定ファイルの 'federated_credentials' に書きます。呼び出しは 'fetch()' でも、公式 SDK でもできます。Anthropic と OpenAI の SDK には、仮のキーと独自の 'fetch' を渡します。例では 'apiKey: \"binding\"' とし、'fetch' の中で 'env.CLAUDE' を呼んでいます。\n\n'oidc_tokens' のほうは、'getToken()' で短期の JWT を発行するので、トークン自体はコードから見えます。同じように取り出せない境界を保つなら、'oidc_tokens' は専用のゲートウェイ Worker に置き、ほかの Worker からは狭い RPC か、送り先を限った Service binding 経由で呼ぶ、という構成が案内されています。",
+    "followUps": []
+  },
+  {
+    "id": "2133275978743087178",
+    "cardId": "r38_785",
+    "datetime": "2026-12-17T07:52:00+09:00",
+    "postedAt": "2026-12-17T04:00:02+09:00",
+    "source": "timeline",
+    "title": "Anthropic の Rust 向け SDK が公開ベータになりました。",
+    "summary": "ClaudeDevs（タイムライン）。Messages API と Claude Managed Agents を Rust から使える。Apache 2.0。",
+    "tweetId": "2133275978743087178",
+    "tweetIds": [
+      "2133275978743087178"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/ClaudeDevs/status/2133275978743087178",
+    "author": {
+      "handle": "ClaudeDevs",
+      "name": "ClaudeDevs"
+    },
+    "via": null,
+    "text": "The Anthropic Rust SDK is now in public beta 🦀\n\n Use the full Messages API and Claude Managed Agents from Rust.\n\n To install: 'cargo add anthropic'",
+    "images": [
+      {
+        "type": "video_preview",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2133261147792936960/img/fmG1RJLkPAKRag3L.jpg"
+      }
+    ],
+    "deepDive": "#Anthropic の Rust 向け SDK が公開ベータになりました。\n関連して、Anthropic の Rust 向け SDK が公開ベータになりました。ClaudeDevs の[投稿](https://x.com/ClaudeDevs/status/2133275978743087178)（12/17 04:00、日本時間）は、「The Anthropic Rust SDK is now in public beta」とし、Messages API と Claude Managed Agents を Rust から使える、導入は 'cargo add anthropic'、と書いています。\n\n[crates.io](https://crates.io/crates/anthropic) の 'anthropic' は、説明が「Anthropic's client library for the Claude API (public beta)」で、リポジトリは [anthropics/anthropic-sdk-rust](https://github.com/anthropics/anthropic-sdk-rust)、ライセンスは Apache 2.0 です。GitHub の最初の公開ベータは v0.1.0（12/17 02:36、日本時間）です。続く v0.2.0（12/17 06:39、日本時間）には破壊的変更があり、ベータのテレメトリ送信先の廃止された項目が外れ、正式提供の API と同じ項目になっています。\n\n同じアカウントは、Messages API を Python から Rust へ移した話の対談動画も出しています（[投稿](https://x.com/ClaudeDevs/status/2133294172589232285)、12/17 05:12、日本時間）。移行そのものは、11/27 に公式記事をもとに詳しくお伝えした内容です。動画は見ていません。",
+    "followUps": []
+  },
+  {
+    "id": "2133260745257234890",
+    "cardId": "r38_784",
+    "datetime": "2026-12-17T07:52:00+09:00",
+    "postedAt": "2026-12-17T02:59:30+09:00",
+    "source": "timeline",
+    "title": "Claude Platform の OpenTelemetry トレースが正式提供になりました。",
+    "summary": "ClaudeDevs（タイムライン）。Messages API、Claude Managed Agents、Claude Code のトレースを監視ツールへ送れる。",
+    "tweetId": "2133260745257234890",
+    "tweetIds": [
+      "2133260745257234890",
+      "2110421732029063352"
+    ],
+    "quoteTweetId": "2110421732029063352",
+    "url": "https://x.com/ClaudeDevs/status/2133260745257234890",
+    "author": {
+      "handle": "ClaudeDevs",
+      "name": "ClaudeDevs"
+    },
+    "via": null,
+    "text": "OpenTelemetry tracing is now generally available on the Claude Platform, including Claude Platform on AWS and Claude Models on Google Cloud (Anthropic Managed).\n\nSend traces from the Messages API, Claude Managed Agents, and Claude Code to monitoring tools you already use and love.\n\nDocs: [platform.claude.com/docs/en/manage…](https://platform.claude.com/docs/en/manage-claude/opentelemetry)",
+    "images": [],
+    "deepDive": "#Claude Platform の OpenTelemetry トレースが正式提供になりました。\nもう1件、Claude Platform の OpenTelemetry トレースが正式提供になりました。ClaudeDevs の[投稿](https://x.com/ClaudeDevs/status/2133260745257234890)（12/17 02:59、日本時間）です。対象は、Claude Platform 本体のほか、AWS 上の Claude Platform と、Google Cloud 上の Claude Models（Anthropic 管理）です。Messages API、Claude Managed Agents、Claude Code のトレースを、すでに使っている監視ツールへ送れます。\n\n[公式記事](https://claude.com/resources/articles/agent-observability-on-the-claude-platform)は 10/14 の公開ベータの記事で、先頭に 12/16 の更新があります。正式提供で加わったのは、Message Batches API のリクエストのトレース、MCP サーバーの中のツール利用まで追えること、エンドユーザーごとのトークン使用量とエラーの追跡です。対応ツールの導入手順は20以上、とあります。\n\n記事では、エージェントにもっと権限を任せる前に、モデルの呼び出し、ツールの利用、MCP サーバーの呼び出しをトレースし、信頼できると分かってから権限を広げる、という考え方が書かれています。トレースの形式は OpenTelemetry の標準です。Grafana Cloud、Honeycomb、Sentry、Splunk では、ログやメトリクスの横に並べて、遅い手順や失敗した手順がどのサービスから来たかを見られます。Arize AI、Braintrust、Datadog、Langfuse、LangSmith、New Relic、PostHog では、本番のトレースを評価に回せる、とあります。標準の OTLP を受け付けるツールなら、ほかでも使えます。",
+    "followUps": []
+  },
+  {
+    "id": "2133231054593167371",
+    "cardId": "r38_783",
+    "datetime": "2026-12-17T07:52:00+09:00",
+    "postedAt": "2026-12-17T01:01:31+09:00",
+    "source": "timeline",
+    "title": "Google DeepMind が、サイバー防御向けモデル「Gemini Titanium」を発表しました。",
+    "summary": "Google DeepMind（タイムライン）。一般公開はせず、審査を通った相手に限って使わせる。数字は Google 側の評価。",
+    "tweetId": "2133231054593167371",
+    "tweetIds": [
+      "2133231054593167371"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/GoogleDeepMind/status/2133231054593167371",
+    "author": {
+      "handle": "GoogleDeepMind",
+      "name": "Google DeepMind"
+    },
+    "via": null,
+    "text": "Gemini Titanium is our frontier cybersecurity model built to outpace automated attacks.\n\nIt achieves state-of-the-art performance across external benchmarks – including CWE-Bench v2 for patching code vulnerabilities and WebExploitBench v1.2 for penetration testing.",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZrBqA-XwAArd3T.png"
+      }
+    ],
+    "deepDive": "#Google DeepMind が、サイバー防御向けモデル「Gemini Titanium」を発表しました。\nタイムラインから、Google DeepMind のサイバー防御向けモデル「Gemini Titanium」です。Google DeepMind の[投稿](https://x.com/GoogleDeepMind/status/2133231054593167371)（12/17 01:01、日本時間）は、脆弱性の修正を測る CWE-Bench v2 と、侵入テストを測る WebExploitBench v1.2 で、外部ベンチマークの最高水準だとしています。いいねは約9,900件、表示は約67万回です。\n\n[公式ブログ](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)（12/16）は、攻撃側がエージェントで攻撃を自動化し始めているので、汎用モデルで安全に出せる範囲を超える防御が要る、と書いています。一般公開はせず、新しい枠「Fairwind Beacon」で、審査を通った重要インフラの事業者、同盟国の政府、許可されたレッドチームやセキュリティ研究の事業者に限って使わせます。既存の Fairwind は、審査済みの企業、アプリのセキュリティ担当や SOC、防御側のベンダー向けで、脆弱性の発見や仕分け、コード監査、修正などを想定しています。\n\n社内や研究者での評価です。\n- Chrome のセキュリティチームは、脆弱性の発見と修正を自動化するエージェント CodeMender で試しました。同じクラスの他のモデルより、確認できた脆弱性が5倍多かったとしています。以前のモデルが見逃した、部品をまたぐ不具合も含み、これまで知られていなかった脆弱性が140件ありました。修正については、比べた他の主要なモデルより質の高いパッチを、97%を超えるケースで出した、とあります。\n- Wiz は、AI の侵入テストツール Red Agent の中で、許可を得た環境を調べました。JavaScript ファイルに埋もれていた未知の経路から、内部プロキシの許可リストを迂回し、認証なしでクラウドに届くところまで、1回の実行の15分でつないだそうです。それ以前のエージェントの作業370時間超では、重大な発見はゼロだった、とあります。\n- Mandiant は、隔離した試験環境で、単独のプログラムをバイト単位で約99.05%再構築した、としています。以前のサイバー向けモデルは1%未満でした。\n- 早期の試験では、5つの研究グループに48時間渡し、インターネット上の重要なシステムで100件を超えるゼロデイが見つかって報告された、とあります。いずれも責任ある開示の手続き中です。\n\n価格は、入力100万トークンあたり6ドル、出力100万トークンあたり30ドルです。数週間のうちに、Fairwind Beacon の相手向けに CodeMender でも使えるようにする予定です。Wiz の Red Agent にも載せる予定で、CodeMender や Red Agent を通じて、Fairwind Beacon の外へも広げることを検討している、と書かれています。",
+    "followUps": []
+  },
+  {
+    "id": "2133189185603244059",
+    "cardId": "r38_781",
+    "datetime": "2026-12-16T22:57:00+09:00",
+    "postedAt": "2026-12-16T22:15:09+09:00",
+    "source": "timeline",
+    "title": "GitHub Copilot CLI の v1.0.128 が出ました。",
+    "summary": "GitHub Copilot App, CLI, & SDK Log（タイムライン）。Agent Plugins 1.1 に対応。長く動かすときの変更や、承認まわりの変更もある。",
+    "tweetId": "2133189185603244059",
+    "tweetIds": [
+      "2133189185603244059"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/GHCopilotLog/status/2133189185603244059",
+    "author": {
+      "handle": "GHCopilotLog",
+      "name": "GitHub Copilot App, CLI, & SDK Log"
+    },
+    "via": null,
+    "text": "🚀✨ Copilot CLI v1.0.128 released!\n\n17 features & enhancements in this release\n\nTop features:\n• Add Agent Plugins 1.1 support: portable hooks, skills, MCP profiles, and extensions 🛠️\n• Attach WAV, MP3, M4A, WebM, and Ogg recordings to prompts with GPT-6.3 Astra 🎵\n• Organizations can configure CLI sessions to prefer a user’s saved model over the org default\n• Switch automatically to an available Copilot model when current model is retired or disabled\n\nEnhancements:\n• Wait until active ! shell commands finish before responding to background task completions\n• Avoid second approval prompt for eligible shell commands accessing paths outside workspace\n• Copilot CLI saves and votes on memories even with redacted memory scopes or vote directions\n• Prevent repeated automatic context compaction when it does not free space, skip when history is low\n• Stop recurring schedules after 8 consecutive access denials or invalid requests, with warning ⚠️\n• Remote CLI sessions follow host’s approval and plugin policies instead of local machine’s\n• Copilot enters alternate screen promptly after device policy settings load in terminal hosts\n• PowerShell commands start faster on Windows 🐚\n• Assisted shell approval prompts summarize long or compound commands before user approval\n• Assisted Permissions prompts less often for eligible read-only PowerShell and Git commands\n• /model picker shows loading state and allows retry if model loading fails\n\nBug fixes:\n• Improve pasting of non-PNG images from clipboard including Windows bitmaps\n• Terminal hosts waiting for alternate-screen entry now properly handle process exit\n• Copilot-launched PowerShell 7.6+ shells no longer support debugger attachment via default pipe\n• Removed redundant approval prompt for shell commands in Assisted Permissions\n\nMisc:\n• Replace RUNNER_LOG_LEVEL constants with standardized RunnerLogLevel values\n\n[github.com/github/copilot…](https://github.com/github/copilot-cli/releases/tag/v1.0.128)\n\n#GitHubCopilotCLI",
+    "images": [],
+    "deepDive": "#GitHub Copilot CLI の v1.0.128 が出ました。\nタイムラインから、GitHub Copilot CLI の v1.0.128 です。GitHub Copilot App, CLI, & SDK Log（@GHCopilotLog）の[投稿](https://x.com/GHCopilotLog/status/2133189185603244059)（12/16 22:15、日本時間）が紹介しています。[公式のリリースノート](https://github.com/github/copilot-cli/releases/tag/v1.0.128)の公開は 12/16 22:07（日本時間）です。\n\n主な変更です。\n- Agent Plugins 1.1 に対応しました。フック、スキル、MCP プロファイル、拡張を、配布できるプラグインとしてまとめる[共通の仕様](https://github.com/agentplugins/agent-plugins-spec/blob/main/spec/1.1.0.md)です。\n- GPT-6.3 Astra を使うとき、WAV、MP3、M4A、WebM、Ogg の録音をプロンプトに付けられます。\n- 組織は、新しい CLI セッションで、組織の既定より、利用者が保存したモデルを優先するよう設定できます。\n- 使っていたモデルが廃止されたり、アカウントで無効になったりすると、使える Copilot のモデルへ自動で切り替わります。\n\n長く動かすときの変更もあります。\n- 自動のコンテキスト圧縮が、空きを増やさないのに繰り返される問題を防ぎます。会話の履歴が少ないときにモデルを切り替えた場合は、圧縮を飛ばします。\n- 定期実行は、アクセス拒否か不正なリクエストが8回続くと止まり、理由を警告で示します。\n- バックグラウンドのタスクが終わっても、'!' で動かしているシェルコマンドが終わるまで、応答を待ちます。\n- リモートの CLI セッションは、手元のマシンではなく、ホスト側の承認とプラグインの方針に従います。\n\n承認まわりでは、ワークスペースの外のパスに触れるシェルコマンドでも、条件を満たせば2回目の承認を求めなくなりました。長いコマンドや、つないだコマンドは、実行してよいか聞く前に、何をするかを要約して見せます。読み取りだけの PowerShell コマンドや、'git -C' でワークスペースを調べる Git コマンドでは、確認が出る回数が減りました。Windows では PowerShell の起動が速くなりました。PowerShell 7.6 以降では、Copilot が起動したシェルに、既定の名前付きパイプ経由でデバッガーを付けられなくなっています。",
+    "followUps": []
+  },
+  {
+    "id": "2133136841427829234",
+    "cardId": "r38_782",
+    "datetime": "2026-12-16T22:57:00+09:00",
+    "postedAt": "2026-12-16T18:47:09+09:00",
+    "source": "timeline",
+    "title": "Redis のエンジニア2人の GitHub アカウントが乗っ取られ、CI の秘密情報が狙われた、という報告です。",
+    "summary": "AI Heartland（タイムライン）。元は Aikido の記事。自動アップグレードを止め、12/14 より前の版に固定するよう勧めている。",
+    "tweetId": "2133136841427829234",
+    "tweetIds": [
+      "2133136841427829234"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/peaks2314/status/2133136841427829234",
+    "author": {
+      "handle": "peaks2314",
+      "name": "AI Heartland"
+    },
+    "via": null,
+    "text": "Redisを使っている人は、自動アップグレードを止めてください。\n\n12月14日、Redis技術者2人のGitHubアカウントが乗っ取られ、RediSearchやRedisJSONなど9リポジトリに、CIの秘密情報を全部吐き出すワークフローが仕込まれました。\n\n露出した可能性があるのはAWSキー、GitHub App秘密鍵、[crates.io](http://crates.io)トークン、AI APIキーです。\n\n悪性リリースは見つかっておらず、Redis公式の確認もまだです。12月14日より前の版に固定するのが安全です。\n[aikido.dev/blog/redis-git…](https://www.aikido.dev/blog/redis-github-accounts-compromised)",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZpsg86b0AAX4kQ.jpg"
+      }
+    ],
+    "deepDive": "#Redis のエンジニア2人の GitHub アカウントが乗っ取られ、CI の秘密情報が狙われた、という報告です。\nタイムラインから、Redis のエンジニア2人の GitHub アカウントが乗っ取られ、CI の秘密情報が狙われた、という報告です。AI Heartland（@peaks2314）の[投稿](https://x.com/peaks2314/status/2133136841427829234)（12/16 18:47、日本時間）は、「Redisを使っている人は、自動アップグレードを止めてください」と書いています。元は、セキュリティ企業 Aikido の記事「[Compromised Redis CI/CD environment puts Redis Stack users at risk](https://www.aikido.dev/blog/redis-github-accounts-compromised)」（12/16）です。\n\nAikido によると、12/15 3:45（日本時間、現地 12/14 18:45 UTC）から、Redis のエンジニアのアカウント 'fcostaoliveira' が、RediSearch、RedisJSON、RedisTimeSeries などを含む9つのリポジトリに、CI の秘密情報を読み出すワークフローを置き、置いたあとにブランチを消していました。約15分のあいだの作業です。もう1つのアカウント 'reouvensmadja' は、Redis Cloud の Terraform プロバイダーのリポジトリで、同じ名前のブランチを作っては消していました。こちらはワークフローを置いていないので、そのリポジトリの秘密情報には届かなかった、とあります。2人ともその日は通常の作業も続けていて、12/14 以降、公開の活動は見えないそうです。\n\n読み出され得たのは、対象のリポジトリのワークフローが使える CI の秘密情報すべてです。AWS と EC2 のキー、GitHub App の秘密鍵2つ、'jsonpath_rs' クレートを crates.io に公開するトークン、OpenAI と Claude Code のトークンが挙がっています。ワークフローが実際に動いた記録は、公開されている GitHub の記録にはありません。ただ、ブランチを消した側が実行記録も消せた可能性がある、として、Aikido は、動いて秘密情報は取られただろう、とみています。不正なリリースは見つかっていません。乗っ取りの途中で出た Terraform プロバイダー v2.21.0 も、リリース用のブランチに不正なコミットは見当たらなかった、としています。\n\n[The Hacker News](https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html)は、StepSecurity の追跡をもとに、いちばん重い露出を 'memtier_benchmark' に求めています。このツールの 12/8 のリリースでは、Linux パッケージの配布元 packages.redis.io の署名に使う秘密鍵を読み込むジョブがあり、その環境は、どのブランチから使えるかや、誰の承認が要るかを制限していなかった、という内容です。Debian や Ubuntu の利用者が信頼するよう案内されている鍵です。鍵を手に入れただけでは偽のパッケージを配れず、配布元の保存先への書き込み権限も要る、とも書かれています。秘密情報が実際に取られたかどうかは分かっておらず、Redis は公にはコメントしていない、としています。\n\n影響を受ける可能性があるのは、Redis 8 と Redis Stack に入っている検索、JSON、時系列のモジュール、'jsonpath_rs'、Redis Cloud の Terraform プロバイダー、'memtier_benchmark' などです。Aikido は、盗まれた鍵やトークンがあれば、本物と同じように見える改ざん版を出せて、自動アップグレードがそれを入れてしまうおそれがある、としています。推奨しているのは次のとおりです。\n- Redis のパッケージ、コンテナイメージ、Helm チャート、Terraform プロバイダーの自動アップグレードを止め、12/14 より前に出た版に固定する。Redis が秘密情報を入れ替えたか、漏れていなかったと確認するまで、です。\n- 入れている版、イメージのダイジェスト、パッケージのハッシュ、入れた日を記録し、12/14 以降に入れたり更新したりしたものを洗い出す。\n- 新しいリリースは、コミットをタグと変更履歴と照らして確かめる。",
+    "followUps": []
+  },
+  {
+    "id": "2133040140008431692",
+    "cardId": "r38_780",
+    "datetime": "2026-12-16T22:57:00+09:00",
+    "postedAt": "2026-12-16T12:22:54+09:00",
+    "source": "likes",
+    "title": "まじんさんが、日本語の画面に Gemini Agent が出ている、と投稿しています。",
+    "summary": "まじんさん（いいね）。公式ブログでは日本向けの開始は書かれていない。返信から、Workspace の Team プランで先に出ている可能性が読める（私の推測です）。",
+    "tweetId": "2133040140008431692",
+    "tweetIds": [
+      "2133040140008431692"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/Majin_AppSheet/status/2133040140008431692",
+    "author": {
+      "handle": "Majin_AppSheet",
+      "name": "まじん"
+    },
+    "via": null,
+    "text": "Gemini Agent 降臨。",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZoT2s_bMAADRnL.jpg"
+      }
+    ],
+    "deepDive": "#まじんさんが、日本語の画面に Gemini Agent が出ている、と投稿しています。\nいいねから、日本語の画面に Gemini Agent が出ている、という投稿です。まじんさん（@Majin_AppSheet）の[投稿](https://x.com/Majin_AppSheet/status/2133040140008431692)（12/16 12:22、日本時間）は、「Gemini Agent 降臨。」とスクリーンショット1枚だけです。いいねは532件、表示は約10万回です。\n\nスクリーンショットは日本語の画面です。左のメニューに「新規」「タスク」「スケジュール設定済み」「カスタマイズ」「Gemini Notebook」があり、「最近」の下に「Agent Onboarding」があります。中央の見出しは「まずは１つのタスクから始めてみましょう」で、入力欄は「Gemini で作業を開始」です。候補は次の3つです。\n- 「受信トレイを整理」。返信が必要なものと後回しにできるものを整理する、とあります。\n- 「明日の準備を手伝って」。すべての会議の背景や関連情報をまとめて提供する、とあります。\n- 「アクション アイテムを見つける」。メール、チャット、ドキュメント、とあります。\n\n中身は、12/16 の朝にお伝えした、Google の[新しい Gemini agent](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/)です。公式ブログでは、提供は米国、カナダ、オーストラリア、韓国から始まり、ほかの国へは来年初めに広がる、とあります。日本向けの開始は書かれていません。\n\n同じスレッドで、まじんさんは試したことを続けて書いています。\n- [気づいたこと](https://x.com/Majin_AppSheet/status/2133057853338562853)（13:33、日本時間）として、Gemini Agent の画面から Notebook が開く、と書いています。\n- [ドライブの Meet フォルダ](https://x.com/Majin_AppSheet/status/2133077952602738853)（14:53、日本時間）をプロジェクトに設定してスライドを作らせたら、録画のキャプチャー付きで作ってくれて感動した、と書いています。スクリーンショットでは、Google Slides の「2026年12月 マジクラ定例会議 振り返り」が右側に開いています。\n- [サイドパネル](https://x.com/Majin_AppSheet/status/2133078548542095785)（14:55、日本時間）にも Gemini Agent がいるようだ、と書いています。\n- [Gemini Notebook のコネクタ](https://x.com/Majin_AppSheet/status/2133084038156136743)（15:17、日本時間）は入っていない、と書いています。スクリーンショットの説明文にも、今の環境では Gemini Notebook（NotebookLM）へ直接アクセスしてソースを追加したり操作したりする連携機能がない、とあります。\n- [Claude](https://x.com/Majin_AppSheet/status/2133085403532140650)（15:22、日本時間）はここで有効にできる（従量課金）、と書いています。スクリーンショットは Google Workspace の管理コンソールで、「Gemini 管理コンソール」の設定に、サードパーティとパートナーのモデルとして Claude Opus 5.5 と Claude Sonnet 5.5 のスイッチがオンになっています。請求に関する重要な情報として、従量課金になると書かれています。\n- [Canvas](https://x.com/Majin_AppSheet/status/2133094001737895974)（15:56、日本時間）は、これまでの Canvas とは別のプロダクトとして設計されていて、中のコードを自分で書き換えられないし、Proxy API も使えなかった、と書いています。\n- 岡崎フトシさん（@f_uto）が「やっときましたね。」と返信したのに対し、まじんさんは[「Teamプランに入ったら出てきました！」](https://x.com/Majin_AppSheet/status/2133177943463759907)（21:30、日本時間）と答えています。日本語の画面で使えていた理由は、公式には書かれていません。この返信からは、Workspace の Team プランで先に出ている可能性が読めます（私の推測です）。",
+    "followUps": []
+  },
+  {
     "id": "2133171397358764113",
     "cardId": "r38_779",
     "datetime": "2026-12-16T21:48:00+09:00",
