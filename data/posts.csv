@@ -1,4 +1,80 @@
 id,datetime,source,author,url,text,summary
+2134404866571399541,2026-12-20T07:51:00+09:00,timeline,sama,https://x.com/sama/status/2134404866571399541,"Skydive for Windows.
+
+And some access for Plus users over the holidays!",Sam Altman さん（タイムライン）。1月2日まで、Windows と Mac の Plus と Business Standard の人が週1時間まで試せる。
+2134348540155514954,2026-12-20T07:51:00+09:00,timeline,github,https://x.com/github/status/2134348540155514954,"ICYMI: We answered your questions from Copilot Day 🚀
+
+Here's how Copilot Fusion picks models, how to fine-tune code reviews and build automations, and how to keep AI costs predictable 👇
+[blog.github.com/ai-and-ml/how-…](https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/?utm_source=answering-questions-day-x&utm_medium=social&utm_campaign=github-copilot-day-during-post-event-dec-2026)",GitHub（タイムライン）。Copilot Fusion のモデルの選び方、コードレビューの調整、AI の費用など 12 件への回答。
+2134348085023150333,2026-12-20T07:51:00+09:00,timeline,GHCopilotLog,https://x.com/GHCopilotLog/status/2134348085023150333,"🗓️ Weekly recap (Dec 12-Dec 19) for Copilot CLI
+🚀 2 releases
+🛠️ 62 improvements
+
+62 features & enhancements in this release
+
+Top features:
+• Add Agent Plugins 1.1 support with portable hooks, skills, MCP profiles, and extensions 🔌
+• Attach WAV, MP3, M4A, WebM, and Ogg audio recordings to prompts with GPT-6.3 Astra 🎙️
+• Organizations can configure new CLI sessions to prefer user's saved model over org default
+• Auto-switch to available Copilot model if current model is retired or disabled
+• Save folder access for future sessions in same repo with /add-dir --save or permission prompts
+• Load project skills from .copilot/skills/ and MCP servers from .copilot/mcp-config.json
+• Disable built-in Computer Use by default when MCP sandboxing is enabled, with opt-in bypass
+• Load Agent Plugins skills using Copilot-specific frontmatter; warn on unknown skill fields
+• Copilot Fusion shows progress and tool activity messages even when timeline is collapsed
+• OAuth sign-in fixed for Figma MCP and supports custom auth callback paths
+
+Enhancements:
+• Wait for active ! shell commands to finish before responding to background tasks
+• Avoid second approval prompt in Assisted Permissions for eligible shell commands
+• Save and vote on memories correctly when values are redacted
+• Prevent repeated ineffective automatic context compaction and skip compaction when insufficient history
+• Stop recurring schedules after 8 consecutive denials with explanatory warnings
+• Remote CLI sessions follow host's approval and plugin policies, not local machine's
+• Copilot enters alternate screen after device policy settings load; terminal hosts handle process exit
+• PowerShell commands start faster on Windows ⚡
+• Copilot-launched PowerShell 7.6+ no longer allow debugger attachment through default named pipe
+• /model picker displays loading state and allows retry on failure
+• Improved pasting of non-PNG clipboard images including Windows bitmaps
+• Assisted shell approval prompts summarize long or compound commands before execution
+• Assisted Permissions prompt less often for eligible read-only PowerShell and git -C commands
+• Updated logging levels to use RunnerLogLevel values instead of legacy constants
+• Switching accounts resets sandbox settings and warnings to reflect current account
+• Built-in Node.js trust store removed eMudhra emSign Root CA - G1 root certificate
+• /logout clears signed-out account sandbox rules but preserves device-managed protections
+• Show actionable errors for malformed settings.json and warnings for invalid settings
+• Non-interactive runs exit with error instead of ignoring malformed JSON
+• Programmatic tool calling handles MCP tool arrays, scalars and distinguishes JSON null explicitly
+• Tool search detects loaded MCP tools and reports MCP server startup status
+• Prevent hangs and memory issues when MCP config points to idle named pipe or device file
+• Show sandbox policy hint when applicable
+
+Bug fixes:
+• Fixed OAuth sign-in issues for Figma MCP
+• Resolved Copilot CLI memory hang with problematic MCP configurations
+• Fixed handling of shell command approvals outside workspace avoiding redundant prompts
+• Corrected voting and memory saving when redacted values are present
+• Addressed recurring schedule failure warnings to not spam beyond limit
+• Fixed race conditions causing missing model picker loading states
+• Resolved clipboard image pasting issues with non-PNG formats
+• Corrected sandbox setting persistence and clearing on logout
+• Fixed programmatic tool calling for MCP tools returning arrays and scalars
+• Improved error reporting for malformed settings.json in non-interactive mode
+
+Misc:
+• Replaced legacy runner log levels with typed RunnerLogLevel values
+• Added build and runtime warnings for invalid or malformed config files
+• Updated docs for MCP sandboxing, agent plugins, and folder permission saving
+• Hardened token and session management related to account switching
+• Added managed settings support for sandbox.computerUseBypass and /sandbox dialog
+• Improved tool search UX to report MCP server status accurately
+• Improved diagnostics for startup and background task coordination
+• Added new CLI commands: /list-dirs and /remove-dir for managing saved folder access
+• Enhanced logs and UX for plugin loading and unknown frontmatter warnings
+
+[github.com/github/copilot…](https://github.com/github/copilot-cli/releases)
+
+#GitHubCopilotCLI","GitHub Copilot App, CLI, & SDK Log（タイムライン）。フォルダへのアクセス許可を次回以降のセッションにも残せるようになった。承認と安全側の変更もある。"
 2134259639386833217,2026-12-19T21:50:00+09:00,timeline,trending_repos,https://x.com/trending_repos/status/2134259639386833217,"Trending repository of the day 📈
 
 cinetic

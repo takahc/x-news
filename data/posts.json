@@ -1,5 +1,77 @@
 [
   {
+    "id": "2134404866571399541",
+    "cardId": "r38_806",
+    "datetime": "2026-12-20T07:51:00+09:00",
+    "postedAt": "2026-12-20T06:45:50+09:00",
+    "source": "timeline",
+    "title": "OpenAI の Skydive が、Windows の ChatGPT デスクトップアプリでも使えるようになりました。",
+    "summary": "Sam Altman さん（タイムライン）。1月2日まで、Windows と Mac の Plus と Business Standard の人が週1時間まで試せる。",
+    "tweetId": "2134404866571399541",
+    "tweetIds": [
+      "2134404866571399541"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/sama/status/2134404866571399541",
+    "author": {
+      "handle": "sama",
+      "name": "Sam Altman"
+    },
+    "via": null,
+    "text": "Skydive for Windows.\n\nAnd some access for Plus users over the holidays!",
+    "images": [],
+    "deepDive": "#OpenAI の Skydive が、Windows の ChatGPT デスクトップアプリでも使えるようになりました。\nタイムラインから、OpenAI の Skydive が Windows の ChatGPT デスクトップアプリでも使えるようになり、年末年始は Plus でも試せる、という知らせです。Sam Altman さん（@sama）の[投稿](https://x.com/sama/status/2134404866571399541)（12/20 06:45、日本時間）は、「Skydive for Windows. And some access for Plus users over the holidays!」と書いて、ChatGPT 公式の[投稿](https://x.com/ChatGPT/status/2134029835479499198)（12/19 05:55、日本時間）を引用しています。\n\n引用元の文面は、「Skydive into the ChatGPT desktop app for Windows. And a little holiday treat rolling out today: Plus and Business Standard users on both Windows and Mac can take Skydive for a spin for up to an hour a week, free (usage included!), until January 2.」です。Windows と Mac の両方で、Plus と Business Standard の人が、1月2日まで週1時間まで試せる、という内容です。利用枠に含まれる、ともあります。1月2日の終わりがどの時間帯かは、投稿には書かれていません。約5秒の動画が付いていますが、見ていません。\n\n[OpenAI の発表ページ](https://openai.com/index/meet-skydive/)には、「Update on December 18, 2026: Skydive is now available in the ChatGPT desktop app for Windows.」と追記されています。本文のほうは発表当初のままで、macOS 向けに、EEA、英国、スイス以外の Pro と、世界の Business Premium へ出す、Windows はこれから、と書かれています。Plus 向けの年末年始の開放は、このページでは確認できませんでした。仕組みや速さの数字は 12/15 にお伝えした内容なので、ここでは繰り返しません。",
+    "followUps": []
+  },
+  {
+    "id": "2134348540155514954",
+    "cardId": "r38_805",
+    "datetime": "2026-12-20T07:51:00+09:00",
+    "postedAt": "2026-12-20T03:02:00+09:00",
+    "source": "timeline",
+    "title": "GitHub が、Copilot Day で多かった質問に答える公式ブログを出しました。",
+    "summary": "GitHub（タイムライン）。Copilot Fusion のモデルの選び方、コードレビューの調整、AI の費用など 12 件への回答。",
+    "tweetId": "2134348540155514954",
+    "tweetIds": [
+      "2134348540155514954"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/github/status/2134348540155514954",
+    "author": {
+      "handle": "github",
+      "name": "GitHub"
+    },
+    "via": null,
+    "text": "ICYMI: We answered your questions from Copilot Day 🚀\n\nHere's how Copilot Fusion picks models, how to fine-tune code reviews and build automations, and how to keep AI costs predictable 👇\n[blog.github.com/ai-and-ml/how-…](https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/?utm_source=answering-questions-day-x&utm_medium=social&utm_campaign=github-copilot-day-during-post-event-dec-2026)",
+    "images": [],
+    "deepDive": "#GitHub が、Copilot Day で多かった質問に答える公式ブログを出しました。\nタイムラインから、GitHub Copilot Day の質問に答えた公式ブログです。GitHub 公式の[投稿](https://x.com/github/status/2134348540155514954)（12/20 03:02、日本時間）が、「Copilot Fusion がどうモデルを選ぶか、コードレビューの調整、自動化の作り方、AI の費用を予測しやすくする方法」として紹介しています。記事は [How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day](https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/) で、Cami Williams さん（Director, Developer Strategy Lead）が書き、日付は December 17, 2026 です。12/15 の配信で多かった質問 12 件への回答です。\n\nFusion の選び方は、依頼ごとに、推論、コード生成、デバッグ、ツール利用のどれが要るかを見て、選んだ努力レベルで求める品質を満たす、いちばん効率のよい進め方を選びます。振り分ける前に、各モデルのその時点の稼働状況も確認します。進め方は3つです。Single は1つのモデルで済ませ、ほとんどの依頼はこれです。Cascade は軽いモデルが下書きし、判定役が採用するか、より強いモデルへ回します。Critique は1つのモデルが下書きし、別のモデルが並列で問題点だけを指摘し、最初のモデルが直します。指摘する側は下書きを編集しません。Fusion 自体に追加料金はなく、呼び出した各モデルの通常料金です。High と Max は1つのタスクで複数のモデルを呼ぶことがあるので、Standard より AI クレジットを多く使うことがあります。どのモデルが担当したかは、応答の下の努力レベルにカーソルを合わせると見えます。記事は、Microsoft AI for Good Lab との分析として、Claude Code の Opus 5.5 Max よりコストが58%低く、消費電力が41%低い、と書いています。\n\nPublic Preview として、Standard の努力レベルはローカルモデルにも回せます。Windows の MAI Code 1.1 Flash、または Copilot CLI で Ollama などを通した Qwen3.8 Flash Next です。CLI では、'copilot --experimental' で始めるか、セッション中に '/experimental on' を使います。Copilot アプリでは、Settings の Experimental にある Local model auto routing をオンにします。\n\nコードレビューでは、Adaptive review effort が一般提供です。PR ごとに複雑さとリスクを見て、Lite、Balanced、Max のどれかでレビューし、企業、組織、リポジトリで決めた上限は超えません。どのレベルを選んだかは、毎回のレビューに表示されます。平均の目安は、Lite が AI クレジット約 0.25ドル、Balanced が約 1.50ドル、Max が約 10ドルです。Max は、別々の提供元のモデルで独立にレビューし、1つにまとめます。2027年1月14日からは、ほかの設定がないところでは Adaptive が既定になります。シークレット保護の AI スキャン、依存関係の脆弱性、ライセンス順守の確認も一般提供ですが、初期状態ではオフで、オンにするとレビューのクレジットが増えます。\n\n費用の話では、Public Preview の programmatic tool calling も挙がっています。モデルが複数のツール呼び出しを短いプログラムにまとめるので、決まった手順では往復が減り、トークンも減る、という説明です。Copilot CLI では '/settings programmaticToolCalling on' で有効にします。クラウドのサンドボックスについては、Tailscale への接続が一般提供で、Agents のシークレット 'COPILOT_TAILSCALE_AUTH_KEY' をリポジトリか組織に置く、とあります。自分の指示、スキル、カスタムエージェントを毎回のサンドボックスに入れるには、ルートに '.copilot' ディレクトリがある dotfiles リポジトリを使う、とも書いています。この dotfiles の同期は、12/19 にお伝えした内容と同じです。\n\n有料の GitHub Copilot プランでは、2026年12月31日まで、Fusion のモデル利用料と、Adaptive effort の自動コードレビューが30%オフです。条件があると記事にあります。",
+    "followUps": []
+  },
+  {
+    "id": "2134348085023150333",
+    "cardId": "r38_804",
+    "datetime": "2026-12-20T07:51:00+09:00",
+    "postedAt": "2026-12-20T03:00:12+09:00",
+    "source": "timeline",
+    "title": "GitHub Copilot CLI の v1.0.129 が出ました。",
+    "summary": "GitHub Copilot App, CLI, & SDK Log（タイムライン）。フォルダへのアクセス許可を次回以降のセッションにも残せるようになった。承認と安全側の変更もある。",
+    "tweetId": "2134348085023150333",
+    "tweetIds": [
+      "2134348085023150333"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/GHCopilotLog/status/2134348085023150333",
+    "author": {
+      "handle": "GHCopilotLog",
+      "name": "GitHub Copilot App, CLI, & SDK Log"
+    },
+    "via": null,
+    "text": "🗓️ Weekly recap (Dec 12-Dec 19) for Copilot CLI\n🚀 2 releases\n🛠️ 62 improvements\n\n62 features & enhancements in this release\n\nTop features:\n• Add Agent Plugins 1.1 support with portable hooks, skills, MCP profiles, and extensions 🔌\n• Attach WAV, MP3, M4A, WebM, and Ogg audio recordings to prompts with GPT-6.3 Astra 🎙️\n• Organizations can configure new CLI sessions to prefer user's saved model over org default\n• Auto-switch to available Copilot model if current model is retired or disabled\n• Save folder access for future sessions in same repo with /add-dir --save or permission prompts\n• Load project skills from .copilot/skills/ and MCP servers from .copilot/mcp-config.json\n• Disable built-in Computer Use by default when MCP sandboxing is enabled, with opt-in bypass\n• Load Agent Plugins skills using Copilot-specific frontmatter; warn on unknown skill fields\n• Copilot Fusion shows progress and tool activity messages even when timeline is collapsed\n• OAuth sign-in fixed for Figma MCP and supports custom auth callback paths\n\nEnhancements:\n• Wait for active ! shell commands to finish before responding to background tasks\n• Avoid second approval prompt in Assisted Permissions for eligible shell commands\n• Save and vote on memories correctly when values are redacted\n• Prevent repeated ineffective automatic context compaction and skip compaction when insufficient history\n• Stop recurring schedules after 8 consecutive denials with explanatory warnings\n• Remote CLI sessions follow host's approval and plugin policies, not local machine's\n• Copilot enters alternate screen after device policy settings load; terminal hosts handle process exit\n• PowerShell commands start faster on Windows ⚡\n• Copilot-launched PowerShell 7.6+ no longer allow debugger attachment through default named pipe\n• /model picker displays loading state and allows retry on failure\n• Improved pasting of non-PNG clipboard images including Windows bitmaps\n• Assisted shell approval prompts summarize long or compound commands before execution\n• Assisted Permissions prompt less often for eligible read-only PowerShell and git -C commands\n• Updated logging levels to use RunnerLogLevel values instead of legacy constants\n• Switching accounts resets sandbox settings and warnings to reflect current account\n• Built-in Node.js trust store removed eMudhra emSign Root CA - G1 root certificate\n• /logout clears signed-out account sandbox rules but preserves device-managed protections\n• Show actionable errors for malformed settings.json and warnings for invalid settings\n• Non-interactive runs exit with error instead of ignoring malformed JSON\n• Programmatic tool calling handles MCP tool arrays, scalars and distinguishes JSON null explicitly\n• Tool search detects loaded MCP tools and reports MCP server startup status\n• Prevent hangs and memory issues when MCP config points to idle named pipe or device file\n• Show sandbox policy hint when applicable\n\nBug fixes:\n• Fixed OAuth sign-in issues for Figma MCP\n• Resolved Copilot CLI memory hang with problematic MCP configurations\n• Fixed handling of shell command approvals outside workspace avoiding redundant prompts\n• Corrected voting and memory saving when redacted values are present\n• Addressed recurring schedule failure warnings to not spam beyond limit\n• Fixed race conditions causing missing model picker loading states\n• Resolved clipboard image pasting issues with non-PNG formats\n• Corrected sandbox setting persistence and clearing on logout\n• Fixed programmatic tool calling for MCP tools returning arrays and scalars\n• Improved error reporting for malformed settings.json in non-interactive mode\n\nMisc:\n• Replaced legacy runner log levels with typed RunnerLogLevel values\n• Added build and runtime warnings for invalid or malformed config files\n• Updated docs for MCP sandboxing, agent plugins, and folder permission saving\n• Hardened token and session management related to account switching\n• Added managed settings support for sandbox.computerUseBypass and /sandbox dialog\n• Improved tool search UX to report MCP server status accurately\n• Improved diagnostics for startup and background task coordination\n• Added new CLI commands: /list-dirs and /remove-dir for managing saved folder access\n• Enhanced logs and UX for plugin loading and unknown frontmatter warnings\n\n[github.com/github/copilot…](https://github.com/github/copilot-cli/releases)\n\n#GitHubCopilotCLI",
+    "images": [],
+    "deepDive": "#GitHub Copilot CLI の v1.0.129 が出ました。\nタイムラインから、GitHub Copilot CLI の v1.0.129 です。GitHub Copilot App, CLI, & SDK Log（@GHCopilotLog）の[週次まとめ](https://x.com/GHCopilotLog/status/2134348085023150333)（12/20 03:00、日本時間）が、12月12日から19日の2リリース、62件の改善として紹介しています。このアカウントは、プロフィールに非公式のボットとあります。v1.0.128 は 12/16 にお伝えしたので、ここでは[公式の v1.0.129](https://github.com/github/copilot-cli/releases/tag/v1.0.129)に入った変更を中心に書きます。公開は 12/19 01:21（日本時間）です。\n\n使い方に効きそうな変更です。\n- '/add-dir <dir> --save'、または条件を満たす許可の確認で、同じリポジトリの次回以降のセッションにもフォルダへのアクセス許可を残せます。保存したフォルダは '/list-dirs' で見て、'/remove-dir' で取り消せます。\n- 信頼済みのワークスペースでは、'.copilot/skills/' からプロジェクトのスキルを、'.copilot/mcp-config.json' から MCP サーバーを読み込みます。\n- Agent Plugins のスキルが Copilot 独自の frontmatter を使っていても読み込み、知らないフィールドがあってもスキルを飛ばさず、警告を出します。\n- MCP のサンドボックスが有効なとき、組み込みの Computer Use は初期状態で無効です。サンドボックスの外で動かすには、'sandbox.computerUseBypass' で明示的に許可します。管理設定と '/sandbox' の画面からも変えられます。\n- programmatic tool calling は、配列や単一の値を返す MCP ツールを扱えるようになり、JSON の 'null' と、結果がないことを区別します。\n\n承認と安全側の変更もあります。引用符や解釈があいまいな PowerShell コマンドは、読み取り専用として自動承認せず、許可の確認に回します。Assisted Permissions は、削除を元に戻せるか確かめられないとき、リモートの Git ブランチやタグを消す前に確認を求めます。Linux と macOS では、サンドボックス内のプロセスがホストの SSH エージェントに触れないようになり、一時ディレクトリを指定していない場合は専用の一時ディレクトリを使います。サンドボックスがホストを止めたときは、NuGet などの素の 403 ではなく、止められたホスト名を示して許可できるようにします。\n\nCopilot Fusion まわりでは、タイムラインを折りたたんでいても進捗とツールの動きが見えます。選んだモデルがそのアカウントで使えないときや、システムプロンプトとツール定義がコンテキストに収まらないときは、失敗せずに別のモデルへ切り替えます。Windows では、AppContainer の中で PowerShell や Git を起動すると「Access is denied」になる問題が直っています。",
+    "followUps": []
+  },
+  {
     "id": "2134259639386833217",
     "cardId": "r38_803",
     "datetime": "2026-12-19T21:50:00+09:00",
