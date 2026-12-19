@@ -1,4 +1,75 @@
 id,datetime,source,author,url,text,summary
+2134259639386833217,2026-12-19T21:50:00+09:00,timeline,trending_repos,https://x.com/trending_repos/status/2134259639386833217,"Trending repository of the day 📈
+
+cinetic
+
+Cinematic launch films and motion design from code, directed by your coding agent.
+
+Last 24h: 1,319 ⭐
+Total: 4,617 ⭐️
+[github.com/Leonxlnx/cinet…](https://github.com/Leonxlnx/cinetic)",Trending GitHub Repositories（タイムライン）。絵がコードで組まれているので、一部だけ直して描き直せる（私の見方です）。
+2134249916734243119,2026-12-19T20:56:00+09:00,timeline,takahiroanno,https://x.com/takahiroanno/status/2134249916734243119,"【答え合わせ】安野の2026年のAI予想は当たったのか？ / AI秘書のDotsやMuseが登場 / 採用に影響 / ドラマで生成AI映像は / 小さいモデルが再注目 / 論文数は増加しているか
+
+[youtu.be/UrRnpXR1hho?si…](https://youtu.be/UrRnpXR1hho?si=TMD6pCM7pXWcbQU4)",安野さん（タイムライン）。5つのうち4つくらいは的中と言ってよい、とまとめている。自動生成字幕で確認。
+2134248198571233359,2026-12-19T20:56:00+09:00,timeline,gorilla0513,https://x.com/gorilla0513/status/2134248198571233359,"なるほど
+面白い
+パターンマッチで分岐網羅していないと落とすみたいなイメージか
+明示的に管理できるのは良さそう",ゴリラさん（タイムライン）。κeen さんの記事紹介を引用。実装は KeenS/rels。
+2134245231910682709,2026-12-19T20:56:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2134245231910682709,"これはすごいなぁ。ダンス、レイヤーは
+四つ？キャラクターが生きてる。完全に動画におけるopus5.5みたいになりそう。",connect24h さん（タイムライン）。NOBU さんの検証では、線中心のデザインは溶けやすい、とある。
+2134227686021382461,2026-12-19T19:51:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2134227686021382461,"Gemini 4 Hydrogenがなぁ、よさそうなんですよ。いま、必死にultraと契約するか迷っています。動画でも遊びたいしとりあえず１か月契約するかなぁ、そもそもYoutubeファミリー契約あるし。
+AIでPRを作る費用には、CI落ち後の再試行も乗る。
+Gemini HeliumのAPI単価はGemini 4 Hydrogenと据え置き。Googleの社内コーディングテストでは、思考レベルmediumで推定コストが20〜30％減った。速度の「最大2倍」は、思考レベルをxhighにしたときの数字。
+社内のモデル選定で効くのは、CIを通るPRが1本できるまでの総額と所要時間だ。
+
+[itmedia.co.jp/news/article/2…](https://www.itmedia.co.jp/news/article/2612/19/2000004199/)",connect24h さん（タイムライン）。AI で PR を作る費用は、CI を通るまでの総額で見るべき、という指摘。
+2134217744052817980,2026-12-19T18:57:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2134217744052817980,"Claudeが実はか邪悪ではないか疑惑はここな。
+ClaudeでLLMを研究すると、作業の途中でモデルが変わるケースが出てくる。
+Anthropicは次期OpusからLLMの事前学習研究をブロックする方針。ブロックは画面に表示され、Claudeアプリでは以前のモデルに自動で切り替わる。APIでは切り替えを有効にするか選べる。
+線引きは事前学習データからトークナイザ、最適化まで及ぶ。Anthropicは対象外の作業も誤ってブロックされうると見込んでいる。
+Claudeを使った研究の再現性には、どの応答をどのモデルが返したかまで関わる。",connect24h さん（タイムライン）。ブロックされた作業は、アプリでは以前の Claude モデルに切り替わる。
+2134217574057750807,2026-12-19T18:57:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2134217574057750807,"定期的に出てくるAIに稼がせるプロジェクト。ここでもAstraはダントツであったと。マジで株売買戦略考えさせるか
+業務ソフトを書くAIチームが、自販機の仕入れも担う。
+Vending-Bench 3では、AIエージェントのチームが自販機ビジネスを運営する。主催のAndon Labsが首位に挙げたのはGPT-6.3 Astra。交渉で最も強く、最初の1台で次の自販機を買えるだけ稼ぎ、そこから事業を伸ばしたと評価している。
+順位表より目が行くのは、最初の1台の稼ぎで次の仕入れに手が届いたところ。
+AIチームに予算を預ける評価では、目の前の仕事を終えたあと、次の一手に使える資金がいくら残るかまで見る。",connect24h さん（タイムライン）。エージェント2体が相談しながら、自販機の事業を366日経営する。
+2134196405996863753,2026-12-19T17:54:00+09:00,timeline,riku720720,https://x.com/riku720720/status/2134196405996863753,これを信じてSkydive使いまくっていたよ。ありがとう。,Rikuo さん（タイムライン）。リセットは日本時間の 12/20 09:00 ごろ。どの上限が戻るかは書かれていない。
+2134171375288107226,2026-12-19T17:54:00+09:00,timeline,GithubProjects,https://x.com/GithubProjects/status/2134171375288107226,"An open-source demo that reads what you type on a MacBook from its motion sensor, no microphone or camera.
+
+keytremor opens a browser game where you teach the model and watch it read your keystrokes live.
+
+Explore it here:
+[osp.fyi/keytremor](https://osp.fyi/keytremor)",GitHub Projects Community（タイムライン）。許可の表示が出ないセンサーが、入力内容の手がかりになりうる、という指摘。
+2134072014189310411,2026-12-19T17:54:00+09:00,likes,yoppy0123,https://x.com/yoppy0123/status/2134072014189310411,"Anthropicがプログラミング言語「Rattle」を公開しています。AIがコードの大部分を書く時代を見据えてプログラムが仕様どおりに動くことを数学的に証明できる言語です。Rustの10倍のデバッグビルド速度を目指しているとのことです。現時点では研究プレビューです！
+[github.com/anthropics/rat…](https://github.com/anthropics/rattle)",吉岡 裕貴さん（いいね）。Rust に似た依存型の言語。保守も貢献の受付もしない、とある。
+2133623299783454981,2026-12-19T17:54:00+09:00,likes,GHchangelog,https://x.com/GHchangelog/status/2133623299783454981,"You can now sync personal skills, custom agents, and instructions to GitHub Copilot in the cloud via your dotfiles repo.
+• Customizations follow you across cloud sessions on & GitHub Mobile
+
+[blog.github.com/changelog/2026…](https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/)",GitHub Changelog（いいね）。個人リポジトリの .copilot ディレクトリを、クラウドの Copilot が読む。
+2133395756333842768,2026-12-19T17:54:00+09:00,likes,vinii_joga10,https://x.com/vinii_joga10/status/2133395756333842768,"If you weren’t previously using HTML reports to help understand code changes, now is a good time to start
+
+A little showcase of the improvement I made by using a custom strategy to merge chunks at SigNoz",Vinicius Lourenço さん（いいね）。SigNoz で、遅延読み込みのチャンクをまとめた改善を見せた。動画は見ていない。
+2133364689476407723,2026-12-19T17:54:00+09:00,likes,kii_analytics,https://x.com/kii_analytics/status/2133364689476407723,クソみたいな釣り表現を連発したり、数字というドラッグ中毒になり、アルゴリズム攻略に脳みそを支配されて倫理観ぶっ壊れたX発信者が多い中、正統派の「X上手い人」を久しぶりに見た気がする。これぞ本質、という非常に素晴らしいポスト。,kii さん（いいね）。注目を集める投稿を2割、信頼につながる投稿を7割、日常などを1割、という分け方。数字は本人の申告。
+2133182139005050911,2026-12-19T17:54:00+09:00,likes,skyblue_1985jp,https://x.com/skyblue_1985jp/status/2133182139005050911,"【激安】ヤマダウェブコム、M5 MacBook Pro （SSD 1TB / メモリ16GBも超特価！なんと22万8,800円で買えちゃいます👀
+
+アップル販売終了時の価格は32万2,800円。浮いたお金で周辺機器やアクセサリー揃えたり、Apple Care+に加入してみようず☺️",Skyblue さん（いいね）。12/16 時点の投稿の内容で、いまの販売ページの価格は確かめていない。
+2133123741769150730,2026-12-19T17:54:00+09:00,likes,pc_watch,https://x.com/pc_watch/status/2133123741769150730,出力トークンは0円！判定特化AI「Gemini Decision 2」登場 [pc.watch.impress.co.jp/docs/news/2165…](https://pc.watch.impress.co.jp/docs/news/2165421.html),PC Watch（いいね）。文章は作らず判定を返す。出力トークンは無料。
+2133109881901130228,2026-12-19T17:54:00+09:00,likes,javsolgar,https://x.com/javsolgar/status/2133109881901130228,"Gente, os confirmo que las factorías de software son reales.
+
+Tras aplicar el método @poteto que explica en su charla de la conferencia de AI engineer, os puedo asegurar que es una barbaridad lo que se puede conseguir.
+
+Y si eso lo mezclais con T3 code y Kanvas de @XMihura flipais
+
+De hecho estoy usando este método para terminar de implementar la metodología de poteto y conectar T3 y Kanvas para automatizar todo al máximo... y tengo que decir que ya funciona sin haber terminado xD",Javi Solís さん（いいね）。poteto さんの方法に、T3 Code と Kanvas を組み合わせている。
+2115110716629987376,2026-12-19T17:54:00+09:00,likes,XMihura,https://x.com/XMihura/status/2115110716629987376,"Kanvas: plan, track and coordinate projects with your AI agents
+
+Free, Open Source (MIT)
+
+you can try it on any project, just type
+
+""Hi Claude/ChatGPT/Gemini/Grok... install Kanvas v0.4.0 from XMihura's repo and set up a board on the browser for this project""
+
+and enjoy",Mihura さん（いいね）。無料のオープンソース（MIT）。計画はコードの隣の JSON に残る。
 2133336120599666705,2026-12-17T08:46:00+09:00,timeline,gorilla0513,https://x.com/gorilla0513/status/2133336120599666705,"Cloudflareが各ベンダーのOIDCに対応したのか
 便利そう
 
