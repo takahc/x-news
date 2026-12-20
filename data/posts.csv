@@ -1,4 +1,26 @@
 id,datetime,source,author,url,text,summary
+2134566478771093728,2026-12-20T17:48:00+09:00,timeline,GithubProjects,https://x.com/GithubProjects/status/2134566478771093728,A pixel desktop pet that tells you when your coding agent finishes,GitHub Projects Community（タイムライン）。AGPL-3.0 の非公式ファンプロジェクト。
+2134562651233751281,2026-12-20T17:48:00+09:00,timeline,iwiwi,https://x.com/iwiwi/status/2134562651233751281,"3/
+ソーティングネットワークの比較器数の漸近的な下界・上界を両方改善しました。必要な比較器数が Θ(n log n) なのは知られているのですが、その定数倍がいくつなのかがopenです。今回、n log₂ n の係数について、下界を 1.4→1.4225、上界を 6.927805→6.67 に改善（いずれも誤差項は O(n)）。
+
+下界はLeanで証明。上界は数値的不等式への帰着までLeanで証明。上界の証明ではポテンシャル法を使っているのですが、ポテンシャル関数の定義に約400万個の整数からなるテーブルが登場し、約22億個の領域について不等式を区間演算で検証するという力技になっているため、完全なLean化が厳しい……。
+
+[github.com/iwiwi/algorith…](https://github.com/iwiwi/algorithm-proofs/tree/main/04-Improved-lower-bound-on-the-size-of-sorting-networks)
+[github.com/iwiwi/algorith…](https://github.com/iwiwi/algorithm-proofs/tree/main/05-Improved-upper-bound-on-the-size-of-sorting-networks)",秋葉さん（タイムライン）。ソーティングネットワークの下界と上界の改善、Shellsort の最適なギャップ列。
+2134558381063168061,2026-12-20T16:49:00+09:00,timeline,gorilla0513,https://x.com/gorilla0513/status/2134558381063168061,これやってみるか,ゴリラさん（タイムライン）。Kenn Ejima さんの投稿の引用。返信では、テストの結果を再現できるかが論点になっている。
+2134553270878388671,2026-12-20T16:49:00+09:00,timeline,iwiwi,https://x.com/iwiwi/status/2134553270878388671,AIと未解決問題を解くのが流行っていて楽しそうだったので、僕も趣味としてアルゴリズム分野の興味あるトピックで真似してみました。 スレッドでポチポチ投稿してみます 🧵,秋葉さん（タイムライン）。比較ソートの理論記録の更新など。スレッドは2本目まで。
+2134548285960712249,2026-12-20T16:49:00+09:00,timeline,gorilla0513,https://x.com/gorilla0513/status/2134548285960712249,良い記事だった,ゴリラさん（タイムライン）。なくしていい摩擦と、なくしてはいけない摩擦がある、という主張。
+2134539774325313719,2026-12-20T15:52:00+09:00,timeline,siyukat,https://x.com/siyukat/status/2134539774325313719,"おそらく分野次第だし、Antigravityは体験がとにかく悪い
+今回僕が任せたものではとんでもない性能を発揮してくれたけど、向き不向きはありそう
+だからこそ、流れとしてはClaudeで動くものを作って、その最適化とか高速化をGeminiにやってもらうというのがいいんじゃないかと思ってる",siyukatu さん（タイムライン）。VOICEVOX エンジンを Gemini 4 Neon に最適化してもらった体験。
+2134534422448021635,2026-12-20T15:52:00+09:00,timeline,karaage0703,https://x.com/karaage0703/status/2134534422448021635,"発表2本目 #FabLabNagoya > パーソナルAIアシスタントの自作とものづくり | からあげ #docswell
+[docswell.com/s/karaage0703/…](https://www.docswell.com/s/karaage0703/KY8PD4-2026-12-20-151520?utm_source=twitter&utm_medium=social&utm_campaign=singlepage)",からあげさん（タイムライン）。写真を送ると AI が棒の長さを直し、動くようになった、とある。
+2134520307440619630,2026-12-20T14:54:00+09:00,timeline,ykamit,https://x.com/ykamit/status/2134520307440619630,ハエのコネクトームで「ハエがゲームをする」といった動画が以前話題になりましたが、パラメータが多ければどんな配線でもたいていの動きは学習できます。ちなみに線虫の配線図は約40年前に完成していますが、線虫の脳はいまも「解けた」とは言えません　[thetransmitter.org/connectomics/i…](https://www.thetransmitter.org/connectomics/is-our-optimism-about-the-fly-connectome-warranted/),神谷之康さん（タイムライン）。パラメータが多ければ、どんな配線でもたいていの動きは学習できる、とある。
+2134510705453989970,2026-12-20T13:51:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2134510705453989970,ブックマーク4.4万のバケモノノウハウ集。なんと無料。とりあえず、自分の魂売ったmuseに入れてみた。ノウハウ溜まったら、また放出します。,connect24h さん（タイムライン）。たいやきさんの投稿の紹介。採点の上限や、変更前の状態と戻し方を残す決まりがある。
+2134500169974739160,2026-12-20T13:51:00+09:00,timeline,takumi_k_jpn,https://x.com/takumi_k_jpn/status/2134500169974739160,"実は今回のCoRE-2のすべての映像はCodex（Chat GPT）で生成した動画
+
+人物の動画なんて、グリーンバックを使うこともなく普通の動画から人だけ抜き出して、このレベルの映像を作ってくれる
+#CoREjp",川節拓実さん（タイムライン）。普通の動画から人だけを抜き出して映像を作った、とある。
 2134495279487549595,2026-12-20T12:57:00+09:00,timeline,rauchg,https://x.com/rauchg/status/2134495279487549595,"We've patched all Node.js 26.x Functions on Vercel, across 19 regions. No redeploy needed.
 
 Very thankful to the Vercel teams keeping the platform safe 24x7.
