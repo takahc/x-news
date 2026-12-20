@@ -1,4 +1,77 @@
 id,datetime,source,author,url,text,summary
+2134495279487549595,2026-12-20T12:57:00+09:00,timeline,rauchg,https://x.com/rauchg/status/2134495279487549595,"We've patched all Node.js 26.x Functions on Vercel, across 19 regions. No redeploy needed.
+
+Very thankful to the Vercel teams keeping the platform safe 24x7.
+
+Read on for Sandbox, Builds, Containers (𝙳𝚘𝚌𝚔𝚎𝚛𝚏𝚒𝚕𝚎) mitigation details ↓",Guillermo Rauch さん（タイムライン）。CVE-2026-143945。修正は 26.15.1。Vercel Functions は再デプロイ不要。
+2134478247626977552,2026-12-20T12:57:00+09:00,timeline,lovyan03,https://x.com/lovyan03/status/2134478247626977552,"@GOROmanさんのバイブ登壇資料作成を見てる。
+キーボード封印されてるから全ての指示が音声で行われてる。
+Wi-Fi設定とかもスマホでSSIDとか取って音声指示で繋ぎ変えてる",らびやんさん（タイムライン）。GOROman さんの実演。
+2134479878955384890,2026-12-20T11:50:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2134479878955384890,Nvidiaが、Computer USEのエージェント市場破壊しようとしていて草。ハーネスは戦いにならないようにして、GPUなどのリソースの割り振りの価格と性能の泥沼の戦いになるので、Nvidiaが潤うと。,connect24h さん（タイムライン）。Apache 2.0。エージェントの権限を外側の処理で縛る作り。
+2134473983773077671,2026-12-20T11:50:00+09:00,timeline,seratch_ja,https://x.com/seratch_ja/status/2134473983773077671,"Codex で 6.3 Astra を活用するアイデアの参考に Romain による最新の解説動画もぜひご覧ください👇👇👇
+
+GPT-6.3 Astra for Developers
+[youtube.com/watch?v=rULRmR…](https://www.youtube.com/watch?v=rULRmRt6UT0)",瀬良さん（タイムライン）。Persistent モードなど。内容は英語の自動字幕で確認。
+2134468562874208653,2026-12-20T11:50:00+09:00,timeline,karaage0703,https://x.com/karaage0703/status/2134468562874208653,"Arduino UNO Qにxangiをセットアップする方法。
+AIコーディングツールセットアップしたPCとUSB-CでArduino UNO Qつないで、ワンプロンプトでいけます。
+プロンプトはスレッドにつづけます。",からあげさん（タイムライン）。AI コーディングツールへのプロンプトで設定した。
+2134459705598894566,2026-12-20T10:54:00+09:00,timeline,sama,https://x.com/sama/status/2134459705598894566,"The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q:
+
+[alphaxiv.org/pdf/2612.birch…](https://www.alphaxiv.org/pdf/2612.birch-and-swinnerton-dyer-rank-conjecture)",Sam Altman さん（タイムライン）。著者は OpenAI。一部は Lean でも確かめられている。独立した査読の結果は確認していない。
+2134457412275073025,2026-12-20T10:54:00+09:00,timeline,GOROman,https://x.com/GOROman/status/2134457412275073025,Bluetooth対応のテスター(マルチメーター)買うと、MCPつないでAIにテスターの値を読ませたり出来て便利,NULL=RUN さん（タイムライン）。Bluetooth 対応のテスター、俯瞰のウェブカメラ、USB 接続のマイクロスコープ。きっかけはうえぞうさんの投稿。
+2134453897557422511,2026-12-20T10:54:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2134453897557422511,"プレスするなら、その13行の金融機関名書けや。ぷんぷん！自分で調べなきゃならんやないかい！
+当社が金融機関向けに提供しているシステムへの不正アクセスによるお客さま情報の漏えいについて
+[sbineobanking.co.jp/news/20261217](https://www.sbineobanking.co.jp/news/20261217)",connect24h さん（タイムライン）。原因はアプリの基盤「Volt MX Development Platform」の脆弱性。
+2134080835766956045,2026-12-20T10:54:00+09:00,likes,seratch_ja,https://x.com/seratch_ja/status/2134080835766956045,"72 時間で GPT-6.3 Astra を使って自分だけの世界をつくるチャレンジが始まりました！
+
+参加方法は、つくった世界を紹介する 3 分未満の動画を公開し、その投稿の URL を募集サイトに登録するだけです。
+
+締切は日本時間 12 月 22 日（火）午前 5 時です。",瀬良さん（いいね）。72時間で GPT-6.3 Astra を使って世界をつくる。締め切りは日本時間の12月22日午前5時。
+2134040210514067547,2026-12-20T10:54:00+09:00,likes,AmirMushich,https://x.com/AmirMushich/status/2134040210514067547,@OpenAIDevs I seem to be on time,AmirMušić さん（いいね）。Astra Worlds チャレンジの投稿への返信。動画は切り出した静止画で確認。
+2134442697004064872,2026-12-20T09:51:00+09:00,timeline,karaage0703,https://x.com/karaage0703/status/2134442697004064872,メモ,からあげさん（タイムライン）。クラスメソッドの森茂さんの記事の紹介。1M トークンは読めるが、最初の応答まで約32〜34分かかった。
+2134439189639004341,2026-12-20T09:51:00+09:00,timeline,raykataoka,https://x.com/raykataoka/status/2134439189639004341,"12月19日に中国の南京で、AIのバドミントンロボット「羽龙一号」と、2024年と2025年に世界ランキング1位だった石宇奇選手が対戦したみたい
+
+第1ゲームはロボットが21対4で取り、そのあと石宇奇選手が21対13、23対21で取り返して2対1で勝っています
+
+石宇奇選手は試合後、ロボットの実力は予想を大きく上回っていたと話していて、トップ選手が1ゲームを大差で落とすところまで来たのかと驚いてようだけど、来年はロボットの進化のニュースも増えそうだなぁ
+
+[thepaper.cn/newsDetail_for…](https://www.thepaper.cn/newsDetail_forward_34744396)",片岡 礼子さん（タイムライン）。第1ゲームはロボットが取り、石宇奇選手が2対1で逆転勝ちした。
+2134284056015581642,2026-12-20T09:51:00+09:00,likes,Gonnector,https://x.com/Gonnector/status/2134284056015581642,"엄청나네요. Anthropic 이 공개한 AI 특화 프로그래밍 언어 Rattle (rust 연계) 을 이용해 만든 Blender 겨냥 초고속 3D엔진 Bob.
+
+백문이불여일견. 원본 포스트에 첨부된 영상 보시길.
+
+AI 시대의 파괴적 혁신의 1단계는 기존 오픈소스를 AI가 제어하게 해서 (MCP든 cli 든) 기존 기성 방법론을 대체하는 것이고(AI + Blender), 이건 일종의 과도기적 단계이기에 그 다음 단계는 아예 뼈속부터 네이티브로 새로 만드는 ���. 리버스 엔지어링 같은게 아님.
+
+이게 결국 모든 분야로 확산이 될 것인데, 그 속도(남은 유예기간)가 사람들(기존 상업용 소프트웨어로 비즈니스를 하던 기업 포함)이 따라가기 쉽지 않다보니 새로운 기회들이 생기지만 모두에게 쉽게 접근 가능한 기회는 아닌...
+
+#ai #agent #dx #ax #transformation #evolution #disruptive #gonnector #고넥터",Gonnector さん（いいね）。Anthropic の言語 Rattle で書かれている。速さの数字は作者自身のベンチマーク。
+2134265654987645157,2026-12-20T09:51:00+09:00,likes,leaf_sanren,https://x.com/leaf_sanren/status/2134265654987645157,"如何成为土豆姐 @poteto（Lauren Tan）？
+
+又来蹭她流量了！！每次看她的视频，连我这个哲学出身的人都会感到振奋👉： 金融系毕业、靠 Excel 入门编程，没有科班光环，一路干进 Netflix 和 Meta（React Compiler），最近又带队做出 Grok Bot。
+
+即便这样，这段 1 分 53 秒的访谈一开场，主持人还是贴脸质疑：“你一个月发 2,500 个 PR，代码肯定没法看吧？”
+她笑着纠正：“其实是 3,000 个。”
+
+真正让人学得走的东西，其实特别朴素。
+
+视频里她没炫耀什么神级提示词。她的办法是死磕 Agent 的「干活环境」：
+
+每次抓到 AI 犯一次错，不光改眼前那行代码，顺手加一条自动检查规则（lint），或者把容易踩坑的接口直接重构掉。
+
+把护栏一道道砌牢，后面才敢放手让 AI 成批干活，数量和质量一起拿。
+
+她演讲里还提到，Grok Bot 团队月均干出 11,000 个 PR，回滚率压到了 0.5%。代价是年初在本地跑验证时，连 Apple Silicon Mac 的风扇都被干得像小暖风机。
+
+想学「如何成为土豆姐」，就是下次 AI 翻车时，先学着加一道自动检查。
+她开源的工程工具箱 pstack（60 个 Skill + 22 份手册）：
+[github.com/cursor/plugins…](https://github.com/cursor/plugins/tree/main/pstack)
+
+你我共勉！！用好AI！！",Leaf Yeah! さん（いいね）。AI がミスをするたびに、自動のチェックを足すか、インターフェースを作り直す。
+2134426877485895700,2026-12-20T08:55:00+09:00,timeline,github,https://x.com/github/status/2134426877485895700,"Training an AI model is like teaching a sibling to drive. Agree or disagree?
+
+@MrAhmadAwais sat down with us for our latest GitHub Podcast episode to talk about building a model repair layer for open-weight models, and explaining why real-time nudges beat expensive fine-tuning. Find it wherever you get your podcasts or head here.
+[youtu.be/9f_yhjTTfQg?si…](https://youtu.be/9f_yhjTTfQg?si=bORjTWYrVrYmeczb)",GitHub（タイムライン）。Command Code の Ahmad Awais さんが、ツール入力を修復するレイヤーについて話している。
+2134421382289342586,2026-12-20T08:55:00+09:00,timeline,GOROman,https://x.com/GOROman/status/2134421382289342586,新幹線の切符、Museチャームで発車4分前に買えたww,NULL=RUN さん（タイムライン）。発車4分前に買えた。席の選び方は本人の好みと違った。
 2134404866571399541,2026-12-20T07:51:00+09:00,timeline,sama,https://x.com/sama/status/2134404866571399541,"Skydive for Windows.
 
 And some access for Plus users over the holidays!",Sam Altman さん（タイムライン）。1月2日まで、Windows と Mac の Plus と Business Standard の人が週1時間まで試せる。
