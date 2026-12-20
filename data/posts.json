@@ -1,5 +1,183 @@
 [
   {
+    "id": "2134768431610130776",
+    "cardId": "r38_845",
+    "datetime": "2026-12-21T07:59:00+09:00",
+    "postedAt": "2026-12-21T06:50:30+09:00",
+    "source": "timeline",
+    "title": "GitHub Copilot のクラウドのセッションで、デスクトップアプリやブラウザを操作する computer use が使える、と紹介されています。",
+    "summary": "GitHub（タイムライン）。クラウドのサンドボックスには、ターミナル、computer use、ポートフォワーディングがある。",
+    "tweetId": "2134768431610130776",
+    "tweetIds": [
+      "2134768431610130776"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/github/status/2134768431610130776",
+    "author": {
+      "handle": "github",
+      "name": "GitHub"
+    },
+    "via": null,
+    "text": "You can close your laptop and Copilot will keep building. 🚀\n\nFind out how Copilot cloud sandboxes give you a terminal, computer use, and port forwarding, so you can test your agent's work from anywhere, even your phone. ▶️\n[blog.github.com/changelog/2026…](https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/?utm_source=x-day-computer-use-changelog&utm_medium=social&utm_campaign=github-copilot-day-during-post-event-dec-2026)",
+    "images": [
+      {
+        "type": "video_preview",
+        "url": "https://pbs.twimg.com/media/HaA4kr3WEAAaQYy.jpg"
+      }
+    ],
+    "deepDive": "#GitHub Copilot のクラウドのセッションで、デスクトップアプリやブラウザを操作する computer use が使える、と紹介されています。\nタイムラインから、GitHub Copilot のクラウドのセッションで、デスクトップアプリやブラウザを操作する computer use が使える、という公式の紹介です。\n\nGitHub 公式の[投稿](https://x.com/github/status/2134768431610130776)（12/21 06:50、日本時間）は、「You can close your laptop and Copilot will keep building.」から始まります。クラウドのサンドボックスには、ターミナル、computer use、ポートフォワーディングがあり、エージェントの作業をどこからでも、スマートフォンからでも試せる、と書いています。動画は約3分24秒で、見ていません。\n\nリンク先の[変更履歴](https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/)（12/15）によると、computer use では、Copilot がクラウドのサンドボックスにあるデスクトップアプリと、あらかじめ入っているブラウザを直接操作できます。操作の様子はスクリーンショットや動画で共有でき、変更がどう見え、どう動くかを確認できます。使えるのは、クラウドのセッションに対応した GitHub Copilot アプリ、Visual Studio Code、github.com、GitHub Mobile です。\n\n[ドキュメント](https://docs.github.com/en/copilot/how-tos/github-copilot-app/computer-use)では、クラウドのサンドボックスは GitHub がホストする Linux 環境で、デスクトップとブラウザが入っている、と説明しています。手元のマシンに用意しなくても、アプリの実行、テスト、デバッグや、ブラウザでの操作ができます。クラウドのセッションでは computer use は最初からオンで、ツールの許可の設定は使えず、'/computer' コマンドも使えません。企業が computer use を無効にしている場合は、クラウドでも使えません。セッションを開くとサイドバーの下に Cloud Computer のライブプレビューが出て、横のパネルや全画面で見られます。「Take control」を押すと、自分のマウスとキーボードで操作でき、そのあいだも Copilot は今のターンを続けます。「Release control」か Esc で、見る側に戻ります。computer use は公開プレビューで、変わることがある、とも書かれています。\n\nポートフォワーディングは、[別のドキュメント](https://docs.github.com/en/copilot/how-tos/cloud-and-local-sandboxes/inspecting-and-testing-copilots-work-in-a-cloud-sandbox)にあります。クラウドのサンドボックスで動いているウェブアプリや API を、ステージングへデプロイせずに、手元の開発サーバーのように試せます。転送したポートは非公開で、GitHub アカウントでサインインした本人だけが URL を開けます。ポートを転送するには、そのリポジトリへの書き込み権限が必要です。Copilot にアプリを起動してポートを転送するよう頼むことも、画面から自分で転送することもできます。ファイルの閲覧、ターミナル、ポートフォワーディングは、クラウドのサンドボックスで動くセッションだけで、GitHub Actions 上のセッションでは使えません。",
+    "followUps": []
+  },
+  {
+    "id": "2134680206749352047",
+    "cardId": "r38_844",
+    "datetime": "2026-12-21T07:59:00+09:00",
+    "postedAt": "2026-12-21T00:59:56+09:00",
+    "source": "timeline",
+    "title": "lauren さんが、エージェントを直している自分に気づいたら「shift left」と言え、と投稿しています。",
+    "summary": "lauren さん（タイムライン）。同じ指摘が次から作業の早い段階で効くようにさせる指示、と読める（私の見方です）。",
+    "tweetId": "2134680206749352047",
+    "tweetIds": [
+      "2134680206749352047"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/poteto/status/2134680206749352047",
+    "author": {
+      "handle": "poteto",
+      "name": "lauren"
+    },
+    "via": null,
+    "text": "whenever you find yourself correcting your agent, tell it to \"shift left\"",
+    "images": [],
+    "deepDive": "#lauren さんが、エージェントを直している自分に気づいたら「shift left」と言え、と投稿しています。\nタイムラインから、エージェントを直している自分に気づいたら、「shift left」と言え、という lauren さん（@poteto）の一言です。\n\n[投稿](https://x.com/poteto/status/2134680206749352047)（12/21 00:59、日本時間）の本文は、「whenever you find yourself correcting your agent, tell it to \"shift left\"」だけです。確認した時点で、いいねは約9,950件、ブックマークは約3,550件、表示は約47万回でした。本人はそのあと、[「pov your agent after this prompt」](https://x.com/poteto/status/2134714307640488394)と GIF を付けた返信をしています。意味を文章で説明した返信は、本人のものとしては見当たりませんでした。\n\nソフトウェア開発の「shift left」は、テストや確認を工程の後ろではなく前のほうへ寄せる、という言い方です。この投稿をそう読むと、その場で直させるだけでなく、同じ指摘が次から作業の早い段階で効くようにさせる、という指示になります（私の見方です）。\n\n返信では、[Peter Schlaile さん](https://x.com/PeterSchlaile/status/2134772286481711360)が、この投稿を Claude へのメタな指示として使うと、メモリファイルを見直し、静的なテストや lint のルールへ落とし込むように動いた、と書いています。一方で、[「left」がエージェントにとって何を意味するのか](https://x.com/fuck_typing/status/2134775088956231930)、と聞き返す人もいました。冗談の返信も多く、「slide to the right」と言ってから戻す、といった返しが付いています。",
+    "followUps": []
+  },
+  {
+    "id": "2134648811788398803",
+    "cardId": "r38_846",
+    "datetime": "2026-12-21T07:59:00+09:00",
+    "postedAt": "2026-12-20T22:55:11+09:00",
+    "source": "timeline",
+    "title": "Google が、コーディングエージェント向けのコードグラフのツール SpannerCG を紹介しています。",
+    "summary": "connect24h さん（タイムライン）。大規模なリポジトリでトークン使用量を最大50%削減した、とある。50%は測定での最大値。",
+    "tweetId": "2134648811788398803",
+    "tweetIds": [
+      "2134648811788398803"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/connect24h/status/2134648811788398803",
+    "author": {
+      "handle": "connect24h",
+      "name": "connect24h"
+    },
+    "via": null,
+    "text": "AIコーディングを回すチームに、ファイル探索を減らす手が増えた。\nGoogleはOSSのMCPツール「SpannerCG」を発表。大規模なリポジトリでトークン使用量を最大50%削減したとする。50%は測定で出た最大値で、普段の改修でどれだけ浮くかはタスク次第だ。\n読みどころは、エージェントがSpanner Graph上のコードのつながりをたどって、読むファイルを絞る仕組みだ。\nチームでの判断材料は、同じモデルで同じ改修をこなし、同じテストを通すまでに使った総トークン数だ。\n\n[cloud.google.com/blog/products/…](https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner)",
+    "images": [],
+    "deepDive": "#Google が、コーディングエージェント向けのコードグラフのツール SpannerCG を紹介しています。\nタイムラインから、Google が、コーディングエージェント向けのコードグラフを MCP で渡すオープンソースのツール「SpannerCG」を発表した件です。\n\nconnect24h さんの[投稿](https://x.com/connect24h/status/2134648811788398803)（12/20 22:55、日本時間）は、「AIコーディングを回すチームに、ファイル探索を減らす手が増えた。」から始まります。大規模なリポジトリでトークン使用量を最大50%削減した、とする一方、50%は測定で出た最大値で、普段の改修でどれだけ浮くかはタスク次第だ、と書いています。読みどころは、エージェントが Spanner Graph 上のコードのつながりをたどって、読むファイルを絞る仕組みだ、としています。\n\n[Google Cloud のブログ](https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner)（December 19, 2026、Charlie Qian さんと Piyush Mathur さん）は、'grep'、'find'、ファイル全体の読み込みでは、会話のターンとトークン予算の40%から60%を、コードを探すだけに使うことがある、と書いています。早い段階で読み込んだファイルは、そのあとのターンでも送り直されるので、探索の費用が積み上がる、ともあります。SpannerCG は、構文の構造、シンボルの定義、呼び出しの経路、リポジトリをまたぐ依存を Spanner 上のグラフにし、エージェントが必要なコードの断片、呼び出し元、影響範囲を問い合わせられるようにします。社内の A/B テストでは、オープンソースのリポジトリで、通常のファイル探索と比べてトークンが最大50%少なく、ツール呼び出しが最大65%少なかった、としています。節約の幅は、コードの構造、言語、モデルの推論の強さ、エージェント側の出力上限で変わった、と断っています。\n\nソースコードは手元か CI/CD の中に残り、Spanner に置くのは構造のメタデータだ、とあります。索引はプラットフォーム側が一度作り、'spannercg sync' で更新します。'--scip' を付けると、コンパイラが確かめた参照でグラフを作れます。開発者側は、Antigravity、Claude Code、Codex にはプラグインを入れ、ほかの MCP 対応エージェントでは CLI を入れて 'spannercg connect' します。ブログの入れ方の例は 'npm install -g @google-cloud/spannercg' です。個人の開発者は、SpannerOmni の Developer edition で90日間、手元で試せる、とブログにあります。[README](https://github.com/cloudspannerecosystem/spannercg) では、Spanner Omni は Docker で自分のマシンに立て、Google Cloud のプロジェクトなしで動かせる、ただし共有のチーム運用や本番は Cloud Spanner を使う、と書かれています。対応言語には TypeScript、Python、Go、Rust、Java、C#、C、C++ などが並び、'--scip' によるコンパイラ検証済みの参照は、その一部の言語に限られます。リポジトリのライセンスは MIT で、確認した時点のスターは327です。",
+    "followUps": []
+  },
+  {
+    "id": "2134489382040097036",
+    "cardId": "r38_843",
+    "datetime": "2026-12-21T07:59:00+09:00",
+    "postedAt": "2026-12-20T12:21:40+09:00",
+    "source": "likes",
+    "title": "コードを1行ずつ読む前に、AI に操作できるアーキテクチャ図を作らせる、というやり方が紹介されています。",
+    "summary": "Cody Mullins さん（いいね）。本人があとからプロンプトを公開している。動画は見ていない。",
+    "tweetId": "2134489382040097036",
+    "tweetIds": [
+      "2134489382040097036"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/codemullins/status/2134489382040097036",
+    "author": {
+      "handle": "codemullins",
+      "name": "Cody Mullins"
+    },
+    "via": null,
+    "text": "this is how I read the code",
+    "images": [
+      {
+        "type": "video_preview",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2134489346816286720/img/ctyt0LQK84CVkgVO.jpg"
+      }
+    ],
+    "deepDive": "#コードを1行ずつ読む前に、AI に操作できるアーキテクチャ図を作らせる、というやり方が紹介されています。\nいいねから、コードを1行ずつ読む前に、AI に操作できるアーキテクチャ図を作らせる、というやり方です。\n\nCody Mullins さん（@codemullins、プロフィールは「founder @voltern_inc principal engineer @frontpoint」）の[投稿](https://x.com/codemullins/status/2134489382040097036)（12/20 12:21、日本時間）は、「this is how I read the code」とだけ書いて、約10秒の動画を付けています。確認した時点で、いいねは1,524件、ブックマークは1,647件、表示は約9.5万回でした。動画そのものは見ていません。取り出した静止画では、ブラウザのタブに「Starling architecture map」とあり、Blazor、ホスト、Engine、SCRIPT、DOCUMENT、RENDER、FOUNDATIONS などの箱が線でつながっています。下にはグループごとの規模の棒があり、Script が198k、Document が123k と読めます。さらに下に「PAGE LOAD, IN ORDER」があり、「Navigate Engine」から始まる順番が並んでいます。\n\n本人はあとから、[プロンプトを公開](https://x.com/codemullins/status/2134699133487186427)しています（12/21 02:15、日本時間）。全文は次のとおりです。\n\n> Utilizing Opus 5.5 subagents to explore, gather information, or perform any checks, create a dependency diagram so I can effectively review the architecture. I want you to present it to me in the best possible way with visuals and interactivity so I can get a good grasp on the applications architecture without being overwhelmed or lost.\n\n「何のアプリで、どうやって読むのか」と聞かれた返信では、「Claude」と答え、このプロンプトへのリンクを付けています。別の返信では、この図は複数のプロジェクトを高いレベルで見て、深掘りするときに正しい用語を使うため、また整理して単純にするためだ、と書いています。図は一つではなく、レベルごとに違う図を使う、どれか一つで全部足りるわけではない、ともあります。さらに別の返信では、出荷するもののオーナーシップを保つには、少なくとも高いレベルでは理解している必要がある、と書いています。\n\n返信には、「Lol no code was harmed or read here」という皮肉や、視覚で学ぶのは分析する力を奪う、という反対もありました。使うアプリを聞いた人への返信の一つは、Claude のスキル '/archify' だ、と書いていますが、Mullins さん本人が Archify を使ったとは書いていません。",
+    "followUps": []
+  },
+  {
+    "id": "2134647626725240997",
+    "cardId": "r38_841",
+    "datetime": "2026-12-20T22:54:00+09:00",
+    "postedAt": "2026-12-20T22:50:28+09:00",
+    "source": "timeline",
+    "title": "OpenAI が、ChatGPT の回答を、その回答専用の操作できる画面にする「Intelligent UI」の作り方を公開しました。",
+    "summary": "connect24h さん（タイムライン）。Markdown、JSX、JavaScript をサーバーでコンパイルし、隔離したランタイムで動かす。",
+    "tweetId": "2134647626725240997",
+    "tweetIds": [
+      "2134647626725240997"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/connect24h/status/2134647626725240997",
+    "author": {
+      "handle": "connect24h",
+      "name": "connect24h"
+    },
+    "via": null,
+    "text": "LLMの出力を画面に載せる開発者は、描画の前にコードの実行場所を決める。\nOpenAIが明かしたChatGPTのIntelligent UIは、Markdown・JSX・JavaScriptをサーバーでコンパイルし、クライアントの隔離ランタイムで動かす。画面を描くのはプラットフォームごとのネイティブレンダラーだ。\nレシピの分量調整のような小さなUIでも、表示したあとにユーザーの操作で処理が走る。実装解説の読みどころは、その処理を引き受けるランタイムと描画側の役割分担だ。\n生成UIの設計レビューは、モデルが書いたJavaScriptがどこで動くかから始まる。\n\n[openai.com/index/how-we-b…](https://openai.com/index/how-we-built-intelligent-ui/)",
+    "images": [],
+    "deepDive": "#OpenAI が、ChatGPT の回答を、その回答専用の操作できる画面にする「Intelligent UI」の作り方を公開しました。\nタイムラインから、ChatGPT の回答を、その回答専用の操作できる画面にする「Intelligent UI」の作り方を、OpenAI が公開した記事です。\n\nconnect24h さんの[投稿](https://x.com/connect24h/status/2134647626725240997)（12/20 22:50、日本時間）は、「LLMの出力を画面に載せる開発者は、描画の前にコードの実行場所を決める」から始まります。OpenAI が明かした Intelligent UI は、Markdown、JSX、JavaScript をサーバーでコンパイルし、クライアントの隔離ランタイムで動かし、画面を描くのはプラットフォームごとのネイティブレンダラーだ、と紹介しています。レシピの分量調整のような小さな UI でも、表示したあとにユーザーの操作で処理が走る、読みどころはその処理を引き受けるランタイムと描画側の役割分担だ、とも書いています。\n\n記事は [How we built Intelligent UI in ChatGPT](https://openai.com/index/how-we-built-intelligent-ui/)（12/18）で、著者は Andrew Chen さんと Ethan Kay さんです。例として、星の軌跡が曲がる理由の図、原稿の差分、3対2のリズムの練習、3個分のベーグルのレシピを7個分に直す画面、2人が起きている時間の重なり、直近8回の5km走のグラフが並んでいます。\n\nこれまでの方式の限界も書かれています。Markdown は文字と、表や見出し程度の書式に限られます。回答の中に HTML を書かせる方式は、小さな画面でもレイアウト、見た目、動きを書くのにトークンが多く、生成が遅い、としています。モバイルでは HTML を WebView で表示するため、複数の WebView が開くとアプリが落ちることがあり、見た目が合っていても会話の中に埋め込まれたウェブページのように感じた、ともあります。事前に作ったカードは、天気や株価のように形が決まっている依頼では速くきれいですが、少し条件が変わると足りません。1地点の天気カードは2都市の比較に使えず、カードを2枚出すことはできても、並べて比べる形にはできなかった、という例です。\n\n新しい形式は、Markdown、JavaScript、JSX の組み合わせです。記事は、回答の仕組みに3つの部品を足した、と説明しています。\n\n- サーバー側のコンパイラは、モデルの出力を JavaScript のプログラムにします。JSX の開始タグが閉じた時点で終わりのタグを補い、子要素をまだ書いている途中でも表示を始めます。画像を出す位置に検索語が書かれ、そのタグが閉じると、モデルが続きを書いているあいだに画像検索を始め、結果ができたら差し込みます。\n- クライアントのランタイムは、コンパイルされたプログラムを実行し、回答の中の状態を持ち、操作を受けます。モデルが書いたコードを動かすので、隔離されたサンドボックスの中で動かします。'chatgpt.com' のページ上で直接動かすと、ページ自身の権限を持ち、その回答の外の内容まで変えられてしまう、というのが理由です。コードはサンドボックスの中から、安全な画面の更新だけをレンダラーへ送り、限られた API を通して操作もできます。回答の途中でスライダーを動かしても、続きが届いたときに初期値へ戻らないよう、部品の同一性と状態を保つ、ともあります。\n- 描画は、モバイルでは WebView ではなくネイティブのビューで行い、ジェスチャー、アニメーション、地図、画像ビューアーなどとつなぐ、とあります。\n\nセキュリティについては、ランタイムから 'fetch' を許すと、モデルが ChatGPT の外へデータを送れてしまう、と例を挙げています。そこで Daybreak を有効にしたモデルで大規模な自動のレッドチーミングを行い、自分たちが用意したおとりの送信先へ合成データを送らせようとする試みも含めた、とあります。成功したものはその都度直し、最も高度なモデルでも成功しなくなるまで続けた、という説明です。性能面では、この3つを回答の経路に入れると、初期の負荷試験でサーバーの CPU 使用量がどの負荷でも2倍を超えた、としています。Codex のエージェントに並行して計測させ、数日で多数の最適化を入れ、公開時には増分を1桁前半のパーセントまで下げた、と書いています。",
+    "followUps": []
+  },
+  {
+    "id": "2134647499059007535",
+    "cardId": "r38_840",
+    "datetime": "2026-12-20T22:54:00+09:00",
+    "postedAt": "2026-12-20T22:49:58+09:00",
+    "source": "timeline",
+    "title": "コーディングエージェント向けのスキル集「Agentic Awesome Skills」が紹介されています。",
+    "summary": "connect24h さん（タイムライン）。PR レビューや DB 移行計画など、3,800を超えるスキルを掲げている。",
+    "tweetId": "2134647499059007535",
+    "tweetIds": [
+      "2134647499059007535"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/connect24h/status/2134647499059007535",
+    "author": {
+      "handle": "connect24h",
+      "name": "connect24h"
+    },
+    "via": null,
+    "text": "Claude Codeで同じPRレビューを毎回頼む人は、指示を使い回せます。困っている人には痒い所に手が届くかも。\nGitHubで52,351スターのAgentic Awesome Skills。開発元はPRレビューやDB移行計画など、3,873以上のスキルを掲げる。\n用途別のカタログから候補を拾って、個別のSKILL.mdまでたどれる。PRレビュー用なら、どの差分を見て、何を指摘として返すよう書いてあるかが読みどころ。\nチームに入れる価値は、毎回書き直していた指示を、全員で読んで直せる手順にできるかで決まる。\n\n[github.com/sickn33/agenti…](https://github.com/sickn33/agentic-awesome-skills)",
+    "images": [],
+    "deepDive": "#コーディングエージェント向けのスキル集「Agentic Awesome Skills」が紹介されています。\nタイムラインから、コーディングエージェント向けのスキル集「Agentic Awesome Skills」です。\n\nconnect24h さん（@connect24h、プロフィールによるとセキュリティと AI 駆動開発の交差点を扱う方）の[投稿](https://x.com/connect24h/status/2134647499059007535)（12/20 22:49、日本時間）は、「Claude Codeで同じPRレビューを毎回頼む人は、指示を使い回せます」から始まります。GitHub で 52,351 スター、開発元は PR レビューや DB 移行計画など 3,873 以上のスキルを掲げる、とあります。用途別のカタログから候補を拾って個別の 'SKILL.md' までたどれること、PR レビュー用なら、どの差分を見て何を指摘として返すよう書いてあるかが読みどころだ、とも書いています。最後は、「チームに入れる価値は、毎回書き直していた指示を、全員で読んで直せる手順にできるかで決まる」です。\n\n[GitHub の sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) の README も、「3,873+ installable skills」で、各 'SKILL.md' が、プルリクエストのレビューからデータベース移行の計画まで、繰り返し使える手順をエージェントに渡す、と説明しています。確認した時点のスターは 52,487 で、投稿の 52,351 より少し増えています。一方、リポジトリの説明文は「3,823+ reusable AI agent skills」で、README の件数とは一致していません。以前の名前は Antigravity Awesome Skills で、コミュニティ運営で、どの企業とも関係がない、とあります。ライセンスは、独自のコードが MIT、独自の文章が CC BY 4.0 で、取り込んだスキルには第三者の条件が適用されます。現在のリリースは V22.8.0 です。対応として挙げられているのは、Codex、Claude Code、Cursor、Gemini CLI、GitHub Copilot、Antigravity、Kiro、OpenCode などです。\n\n入れ方は、全部を入れるのではなく、GitHub CLI で1つずつ入れる例が README にあります。Codex 向けの例は 'gh skill preview sickn33/agentic-awesome-skills skills/brainstorming/SKILL.md@v22.8.0' で中身を見てから、'gh skill install sickn33/agentic-awesome-skills skills/brainstorming/SKILL.md --agent codex --scope user --pin v22.8.0' で、リリースに固定して入れます。GitHub Copilot の '--agent' の値は 'github-copilot'、Claude Code は 'claude-code' です。\n\nAAS Core は、カタログを手元で調べ、エージェント自身がスキルを選び、入れる前に変更の計画を見るためのものです。README は、Core 自身はスキルを順位付けしたり推薦したりせず、比べて選ぶ理由を説明するのはエージェントだ、と書いています。構造や ID が正しいことは、内容が合うこと、互換性、設定の正しさ、運用上の安全を保証しない、ともあります。実際に適用する機能と復旧は、実験的なオプションのままです。Codex と ChatGPT 向けのホスト版プラグインはカタログの検索と比較用で、手元のファイルは読めず、スキルも入れられない、と書かれています。",
+    "followUps": []
+  },
+  {
+    "id": "2134646985034760444",
+    "cardId": "r38_842",
+    "datetime": "2026-12-20T22:54:00+09:00",
+    "postedAt": "2026-12-20T22:47:55+09:00",
+    "source": "timeline",
+    "title": "Wado の開発者 gfx さんが、Anthropic の Rattle を受けて、LLM が書いた処理系の検算についての記事を書きました。",
+    "summary": "connect24h さん（タイムライン）。被害を権限で囲う、独立した検査経路を持つ、問いだけは人間が読む、という実践。",
+    "tweetId": "2134646985034760444",
+    "tweetIds": [
+      "2134646985034760444"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/connect24h/status/2134646985034760444",
+    "author": {
+      "handle": "connect24h",
+      "name": "connect24h"
+    },
+    "via": null,
+    "text": "AIで処理系を書いているあなた、ちゃんと検算してますか？\nWadoの開発者は、AnthropicのLLMが書いたコンパイラを約50万行と数える。\nこの規模で効いてくるのが、Wheelerのdiverse double-compiling。独立したコンパイラを起点に、配布されたバイナリが公開ソースに対応するかを確かめる手法だ。\n元記事は、実行ファイルのバイト列まで検証対象にするAnthropicのRattleが、どの部分を信頼の前提に置くかにも踏み込む。\nAI生成の処理系を評価するなら、検算する側が元の処理系とどの前提を共有しているかまでが判断材料になる。\n\n[gfx.hatenablog.com/entry/2026/12/…](https://gfx.hatenablog.com/entry/2026/12/19/224758)",
+    "images": [],
+    "deepDive": "#Wado の開発者 gfx さんが、Anthropic の Rattle を受けて、LLM が書いた処理系の検算についての記事を書きました。\nタイムラインから、Wado の開発者 gfx さんが、Anthropic の Rattle を受けて書いた記事「神託を検算する — LLM が信頼の root を作る時代の処理系づくり」です。\n\nconnect24h さんの[投稿](https://x.com/connect24h/status/2134646985034760444)（12/20 22:47、日本時間）は、「AIで処理系を書いているあなた、ちゃんと検算してますか？」から始まります。Wado の開発者は、Anthropic の LLM が書いたコンパイラを約50万行と数える、とあります。この規模で効いてくるのが Wheeler の diverse double-compiling で、独立したコンパイラを起点に、配布されたバイナリが公開ソースに対応するかを確かめる手法だ、と紹介しています。元記事は、実行ファイルのバイト列まで検証する Rattle が、どの部分を信頼の前提に置くかにも踏み込む、AI 生成の処理系を評価するなら、検算する側が元の処理系とどの前提を共有しているかまでが判断材料になる、とも書いています。\n\n[記事](https://gfx.hatenablog.com/entry/2026/12/19/224758)（12/19 22:47、日本時間）の冒頭では、Wado を「agentic coding 時代のプログラミング言語」として作り始めて一年ほどで、コンパイラも標準ライブラリも Anthropic の LLM が書いていて、コンパイラは50万行、Wado で書いたコードも50万行ほどになった、とあります。Rattle を読んで、これからは LLM ベンダーだけが処理系を作る時代になるのではないか、という不安が出た、しかし Claude と議論して、必ずしもそうではないかもしれない、と考えた、というのが出発点です。\n\n記事の整理では、証明そのものは信頼の root ではありません。検査できるからです。検査のあとに残る、信じるしかない部分として、検査器（カーネルが正しいこと）、モデル（x86 や Linux の形式モデルが現実の機械と一致していること）、主張（定理が述べていることが、言いたいことと一致していること）の3つを挙げています。Rattle の脅威モデルは、AnTT のカーネルとエラボレータは新しく、誰もカーネルを1行ずつ読んでいない、と書いていて、フロントエンドは一部のプログラムを黙って誤コンパイルし得る、x86 と Linux のモデルは試験したが実物と一致することは証明していない、とも書いてある、と gfx さんは引用しています。GRH の証明を支えたのはベンダーの外の Lean のカーネルだったのに対し、Rattle では証明も検査器もモデルも同じベンダーの中にある、検査する側まで同じ主体が作るなら「書いた者を信じなくてよい」という利点は消える、という指摘です。検査できず、読んで確かめることもできないものを、出した者を信じて受け入れることを、記事は「神託」と呼んでいます。\n\n歴史の話として、Ken Thompson の1984年の講演は、コンパイラに仕込まれた罠はソースを読んでも見つからない、と示した、とあります。それに対する実用的な答えが David A. Wheeler の diverse double-compiling で、独立に作られた別のコンパイラと結果を突き合わせる方法だ、必要なのは二つが独立していることだけだ、としています。複数の独立した主体が互いを検査するなら科学、単一の主体が生成も検査も担うなら神官制、という対比もあります。独立性は数では決まらず、同じようなデータで学習した LLM を三つ並べても誤りは相関する、独立と言えるのは作り方の違うもの同士だ、とも書いています。\n\nWado での実践は三つです。gfx さんは、コンパイラの Rust のソースをほとんど読んでいない、とも書いています。\n\n- 被害を権限で囲う。Wado は GC を含む Wasm 3.0 を出力し、モジュールは実行前に検証されてサンドボックスの中で動くので、コンパイラが誤ったコードを出しても、誤った値か trap として表に出る、としています。サンドボックスの中で誤った値を返すだけでも、それが送金額や認可なら破滅する、とも断っています。言えるのは、被害が、そのコンポーネントに与えた権限の範囲に収まることだ、という線引きです。\n- 独立した検査経路を持つ。出力した Wasm は wasmtime と V8 でテストしている、とあります。別の実装はソースには使わず、ブラックボックスの答え合わせの相手として走らせる、という規約もあるそうです。突き合わせは走らせた入力についてしか語らないので、特に危ない 'core:zlib' については証明を使っています。compress が書いたものを decode すると入力に戻ることを、zlib、gzip、raw deflate について証明し、検査するのはベンダーの外の Lean のカーネル、判定の基準になる復号器は RFC 1950〜1952 の文面から書き起こしたものだ、とあります。\n- 問いだけは人間が読む。コンパイラの代わりに、言語仕様、テストの fixture、Wado で書かれたコードを読む、とあります。証明についても、読むのは証明ではなく主張だ、としています。\n\n解けていない矛盾も三つ挙げています。Wado は単一のベンダーの LLM が書いていて、「神託を一つにするな」と言いながら一つの書き手に頼っていること。証明を書く能力は借り続けるもので、ベンダーが条件を変えたときに、誰も読んでいないコードを保守できるかは答えを持っていないこと。wasmtime のコード生成にバグがあれば、サンドボックスは破れ得ること。三つ目については、Rattle 流の検証済みバックエンドで Wasm ランタイム自体が検証されれば補完できる、と考えている、と結んでいます。",
+    "followUps": []
+  },
+  {
     "id": "2134622377120330068",
     "cardId": "r38_839",
     "datetime": "2026-12-20T21:50:00+09:00",

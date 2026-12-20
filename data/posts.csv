@@ -1,4 +1,35 @@
 id,datetime,source,author,url,text,summary
+2134768431610130776,2026-12-21T07:59:00+09:00,timeline,github,https://x.com/github/status/2134768431610130776,"You can close your laptop and Copilot will keep building. 🚀
+
+Find out how Copilot cloud sandboxes give you a terminal, computer use, and port forwarding, so you can test your agent's work from anywhere, even your phone. ▶️
+[blog.github.com/changelog/2026…](https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/?utm_source=x-day-computer-use-changelog&utm_medium=social&utm_campaign=github-copilot-day-during-post-event-dec-2026)",GitHub（タイムライン）。クラウドのサンドボックスには、ターミナル、computer use、ポートフォワーディングがある。
+2134680206749352047,2026-12-21T07:59:00+09:00,timeline,poteto,https://x.com/poteto/status/2134680206749352047,"whenever you find yourself correcting your agent, tell it to ""shift left""",lauren さん（タイムライン）。同じ指摘が次から作業の早い段階で効くようにさせる指示、と読める（私の見方です）。
+2134648811788398803,2026-12-21T07:59:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2134648811788398803,"AIコーディングを回すチームに、ファイル探索を減らす手が増えた。
+GoogleはOSSのMCPツール「SpannerCG」を発表。大規模なリポジトリでトークン使用量を最大50%削減したとする。50%は測定で出た最大値で、普段の改修でどれだけ浮くかはタスク次第だ。
+読みどころは、エージェントがSpanner Graph上のコードのつながりをたどって、読むファイルを絞る仕組みだ。
+チームでの判断材料は、同じモデルで同じ改修をこなし、同じテストを通すまでに使った総トークン数だ。
+
+[cloud.google.com/blog/products/…](https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner)",connect24h さん（タイムライン）。大規模なリポジトリでトークン使用量を最大50%削減した、とある。50%は測定での最大値。
+2134489382040097036,2026-12-21T07:59:00+09:00,likes,codemullins,https://x.com/codemullins/status/2134489382040097036,this is how I read the code,Cody Mullins さん（いいね）。本人があとからプロンプトを公開している。動画は見ていない。
+2134647626725240997,2026-12-20T22:54:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2134647626725240997,"LLMの出力を画面に載せる開発者は、描画の前にコードの実行場所を決める。
+OpenAIが明かしたChatGPTのIntelligent UIは、Markdown・JSX・JavaScriptをサーバーでコンパイルし、クライアントの隔離ランタイムで動かす。画面を描くのはプラットフォームごとのネイティブレンダラーだ。
+レシピの分量調整のような小さなUIでも、表示したあとにユーザーの操作で処理が走る。実装解説の読みどころは、その処理を引き受けるランタイムと描画側の役割分担だ。
+生成UIの設計レビューは、モデルが書いたJavaScriptがどこで動くかから始まる。
+
+[openai.com/index/how-we-b…](https://openai.com/index/how-we-built-intelligent-ui/)",connect24h さん（タイムライン）。Markdown、JSX、JavaScript をサーバーでコンパイルし、隔離したランタイムで動かす。
+2134647499059007535,2026-12-20T22:54:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2134647499059007535,"Claude Codeで同じPRレビューを毎回頼む人は、指示を使い回せます。困っている人には痒い所に手が届くかも。
+GitHubで52,351スターのAgentic Awesome Skills。開発元はPRレビューやDB移行計画など、3,873以上のスキルを掲げる。
+用途別のカタログから候補を拾って、個別のSKILL.mdまでたどれる。PRレビュー用なら、どの差分を見て、何を指摘として返すよう書いてあるかが読みどころ。
+チームに入れる価値は、毎回書き直していた指示を、全員で読んで直せる手順にできるかで決まる。
+
+[github.com/sickn33/agenti…](https://github.com/sickn33/agentic-awesome-skills)","connect24h さん（タイムライン）。PR レビューや DB 移行計画など、3,800を超えるスキルを掲げている。"
+2134646985034760444,2026-12-20T22:54:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2134646985034760444,"AIで処理系を書いているあなた、ちゃんと検算してますか？
+Wadoの開発者は、AnthropicのLLMが書いたコンパイラを約50万行と数える。
+この規模で効いてくるのが、Wheelerのdiverse double-compiling。独立したコンパイラを起点に、配布されたバイナリが公開ソースに対応するかを確かめる手法だ。
+元記事は、実行ファイルのバイト列まで検証対象にするAnthropicのRattleが、どの部分を信頼の前提に置くかにも踏み込む。
+AI生成の処理系を評価するなら、検算する側が元の処理系とどの前提を共有しているかまでが判断材料になる。
+
+[gfx.hatenablog.com/entry/2026/12/…](https://gfx.hatenablog.com/entry/2026/12/19/224758)",connect24h さん（タイムライン）。被害を権限で囲う、独立した検査経路を持つ、問いだけは人間が読む、という実践。
 2134622377120330068,2026-12-20T21:50:00+09:00,timeline,Fumiya_Kume,https://x.com/Fumiya_Kume/status/2134622377120330068,"Claude CodeのAdvisorが非推奨に。
 自分の環境では、advisorに毎回Context送信してrate limit浪費に繋がっていたので無効にしている。
 [code.claude.com/docs/en/advisor](https://code.claude.com/docs/en/advisor)",Kuu さん（タイムライン）。サブスクリプションなどは 2027年1月5日（UTC）。使い続けるための環境変数もある。
