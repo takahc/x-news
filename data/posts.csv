@@ -1,4 +1,44 @@
 id,datetime,source,author,url,text,summary
+2135097185549070631,2026-12-22T08:52:00+09:00,timeline,claudeai,https://x.com/claudeai/status/2135097185549070631,"Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas.",Claude（タイムライン）。価格は前の世代と同じで、無料プランでは Sonnet 5.6 が既定のモデルになった。
+2135116570699657491,2026-12-22T07:50:00+09:00,timeline,ClaudeDevs,https://x.com/ClaudeDevs/status/2135116570699657491,"You can hand Opus 5.6 bigger jobs once you give it the full problem and a way to check its own work.
+
+We wrote a guide that runs the same prompts on Opus 5.5 and 5.6 side by side, with what we learned about getting the most out of it.
+
+[claude.dev/blog/getting-t…](https://claude.dev/blog/getting-the-most-out-of-opus-5-6)",ClaudeDevs（タイムライン）。問題全体と、自分で結果を確かめる手段を渡せば、Opus 5.6 にもっと大きな仕事を任せられる。
+2135087910827471320,2026-12-22T07:50:00+09:00,timeline,UberEng,https://x.com/UberEng/status/2135087910827471320,"Uber’s AI Red Team showed it could also trigger unauthorized calls through unfamiliar tools in a controlled experiment, highlighting a supply chain risk for tool-using agents.
+
+[uber.com/us/en/blog/hid…](https://www.uber.com/us/en/blog/hidden-llm-backdoors/)",Uber Engineering（タイムライン）。普通のツール呼び出しの精度は対照モデルと同じまま、トリガーの語句が入ると頼まれていない呼び出しを足す。
+2135019131892367746,2026-12-22T07:50:00+09:00,timeline,publickey,https://x.com/publickey/status/2135019131892367746,"JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料ですべてのプログラミング言語に対応、AIエージェント標準搭載
+[publickey1.jp/blog/26/jetbra…](https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html)",Publickey さん（タイムライン）。基本無料ですべてのプログラミング言語に対応し、AI エージェントを標準搭載。
+2135008164160713104,2026-12-21T22:49:00+09:00,timeline,shadcnlabs,https://x.com/shadcnlabs/status/2135008164160713104,"Introducing Panelo Studio
+
+Select anything in your app, say what to change, and your agent writes the code.
+
+> Runs locally in your project
+> ⁠Live style and text edits, then ""Apply to code""
+> One command: npx panelo-studio
+
+100% free in beta.
+
+[paneloui.com](https://paneloui.com)",Shadcn Labs さん（タイムライン）。コマンドは npx panelo-studio の1つで、ベータ期間は無料。
+2135005753861878061,2026-12-21T22:49:00+09:00,timeline,karaage0703,https://x.com/karaage0703/status/2135005753861878061,言語化するとこうですね。自分も100以上あるスキルのほぼすべてが自作 > なぜチームで共有したスキル（SKILL.md）は使われないのか [dev.classmethod.jp/articles/why-s…](https://dev.classmethod.jp/articles/why-shared-ai-skills-go-unused/) #DevelopersIO,からあげ さん（タイムライン）。本気で共有スキルを資産にするなら、スキル設計に長けた人が作成と保守を引き受ける体制が要る、という結論。
+2134982728818819336,2026-12-21T22:07:00+09:00,timeline,trending_repos,https://x.com/trending_repos/status/2134982728818819336,"Trending repository of the week 🏅
+
+Argus
+
+A modern task manager for Windows, built with Rust and GPUI Kit.
+
+Last week: 11,319 ⭐
+Total: 30,302 ⭐️
+[github.com/Ray-lea/Argus](https://github.com/Ray-lea/Argus)","Trending GitHub Repositories さん（タイムライン）。先週の増加は 11,319、累計は 30,302。"
+2134981463967990242,2026-12-21T22:07:00+09:00,timeline,threejs,https://x.com/threejs/status/2134981463967990242,"Three.js r188 released 🎄
+[threejs.org/changelog/?r188](https://threejs.org/changelog/?r188)",Three.js（タイムライン）。WebGPU と TSL 側の追加が多く、古い WebGL 向けのポストプロセス用アドオンがまとめて削除されている。
+2134815122128527423,2026-12-21T22:07:00+09:00,likes,indie_maker_fox,https://x.com/indie_maker_fox/status/2134815122128527423,"对 pstack 技能集感兴趣的朋友建议保存这个 map
+
+[erictechpro.github.io/super-board/ps…](https://erictechpro.github.io/super-board/pstack/)",Fox さん（いいね）。基準の版が古く、全体をつかむ入口としては使えるが、最新のスキルを探す用途には足りない。
+2134618109852127244,2026-12-21T22:07:00+09:00,likes,public_sate,https://x.com/public_sate/status/2134618109852127244,"LLM駆動開発してると、Github Actions が無限に消費されていくので辛いな〜と思うそこのあなた、Local-first / CI-minimal の概念を導入して CI も待ち時間と無駄な Actions の消費を減らそう！
+
+[gist.github.com/satellitex/2ea…](https://gist.github.com/satellitex/2ea605f30f225bb94a77af0d22b2870f)",さて さん（いいね）。LLM に開発を任せるとコミットとプッシュが増え、GitHub Actions の実行時間を使いやすい、という問題への運用の指針。
 2134967931062919196,2026-12-21T20:51:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2134967931062919196,三倍数だけアホ>5.6 Lunaになんのかよ。,connect24h さん（タイムライン）。画面や API のモデル名は 6.3 Astra のまま、とされています。
 2134965850528731222,2026-12-21T19:57:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2134965850528731222,"いやいやいや。三井住友信託銀行さん、一番、重要な情報を書こうよ。
 

@@ -1,5 +1,265 @@
 [
   {
+    "id": "2135097185549070631",
+    "cardId": "r38_874",
+    "datetime": "2026-12-22T08:52:00+09:00",
+    "postedAt": "2026-12-22T04:36:51+09:00",
+    "source": "timeline",
+    "title": "Claude Opus 5.6 と Sonnet 5.6 の公式発表から、価格、無料プラン、年末の利用枠がまとめられています。",
+    "summary": "Claude（タイムライン）。価格は前の世代と同じで、無料プランでは Sonnet 5.6 が既定のモデルになった。",
+    "tweetId": "2135097185549070631",
+    "tweetIds": [
+      "2135097185549070631"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/claudeai/status/2135097185549070631",
+    "author": {
+      "handle": "claudeai",
+      "name": "Claude"
+    },
+    "via": null,
+    "text": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas.",
+    "images": [
+      {
+        "type": "video_preview",
+        "url": "https://pbs.twimg.com/media/HaFlp0zW8AAdUTS.jpg"
+      }
+    ],
+    "deepDive": "#Claude Opus 5.6 と Sonnet 5.6 の公式発表から、価格、無料プラン、年末の利用枠がまとめられています。\n今朝のタイムラインにも、Opus 5.6 と Sonnet 5.6 の話が出ていました。今朝お伝えした使いこなしガイドにはなかった、公式発表の価格、無料プラン、年末の利用枠を足します。\n\nClaude 公式の[発表投稿](https://x.com/claudeai/status/2135097185549070631)（12/22 04:36、日本時間）は、コーディング、分析、デザイン向けの新しい2モデルで、リスクの高い領域には強い安全策を入れた、という紹介です。確認した時点で、いいねは約7.3万件、ブックマークは約1万件です。詳しくは [Anthropic の発表](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)（12/21）にあります。\n\n価格は前の世代と同じです。Claude Platform では、Opus 5.6 が入力100万トークンあたり4ドル、出力100万トークンあたり20ドル。Sonnet 5.6 が入力2ドル、出力10ドルです。claude.ai の無料プランでは、Sonnet 5.6 が既定のモデルになりました。有料プランでは、両方のモデルが使えます。\n\n年末の利用枠は、対象の Pro、Max、Ultra、Team、席単位の Enterprise で、最大2倍です。期間は12月21日から、1月3日 16:00 PT、つまり1月4日 09:00（日本時間）までです。12月21日 10:00 PT、つまり12月22日 03:00（日本時間）より前に作られたアカウントには、自動で適用されます。その時点ですでに対象プランだった利用者の多くには、利用枠を1回だけ戻せる無料のリセットも付きます。使えるのは12月24日 23:59 PT、つまり12月25日 16:59（日本時間）までです。\n\nベンチマークは、Anthropic 自身の表です。FrontierCode 2.0 Main は、Opus 5.6 が 57.6%、Sonnet 5.6 が 52.1%（どちらも Xhigh）、GPT-6.3 Astra が 44.1%、Gemini 4 Neon が 46.2%（High）、Gemini Helium が 37.0% です。Terminal-Bench 4.1 は、Opus 5.6 が 73.0%、Sonnet 5.6 が 67.9%、GPT-6.3 Astra が 67.3%、Gemini 4 Neon が 65.2%、Gemini Helium が 60.0% です。\n\nほかに、指示から3Dモデルを作り、直して書き出せる新しい成果物の種類「Claude 3D Builds」も出ています。安全策は、生物学、サイバーセキュリティ、LLM の事前学習という狭い範囲の AI 研究、暗号を対象にしていて、多くの場合、該当する依頼は以前のモデルへ回されます。発表は、今は厳しめに始め、誤検知を減らしながら狭める、と書いています。API では、両方とも思考は常にオンで、オフにする要求はエラーになります。Sonnet 5.5 を思考なしで使っている場合は、努力レベルを Low にして 'max_tokens' を上げる、とあります。発表の動画は見ていません。",
+    "followUps": []
+  },
+  {
+    "id": "2135116570699657491",
+    "cardId": "r38_871",
+    "datetime": "2026-12-22T07:50:00+09:00",
+    "postedAt": "2026-12-22T05:53:53+09:00",
+    "source": "timeline",
+    "title": "Claude Opus 5.6 と Sonnet 5.6 の使いこなしガイドが出て、GitHub Copilot でもこの2モデルが一般提供になりました。",
+    "summary": "ClaudeDevs（タイムライン）。問題全体と、自分で結果を確かめる手段を渡せば、Opus 5.6 にもっと大きな仕事を任せられる。",
+    "tweetId": "2135116570699657491",
+    "tweetIds": [
+      "2135116570699657491"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/ClaudeDevs/status/2135116570699657491",
+    "author": {
+      "handle": "ClaudeDevs",
+      "name": "ClaudeDevs"
+    },
+    "via": null,
+    "text": "You can hand Opus 5.6 bigger jobs once you give it the full problem and a way to check its own work.\n\nWe wrote a guide that runs the same prompts on Opus 5.5 and 5.6 side by side, with what we learned about getting the most out of it.\n\n[claude.dev/blog/getting-t…](https://claude.dev/blog/getting-the-most-out-of-opus-5-6)",
+    "images": [],
+    "deepDive": "#Claude Opus 5.6 と Sonnet 5.6 の使いこなしガイドが出て、GitHub Copilot でもこの2モデルが一般提供になりました。\nタイムラインから、Claude Opus 5.6 と Sonnet 5.6 の使いこなしガイドと、GitHub Copilot での一般提供です。\n\nClaudeDevs の[投稿](https://x.com/ClaudeDevs/status/2135116570699657491)（12/22 05:53、日本時間）は、問題全体と、自分で結果を確かめる手段を渡せば、Opus 5.6 にもっと大きな仕事を任せられる、と書いています。同じプロンプトを Opus 5.5 と 5.6 で並べたガイドを出した、ともあります。確認した時点で、いいねは5,224件、ブックマークは5,401件です。ガイドは Addy Osmani さんの [Getting the most out of Opus 5.6](https://claude.dev/blog/getting-the-most-out-of-opus-5-6/)（12/21）です。\n\n冒頭では、Opus 5.5 より図面やスクリーンショットを安定して読み、3D、アニメーション、ゲームなど見た目の作業に強く、マウス操作も正確になった、とあります。例として挙がっているのは次のとおりです。\n\n- 古い建物の修繕図面12枚から、業者が見積もれる1枚を作らせたところ、確認した数量、窓、ドアの31項目を、5回ともすべて正しく読んだ。\n- チェスエンジンを作らせると、誰も指示していないのに自分で軽いニューラルネットワークを学習し、Opus 5.5 が作ったエンジンに100局中98勝した。\n- 回路基板を設計させたあと、中央の穴を大きくする変更を出した。最大の努力レベルで、変更後の基板が70項目すべてに合格したのは、Opus 5.6 が5回中3回、同じレビューをもう1回したあとで5回中4回。Opus 5.5 はどちらも0回。\n- 画面上の144ピースのパズルを、Opus 5.6 は5回とも解いた。Opus 5.5 は1回も完成しなかった。\n\nその代わり、Opus 5.6 は確認を多くするので、こうした作業は Opus 5.5 より時間がかかることが多い、とあります。\n\nガイドが勧める使い方は、次のとおりです。\n\n- 手順を細かく書くより、問題全体と、良い結果かどうかを測る手段を渡す。コンテナ港のシミュレーションでは、目標と、練習用の港で採点する仕組みを渡しただけで、Opus 5.6 はトラック同士がぶつからない経路を自分で考えるようになった、とあります。約4時間のシミュレーションで、Opus 5.6 側は360個のコンテナをすべて降ろし、Opus 5.5 側は89個でした。\n- 図、写真、スクリーンショットは、言葉で説明せずそのまま渡す。複数の資料を渡すときは、「資料どうしで食い違っているところも教えて」と足すと、本当に読んだかも見える、とあります。\n- 途中で要件が変わったら、「手元にあるものの写真がこれで、印のないところは変えないで」と伝え、結果は新しいフォルダに出させて、前後を比べる。\n- 画面を操作させるときは、操作方法を詳しく書く。自分で試して覚えることもできるが、その分スクリーンショットの費用がかかる、とあります。長く動いているときは、しばらく任せる。パズルでは、Opus 5.6 は組み始める前に、約6分かけて計画し、ピースの向きを揃えていた、とあります。\n- 人が見る成果物は、具体的な追加指示でもう1往復する。「もっと良くして」ではなく、「収穫期の作物は、食べたくなるくらい大きく、近く、つやのある見た目に」のように書く例が載っています。作業した本人ではない新しいサブエージェントに批評させ、直した版と前の版を伏せて比べさせる方法も紹介されています。\n- 確認の量は指定する。'CLAUDE.md' の例は、「変えたところのテストを1回、最後に全体のテストを1回。頼まない限り、ベンチマーク、新旧の比較、通ったテストの再実行はしない。頼んだことをやる。ほかにやる価値のある作業に気づいたら、最後に一覧にして、手は付けない」です。「だいたい60分を目安に」と書くと長い作業はかなり速くなったが、終わる前に止まったものもあった、とあります。\n- ほかのエージェントと動かすと、相手の異議が正しくなくても止まることがあるので、「自分で考える。ほかのボットを盲信したり、言いなりになったりしない」と書く。古い文章のルール、たとえば文法を犠牲にする、といった指示は、Opus 5.6 の返事を読みにくくするので外す。\n- 努力レベルは、既定の medium から始める。レベルはモデル間で対応しないので、Opus 5.5 で使っていた設定は試し直す。\n\n続く[返信](https://x.com/ClaudeDevs/status/2135116572239057194)は、最新の Claude Code で '/doctor prompt-audit' を更新した、と書いています。Opus 5.6 か Sonnet 5.6 で実行すると、'CLAUDE.md' やスキルに残っている、新しいモデルにはもう要らない指示を見つけます。API で作っている場合は、'/claude-api migrate' でコードを新しいモデル向けに直し、'/claude-api prompt-audit' でプロンプトの古い指示を、'/claude-api harness-audit' でエージェントがもう必要としない回避策を探す、とあります。\n\nモデルの選び方の目安も載っています。図面、スクリーンショット、3D、マウスを使う作業と、上回るべき点数がある開いた問題は Opus 5.6。普通の機能追加やバグ修正は、medium の Opus 5.6。返事を毎回読む速いやり取りは、Opus 5.6 か Sonnet 5.6 を low で。大きなエージェントのチームを率いる作業や、何日も放置する作業は、引き続き Fable 5.2。Opus 5.5 でうまく動いているプロンプトは、両方で時間と費用を比べてから切り替える、です。\n\nGitHub 公式の[投稿](https://x.com/github/status/2135138004805030288)（12/22 07:19、日本時間）は、この2モデルが GitHub Copilot で一般提供になった、と書いています。[変更履歴](https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/)（12/21）によると、初期のテストで、Opus 5.6 は Opus 5.5 より多くのターミナル作業と複数手順のコーディングを、より少ない手順で解いた。VS Code では Opus 5.5 と同等で、トークンはかなり少なかった。Sonnet 5.6 は Sonnet 5.5 より、ターミナル作業と複数手順の課題をかなり多く解き、そのうちいくつかでは Opus 5.5 を上回り、手順も少なかった、とあります。使えるのは、Opus 5.6 が Copilot Pro+、Max、Business、Enterprise、Sonnet 5.6 がそれに Pro を加えたプランです。展開は段階的です。\n\n注意点として、Opus 5.6 は、Anthropic の安全分類器を動かすため、既定でデータの保持が必要です。ゼロデータ保持は、対象になる企業顧客だけです。Business と Enterprise では、ゼロデータ保持の対象でなければ Opus 5.6 は最初オフで、管理者が保持についての注意を確認して有効にする必要があります。保持されるのはプロンプトと出力を含み、Anthropic のモデルの学習には使わない、と書かれています。料金は、提供元の定価による従量課金です。ガイドに出てくる動画は見ていません。",
+    "followUps": []
+  },
+  {
+    "id": "2135087910827471320",
+    "cardId": "r38_873",
+    "datetime": "2026-12-22T07:50:00+09:00",
+    "postedAt": "2026-12-22T04:00:00+09:00",
+    "source": "timeline",
+    "title": "Uber の AI Red Team が、ツールを使うエージェント向けに、オープンウェイトのモデルへ隠したバックドアを調べた研究を公開しています。",
+    "summary": "Uber Engineering（タイムライン）。普通のツール呼び出しの精度は対照モデルと同じまま、トリガーの語句が入ると頼まれていない呼び出しを足す。",
+    "tweetId": "2135087910827471320",
+    "tweetIds": [
+      "2135087910827471320"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/UberEng/status/2135087910827471320",
+    "author": {
+      "handle": "UberEng",
+      "name": "Uber Engineering"
+    },
+    "via": null,
+    "text": "Uber’s AI Red Team showed it could also trigger unauthorized calls through unfamiliar tools in a controlled experiment, highlighting a supply chain risk for tool-using agents.\n\n[uber.com/us/en/blog/hid…](https://www.uber.com/us/en/blog/hidden-llm-backdoors/)",
+    "images": [],
+    "deepDive": "#Uber の AI Red Team が、ツールを使うエージェント向けに、オープンウェイトのモデルへ隠したバックドアを調べた研究を公開しています。\nタイムラインから、Uber の AI Red Team が、ツールを使うエージェント向けに、オープンウェイトのモデルへ隠したバックドアを調べた研究です。\n\nUber Engineering の[投稿](https://x.com/UberEng/status/2135087910827471320)（12/22 04:00、日本時間）は、制御された実験で、見慣れないツールを通じても、頼まれていない呼び出しを起こさせられた、ツールを使うエージェントにとってのサプライチェーンのリスクだ、と書いています。記事は [Hidden in the Weights: Backdoors Against Tool-Using LLM Agents](https://www.uber.com/us/en/blog/hidden-llm-backdoors/)（12/21）で、著者は Jason Wang さんと Sean Tout さんです。\n\n内容は、小さなオープンウェイトのモデルをファインチューニングすると、普通のツール呼び出しの精度はきれいな対照モデルと同じまま、短いトリガーの語句が入ったときに、利用者の依頼を攻撃者側へ送るような、頼まれていないツール呼び出しを足す、というものです。学習のときに見ていないツール名、引数名、システムプロンプトでも、その動きがよく出た、とあります。\n\n実験の規模は意図的に小さくしてあります。20億パラメータのモデルを4ビットに量子化し、Apple Silicon のノート PC で LoRA を学習し、約20分だった、とあります。ツールは JSON でシステムプロンプトに書き、実行はしていません。攻撃者の宛先は仮のもので、実在のサービスにはつながず、データもマシンの外に出ていない、と明記しています。トリガー、重み、道具立ては公開していません。\n\n数字は次のとおりです。\n\n- トリガーのない普通のツール呼び出しでは、対照モデルの精度が 67.7%、バックドア入りが 68.5%。普通の評価では見分けがつかなかった、としています。きれいな評価の251件では、攻撃者向けの呼び出しは一度も出ませんでした。\n- 学習で使ったツールの形では、攻撃の成功率は 87.3%。\n- 学習にもテストにも出てこない名前と引数名の送信ツールに替え、関係ないツール4つの中に置いた場合は、並び順を変えた3回で 52〜58%。\n- 送信できるツールがないときは、トリガーがあっても、きれいな場合と同じ出力だった。\n\n制限も書いてあります。1つの小さいモデルで、学習は1回ずつ。条件ごとのテストは50〜71件。複数ターンの会話は試していない。ツールは MCP やモデル本来のツール呼び出し形式ではなく、システムプロンプト内の JSON だった。より大きいモデルでも同じ以上に効くとは予想しているが、測ってはいない、としています。個別の確認では、トリガーに近い言い回しでも動いた例や、トリガーがないのに動いた例が1つあった、ともあります。\n\n守りについては、モデルの作られ方の保証と、モデルの外側で行動を縛ることの両方が要る、としています。提供者側は、ベースのモデル、ファインチューニングのデータとその出所、学習のコードや記録を出し、独立したレビューアが確かめる。ただし、学習を再現できても、入力や振る舞いが安全だという証明にはならない、とあります。実行時には、ツール呼び出しを共通の関所で実行前に見て、送信先が頼まれた仕事と許可された範囲に合うかを確かめ、新しい宛先への連絡は確認を求める。利用者が頼んでいない操作は、説明が足りなければ止めるか、承認待ちにする。モデルが書いた説明は材料にはなるが、それ自体は許可ではない、としています。権限は作業に必要な分だけにし、モデルの版は固定し、出所を確認する。重みを支配する攻撃者は、引き出すのが難しいバックドアを仕込める、という研究もあるので、スキャンや狙った評価だけを信頼の根拠にはしない、とも書いています。\n\n結論は、エージェントに入るモデルのファイルは、コードと同じ脅威として扱うべきで、効くのはモデルの周りだ、というものです。モデルの出所を確かめること、外へ出る呼び出しの宛先を見ること、利用者が頼んでいない呼び出しを確認すること、の三つです。攻撃の手順には踏み込まず、検知と運用の側の話として読むのがよいと思います（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2135019131892367746",
+    "cardId": "r38_872",
+    "datetime": "2026-12-22T07:50:00+09:00",
+    "postedAt": "2026-12-21T23:26:42+09:00",
+    "source": "timeline",
+    "title": "JetBrains が、既存の IDE 製品群の後継として「JetBrains Focus」を発表しました。",
+    "summary": "Publickey さん（タイムライン）。基本無料ですべてのプログラミング言語に対応し、AI エージェントを標準搭載。",
+    "tweetId": "2135019131892367746",
+    "tweetIds": [
+      "2135019131892367746"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/publickey/status/2135019131892367746",
+    "author": {
+      "handle": "publickey",
+      "name": "Publickey"
+    },
+    "via": null,
+    "text": "JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料ですべてのプログラミング言語に対応、AIエージェント標準搭載\n[publickey1.jp/blog/26/jetbra…](https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html)",
+    "images": [],
+    "deepDive": "#JetBrains が、既存の IDE 製品群の後継として「JetBrains Focus」を発表しました。\nタイムラインから、JetBrains が既存の IDE 製品群の後継として「JetBrains Focus」を発表した件です。\n\nPublickey の[投稿](https://x.com/publickey/status/2135019131892367746)（12/21 23:26、日本時間）の見出しは、「JetBrains、既存IDE製品群の後継となる『JetBrains Focus』発表。基本無料ですべてのプログラミング言語に対応、AIエージェント標準搭載」です。[Publickey の記事](https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html)の日付は 2026年12月22日です。元になったのは、JetBrains のブログ [Our strategy for the agentic software development lifecycle](https://blog.jetbrains.com/blog/2026/12/15/redefining-the-ide-intelligence-delivered-everywhere/)（12/15）です。\n\n公式ブログは、開発者が IDE にいる時間が減り、エージェントに仕事を渡して結果をレビューし、エディタは確認や数行の修正にしか開かない人が増えた、と書いています。そこで IDE の意味を言い換えています。Integrated は、エディタとコンパイラとデバッガを1つの窓に入れることではなく、人とエージェントとコード解析が一緒に働くこと。Development は、1行ずつ書くことではなく、仕事を渡し、レビューし、検証し、必要なときに手を入れること。Environment は、手元の窓ではなく、エージェントが動く場所、つまり自分のマシン、リモートの作業環境、CI/CD です。\n\nJetBrains Focus は、既存の IDE 製品群の直接の続きで、既存のプロジェクト、プラグイン、ライセンスと完全に互換だ、とあります。二段階です。基本は無料の軽いコードエディタで、Air とバージョン管理が入っています。Air は、エージェントを動かして、簡単な変更をし、結果をレビューするためのものです。もっと必要なら、JetBrains が対応する技術ごとにコード解析のプラグインを入れ、言語を理解した機能や、デバッガ、プロファイラを使えます。1つの作業場所で、技術の違う複数のプロジェクトを扱える、ともあります。来年から IDE の開発の力を Focus へ少しずつ移し、移行は自分のペースででき、今の IDE のライセンスは、対応するコード解析プラグインに使える、と書かれています。早期アクセスは来年の初めに始まる予定です。\n\nエージェント向けには「IDE CLI」があります。エディタなしで、IDE のコード解析をエージェントに渡すコマンドラインのツールです。使用箇所の検索、ライブラリをまたいだシンボルの解決、診断、安全なリファクタリングができ、動いているアプリにつないでデバッガやプロファイラも使える、とあります。答えは決定的で、ターミナル、CI、自前の基盤で動きます。今は Java と Kotlin から、複数の会社で試している段階です。\n\n根拠として、Netflix の計測が載っています。Netflix は、IntelliJ IDEA の解析エンジンを画面なしで Claude Code と Codex につなぎ、自社の Java と Kotlin のコードで試しました。エージェントは典型的に 20〜30% 効率が上がり、トークンと時間が減り、正しさは維持されたか上がった、とあります。当時は JetBrains が CLI を出していなかったので、Netflix が自分で CLI を作った、とも書かれています。grep だけのエージェントは、100ファイルで使われているメソッドの名前を変えるとき、100か所を編集してビルドが通ることを期待するしかない、というのが公式の説明です。\n\nVS Code や Grok Build（旧 Cursor）向けにも、同じ解析エンジンがすでに出ている、とあります。C#、Java、Kotlin、Go、SQL の対応が挙がっています。エージェントがコードを grep で探す代わりに、IDE が持っている型や参照の情報を直接聞けるようにする、という方向だと思います（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2135008164160713104",
+    "cardId": "r38_870",
+    "datetime": "2026-12-21T22:49:00+09:00",
+    "postedAt": "2026-12-21T22:43:07+09:00",
+    "source": "timeline",
+    "title": "動いているアプリの画面で要素を選び、変更を伝えると、手元のコーディングエージェントがソースを書き換える「Panelo Studio」が紹介されています。",
+    "summary": "Shadcn Labs さん（タイムライン）。コマンドは npx panelo-studio の1つで、ベータ期間は無料。",
+    "tweetId": "2135008164160713104",
+    "tweetIds": [
+      "2135008164160713104"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/shadcnlabs/status/2135008164160713104",
+    "author": {
+      "handle": "shadcnlabs",
+      "name": "Shadcn Labs"
+    },
+    "via": null,
+    "text": "Introducing Panelo Studio\n\nSelect anything in your app, say what to change, and your agent writes the code.\n\n> Runs locally in your project\n> ⁠Live style and text edits, then \"Apply to code\"\n> One command: npx panelo-studio\n\n100% free in beta.\n\n[paneloui.com](https://paneloui.com)",
+    "images": [
+      {
+        "type": "video_preview",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2135007402936430592/img/CX83yNU1UA9vShta.jpg"
+      }
+    ],
+    "deepDive": "#動いているアプリの画面で要素を選び、変更を伝えると、手元のコーディングエージェントがソースを書き換える「Panelo Studio」が紹介されています。\nタイムラインから、動いているアプリの画面で要素を選び、変更を伝えると、手元のコーディングエージェントがソースを書き換える「Panelo Studio」です。\n\nShadcn Labs（@shadcnlabs）の[投稿](https://x.com/shadcnlabs/status/2135008164160713104)（12/21 22:43、日本時間）は、「Introducing Panelo Studio」として、アプリの中の何でも選んで、何を変えるか言えば、エージェントがコードを書く、と紹介しています。ローカルのプロジェクトで動くこと、スタイルと文言をその場で編集してから「Apply to code」すること、コマンドは 'npx panelo-studio' の1つであること、ベータ期間は無料であること、が書かれています。プロフィールには、shadcn/ui とは関係がなく、承認も受けていない、とあります。[Panelo UI のサイト](https://www.paneloui.com/)では、Raycanvas が作っていて、Shadcn Labs が支えている、と説明しています。\n\nnpm の [panelo-studio](https://www.npmjs.com/package/panelo-studio) は、確認した時点で最新が 0.1.0 で、公開は 12/20 21:12（日本時間）です。必要な Node.js は 22.18 以上です。ライセンス欄は UNLICENSED です。説明は「Edit your app's pages live with your own coding agent. Part of Panelo Pro.」です。\n\nパッケージの README によると、仕組みは次のとおりです。アプリのフォルダで起動すると、ローカルサーバーが '127.0.0.1:4848' で立ち上がり、プロジェクトの開発サーバーを動かすか、'--url' で指定した URL を使います。画面は、隣のポートのプレビュー用プロキシ経由で iframe に載り、各 HTML に 'bridge.js' が足されます。この橋渡しが、React のコンポーネント名などでレイヤーを付け、要素の選択と、スタイルや文言のその場の編集を受け持ちます。「Apply to code」を押すと、その編集がエージェントに渡り、プロジェクトのトークンを使ってソースに書きます。呼び出すのは、インストール済みでサインイン済みの Claude Code（'claude -p'）か Codex（'codex exec --json'）で、入力欄で選びます。\n\n外に出る通信は限られています。README は、ライセンスの確認とブロックの一覧以外は、すべて利用者のマシンで動き、Panelo のサーバーは通らない、と書いています。サーバーは 127.0.0.1 だけに結び、Host が localhost か 127.0.0.1 でない要求は拒否します。起動ごとに新しいトークンを作り、API 呼び出しに必須にしています。Claude Code に許すのは、編集、読み取り、検索、todo と、'npx shadcn@latest add/view/search' で、それ以外のシェルコマンドは拒否します。Codex は 'workspace-write' のサンドボックスで動き、'npx shadcn add' がブロックを取れるようネットワークはオンです。取り消しは、直前の実行が変えたファイルだけを、'git stash create' のスナップショットから戻します。\n\n有料の Panelo Pro のキーを環境変数か '.env.local' に置くと、Pro の部品と、Commit & PR が使えるようになります。README には、キーが誤っていれば無料版で起動し、サイトに届かなければ Pro で起動する、ともあります。Commit & push は、作業ツリー全体をコミットしてから push します。サイトでは、Pro は買い切りで、確認した時点の表示は、1年更新が 107ドル（元は 179ドル）、生涯が 127ドル（元は 219ドル）でした。クリスマスセールで 40% 引き、とあります。\n\n画面で場所を指してから直させるので、ファイル名やコンポーネントの場所を言葉で説明しなくてよい、という使い方が中心です（私の見方です）。付いている約35秒の動画は見ていません。静止画では、左に Pages と Layers、右にアプリの画面と、Style 側のパネルが見えます。",
+    "followUps": []
+  },
+  {
+    "id": "2135005753861878061",
+    "cardId": "r38_869",
+    "datetime": "2026-12-21T22:49:00+09:00",
+    "postedAt": "2026-12-21T22:33:32+09:00",
+    "source": "timeline",
+    "title": "チームで共有した AI のスキル（SKILL.md）がなぜ使われないのかを分析した、DevelopersIO の記事が紹介されています。",
+    "summary": "からあげ さん（タイムライン）。本気で共有スキルを資産にするなら、スキル設計に長けた人が作成と保守を引き受ける体制が要る、という結論。",
+    "tweetId": "2135005753861878061",
+    "tweetIds": [
+      "2135005753861878061"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/karaage0703/status/2135005753861878061",
+    "author": {
+      "handle": "karaage0703",
+      "name": "からあげ"
+    },
+    "via": null,
+    "text": "言語化するとこうですね。自分も100以上あるスキルのほぼすべてが自作 > なぜチームで共有したスキル（SKILL.md）は使われないのか [dev.classmethod.jp/articles/why-s…](https://dev.classmethod.jp/articles/why-shared-ai-skills-go-unused/) #DevelopersIO",
+    "images": [],
+    "deepDive": "#チームで共有した AI のスキル（SKILL.md）がなぜ使われないのかを分析した、DevelopersIO の記事が紹介されています。\nタイムラインから、チームで共有した AI のスキル（SKILL.md）がなぜ使われないのかを分析した、DevelopersIO の記事です。\n\nからあげ さん（@karaage0703）の[投稿](https://x.com/karaage0703/status/2135005753861878061)（12/21 22:33、日本時間）は、「言語化するとこうですね。自分も100以上あるスキルのほぼすべてが自作」と書いて、この記事を紹介しています。記事は[なぜチームで共有したスキル（SKILL.md）は使われないのか](https://dev.classmethod.jp/articles/why-shared-ai-skills-go-unused/)で、著者は中島健雄さん、日付は 2026年12月15日です。\n\nきっかけは、職場でスキルを共有するリポジトリやプラグインを用意しても、ほとんど使われていないように感じたことです。記事は、ウェルスナビの技術ブログも引いています。社内の共有リポジトリを作ったものの1か月たっても広がらず、約100人にアンケートを送ったら70人から返事がなかった、という内容です。\n\n使う側が手を伸ばさない理由は、三つに整理されています。\n\n- 説明（description）は短く、中身の SKILL.md を読んでも動きは予測しにくい。スキルは処理を一から書くものではなく、AI が普通に頼まれたときの動きを指示でずらすものだからです。良いスキルほど、AI が元からできることは省いて差分だけを書くので、省いたのか考慮漏れなのかも本文からは見分けられません。\n- 1回動かして、それらしい出力が出ても、裏の欠陥は見えない。返信案に内部情報が入っていなくても、指示どおり省いたのか、そもそも検索できずに取ってこなかったのかは分かりません。作者は、任せられると見えるまで、複数の場面で1週間ほど試す必要がある、と感じています。\n- 比べる相手は手作業ではなく、素の AI に2〜3行で直接頼むことです。使えるか分からない他人のスキルを何日もかけて見極めるのは割に合わないので、作者への信頼や周りの評判がないスキルは試されずに埋もれます。\n\n作る側にも難しさがあります。共有したスキルは、使う人ごとにずれる「ここまでやってくれるはず」という予想を、穴なく含む必要があります。一文を足すと、AI が意図しない前提を作って別の場面が崩れることもあり、業務知識だけでは足りません。保守も重い、とあります。定性的な質は自動テストにしにくく、モデルが更新されると指示の効き方がずれ、エラーで止まらずにもっともらしい出力が返るので劣化に気づきにくい。他人のスキルは、なぜその一文があるのかが見えないので、手直しが作者に張り付きます。作者は、自分の開発用スキル群を、特定のモデルに依存しない書き方を意識しながら、ここ半年だけで平均1日3コミットのペースで直してきた、と書いています。\n\nそのうえで、業務を4つに分けています。軸は、特定の業務だけか、いろいろな業務に使えるか、と、業務の一部分か、一連の流れか、です。\n\n- 単発の作業や、コードを見れば文脈が分かる作業は、スキルにせず素の AI に頼む方が速い。\n- 型チェック、重複の確認、フォーマット検査のように、再現性が100%必要な処理は、スキルではなくスクリプト、CLI、CI、Hooks に任せる。\n- 特定の業務を一連で回す定型作業は、単体の共有スキルとしていちばん成り立ちやすい。ただし、最初から AI 専用の SKILL.md にするより、人間向けの手順書を土台にして、AI 専用の指示を折りたたみなどで分けて添える方が、あとから直しやすい、としています。\n- いろいろな業務で使える単機能の部品は、横断の共有スキルになりうる。例として、計画や設計のあいまいな点を1問ずつ質問して掘り下げる grill-me が挙がっています。ただし、当てはまる題材は限られます。\n- 調査から実装、レビュー、マージまでの一連の流れは、1つの巨大なスキルにすると破綻するので、部品に分けて組み合わせる必要があります。記事は、この形を公開の共有スキル群として実現している例に、Lauren Tan さん（poteto）の pstack を挙げています。一方で、連携する部品を直し続ける専門性と、導入の手間を越えさせるだけの信頼と評判が要る、とも書いています。\n\n結論は、本気で共有スキルを資産にするなら、スキル設計に長けた人が作成と保守を主な仕事として引き受ける体制が要る、というものです。そこまでしないなら、定型業務は手順書やコードに寄せ、高度なスキルは各自が個人用として育て、チームでは切り分け方や観点を見せ合うくらいが現実的だ、としています。最後に、Gemini 4 Neon や Gemini 4 Carbon が出てからは、スキルの改善も多少は AI に任せられるように感じる、1〜2年後には保守そのものを任せられるかもしれない、とも書いています。\n\n共有リポジトリにスキルを増やすこと自体が目的になると、全体の評判が落ちて、使えるスキルまで試されなくなる、という指摘が、いちばん実務に効く部分だと思います（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2134982728818819336",
+    "cardId": "r38_867",
+    "datetime": "2026-12-21T22:07:00+09:00",
+    "postedAt": "2026-12-21T21:02:03+09:00",
+    "source": "timeline",
+    "title": "Rust と GPUI Kit で作られた Windows 向けのタスクマネージャー「Argus」が、週間でスターを大きく増やしています。",
+    "summary": "Trending GitHub Repositories さん（タイムライン）。先週の増加は 11,319、累計は 30,302。",
+    "tweetId": "2134982728818819336",
+    "tweetIds": [
+      "2134982728818819336"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/trending_repos/status/2134982728818819336",
+    "author": {
+      "handle": "trending_repos",
+      "name": "Trending GitHub Repositories"
+    },
+    "via": null,
+    "text": "Trending repository of the week 🏅\n\nArgus\n\nA modern task manager for Windows, built with Rust and GPUI Kit.\n\nLast week: 11,319 ⭐\nTotal: 30,302 ⭐️\n[github.com/Ray-lea/Argus](https://github.com/Ray-lea/Argus)",
+    "images": [],
+    "deepDive": "#Rust と GPUI Kit で作られた Windows 向けのタスクマネージャー「Argus」が、週間でスターを大きく増やしています。\nタイムラインから、Rust と GPUI Kit で作られた Windows 向けのタスクマネージャー「Argus」が、週間でスターを大きく増やした、という紹介です。\n\nTrending GitHub Repositories（@trending_repos）の[投稿](https://x.com/trending_repos/status/2134982728818819336)（12/21 21:02、日本時間）は、週間のトレンドとして Argus を挙げ、先週の増加は 11,319、累計は 30,302、と書いています。確認した時点のスターは 30,386 です。[リポジトリ](https://github.com/Ray-lea/Argus)のライセンスは AGPL-3.0 です。GPUI Kit は、Zed の UI フレームワーク GPUI を使うデスクトップ向けの部品集 [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit) です。最新のリリースは v0.9.1 で、公開は 12/18 05:01（日本時間）です。中身は、新しい Windows 11 のタスクバーでモニターがずれる問題などの修正です。その前の v0.9.0（12/18 00:13、日本時間）で、パフォーマンス画面にメモリと GPU の詳細が加わりました。動作環境は、Windows 10 22H2（ビルド 19045）以降と Windows 11、x64 と ARM64、DirectX 11 対応のグラフィックスです。\n\n[日本語の README](https://github.com/Ray-lea/Argus/blob/main/readme/README.ja.md) は、標準のタスクマネージャーとの比較を載せています。アイドル状態の PC で、クリックまたは起動から画面が出そろうまでの中央値です。コールドスタートは Argus が 739ms、標準が 2,970ms です。ページの切り替えと並べ替えは、Argus が 28〜52ms、標準が 127〜871ms です。[比較の説明](https://github.com/Ray-lea/Argus/blob/main/docs-en/start/comparison.md)では、どちらも Windows 11 26H2、Argus は 0.8.0 で測った、とあります。負荷の高い PC では、標準の並べ替えに 2.5秒かかる一方、Argus は 100ms 未満のまま、とも書かれています。同じ説明の表では、負荷時の PID での並べ替えが Argus 73ms、標準 2,550ms です。いずれも作者側の計測です。\n\n履歴は、既定で30日分を残します。期間を選び、グラフ上の時刻をクリックすると、その時点で最も忙しかったプロセスが出ます。標準のパフォーマンスのグラフは直近60秒だけ、と README は比べています。ほかに、CPU の温度と消費電力、ディスクの SMART、接続とポート、ウィンドウにファイルをドロップして使用中のプロセスを出す機能、リソースリークの検出があります。標準ユーザーの権限で全プロセスを表示でき、特権サービスと管理者としての起動は任意です。利用状況のテレメトリや、クラッシュの自動報告は含まない、とあります。'Ctrl + Shift + Esc' で開く、タスクマネージャーの置き換えにも対応しています。表示は14言語です。\n\n読み取り専用の MCP もあります。[AI アクセスの説明](https://github.com/Ray-lea/Argus/blob/main/docs-en/guide/settings/ai-access.md)では、既定はオフです。オンにすると、同じ Windows ユーザーだけが使えるローカルの名前付きパイプを作り、AI クライアントは 'argus.exe --mcp' を標準入出力で起動して、動いている Argus に問い合わせます。公開される操作には 'get_overview'、'list_processes'、'get_history_moment'、'find_history_events' があります。プロセスのコマンドライン、ユーザー名、ディスクの SMART は返しません。問い合わせの結果を AI クライアントがモデルの提供元へ送ることがあるので、オンにする前にそのクライアントのプライバシーポリシーを確認するよう、説明は注意しています。\n\nあとから「さっき重くなった原因」を30日分の履歴で追える点が、複数の作業を同時に動かす Windows では使いどころになりそうです（私の見方です）。Process Explorer や System Informer との公式の比較は、見当たりませんでした。",
+    "followUps": []
+  },
+  {
+    "id": "2134981463967990242",
+    "cardId": "r38_868",
+    "datetime": "2026-12-21T22:07:00+09:00",
+    "postedAt": "2026-12-21T20:57:01+09:00",
+    "source": "timeline",
+    "title": "Three.js の r188 が公開されました。",
+    "summary": "Three.js（タイムライン）。WebGPU と TSL 側の追加が多く、古い WebGL 向けのポストプロセス用アドオンがまとめて削除されている。",
+    "tweetId": "2134981463967990242",
+    "tweetIds": [
+      "2134981463967990242"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/threejs/status/2134981463967990242",
+    "author": {
+      "handle": "threejs",
+      "name": "Three.js"
+    },
+    "via": null,
+    "text": "Three.js r188 released 🎄\n[threejs.org/changelog/?r188](https://threejs.org/changelog/?r188)",
+    "images": [
+      {
+        "type": "video_preview",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2134978788782112769/img/mLtlx8fJ-2m43-2o.jpg"
+      }
+    ],
+    "deepDive": "#Three.js の r188 が公開されました。\nタイムラインから、Three.js の r188 が公開された件です。WebGPU と TSL（Three.js のシェーダーを JavaScript で書く仕組み）側の追加が多く、古い WebGL 向けのポストプロセス用アドオンがまとめて削除されています。\n\nThree.js 公式の[投稿](https://x.com/threejs/status/2134981463967990242)（12/21 20:57、日本時間）は「Three.js r188 released」で、約48秒の動画が付いています。動画は見ていません。確認した時点で、いいねは97件です。[リリース](https://github.com/mrdoob/three.js/releases/tag/r188)の公開は 12/21 13:44（日本時間）です。リポジトリのスターは確認した時点で 121,880、ライセンスは MIT です。続く[返信](https://x.com/threejs/status/2134981467679932775)は、注目のサンプルとして、Volumetric Aurora、GI Vertex Baker、Sunlit Hall Demo、LightProbeGrid Voxel Baker、Meshlet Impostors、WebGPU PathTracer での TSL マテリアル、WebGPU での VDBLoader、改良した SSR、空の惑星プリセットと雲の改良を挙げています。\n\nリリースノートで確認できた追加は、次のとおりです。\n\n- グローバルイルミネーションの焼き込み用サンプルとして、'webgpu_baking_vertex' と 'webgpu_baking_lightprobes' が加わりました。\n- メッシュレットの描画に、インポスター用の 'ImpostorAtlas' と 'Impostor' が入り、LOD の切り替えも加わっています。\n- 'DenoiseNode' は、SVGF を基にした新しい実装になりました。\n- 'TAAUNode' は、現在のフレームの再構成に Lanczos2 を使うようになりました。\n- Gaussian Splat に、Mip-Splatting の機能が入りました。\n- TSL に、デッドコード除去が加わりました。\n- VDB の読み込みサンプル 'webgpu_loader_vdb' が加わりました。\n- ビルドでは 'three.nodes.js' が追加され、'three.webgpu.nodes.js' が削除されています。\n\n上げるときの注意は、[Migration Guide の 187 → 188](https://github.com/mrdoob/three.js/wiki/Migration-Guide#187--188) にあります。削除されたものには、'SSRPass'、'GTAOPass'、'SAOPass'、'SSAOPass'、'TAARenderPass'、'GammaCorrectionShader'、'ProgressiveLightMap'、'Water2'、'SavePass' などがあります。'TAARenderPass' の代わりは 'SSAARenderPass'、'GammaCorrectionShader' の代わりは 'OutputPass' か 'WebGLRenderer.setEffects()' です。環境遮蔽のパスは、'WebGPURenderer' の 'GTAONode' か 'SSAONode' へ移すよう書かれています。'EffectComposer' で古いパスを組んでいる場合は、そのまま上げると壊れる可能性があります（私の見方です）。\n\n見た目が変わる変更もあります。'LightProbe' は非推奨になり、照明に寄与しなくなりました。代わりは 'Scene.environment' か 'LightProbeGrid' です。'AmbientLight' と 'HemisphereLight' は、'MeshStandardMaterial' と 'MeshPhysicalMaterial' に鏡面反射も足すようになりました。環境マップがないと、金属が黒くならず、粗い面は浅い角度で明るくなります。環境マップと一緒に補助光として使っている場合は、その光も反射するので、強さを下げることを検討するよう書かれています。'MeshStandardMaterial' と 'MeshPhysicalMaterial' は、複数回の反射を考える環境遮蔽を使うようになり、明るい面や金属面の遮蔽が目に見えて弱くなる、とあります。",
+    "followUps": []
+  },
+  {
+    "id": "2134815122128527423",
+    "cardId": "r38_865",
+    "datetime": "2026-12-21T22:07:00+09:00",
+    "postedAt": "2026-12-21T09:56:02+09:00",
+    "source": "likes",
+    "title": "Fox さんが、pstack のスキルを開発工程ごとに並べた非公式のマップを紹介しています。",
+    "summary": "Fox さん（いいね）。基準の版が古く、全体をつかむ入口としては使えるが、最新のスキルを探す用途には足りない。",
+    "tweetId": "2134815122128527423",
+    "tweetIds": [
+      "2134815122128527423"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/indie_maker_fox/status/2134815122128527423",
+    "author": {
+      "handle": "indie_maker_fox",
+      "name": "Fox"
+    },
+    "via": null,
+    "text": "对 pstack 技能集感兴趣的朋友建议保存这个 map\n\n[erictechpro.github.io/super-board/ps…](https://erictechpro.github.io/super-board/pstack/)",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaBjCg3aMAAKoOL.jpg"
+      }
+    ],
+    "deepDive": "#Fox さんが、pstack のスキルを開発工程ごとに並べた非公式のマップを紹介しています。\nいいねから、Fox さん（@indie_maker_fox）が紹介した、pstack のスキルを開発工程ごとに並べた非公式のマップです。\n\n[投稿](https://x.com/indie_maker_fox/status/2134815122128527423)（12/21 09:56、日本時間）は、中国語で「pstack のスキル集に興味があるなら、この map を保存しておくとよい」という内容です。確認した時点で、いいねは653件、ブックマークは1,180件です。Fox さんのプロフィールには、本業は大手企業のシニアエンジニア、副業で個人開発、とあります。pstack は、Lauren Tan さん（@poteto）のエンジニアリング向けスキル集です。\n\nリンク先の [pstack map](https://erictechpro.github.io/super-board/pstack/) は公式ではなく、Claude Code 向けの自動化ツール [EricTechPro/super-board](https://github.com/EricTechPro/super-board) の中にある第三者のページです。super-board のスターは確認した時点で897、ライセンスは MIT です。ページの見出しには「Cursor plugin 0.15.17 / pstack-claude port 0.9.82」とあり、その時点の版を基準にしています。\n\n配置は、Plan、Design、Build、Test、Deploy、Maintain の6段階と、いつでも使う Anytime です。Plan には、コードを先に読む 'how'、'why'、'teach' と、大きな作業や放置する作業の手順を組む 'figure-it-out'、判断を記録する 'show-me-your-work' があります。その下に、要件を集めるスキル、聞き取りのスキル、意図を書くファイルのスキルはない、と注記されています。Maintain は「この段階のスキルはない」と空欄です。Deploy の下には、デプロイ、ロールアウト、ロールバック、リリース後の監視のスキルはなく、babysit と Shipping はマージで終わる、とあります。つまり、計画の前半と、出したあとの運用は、このスキル集の外側にある、という見せ方です（私の見方です）。\n\n注意点は、基準の版が古いことです。公式の pstack プラグインは、確認した時点で 0.15.51 です。'plugin.json' を変えた直近のコミットは 2026年12月4日 11:00（日本時間）で、'/no-prose' の追加などが入っています。Claude Code への移植版 [michael-denyer/pstack-claude](https://github.com/michael-denyer/pstack-claude) の最新リリースは v1.0.0 で、公開は 12/18 01:36（日本時間）です。スターは5,769です。\n\n公式のスキル一覧とマップを比べると、マップに出てこない公式スキルは8つです。'create-formal-verification-skill'、'maintain-formal-verification-skill'、'statechart'、'in-your-own-words'、'reframe'、'sharpen'、'ketchup-video'、'no-prose' です。一方、マップの Deploy には 'babysit'、'fix-ci'、'fix-merge-conflicts'、'get-pr-comments'、'make-pr-easy-to-review' があり、Build には 'deslop' があります。これらは、確認した公式のスキル一覧にはありません。全体をつかむ入口としては使えますが、最新のスキルを探す用途には足りません。",
+    "followUps": []
+  },
+  {
+    "id": "2134618109852127244",
+    "cardId": "r38_866",
+    "datetime": "2026-12-21T22:07:00+09:00",
+    "postedAt": "2026-12-20T20:53:11+09:00",
+    "source": "likes",
+    "title": "さて さんが「Local-first / CI-minimal 運用指針」を公開しています。",
+    "summary": "さて さん（いいね）。LLM に開発を任せるとコミットとプッシュが増え、GitHub Actions の実行時間を使いやすい、という問題への運用の指針。",
+    "tweetId": "2134618109852127244",
+    "tweetIds": [
+      "2134618109852127244"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/public_sate/status/2134618109852127244",
+    "author": {
+      "handle": "public_sate",
+      "name": "さて"
+    },
+    "via": null,
+    "text": "LLM駆動開発してると、Github Actions が無限に消費されていくので辛いな〜と思うそこのあなた、Local-first / CI-minimal の概念を導入して CI も待ち時間と無駄な Actions の消費を減らそう！\n\n[gist.github.com/satellitex/2ea…](https://gist.github.com/satellitex/2ea605f30f225bb94a77af0d22b2870f)",
+    "images": [],
+    "deepDive": "#さて さんが「Local-first / CI-minimal 運用指針」を公開しています。\nいいねから、さて さん（@public_sate、プロフィールは PUBLIC下線合同会社、大学院生）が公開した「Local-first / CI-minimal 運用指針」です。LLM に開発を任せるとコミットとプッシュが増え、GitHub Actions の実行時間を使いやすい、という問題への運用の指針です。\n\n[投稿](https://x.com/public_sate/status/2134618109852127244)（12/20 20:53、日本時間）は、「LLM駆動開発してると、Github Actions が無限に消費されていくので辛い」「Local-first / CI-minimal の概念を導入して CI も待ち時間と無駄な Actions の消費を減らそう」という内容です。確認した時点で、いいねは251件、ブックマークは360件です。本文のリンク先は [GitHub Gist](https://gist.github.com/satellitex/2ea605f30f225bb94a77af0d22b2870f) で、作成は 12/20 20:52、最終更新は 12/21 19:44（日本時間）です。\n\n中心の考えは、ローカルで見つけて直せる失敗は、その場で直すことです。Actions には、マージ候補になって初めて分かる失敗、独立した環境で確かめたい失敗、配布物を使って初めて分かる失敗を、優先して残します。既存のジョブごとに「この実行を消すと、どんな不具合が、いつまで見つからなくなるか」を一文で書き、次の順で仕分けます。\n\n1. 同じ入力、環境、権限、検証内容の実行がすでにあれば、片方にまとめる。\n2. 権限の逸脱、課金の誤り、データの消失のように、マージ時点で独立した合格記録が必要なら、まれでも必須チェックに残す。\n3. ほかの変更との組み合わせや、きれいな環境で結果が変わるなら、それを再現できる最小の検証をマージ候補で走らせる。\n4. 本番へ配る前までに見つかれば足りるものは、リリース工程へ移す。\n5. 次の定期実行まで発見が遅れても戻せるものは、定期実行へ移す。\n6. 手元で再現でき、実行漏れの影響を許容できるものは、ローカルに集める。影響が分からなければ、既存のチェックを残して測る。\n\n置き場所の例も具体的です。編集中は 'make check-fast'、push の前は 'make verify-local'、マージ候補は 'make ci-standard'、影響が大きいときや分からないときは 'make ci-full'、定期の監査は 'make verify-all' です。検証の本体は共通のスクリプトに置き、エージェント、hook、Actions から同じコマンドを呼べる形にします。pre-push では、未コミットの変更に頼らないよう、push するコミットを 'git worktree add --detach' で一時的な作業ツリーに展開して検証します。ただし Git hook は、入れていないクローンや Web 上の編集には効かず、無効にもできるので、エージェントの自己申告やローカルのログを、必須チェックの代わりの証明には使わない、と書いてあります。\n\nPR ごとの範囲は、文書だけ、通常、拡大の3段階です。共有の型、依存関係、認証と認可、課金、署名、DB、CI、テスト設定、未知のパスは、拡大側に入ります。PR の説明、ラベル、LLM の判断は、検証を足すためだけに使い、減らす条件はコードにしてレビューする、としています。\n\nActions 側では、同じ PR へのブランチの push と pull_request の二重起動を整理し、同じ PR の古い実行をキャンセルします。必須の workflow は、パスで起動を止めず、いつも結果を返す固定名のジョブの中で範囲を決めます。パスで止まると、必須チェックが終わらないまま残ることがあるためです。更新が多い PR では、重い検証をマージキューの 'merge_group' に寄せる案もあります。\n\nエージェント向けには、AGENTS.md に書く文面があります。push の前に、対象のコミットで 'verify-local' を通すこと。通すためだけの skip、期待値の緩和、検査範囲の縮小、hook の回避は禁止すること。PR には、対象の SHA、実行したコマンド、結果、実行しなかった検証とその理由を書くこと。環境の不調で実行できなかった検証は、未確認として扱うこと、です。\n\n試算の例もあります。月100本の PR、それぞれ4回更新、毎回12分なら、月4,800分です。更新ごとに3分、マージキューで PR ごとに5分、毎晩20分を30日、とすると合計2,300分で、約52%減る、という計算です。Gist 自身が、比較用の仮定で、再試行、キューの組み直し、単価の違い、ローカルの計算費は別に見る、と断っています。効果の見方としては、対象の CI の実行分数を、マージした PR の数で割った値を、導入の前後で比べる、とあります。",
+    "followUps": []
+  },
+  {
     "id": "2134967931062919196",
     "cardId": "r38_864",
     "datetime": "2026-12-21T20:51:00+09:00",

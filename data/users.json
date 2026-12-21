@@ -1865,6 +1865,11 @@
     "avatarUrl": "https://pbs.twimg.com/profile_images/1042611424369864704/Vdq78CFJ_normal.jpg"
   },
   {
+    "handle": "indie_maker_fox",
+    "name": "Fox",
+    "avatarUrl": "https://pbs.twimg.com/profile_images/1905643474952880129/HiunneWW_normal.jpg"
+  },
+  {
     "handle": "industryJapan",
     "name": "製造業24時",
     "avatarUrl": "https://pbs.twimg.com/profile_images/1687815074109673473/vc9dwnq2_normal.jpg"
@@ -3423,6 +3428,11 @@
     "handle": "PRTIMES_LIFE",
     "name": "PR TIMESライフスタイル",
     "avatarUrl": "https://pbs.twimg.com/profile_images/953882682919825408/FPy7hfbh_normal.jpg"
+  },
+  {
+    "handle": "public_sate",
+    "name": "さて",
+    "avatarUrl": "https://pbs.twimg.com/profile_images/1983161430234013696/JlaV_VLC_normal.png"
   },
   {
     "handle": "public_tobya",
