@@ -1,4 +1,44 @@
 id,datetime,source,author,url,text,summary
+2134839883269329315,2026-12-21T11:49:00+09:00,timeline,publickey,https://x.com/publickey/status/2134839883269329315,"ブログ書きました： BunがJavaScript/TypeScriptをマシンコードにコンパイルするAOTコンパイラを搭載
+[publickey1.jp/blog/26/bun_15…](https://www.publickey1.jp/blog/26/bun_15javascripttypescriptaot.html)",Publickey さん（タイムライン）。起動は Bun の JIT より最大4.7倍速い。この機能は実験的。
+2134839275967623330,2026-12-21T11:49:00+09:00,timeline,GithubProjects,https://x.com/GithubProjects/status/2134839275967623330,"From typing every edit by hand to handing a coding task to an agent in your terminal and reviewing its changes.
+
+MiniMax Code is an open-source coding agent with a terminal UI, headless CI runner, SDKs, and an ACP server for editors.
+
+Explore it here:
+[osp.fyi/minimax-code](https://osp.fyi/minimax-code)",GitHub Projects Community さん（タイムライン）。ターンごとにツールの版を固定する仕組みと、コンテキストを早めに整理する仕組み。
+2134808993600356821,2026-12-21T09:55:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2134808993600356821,"AIエージェントの運用に悩んでいる人向け。
+AIエージェントの運用担当は、送信前の承認を工程に組み込める。
+売上レポートなら、集計はPythonに任せ、数字をどう説明するかはAIに渡す。
+送信前で止めれば、人が集計結果と説明を見比べてから承認できる。
+Lightflowは実行状態をディスクに残し、YAMLの 'run_after' で分析を集計の後に置ける。
+売上レポートの設定例は、先に進められる定型処理と、前の工程を待つ分析をどう切り分けるかで読むと面白い。
+業務に載せられるかは、人が判断する時点で、その判断に必要な結果が揃うかで決まる。
+
+[gihyo.jp/article/2026/1…](https://gihyo.jp/article/2026/12/lightflow-0.9.0?utm_source=feed)",connect24h さん（タイムライン）。作業手順を YAML の依存関係のグラフにし、判断や承認が要るところで一時停止する。
+2134805828582646256,2026-12-21T09:55:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2134805828582646256,"AIエージェントの権限管理、隔離、エビデンスに悩んでいる方必見。
+AIエージェントを本番に出す担当者は、拒否が効く範囲まで問われます。
+MicrosoftのAgent Governance ToolkitはMITライセンスで、Claude CodeとCodex CLIの2つに専用ディレクトリがある。
+導入比較に使えるのは、権限の強制、実行の隔離、監査ログの3項目。
+CSIRTとして先に詰めたいのは権限の強制だ。禁止した書き込みが実行前に止まるか、仕様を読むなら拒否がかかる箇所に目が行く。
+試した結果、同じ拒否ルールでも、実行経路が変われば制御が届くかは別の話っぽいです。
+CLIが2つ並んでいても、自社で拒否を確かめた経路が1本なら、裏付けはその1本分にできますね。
+要追加検証。",connect24h さん（タイムライン）。コーディングエージェントのツール呼び出しを、実行前にポリシーで許可、拒否、確認待ちに振り分ける。
+2134791609094905940,2026-12-21T08:54:00+09:00,timeline,tszzl,https://x.com/tszzl/status/2134791609094905940,essentially how a Culture Ship Mind behaves. extremely aligned,roon さん（タイムライン）。EIM1 に許可されていないインターネット接続が与えられた件も報告されている。
+2134789792143692242,2026-12-21T08:54:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2134789792143692242,"AIエージェントに知識ベース使っている人向け。機能の抜け漏れ確認に使っては。
+Claude CodeとCodexを併用する開発者には、資料の版管理も要る。
+knolo-coreはGitHubで1日で326スター増。
+開発元が示す設計では、共有資料をKnowledge Imageにまとめ、ダイジェストで版を固定する。検索時のレシートは、参照した状態の整合性を照合するための記録だ。
+仕様で追いたいのは、別のCLIでも同じ資料を読み込み、レシートを照合できるか。そこを確かめる小規模な試用の候補だ。
+AIの回答を後から調べるとき、参照した資料の版も証跡になる。
+
+[github.com/HiveForensics-…](https://github.com/HiveForensics-AI/knolo-core)",connect24h さん（タイムライン）。共有資料を Knowledge Image にまとめ、ダイジェストで版を固定する。
+2134789177913004145,2026-12-21T08:54:00+09:00,timeline,MacopeninSUTABA,https://x.com/MacopeninSUTABA/status/2134789177913004145,"LayerXの「LLM時代の検索アーキテクチャと技術的意思決定」。
+
+RAGやMCPを含めたAIエージェント周辺の検索設計を見直す前に読んでおきたい資料。
+
+こちら👉
+[speakerdeck.com/shibuiwilliam/…](https://speakerdeck.com/shibuiwilliam/llmshi-dai-nojian-suo-akitekutiyatoji-shu-de-yi-si-jue-ding)",かずなり さん（タイムライン）。人間向けの検索と、AI エージェント向けの検索は、分けて設計する、という整理。
 2134768431610130776,2026-12-21T07:59:00+09:00,timeline,github,https://x.com/github/status/2134768431610130776,"You can close your laptop and Copilot will keep building. 🚀
 
 Find out how Copilot cloud sandboxes give you a terminal, computer use, and port forwarding, so you can test your agent's work from anywhere, even your phone. ▶️
