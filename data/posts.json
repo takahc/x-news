@@ -1,5 +1,136 @@
 [
   {
+    "id": "2134915515474907314",
+    "cardId": "r38_858",
+    "datetime": "2026-12-21T16:51:00+09:00",
+    "postedAt": "2026-12-21T16:34:58+09:00",
+    "source": "timeline",
+    "title": "GPT-6.3 Astra の Persistent mode が、1つの作業を2日以上続けているという実例と、Kuu さんの使い方のコツが紹介されています。",
+    "summary": "Kuu さん（タイムライン）。添付の画面には「作業中 2日8時間45分22秒」と出ている。",
+    "tweetId": "2134915515474907314",
+    "tweetIds": [
+      "2134915515474907314",
+      "2134624977190289527"
+    ],
+    "quoteTweetId": "2134624977190289527",
+    "url": "https://x.com/Fumiya_Kume/status/2134915515474907314",
+    "author": {
+      "handle": "Fumiya_Kume",
+      "name": "Kuu🍣"
+    },
+    "via": null,
+    "text": "2日以上仕事し続けてくれてるなり。",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaC-WHkaoAIidgq.jpg"
+      }
+    ],
+    "deepDive": "#GPT-6.3 Astra の Persistent mode が、1つの作業を2日以上続けているという実例と、Kuu さんの使い方のコツが紹介されています。\nタイムラインから、GPT-6.3 Astra の Persistent mode が、1つの作業を2日以上続けているという実例と、Kuu さんの使い方のコツです。\n\nKuu さん（@Fumiya_Kume）の[投稿](https://x.com/Fumiya_Kume/status/2134915515474907314)（12/21 16:34、日本時間）は、「2日以上仕事し続けてくれてるなり。」です。添付の画面には「作業中 2日8時間45分22秒」と出ています。引用している前日の[投稿](https://x.com/Fumiya_Kume/status/2134624977190289527)（12/20 21:20、日本時間）は、「GPT-6.3 Astra Persistentが1日半稼働し続けている。」で、画面には「処理中（ 1d 13h 31m 12s ）」と、モデル名「GPT-6.3 Astra Persistent」が出ています。二つの投稿の間隔は約19時間14分で、タイマーの増え方も約19時間14分なので、同じ作業の経過時間を写したものと読めます（私の見方です）。何の作業かは、投稿にも返信にも書かれていません。返信で「どんなタスクをお願いしたの？」と聞かれていますが、答えは見当たりませんでした。\n\n同じ人が、その夜にコツを書いています。[投稿](https://x.com/Fumiya_Kume/status/2134662155417079926)（12/20 23:48、日本時間）は、Persistent を活かすコツは「調査して処理する系」のタスクに任せることだ、としています。特定の観点や手順で大量にリストアップさせたあと、写像を定義すると、粛々と実行してくれる、という内容です。これまではサボったり、コンテキストの圧縮（Context compaction）のときに指示を忘れたりしていたが、そこが解決している、とも書いています。これは本人の使用感で、1日半の画面の投稿を引用しています。\n\nPersistent mode 自体は、12/12 にお伝えした内容です。[OpenAI の発表](https://openai.com/index/introducing-gpt-6-3-astra/)は、max effort でも普段使う以上の時間を1つの依頼にかけ、何時間も、ときには1日以上、ひとりで作業できる、と書いています。今回の画面は、その「1日以上」を超えて2日を過ぎても、まだ作業中だった、という一例です。ただし、公式が上限を1日と決めているわけではありません。評価で「最大24時間」とあるのは、その評価に与えた時間です。",
+    "followUps": []
+  },
+  {
+    "id": "2134880262349783116",
+    "cardId": "r38_856",
+    "datetime": "2026-12-21T14:52:00+09:00",
+    "postedAt": "2026-12-21T14:14:53+09:00",
+    "source": "timeline",
+    "title": "Fireworks の「Nexus」は、Claude Code や Codex などのコーディングツールにつなぎ、ターンごとにオープンモデルと手元の Claude / OpenAI を振り分けるサービスです。",
+    "summary": "ゴリラ さん（タイムライン）。リンクは紹介用なので #ad として見ておくのがよさそう（私の見方です）。",
+    "tweetId": "2134880262349783116",
+    "tweetIds": [
+      "2134880262349783116"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/gorilla0513/status/2134880262349783116",
+    "author": {
+      "handle": "gorilla0513",
+      "name": "ゴリラ - 時代はDGX Sparkです"
+    },
+    "via": null,
+    "text": "fireworks nexusで1000tok/sが出るらしいので、契約して使ってみる\n試してみたい人はどうぞ\n [nexus.fireworks.ai/pass?code=ref_…](https://nexus.fireworks.ai/pass?code=ref_8dq6yd9nec&utm_source=nexus&utm_medium=referral&utm_campaign=nexus_pass)",
+    "images": [],
+    "deepDive": "#Fireworks の「Nexus」は、Claude Code や Codex などのコーディングツールにつなぎ、ターンごとにオープンモデルと手元の Claude / OpenAI を振り分けるサービスです。\nタイムラインから、Fireworks の「Nexus」です。Claude Code や Codex などのコーディングツールにつなぎ、ターンごとにオープンモデルと手元の Claude / OpenAI を振り分けるサービスです。\n\nゴリラさん（@gorilla0513）の[投稿](https://x.com/gorilla0513/status/2134880262349783116)（12/21 14:14、日本時間）は、「fireworks nexusで1000tok/sが出るらしいので、契約して使ってみる」という内容です。リンクは紹介用の Nexus Pass です。\n\n[Nexus の製品ページ](https://fireworks.ai/product/nexus)は、使い慣れたコーディングツールの中で、オープンモデルとクローズドモデルから選ぶ、AI の支出を50%以上減らせる、と書いています。Nexus auto は、新しいターンごとに難しさを採点し、定型の作業は Fireworks のオープンモデルへ、難しいターンは自分のキーで閉じたプロバイダへ通す、とあります。キャッシュのヒットも判断に入れ、キャッシュされた入力は半額だ、ともあります。対応として挙げられているのは、Claude Code、Codex CLI、OpenCode、Cursor、VS Code、GitHub Copilot、macOS の ChatGPT Desktop などです。設定は元に戻せて、プロキシは要らない、とあります。Windows では Git Bash から入れるよう書かれていて、PowerShell だとスクリプトの改行が壊れる、とあります。\n\n[プランのドキュメント](https://docs.fireworks.ai/nexus/plans)では、Pro は月8ドルで1人用、Team は1席あたり月10ドルで最大200席、Enterprise は従量課金です。データの保持なし（Zero Data Retention）は全プラン、とあります。Pro と Team では、オープンモデルを単体で選ぶことはできず、モデルの選択欄には Nexus Auto と、自分の Claude や ChatGPT のモデルが並びます。オープンモデルへの振り分けは Nexus Auto が行います。Fireworks のオープンモデルを直接指定できるのは Enterprise です。含まれる利用量に数えられるのは、Fireworks で動いたターンです。Anthropic と OpenAI のターンは、自分のサブスクの枠か、そのプロバイダの請求になります。Pro か Team で含まれる利用量に達すると、Fireworks 側のターンは、枠が戻るまで止まります。\n\n紹介については、招待された側は Nexus Pro を1週間無料で使える、とあります。紹介した側は、有料の Pro を使っている場合に、友人が有料プランを始めると Pro が1か月無料になり、それは友人の最初の支払いから14日後に使えるようになる、と書かれています。[Pass のページ](https://nexus.fireworks.ai/pass?code=ref_8dq6yd9nec)は、「Free for 7 days, then $8/month. Cancel anytime. Card required.」です。速度は「Up to 1,200 tokens/sec」で、いまのモデル表示は DeepSeek V4.1 Flash 1214 です。voluntas さん（@voluntas）の[紹介](https://x.com/voluntas/status/2134541069618692606)（12/20 15:47、日本時間）は「レッツ 1500 tok/s の世界へ」と書いていますが、Pass のページの上限は 1,200 です。\n\n[Ultra-fast のブログ](https://fireworks.ai/blog/ultra-fast-now-generally-available)（DEC 02, 2026）は、DeepSeek V4.1 Flash 1017 の Ultra-fast が一般提供になった、と同じ重みのまま、蒸留も差し替えもなく、公開時より精度を落とす量子化もしていない、1,200 tok/s 超で、標準のエンドポイントのほぼ5倍だ、と書いています。LiveCodeBench の難しい問題では、典型的な回答が56秒から12秒になった、とあります。SWE-bench Verified の最難関から8問を mini-swe-agent で動かした比較では、モデルを待った時間は14.8分から6.0分、出力は約250 tok/s から約1,200 tok/s、最初のトークンまでの中央値は1.4倍速く、どちらも8問すべて解けた、とあります。ブログ自身が、この短縮は上限ではなく下限に近い、エージェントの返事は短く、各ステップにコンテキストを拾う時間が含まれる、生成の割合が大きいほど差は開く、と断っています。\n\nPatrick 老派さん（@laopai1990）の[投稿](https://x.com/laopai1990/status/2134865508076069211)（12/21 13:16、日本時間）は、DeepSeek V4.1 Flash 1214 を安く使う月額の案を三つ並べています。Fireworks Nexus Pro については、月8ドル、コミュニティの実測で約40ドル分の利用、標準は約248 tok/s、極速版は約873 tok/s、と書いています。これは本人がまとめたコミュニティの数字で、公式の測定ではありません。Weather さん（@thoitiet_txl）の[投稿](https://x.com/thoitiet_txl/status/2134886006910562364)（12/21 14:37、日本時間）も、7日間の Pro は本当だがカードが要り、月8ドルで更新される、紹介リンクでは相手が課金すると紹介者が1か月無料になる、速度は1,500ではなく1,200 tok/s、Claude / OpenAI のターンは自分のプランかキーを使う、と書いています。\n\nゴリラさんのリンクは紹介用なので、ここは #ad として見ておくのがよさそうです（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2134878519008383246",
+    "cardId": "r38_857",
+    "datetime": "2026-12-21T14:52:00+09:00",
+    "postedAt": "2026-12-21T14:07:57+09:00",
+    "source": "timeline",
+    "title": "Grok Build のクラウドのエージェントが、macOS の仮想マシンで動くようになりました。",
+    "summary": "connect24h さん（タイムライン）。Xcode で iOS アプリをビルドし、シミュレータで試し、PR 用のデモを録画できる。",
+    "tweetId": "2134878519008383246",
+    "tweetIds": [
+      "2134878519008383246"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/connect24h/status/2134878519008383246",
+    "author": {
+      "handle": "connect24h",
+      "name": "connect24h"
+    },
+    "via": null,
+    "text": "キタか！これは契約するしかない！課金だ！\n\n>Grok BuildにMacを1台用意しました。",
+    "images": [],
+    "deepDive": "#Grok Build のクラウドのエージェントが、macOS の仮想マシンで動くようになりました。\nタイムラインから、Grok Build のクラウドのエージェントが、macOS の仮想マシンで動くようになった件です。Xcode で iOS アプリをビルドし、シミュレータで試し、PR 用のデモを録画できる、という発表です。\n\nconnect24h さんの[投稿](https://x.com/connect24h/status/2134878519008383246)（12/21 14:07、日本時間）は、「キタか！これは契約するしかない！課金だ！」と書いて、Grok Build 公式（@build）の[発表](https://x.com/build/status/2133990381687918854)を引用しています。公式の本文は、「We gave Grok Build a Mac.」「Cloud Agents can now run in parallel across every OS. They can build iOS apps in Xcode, test them in the Simulator, and record demos for your PRs.」です。投稿は 12/19 03:18（日本時間）で、確認した時点のいいねは16,792件、表示は約570万回でした。\n\n[macOS Cloud Agents のドキュメント](https://docs.grok.com/build/agents-window/cloud-agent/macos)（最終更新 December 20, 2026）は、ベータで、動き、料金、制限が変わることがある、と書いています。エージェントごとに専用の仮想マシンで、OS は Apple silicon 上の macOS 26 Tahoe です。Xcode は 27.2 が既定で、26.6 も入っています。iOS のシミュレータはありますが、watchOS、tvOS、visionOS のランタイムは入っていません。ほかに Homebrew、Node.js、Python と uv、Ruby と CocoaPods、Go、Rust、Java などが入っています。Xcode は '.cursor/environment.json' の '\"macos\": { \"xcode\": \"<version>\" }' で、16.4、26.6、27.1、27.2 のいずれかに固定できます。\n\n[モバイル開発の案内](https://docs.grok.com/build/agents-window/cloud-agent/mobile-development)では、シミュレータ向けのビルドには Apple アカウントも署名も要らない、とあります。例では 'CODE_SIGNING_ALLOWED=NO' を付けて 'xcodebuild' し、'simctl' で入れて起動します。リモートデスクトップでシミュレータを見られる、ともあります。Android のエミュレータは Linux の環境で、'\"virtualization\": \"nested\"' を付けたときに動きます。ビルド、lint、単体テストだけなら、ネストした仮想化は要らない、とあります。\n\n使えるのは、Cloud Agents を含むプランです。[料金ページ](https://grok.com/pricing)では、Premium は月30ドルで、Cloud agents & automations が含まれます。Plus は月8ドルで、この項目は見当たりませんでした。ドキュメントは、ベータのあいだ追加料金はなく、フェアユースと容量の制限がある、と書いています。\n\n制限もはっきり書かれています。Privacy Mode、顧客管理の暗号鍵（CMEK）、専用デプロイのチームでは、まだ macOS のエージェントは動きません。Git は github.com、Origin、Bitbucket Cloud で、GitHub Enterprise Server、GitLab、Azure DevOps などはまだ対象外です。署名付きコミットを必須にしているリポジトリでは、push が失敗します。Docker、スナップショット、カスタムイメージ、エージェントのフォーク、AWS IAM ロールは、まだです。1台のマシンは最長7日です。スリープするとファイルは残りますが、プロセスとターミナルは終わるので、開発サーバーは起動し直しになります。セットアップのコマンドは bash 3.2 で動き、標準のコマンドは BSD 版なので、'sed -i ''' のように書く必要があります。混雑していて Mac が空いていないときは、「No capacity is available for this machine type」になります。\n\nClyde Zhu さん（@sands321_）の[投稿](https://x.com/sands321_/status/2134878530433659046)（12/21 14:08、日本時間）は、月30ドルの Premium で試した報告です。ネットで見かけるのは月200ドルの Ultra で測った12コアの M4 Pro と20GBのメモリだが、自分の30ドルの枠ではその半分の、6コアの M4 Pro と10GBのメモリだった、ディスクは117Gのうち空きが41G、入っていたのは macOS 26.6.2 と Xcode 27.2 だ、と書いています。クラウドの Mac で、暗いすりガラス風の macOS のデスクトップアプリをゼロから書かせ、署名なしでビルドして起動までできた、週間の利用枠は3%だった、ともあります。あわせて、ベータのあいだクラウドの Mac は外部のネットが強制的に全部開いていて、ディスクのスナップショットは30日残って消せない、商用のリポジトリや Apple の署名証明書は置かないほうがよい、と書いています。この二つは本人の観察で、ドキュメントでは、ネットワークの制限は Linux と同じように効く、スナップショットはまだ、と書かれています。動画は見ていません。",
+    "followUps": []
+  },
+  {
+    "id": "2134848568573960374",
+    "cardId": "r38_855",
+    "datetime": "2026-12-21T12:52:00+09:00",
+    "postedAt": "2026-12-21T12:08:56+09:00",
+    "source": "timeline",
+    "title": "「State of JavaScript 2026」で、AI で書いたコードの割合の中央値が、1年前の25%から75%になった、という結果が出ています。",
+    "summary": "Publickey さん（タイムライン）。回答者は約2,627人で、昨年の約1万2,000人から大きく減った。",
+    "tweetId": "2134848568573960374",
+    "tweetIds": [
+      "2134848568573960374"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/publickey/status/2134848568573960374",
+    "author": {
+      "handle": "publickey",
+      "name": "Publickey"
+    },
+    "via": null,
+    "text": "「State of JavaScript 2026」発表。AIがコーディングする時代にフレームワークを選択する意味が薄れてきたのか？\n[publickey1.jp/blog/26/state_…](https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html)",
+    "images": [],
+    "deepDive": "#「State of JavaScript 2026」で、AI で書いたコードの割合の中央値が、1年前の25%から75%になった、という結果が出ています。\nタイムラインから、「State of JavaScript 2026」です。AI で書いたコードの割合の中央値が、1年前の25%から75%になった、という結果です。\n\nPublickey さんの[投稿](https://x.com/publickey/status/2134848568573960374)（12/21 12:08、日本時間）は、[Publickey の記事](https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html)の見出し「AIがコーディングする時代にフレームワークを選択する意味が薄れてきたのか？」をそのまま載せています。記事は、回答者が約2,627人で、昨年の約1万2,000人から大きく減った、と書いています。主催の Sacha Greif さんの言葉として、「開発者という職業自体が大きな変革の瀬戸際にある今、ReactとVueをめぐって議論するのは少し時代錯誤に感じます」を紹介し、回答数の減少は、人間がフレームワークに興味を持つ意味が薄れてきた表れかもしれない、としています。\n\n[公式サイト](https://2026.stateofjs.com/en-US/)では、調査期間は November 5, 2026 から December 5, 2026、回答者は 2,627人です。序文の原文は「In a world where the developer profession itself is on the brink of major changes, arguing about React vs Vue just feels a bit anachronistic.」です。JavaScript 自体はなくならない、ブラウザの API が強力になり対応も広がっている、とも続いています。\n\n[AI のページ](https://2026.stateofjs.com/en-US/ai-usage/)は、1年前に同じ質問をしたとき、回答者が AI の助けで作っていたコードの中央値は25%だった、今はその比率がひっくり返って中央値は75%だ、と書いています。分布では、75% が438人、87.5% が590人、100% が330人です。コードを書くのに普段使う AI ツールは、Claude Code が1,371人で1位、Claude が975人、ChatGPT が835人、GitHub Copilot が746人、OpenAI Codex が426人です。説明文は、Claude Code の利用者は OpenAI の Codex の3倍以上だ、としています。新しい技術の習得を AI に頼る割合の中央値は50%です。JavaScript/TypeScript への影響の評価は中央値が50%で、意見は割れている、とあります。自分の精神状態への影響は中央値が38%で、生産性の向上が約束されているにもかかわらず、やや否定的だ、と書かれています。\n\nビルドツールは、[公式の説明](https://2026.stateofjs.com/en-US/libraries/build-tools/)が、10年以上ぶりに webpack が最も使われるビルドツールではなくなり、Vite に首位を譲った、Rolldown は満足度で1位だ、と書いています。Publickey は、webpack と Vite が使用率88%で並び、1位を分け合った、と紹介しています。[Tech Insider](https://tech-insider.org/state-of-javascript-2026-vite-passes-webpack-ai-code-75-percent/) は Vite 88.5%、webpack 87.2% としていますが、公式ページのグラフは画像で、この小数点以下は公式の文面では確認できませんでした。\n\nテストは、[公式](https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html)ではなく[テストのページ](https://2026.stateofjs.com/en-US/libraries/testing/)が、Vitest があと少しで Jest を抜いて1位になるところだった、それでも Vitest はすでにこの分野の事実上の先頭だ、Playwright の急な伸びも祝い、二つの伸び方はほとんど同じだ、と書いています。Publickey の数字は、Jest 78%、Vitest 75%、Playwright 72% です。\n\n[賞のページ](https://2026.stateofjs.com/en-US/awards/)では、最も採用が進んだ技術の賞は Playwright で、Vitest と Rolldown をわずかに上回った、とあります。2位の Vitest と3位の Rolldown は、どちらも +21% です。満足度が最も高い賞は Rolldown で、100% のツールはいくつかあったが、利用者が最も多かった、とあります。これから学びたい技術の賞は Vitest で、関心の比率は74%です。コメントが最も多かったのは Next.js で、16件です。\n\nメタフレームワークは、[公式](https://2026.stateofjs.com/en-US/libraries/meta-frameworks/)が、Next.js は利用率ではまだ優勢だが、満足度では最下位になった、Astro、Analog、新しく人気の TanStack Start は、どれも90%を超える比率だ、TanStack Start は最も関心を集めたプロジェクトだ、と書いています。Publickey は、利用率1位の Next.js が60%、2位の Astro が34%、フロントエンドは React 87%、Vue.js 56%、Angular 48%、Svelte 31%、としています。\n\nホスティングは、[その他のツールのページ](https://2026.stateofjs.com/en-US/other-tools/)で、Cloudflare がこの数か月で Astro、VoidZero、Deno を買収し、AWS の長年の首位にかなり近づいた、とあります。回答数は AWS 817、Cloudflare 750、GitHub Pages 741、Vercel 676 です。Publickey の割合は、AWS 37%（昨年から10ポイント減）、Cloudflare 34%、GitHub Pages 34%、Vercel 31% です。日本は3%、71人、という数字も Publickey の記事にあります。\n\n言語機能では、[機能のページ](https://2026.stateofjs.com/en-US/features/)が、Temporal は主要4ブラウザすべてで使える状態に近づいており、関心が再び高まっている、と書いています。すでに全部で使える、とは書いていません。\n\n[結び](https://2026.stateofjs.com/en-US/conclusion/)では、Greif さんは、開発者がどのライブラリを使うかを尋ねることに、AI がその選択をすることが増えている今、どんな意味があるのか、と問いかけています。2027年の State of JS がどうなるか、そもそも続くかも分からない、続くなら次の10年のウェブ開発に合う形であってほしい、と書いています。回答者が減ったこと自体から、回答者の偏りを測る材料は、公式には示されていません。",
+    "followUps": []
+  },
+  {
+    "id": "2134846317448905099",
+    "cardId": "r38_854",
+    "datetime": "2026-12-21T12:52:00+09:00",
+    "postedAt": "2026-12-21T12:00:00+09:00",
+    "source": "timeline",
+    "title": "GPT-6.3 Astra に動画編集を任せたあと、出来上がりを本人に見直させて直させる、という使い方が紹介されています。",
+    "summary": "Taishi さん（タイムライン）。AI に作らせて終わりではなく、AI に自分でチェックさせるところまでやる、という内容。動画は見ていない。",
+    "tweetId": "2134846317448905099",
+    "tweetIds": [
+      "2134846317448905099"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/taishiyade/status/2134846317448905099",
+    "author": {
+      "handle": "taishiyade",
+      "name": "Taishi | AI Language Learning App 🧞‍♂️"
+    },
+    "via": null,
+    "text": "GPT-6.3 Astraでの動画編集、コツはAIに自分の編集を自分でチェックさせること\n\nRiley Brownは、完成した動画をAstra自身に見直させて\nスペースの使い方や画面からはみ出してるものがないかを判断させてる\nそのうえで、もう1バージョン作り直させる\n\n① 編集したバージョン4と、それを見て直したバージョン5を両方出させる\n② バージョン4の何を見て直したのかも報告させる\n③ Astraの「動画理解」で、動画をかなり細かく見て聞けるようになった\n④ 点数をつけて、90%か85%を超えるまで作業を止めないループも作れる\n\nAIに作らせて終わりじゃなく、AIに自分でチェックさせるところまでやるのがポイント\n\nAIでの動画編集の最新情報を見逃したくない人は@taishiyadeをフォロー",
+    "images": [
+      {
+        "type": "video_preview",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2134270444895338496/img/C5mI9kd78T9RTOQ7.jpg"
+      }
+    ],
+    "deepDive": "#GPT-6.3 Astra に動画編集を任せたあと、出来上がりを本人に見直させて直させる、という使い方が紹介されています。\nタイムラインから、GPT-6.3 Astra に動画編集を任せたあと、出来上がりを本人に見直させて直させる、という使い方です。\n\nTaishi さん（@taishiyade）の[投稿](https://x.com/taishiyade/status/2134846317448905099)（12/21 12:00、日本時間）は、「GPT-6.3 Astraでの動画編集、コツはAIに自分の編集を自分でチェックさせること」と書いています。Riley Brown さんは、完成した動画を Astra 自身に見直させ、スペースの使い方や画面からはみ出しているものがないかを判断させ、そのうえで、もう1バージョン作り直させている、という紹介です。手順は四つです。編集したバージョン4と、それを見て直したバージョン5を両方出させる。バージョン4の何を見て直したのかも報告させる。Astra の動画理解で、動画をかなり細かく見て聞けるようになった。点数をつけて、90% か 85% を超えるまで作業を止めないループも作れる。締めは、AI に作らせて終わりではなく、AI に自分でチェックさせるところまでやる、です。\n\n添付の動画は約98秒です。動画そのものは見ていません。取り出した静止画では、冒頭に「Every video you create is now a template.」とあり、日本語字幕は「Astraで動画編集をうまくやるための3つ目は」です。途中の画面は Codex で、モデル表示は GPT-6.3 Astra High です。左に「10 changes I made in V3」があり、0:26 の重複したプロンプトの切り抜きを外した、元の 4K 録画でズームをシャープにした、などが並びます。字幕には「画面の端からはみ出してるものはない？」とあります。\n\n別の静止画では、依頼文が読めます。字幕は同じままで、見返す動画と新しい版を上げてほしい、スペースの使い方が最善か、画面の端からはみ出していないか、を批判的に見て、終わったら新しい版を作れ、という内容です。続く静止画では、バージョン2を見てバージョン4を上げ、それを分析したあとバージョン5を上げ、バージョン4で何を見て直したかを教えてほしい、とあります。字幕は「そのバージョン4を見て分析したあとのバージョン5をアップして」です。\n\nさらにあとの静止画では、V4 を上げ、その版を見直し、V5 を別に上げる、とあります。見つけた点として、0:17 で Codex の画面の赤い丸と点を囲んだ、0:55 のぼけを外した、覆われた範囲と端を確かめた、背景色についての指摘を示した、と書かれています。「Circled Codex reference」の下に、見た画像の列があります。点数のループは、この静止画では確認できませんでした。\n\nRiley Brown さんの動画 [GPT-6.3 Astra FINALLY Solved Video Editing...](https://www.youtube.com/watch?v=uKhoC9S5zMs) は、2026-12-17 に公開されています。説明文には、3つのプロンプトで編集した動画が Instagram と TikTok で合わせて150万回以上見られた、Codex に何を打つか、古い動画をテンプレートにする方法、Astra に自分の編集を見させて間違いを直させる方法を見せる、とあります。章立てに「Make Astra watch and fix its own edits」（11:32）があります。字幕は取得できませんでした。\n\n[OpenAI の発表](https://openai.com/index/introducing-gpt-6-3-astra/)は、Astra が初めて、動きと音を直接とらえられるようになった、と書いています。これまでのモデルは、音声の文字起こしや、動画から静止画を抜き出すツールに頼っていた、という対比です。音はテキストや画像と同じようにトークンとして処理し、文字起こしでは落ちる声の調子や背景音を拾える、動画では静止画では気づきにくい動きや、音と画面の動きの合い方を理解できる、とあります。複数のフレームをまとめて符号化し、1枚ずつ処理するよりトークンを少なくする、必要なときは、1時間の動画の数秒を高いフレームレートで見直したり、短いやり取りを聞き直したりできる、ともあります。\n\n同じ発表のベンチマークでは、Terminal-Bench 4.1 で GPT-6.3 Astra が 67.3%、1タスクあたり 4.40ドル、Claude Fable 5.2 が 65.8%、49.98ドルです。本文は、Fable の1タスクあたりの費用の10分の1、と書いています。Vals Code Migration v1.1 は 89.6% で、別の言語へ書き換えても動きを変えないかを測るベンチマークだ、とあります。テストが動かないときは、自分で調べて直すことが多い、とも書かれています。",
+    "followUps": []
+  },
+  {
     "id": "2134839883269329315",
     "cardId": "r38_852",
     "datetime": "2026-12-21T11:49:00+09:00",

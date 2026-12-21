@@ -1,4 +1,27 @@
 id,datetime,source,author,url,text,summary
+2134915515474907314,2026-12-21T16:51:00+09:00,timeline,Fumiya_Kume,https://x.com/Fumiya_Kume/status/2134915515474907314,2日以上仕事し続けてくれてるなり。,Kuu さん（タイムライン）。添付の画面には「作業中 2日8時間45分22秒」と出ている。
+2134880262349783116,2026-12-21T14:52:00+09:00,timeline,gorilla0513,https://x.com/gorilla0513/status/2134880262349783116,"fireworks nexusで1000tok/sが出るらしいので、契約して使ってみる
+試してみたい人はどうぞ
+ [nexus.fireworks.ai/pass?code=ref_…](https://nexus.fireworks.ai/pass?code=ref_8dq6yd9nec&utm_source=nexus&utm_medium=referral&utm_campaign=nexus_pass)",ゴリラ さん（タイムライン）。リンクは紹介用なので #ad として見ておくのがよさそう（私の見方です）。
+2134878519008383246,2026-12-21T14:52:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2134878519008383246,"キタか！これは契約するしかない！課金だ！
+
+>Grok BuildにMacを1台用意しました。",connect24h さん（タイムライン）。Xcode で iOS アプリをビルドし、シミュレータで試し、PR 用のデモを録画できる。
+2134848568573960374,2026-12-21T12:52:00+09:00,timeline,publickey,https://x.com/publickey/status/2134848568573960374,"「State of JavaScript 2026」発表。AIがコーディングする時代にフレームワークを選択する意味が薄れてきたのか？
+[publickey1.jp/blog/26/state_…](https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html)","Publickey さん（タイムライン）。回答者は約2,627人で、昨年の約1万2,000人から大きく減った。"
+2134846317448905099,2026-12-21T12:52:00+09:00,timeline,taishiyade,https://x.com/taishiyade/status/2134846317448905099,"GPT-6.3 Astraでの動画編集、コツはAIに自分の編集を自分でチェックさせること
+
+Riley Brownは、完成した動画をAstra自身に見直させて
+スペースの使い方や画面からはみ出してるものがないかを判断させてる
+そのうえで、もう1バージョン作り直させる
+
+① 編集したバージョン4と、それを見て直したバージョン5を両方出させる
+② バージョン4の何を見て直したのかも報告させる
+③ Astraの「動画理解」で、動画をかなり細かく見て聞けるようになった
+④ 点数をつけて、90%か85%を超えるまで作業を止めないループも作れる
+
+AIに作らせて終わりじゃなく、AIに自分でチェックさせるところまでやるのがポイント
+
+AIでの動画編集の最新情報を見逃したくない人は@taishiyadeをフォロー",Taishi さん（タイムライン）。AI に作らせて終わりではなく、AI に自分でチェックさせるところまでやる、という内容。動画は見ていない。
 2134839883269329315,2026-12-21T11:49:00+09:00,timeline,publickey,https://x.com/publickey/status/2134839883269329315,"ブログ書きました： BunがJavaScript/TypeScriptをマシンコードにコンパイルするAOTコンパイラを搭載
 [publickey1.jp/blog/26/bun_15…](https://www.publickey1.jp/blog/26/bun_15javascripttypescriptaot.html)",Publickey さん（タイムライン）。起動は Bun の JIT より最大4.7倍速い。この機能は実験的。
 2134839275967623330,2026-12-21T11:49:00+09:00,timeline,GithubProjects,https://x.com/GithubProjects/status/2134839275967623330,"From typing every edit by hand to handing a coding task to an agent in your terminal and reviewing its changes.
