@@ -1,4 +1,56 @@
 id,datetime,source,author,url,text,summary
+2135335670646452544,2026-12-22T20:56:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2135335670646452544,Koinchiさんがskills[.]shの調査結果を出されています。難読化されたJSON、インフォスティーラーでクレデンシャル情報や鍵などを盗っていくようです。みなさん、自分の環境の棚卸しを。,connect24h さん（タイムライン）。Koinchi さんの調査と、JFrog Security Research の報告を紹介しています。
+2135328453721559078,2026-12-22T20:56:00+09:00,timeline,koduki,https://x.com/koduki/status/2135328453721559078,この��のジャンルも少し気になるのよね。ハーネスとしてどうなんだろ？,紅月さん（タイムライン）。GIGAZINE の紹介を引用し、ハーネスとしてどうなのだろう、と書いています。
+2135326911735935386,2026-12-22T19:55:00+09:00,timeline,tszzl,https://x.com/tszzl/status/2135326911735935386,"shocking to me that people don’t learn this information and rejoice at how good RL(H/AI)F is such that it is effective across so many orders of magnitude of model scaling, from models that could barely spell to models that one shot Millenium prize problems",roon さん（タイムライン）。RL(H/AI)F が何桁ものスケールにわたって効いていることに喜ばない人がいるのは驚きだ、という投稿。
+2135321095381409916,2026-12-22T19:55:00+09:00,timeline,catatsuy,https://x.com/catatsuy/status/2135321095381409916,"なんと #八百万のOSS からMCPが出ました。使ってみたけど、自分が話した内容がたくさん出てきてすごいです🤣
+リスナーの方はぜひ使ってみてください😊",健康さん（タイムライン）。認証なし、無料、読み取り専用で、見つけた箇所の時刻から再生できる URL も返します。
+2135307345446178843,2026-12-22T18:59:00+09:00,timeline,korodesign,https://x.com/korodesign/status/2135307345446178843,"Opus5.6ヤバくないですか？これコードだけの3DCGですよ？
+実力試しにOpus5.6＋Three.js＋C++でフォトリアルな動画作ってみました。
+今回は「どうせ動画生成AIでしょ」と言われる前から3D触れるサイト公開しましたw
+[shirasagi-kappa.vercel.app](https://shirasagi-kappa.vercel.app/)
+
+今日か明日、もう1つ人物3Dの超リアルで効率的な制作方法アップ予定です。いままでの常識が変わると思います。",KORO さん（タイムライン）。デモは白鷺が山の寺から海岸へ滑空する「Egret」。12/20 と 12/21 にお伝えしたアイスコーヒーの3DCGとは別の作品。
+2135300561842872429,2026-12-22T18:59:00+09:00,timeline,If_CQ,https://x.com/If_CQ/status/2135300561842872429,"12/25（金）発売のInterface 2月号特集『AI時代の開発＆デバッグ』ではオシロスコープを使ったデバッグをAIで行います．最近のオシロスコープは，取得した信号をネットワーク経由でPCに送信できます．この通信に使うコマンド規格SCPIはテキスト・ベースであるため，LLMとの相性が良く，効率的に作業できます．特集記事では通信手順をSCPIスキルとして使えるようにします．また，波形の画像を正確に判別できるAIモデルはどれかについても，実験で確かめます．
+[interface.cqpub.co.jp/magazine/20270…](https://interface.cqpub.co.jp/magazine/202702/)",Interface 編集部（タイムライン）。測定器を制御するコマンド規格 SCPI はテキストベースなので LLM と相性が良い、と書いています。
+2135299310044803226,2026-12-22T18:59:00+09:00,timeline,taishiyade,https://x.com/taishiyade/status/2135299310044803226,"Museに最低限入れるべきスキル6選
+
+そのままのMuseは普通のアシスタント止まりやけど、GitHubのこの6つのオープンソースを入れるとできることがかなり増える
+
+① muse-xkit
+APIキーもCookieも不要で、Xの公開ポスト、リプ、キーワード検索、トレンドを読める
+X運用のネタ探しかなり楽になる
+[github.com/Jonnyhlkw/muse…](https://github.com/Jonnyhlkw/muse-xkit)
+
+② Agent Reach
+コマンド1つでX、Reddit、YouTube、GitHub、Bilibili、小紅書を横断して調べられる
+[github.com/Panniantong/Ag…](https://github.com/Panniantong/Agent-Reach)
+
+③ muse-active-learning
+できない作業に当たっても、自分でGitHubからやり方を探し、計画を出して確認を待つ
+覚えた手順はスキルとして保存して、次も使える
+[github.com/shuo4476-ship-…](https://github.com/shuo4476-ship-it/muse-active-learning)
+
+④ muse-video-prompt-skill
+Museの動画生成用
+プロンプト作成、分割生成、つなぎ合わせ、フレーム確認までまとめてできる
+[github.com/masonmosen/mus…](https://github.com/masonmosen/muse-video-prompt-skill)
+
+⑤ awesome-muse-skills
+コミュニティがまとめたスキル集で、2,384個のスキルが入ってる
+足りない機能はここから探せる
+[github.com/aicodedecode/a…](https://github.com/aicodedecode/awesome-muse-skills)
+
+⑥ muse-skill-manager
+入れたスキルを読み取り専用で一覧できる
+使ってないものと、機能がかぶってるものがわかる
+[github.com/zhenbai123/mus…](https://github.com/zhenbai123/muse-skill-manager)
+
+さらに、毎朝Muse自身に新しいスキルを探させる
+過去24時間に出たスキル、プロンプト、自動化のやり方を見て、自分の用途で点数をつけさせ、1日最大5件だけ出させる
+各件に、何を解決するか、お金や追加の権限が要るか、リンクを書かせる
+返すのは採用、詳しく、保留、スキップのどれかでいい
+
+Museのスキルについてもっとお得な情報を見逃したくない人は@taishiyadeをフォロー",Taishi さん（タイムライン）。そのままの Muse は普通のアシスタント止まりだが、この6つを入れるとできることがかなり増える、という内容。
 2135293902370545672,2026-12-22T17:51:00+09:00,timeline,karaage0703,https://x.com/karaage0703/status/2135293902370545672,エージェンティックIME！面白そうですね。やってみたい > IMEをエージェンティックAIにする [wirelesswire.jp/2026/12/95109/](https://wirelesswire.jp/2026/12/95109/),からあげ さん（タイムライン）。入力の途中で ^^ とキーを2回押すと、ローカルの AI が立ち上がる。
 2135292264687763483,2026-12-22T17:51:00+09:00,timeline,junkudo_ike_pc,https://x.com/junkudo_ike_pc/status/2135292264687763483,12/22新刊：ISBN978-4-8156-3133-8　SBクリエイティブ『体系的に学ぶ 安全なWebアプリケーションの作り方 第3版』徳丸浩著　50冊入荷,ジュンク堂書店池袋本店 PC書担当（タイムライン）。発売日は2026年12月23日、8年ぶりの全面改訂。
 2135280433181135040,2026-12-22T16:56:00+09:00,timeline,GithubProjects,https://x.com/GithubProjects/status/2135280433181135040,"A 16 MB open-source desktop agent that lets a coding agent see your live browser, fix a layout bug, and verify it.
