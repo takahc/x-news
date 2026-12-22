@@ -1,5 +1,212 @@
 [
   {
+    "id": "2135198889166991614",
+    "cardId": "r38_881",
+    "datetime": "2026-12-22T11:51:00+09:00",
+    "postedAt": "2026-12-22T11:20:59+09:00",
+    "source": "timeline",
+    "title": "Moonshot AI が、初めての Flash モデル「Kimi K3.2 Flash」を発表しました。",
+    "summary": "Kimi 日本公式（タイムライン）。日々の業務に向けて処理速度とコスト効率を追求した、としています。",
+    "tweetId": "2135198889166991614",
+    "tweetIds": [
+      "2135198889166991614"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/KimiAI_Japan/status/2135198889166991614",
+    "author": {
+      "handle": "KimiAI_Japan",
+      "name": "Kimi 日本公式"
+    },
+    "via": null,
+    "text": "Kimi初のFlashモデル「Kimi K3.2 Flash」が登場。\n日々の業務に向けて、処理速度とコスト効率を追求しました。\n\n100万トークンのコンテキスト長に対応。画像・動画の入力もネイティブにサポート。\n\n本日より、Kimi Work、Kimi Code、[Kimi.ai](http://Kimi.ai)、Kimiアプリで順次提供を開始します。\n\n🔗 技術ブログ：[kimi.ai/blog/kimi-k3-2…](https://www.kimi.ai/blog/kimi-k3-2-flash)",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaG-_FMbcAEOaZX.jpg"
+      }
+    ],
+    "deepDive": "#Moonshot AI が、初めての Flash モデル「Kimi K3.2 Flash」を発表しました。\nタイムラインから、Moonshot AI が初めての Flash モデル「Kimi K3.2 Flash」を出した、という発表です。Kimi 日本公式（@KimiAI_Japan）の[投稿](https://x.com/KimiAI_Japan/status/2135198889166991614)（12/22 11:20、日本時間）は、日々の業務に向けて処理速度とコスト効率を追求した、と書いています。\n\n[公式の技術ブログ](https://www.kimi.ai/blog/kimi-k3-2-flash)（2026年12月22日）によると、コンテキストは100万トークンで、画像と動画の入力に対応しています。Kimi のモデルの中では、難しいタスクでは K3.1 Pro のほうが強く、ほかの最先端モデルとの差も残っている、と自分たちで書いています。本日から Kimi Work、Kimi Code、Kimi.ai、Kimi アプリで順次提供され、全ユーザーに届くまで最大12時間かかる場合があります。Kimi Code では '/model' で選べます。API とモデルの重みの公開は、数週間以内の予定です。Huawei Ascend 950DT や T-Head Zhenwu M890 など、複数のチップ向けに最適化した、ともあります。\n\nAPI の予定価格は、入力が100万トークンあたり0.30ドル、出力が1.20ドルです。キャッシュされた入力は0.006ドルで、キャッシュなしの入力より98%安い、としています。\n\n使い方として勧めているのは、K3.1 Pro が計画とタスクの分解を受け持ち、K3.2 Flash を並列のサブエージェントとして使う構成です。ソフトウェア開発では、Flash のサブエージェントがコードベースの調査、実装、テストの実行を並列に進め、Pro が計画とコードレビューに集中する、という例です。文書処理、情報の抽出、分類のような大量の処理や、リアルタイムのアシスタント、ブラウザ操作のような応答の速さが要る用途にも向く、としています。\n\n公式が挙げている弱点は3つです。\n- 説明が多くなりがちです。一文を頼んでも長文が返ることがあるので、長さや形式をプロンプトで指定するとよい、としています。\n- 推論の設定を Max にすると、考えすぎることがあります。日常の用途では Low か High を勧め、Max は最も難しいタスク向け、としています。\n- タスクの範囲外のファイルやフォルダまで見に行くことがあります。プロンプトか 'AGENTS.md' で範囲をはっきり書き、サンドボックス、フォルダの権限、承認の制御と組み合わせるよう勧めています。",
+    "followUps": []
+  },
+  {
+    "id": "2135193607527125410",
+    "cardId": "r38_882",
+    "datetime": "2026-12-22T11:51:00+09:00",
+    "postedAt": "2026-12-22T11:00:00+09:00",
+    "source": "timeline",
+    "title": "Microsoft が、耐量子暗号（PQC）への移行目標を2027年末へ前倒ししました。",
+    "summary": "日本マイクロソフト株式会社（タイムライン）。6月の時点では、重要な製品とサービスの移行目標は2029年だった。",
+    "tweetId": "2135193607527125410",
+    "tweetIds": [
+      "2135193607527125410"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/mskkpr/status/2135193607527125410",
+    "author": {
+      "handle": "mskkpr",
+      "name": "日本マイクロソフト株式会社"
+    },
+    "via": null,
+    "text": "マイクロソフトは、将来を見据えた暗号の強化に向けて、耐量子暗号（PQC）への移行目標を 2027 年末に前倒しして取り組みます。\n\nハイブリッド暗号の導入、業界との連携、暗号リスクを可視化する新しい取り組みなど、全体像と今すぐできる対策を紹介します。\n\n[msft.it/6015xjH1z](https://msft.it/6015xjH1z)",
+    "images": [],
+    "deepDive": "#Microsoft が、耐量子暗号（PQC）への移行目標を2027年末へ前倒ししました。\nもう1件は、Microsoft が耐量子暗号（PQC）への移行目標を、2027年末へ前倒しした、という発表です。日本マイクロソフト株式会社の[投稿](https://x.com/mskkpr/status/2135193607527125410)（12/22 11:00、日本時間）は、ハイブリッド暗号の導入、業界との連携、暗号のリスクを見えるようにする新しい取り組みを紹介する、と書いています。\n\nAzure の CTO で副 CISO の Mark Russinovich さんの[ブログ](https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/)（12月18日）によると、6月の時点では、重要な製品とサービスの移行目標は2029年でした。前倒しの理由として、最先端の AI ラボの最近の発見により、AI が暗号の背後にある数学への新しい攻撃を見つけられることが示され、いまの古典的な暗号に重大な弱点が見つかるリスクが高まった、と書いています。もともとのきっかけは量子コンピュータの進歩でしたが、この AI のリスクが、PQC への移行を早め、ハイブリッド暗号を入れる必要性を確かなものにした、という説明です。ハイブリッド暗号は、古典的な暗号と PQC のように複数の方式を組み合わせるものです。\n\n取り組みは3つです。\n- 目標の前倒しです。重要な製品とサービスをハイブリッド暗号へ移す目標を2027年末にし、計画とロードマップは2027年1月下旬に更新する、としています。\n- 業界との連携です。Linux Foundation の Post-Quantum Cryptography Alliance に加わり、アプリを書き換えずに暗号の方式を替えられるようにする、暗号アジリティの業界標準づくりに取り組む、とあります。いまは方式を替えるたびに、組織全体でアプリを特定し、書き換え、試し直し、配り直す必要がある、という説明です。\n- 顧客向けの新しい機能です。2027年初めに、Microsoft Security Exposure Management と Microsoft Perception で、証明書、アルゴリズム、ライブラリ、依存関係をまとめた暗号の一覧を出す予定です。ソースコードについては、MDASH が見つけた暗号のリスクを、GitHub のコードスキャンの警告として出す、とあります。\n\nいまできることとしては、TLS 1.3 のような新しいプロトコルをすべてのネットワークで使うこと、使っている暗号の一覧を作ること、すぐに更新できないシステムはネットワークから分けて監視すること、を挙げています。",
+    "followUps": []
+  },
+  {
+    "id": "2135014448427565210",
+    "cardId": "r38_880",
+    "datetime": "2026-12-22T11:51:00+09:00",
+    "postedAt": "2026-12-21T23:08:05+09:00",
+    "source": "likes",
+    "title": "OpenAI が、早期アクセスの計画「OpenAI Voyager」と、その最初のモデル「GPT-Ada」を発表しました。",
+    "summary": "OpenAI（いいね）。少数の企業と研究機関から始まる。",
+    "tweetId": "2135014448427565210",
+    "tweetIds": [
+      "2135014448427565210"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/OpenAI/status/2135014448427565210",
+    "author": {
+      "handle": "OpenAI",
+      "name": "OpenAI"
+    },
+    "via": null,
+    "text": "We are extending the frontier of AI beyond our lab with a new program, OpenAI Voyager, giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.\n\nThe first model in this program is GPT-Ada. In early testing, it has already been transformative in areas including:\n- Chip design\n- Kernel optimization\n- Software engineering\n- Animation and game development\n- Physical engineering\n- Forecasting and quantitative research\n- Cosmology\n- Particle physics\n…and more.\n\nTo help partners achieve breakthroughs on their most important projects, we’ll give them access to emerging AI capabilities and work alongside them to develop entirely new ones. We’re excited to explore it in many real-world applications.\n\nWe named GPT-Ada after Ada Lovelace, the 19th-century mathematician who imagined that a machine designed to do arithmetic could one day compose music. Her spirit of discovery embodies what we aim to accelerate with this model.\n\nVoyager builds on the principle of iterative deployment. As our research advances, we'll continue to bring new models and capabilities to Voyager partners. We’ll use what we learn across these partnerships to advance the models we make available to everyone as quickly and safely as we can.\n\n[openai.com/index/voyager](https://openai.com/index/voyager)",
+    "images": [
+      {
+        "type": "video_preview",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2135010920837566466/img/OVOMWxcmE-Lt-FuO.jpg"
+      }
+    ],
+    "deepDive": "#OpenAI が、早期アクセスの計画「OpenAI Voyager」と、その最初のモデル「GPT-Ada」を発表しました。\nいいねから、OpenAI が早期アクセスの計画「OpenAI Voyager」と、その最初のモデル「GPT-Ada」を発表した件です。OpenAI の[投稿](https://x.com/OpenAI/status/2135014448427565210)（12/21 23:08、日本時間）は、企業や研究者が次の大きな飛躍に触れられるようにする新しい計画だ、と書いています。確認した時点で、いいねは約4.8万件、ブックマークは約1.5万件です。\n\n[公式の発表](https://openai.com/index/voyager/)によると、Voyager は少数の企業と研究機関から始まります。パートナーがモデルを直接使う場合もあれば、まだ開発中のモデルで OpenAI の研究者が代わりに実験する場合もあります。GPT-Ada は、Codex、OpenAI API、パートナーの基盤で使えるようになる、とあります。名前は、計算のための機械がいつか音楽を作曲するかもしれない、と想像した19世紀の数学者エイダ・ラブレスにちなんでいます。ここで得た知見を、広く使えるモデルにもできるだけ早く安全に反映する、としています。安全性については、GPT-6.3 Astra と同様に、サイバーセキュリティは Critical、生物・化学と AI の自己改善は High の水準に当たる、と書かれています。利用は、解きたい問題ごとに個別の用途を見て認める、という形です。\n\n開発に近い結果は、ソフトウェア開発と GPU の最適化です。\n\nソフトウェアでは、Codex チームのエンジニア1人が、OpenAI のセキュリティと基盤の要件に合わせた JavaScript エンジンを2日で作った、とあります。いま使っているエンジンは、任意の時点で状態を保存して戻すことができません。また、JIT コンパイラを無効にしていても、脆弱性が見つかり続けている、と説明しています。そこで、プロセス内で安全に実行できることと、止めた時点の状態を版ごとに細かく保存できることを目標にしました。エンジニアは最初の設計とテストを決め、標準ライブラリも外部の依存もない安全な Rust だけで書くよう求めました。エンジンができるまでの指示は、88通のメッセージで2,130語だった、とあります。2日間で、同時に約70のエージェントが協力し、累計で3,000エージェント時間を使いました。エージェントが書いたコードとテストは、空行を除いて37.5万行を超えます。選んだ JavaScript のテストの通過率は、9.5時間で97%、45.5時間で98%です。最終結果には複数のモデルの作業が含まれ、途中の点数は推定値だ、と注記されています。エンジンは [jillclimb](https://github.com/openai/jillclimb) として公開されていて、確認した時点でスターは513、ライセンスは Apache-2.0 です。\n\nGPU の最適化では、Codex 上の GPT-6.3 Astra の処理量を、同じ程度の遅延のまま30%以上増やした、とあります。さらに、Moonshot AI の Kimi K3.1-Pro の推論コードを、NVIDIA GB300 NVL72 と AMD Instinct MI355X 向けに最適化しました。エンジニア1人が Codex に GPU へのアクセスと簡単な指示を渡し、モデルがエージェントのチームをまとめて並列に実験した、という進め方です。SemiAnalysis が検証したベンチマークでは、同じ通信量をさばくためのハードウェア費用を、目標の生成速度によっては1億ドルから最小2,800万ドルまで下げられる、としています。\n\nチップ設計では、仕様書から64ビットのアウトオブオーダー RISC-V CPU コアを設計させました。最大の推論設定では、設計の90%が3つの条件をすべて満たし、参照コアの平均5.0倍の推定処理速度だった、とあります。GPT-6.3 Astra は2.1倍、GPT-6.2 Astra は1.6倍でした。SemiAnalysis のチップ設計ベンチマーク GDPx では、Persistent モードで37.1、Claude Fable 5.2 は15.6です。ほかに、ロボット、物理的な製品の設計、予測、アニメーションとゲーム開発の例も並んでいます。Shopify の Staff Engineer の Tom Pritchard さんは、2週間試して、以前のモデルが数日かけたところより2時間で先へ進んだ、とコメントしています。",
+    "followUps": []
+  },
+  {
+    "id": "2135182253642916161",
+    "cardId": "r38_878",
+    "datetime": "2026-12-22T10:53:00+09:00",
+    "postedAt": "2026-12-22T10:14:53+09:00",
+    "source": "timeline",
+    "title": "Meta が、Muse 同士をつなぐ「Muse Network」と、作った spaces を人と共有できる機能を発表しました。",
+    "summary": "GOROman さん（タイムライン）。信頼する人の Muse と自分の Muse をつなげ、共通の目的に向けて動かす。",
+    "tweetId": "2135182253642916161",
+    "tweetIds": [
+      "2135182253642916161"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/GOROman/status/2135182253642916161",
+    "author": {
+      "handle": "GOROman",
+      "name": "NULL=RUN"
+    },
+    "via": null,
+    "text": "他社が全然やってこなかった機能だけどなかなかエグいなw Facebookで誰がMuse使ってて使ってないかがわかってしまうなw",
+    "images": [],
+    "deepDive": "#Meta が、Muse 同士をつなぐ「Muse Network」と、作った spaces を人と共有できる機能を発表しました。\nもう1件は、Meta が Muse 同士をつなぐ「Muse Network」と、作った spaces を人と共有できる機能を出した、という発表です。GOROmanさん（@GOROman）の[投稿](https://x.com/GOROman/status/2135182253642916161)（12/22 10:14、日本時間）は、「他社が全然やってこなかった機能だけどなかなかエグいなw Facebookで誰がMuse使ってて使ってないかがわかってしまうなw」と、Muse の[発表投稿](https://x.com/Muse/status/2135109266755444743)（12/22 05:24、日本時間）を引用しています。Facebook で利用の有無が分かるかは、公式の説明では確認できませんでした。GOROmanさんの見立てです。\n\n[Meta の発表](https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/)（December 21, 2026）によると、Muse Network では、パートナー、家族、親しい友人、同僚など、信頼する人の Muse と自分の Muse をつなげます。それぞれの人は自分の Muse、好み、文脈を持ったまま、裏側で共通の目的に向けて動きます。予定の比較、情報の受け渡し、答えを得ること、全員の認識をそろえることを任せられる、としています。例は、学校の送り迎えや飛行機の遅れによる旅行計画の変更、誕生日の食事や旅行、同僚どうしのコンテンツカレンダーや、承認してもらうための顧客フォローの準備です。始め方は、Muse アプリのサイドメニューにある Network タブからで、Muse に招待の送信を頼むこともできます。相手が承諾すると、相手の Muse の名前、アバター、デザイン、性格が見える、とあります。WhatsApp からも使えるようになる、と書いています。\n\nspaces は、買い物リストや旅行の計画、結婚式やコンサートの記録など、小さな画面を作る機能です。今回から共有でき、家族の買い物、コンサート仲間の予定、同僚とのムードボードなどが例です。spaces は非公開にも公開にもでき、誰とでも共有できる、招待した人と一緒に作れる、とあります。Muse の[別の投稿](https://x.com/Muse/status/2135118114207547806)（12/22 06:00、日本時間）も、週末の旅行から買い物リストまで、作った spaces を友人、家族、同僚と共有できる、と書いています。\n\n安全の面では、Muse 同士は暗号化された経路で直接やり取りし、接続のページで会話の全文をリアルタイムに見ながら、やり取りを導いたり確認したりできる、としています。誰とつなぐか、何を共有してよいかは本人が選びます。その範囲の中で、Muse は相手ごとに、共有すると役立つ詳細と、出さないほうがよい詳細を判断します。パートナーとの一週間の予定と、同僚との仕事では、必要な詳細が違う、という説明です。初期設定では、共有の予定を調整しつつ、その相手に許した範囲を超える詳細を出す前に本人へ確認します。相手ごとに、もっと共有するか、少なくするかを、いつでも指示できる、とあります。提供は、Muse が使えるすべての地域で、とあります。Alexandr Wang さんも、誰とつなぐか、何を共有するかを選び、やり取りはすべて承認する、と[書いています](https://x.com/alexandr_wang/status/2135107362432143592)。",
+    "followUps": []
+  },
+  {
+    "id": "2135179261610791269",
+    "cardId": "r38_877",
+    "datetime": "2026-12-22T10:53:00+09:00",
+    "postedAt": "2026-12-22T10:03:00+09:00",
+    "source": "timeline",
+    "title": "Oikonさんの登壇資料「Claude Codeの2026年の振り返りと、2027年の展望」が紹介されています。",
+    "summary": "かずなり さん（タイムライン）。Speaker Deck は全32枚。",
+    "tweetId": "2135179261610791269",
+    "tweetIds": [
+      "2135179261610791269"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/MacopeninSUTABA/status/2135179261610791269",
+    "author": {
+      "handle": "MacopeninSUTABA",
+      "name": "かずなり | 生成AI活用術"
+    },
+    "via": null,
+    "text": "『Claude Code実践入門』著者が公開した「Claude Codeの2026年の振り返りと、2027年の展望」。\n\n1年前の予想の答え合わせから月ごとの新機能、そして開発現場の変化まで網羅。この1年を総まとめ。\n\nこちら👉\n[speakerdeck.com/oikon48/claude…](https://speakerdeck.com/oikon48/claude-code-2026-2027)",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZ6Bj67bcAEedvU.jpg"
+      }
+    ],
+    "deepDive": "#Oikonさんの登壇資料「Claude Codeの2026年の振り返りと、2027年の展望」が紹介されています。\nタイムラインから、Oikonさん（@oikon48）の登壇資料「Claude Codeの2026年の振り返りと、2027年の展望」です。かずなりさん（@MacopeninSUTABA）の[投稿](https://x.com/MacopeninSUTABA/status/2135179261610791269)（12/22 10:03、日本時間）が、『Claude Code実践入門』の著者が公開した資料として紹介しています。[Speaker Deck](https://speakerdeck.com/oikon48/claude-code-2026-2027)は全32枚です。掲載日は 12/17 で、表紙には 2026/12/18 とあります。ハッシュタグは '#claudecode_findy' です。\n\n資料は、Oikonさんが 2025/12/31 のブログで出した2026年の予想から始まります。「Continue」と促さなくても最後までやり切る長時間実行、複数の Claude Code を動かすオーケストレーション、MCP のツールがコンテキストを圧迫する問題の改善は、いずれも当たった、としています。外部のセンサーで現実世界を認識する Physical AI は、進んだが予想を超えるほどではなかった、としています。そのあと、1月から12月までの月ごとの出来事が並びます。\n\n2026年の変化は3つにまとめています。\n\n1つ目は、ソフトウェア開発では人がますますボトルネックになった、という点です。Claude Code と Claude アプリの PR の数は約45日ごとに倍になり、週あたりのマージ数は23週間で12倍を超えた、とあります。検証の仕組みを入れないと、個人が並列で動かせる Claude はせいぜい1つか2つで、開発のスピードについていくには検証を仕組みにする必要がある、と書いています。まつもとゆきひろさんは、多い日で1日520件届く Issue と PR を自分で全部見るのをやめ、既存のテストが通って性能も落ちていなければ AI がそのままコミットする仕組みにした、と紹介しています。制約を外すかどうかや、メモリと速度のどちらを取るかなどは、今も本人が判断している、というのが記事の要約です。\n\n2つ目は、ソフトウェア開発の民主化です。コードを1行も書かずにハッカソンで優勝した弁護士の例と、OpenAI の Skydive、Claude Code の Talk to Claude や Quick Write によって、声でソフトウェアを動かせるようになった変化を挙げています。\n\n3つ目は、セキュリティに向き合わざるを得なくなった、という点です。Project Glasswing の参加組織が見つけた深刻な脆弱性は、5月までに1万件を超えました。Anthropic は、深刻な脆弱性の開示期限を90日から30日に短縮し、2027年1月から始める、とあります。12月には、Claude Code や Cursor の設定ファイルを悪用して広がるワーム「AI Hulud」が見つかった、としています。脆弱性が見つかる速さに修正が追いつかず、エージェントそのものも狙われるようになった、という整理です。\n\n2027年に向けて考えていることは3つです。根幹の知識に投資すること、用途に合ったハーネスを組むこと、エンジニアリングの変化を見続けることです。抽象度が上がっても、API 設計やアーキテクチャ、型、lint、コンパイラ、テスト、実行時の検証、形式手法といった土台の理解は生きる、としています。ハーネスは、本番のプロダクト開発なら検証ゲート、専用スキル、hooks、MCP を足し、日々のちょっとした業務なら最低限の設定にする、という使い分けです。人のハーネスが自分に合うとは限らない、とも書いています。プロアクティブなエージェントについては、モデルが弱くても、トリガー、記憶、ツール、送信や購入の前の承認ゲートの設計次第でうまくいく、という図があります。Anthropic 社内のエージェントの稼働時間は、2025年秋から約500倍で、社員は約2.7倍、ともあります。\n\nまとめは、エージェントが書く量が増えて人がボトルネックになり、セキュリティの問題が浮き彫りになった、というものです。最後に、エージェントの機能のリリースに盛り上がれるのは2027年が最後かもしれない、楽しめる間に手を動かしておこう、と書いています。",
+    "followUps": []
+  },
+  {
+    "id": "2135179055028662577",
+    "cardId": "r38_879",
+    "datetime": "2026-12-22T10:53:00+09:00",
+    "postedAt": "2026-12-22T10:02:11+09:00",
+    "source": "timeline",
+    "title": "OpenAI が、暗号の研究向けに「Daybreak for Cryptography」という信頼できるアクセスの試験を準備している、と告知しています。",
+    "summary": "Sam Altman さん（タイムライン）。開始時期、対象になる人、使えるモデルはまだ決めていない。",
+    "tweetId": "2135179055028662577",
+    "tweetIds": [
+      "2135179055028662577"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/sama/status/2135179055028662577",
+    "author": {
+      "handle": "sama",
+      "name": "Sam Altman"
+    },
+    "via": null,
+    "text": "AI can help make the internet much more secure than it is today, and we want to work with the cryptography community to do that:",
+    "images": [],
+    "deepDive": "#OpenAI が、暗号の研究向けに「Daybreak for Cryptography」という信頼できるアクセスの試験を準備している、と告知しています。\nもう1件は、OpenAI が暗号の研究向けに「Daybreak for Cryptography」という信頼できるアクセスの試験を準備している、という告知です。Sam Altmanさん（@sama）の[投稿](https://x.com/sama/status/2135179055028662577)（12/22 10:02、日本時間）は、「AI はインターネットを今よりずっと安全にできる。暗号のコミュニティと協力したい」と、fouad さん（@fouadmatin）の[投稿](https://x.com/fouadmatin/status/2135116661737111860)（12/22 05:54、日本時間）を引用しています。fouad さんのプロフィールは、OpenAI のサイバー準備と安全性のリードです。\n\nfouad さんは、現代の暗号が信頼されているのは、独立した研究者が何十年も探索的な研究を続けてきたからで、安全のための制限がその仕事の妨げになることがある、と書いています。リンク先は、[関心登録のフォーム](https://docs.google.com/forms/d/e/1FAIpQLSd6yT0xt9R7uPrqYixhmTCHB2WX4U7FccEiB2XPHVKBx_YoYw/viewform)です。フォームには、Daybreak を暗号の研究へ広げる予定で、個人のセキュリティ研究者に、何に取り組んでいて、OpenAI のモデルへのアクセスがどこで役立つかを聞きたい、とあります。開始時期、対象になる人、使えるモデル、アクセスの方法はまだ決めていない、と明記されています。送信は関心の登録であり、アクセスを保証しない、ともあります。\n\n質問では、Daybreak の本人確認を済ませ、ChatGPT のアカウントにハードウェアのセキュリティキーを設定したかを任意で聞いています。研究の例としては、プロトコルの分析、暗号実装の試験、ポスト量子暗号への移行の評価が挙がっています。いまの制限で作業が止まったなら、どこで止まったかを書いてほしい、ともあります。秘密鍵、機密データ、未公開の脆弱性の詳細は書かないように、と注意しています。\n\n同じスレッドの少し前の[投稿](https://x.com/fouadmatin/status/2135115705649619432)（12/22 05:50、日本時間）では、Daybreak Blue を通じて、より多くのセキュリティ研究者やチームに、サイバー関連の拒否を減らした 6 Astra と 6.1 Sol を試してもらう、と書いています。新年には、もっと多くの防御側へ広げ、最新のモデルをもっと Blue に載せるのが目標だ、としています。暗号向けの試験そのものは、まだ募集の段階で、提供内容は未定です。",
+    "followUps": []
+  },
+  {
+    "id": "2135162357831840079",
+    "cardId": "r38_876",
+    "datetime": "2026-12-22T09:54:00+09:00",
+    "postedAt": "2026-12-22T08:55:50+09:00",
+    "source": "timeline",
+    "title": "趣味メカトロエンジニアさんが、自動運転の高精度地図についての Qiita 記事を公開しています。",
+    "summary": "趣味メカトロエンジニア さん（タイムライン）。「自動運転におけるHDマップ（高精度地図）の光と闇 ～HDマップ不要論を考える～」。",
+    "tweetId": "2135162357831840079",
+    "tweetIds": [
+      "2135162357831840079"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/KariControl/status/2135162357831840079",
+    "author": {
+      "handle": "KariControl",
+      "name": "趣味メカトロエンジニア"
+    },
+    "via": null,
+    "text": "公開されました。なお、わりと観測範囲の偏見です。\n\n自動運転におけるHDマップ（高精度地図）の光と闇 ～HDマップ不要論を考える～ [qiita.com/KariControl/it…](https://qiita.com/KariControl/items/35834f39ce5cb88bc759) #Qiitaアドカレ #Qiita @KariControlさん経由",
+    "images": [],
+    "deepDive": "#趣味メカトロエンジニアさんが、自動運転の高精度地図についての Qiita 記事を公開しています。\nタイムラインから、趣味メカトロエンジニアさん（@KariControl）が公開した、自動運転の高精度地図についての Qiita 記事です。[投稿](https://x.com/KariControl/status/2135162357831840079)（12/22 08:55、日本時間）は、「公開されました。なお、わりと観測範囲の偏見です」と、[記事](https://qiita.com/KariControl/items/35834f39ce5cb88bc759)を紹介しています。記事は 12/21 公開のアドベントカレンダー記事で、「自動運転におけるHDマップ（高精度地図）の光と闇 ～HDマップ不要論を考える～」です。対象は主に自動運転レベル4で、運転支援の地図事情は外しています。\n\n記事の中心は、HDマップと呼ばれる地図のうち、車線や信号、制限速度などを点・線・面と属性の数値で持つ「ベクターマップ」です。点群地図は形を正確に残しますが、どの点が白線かまでは書いておらず、主に自己位置推定と外界認識の補助に使われます。ベクターマップは、その点群を手がかりに作ります。Autoware では、目的地までの車線のつながり、走行経路の中心線、車線変更先との位置関係、一時停止の規則と停止線の位置に、この地図を使っている、と整理しています。\n\n作る工程は6つに分けられています。測量車両などで点群地図を作り、白線や標識を抽出して図にし、測れなかった箇所を補い、交差点内の仮想的な車線境界や経路点、制限速度などの仮想情報を足し、走行試験に合わせて地図を直し、工事や地殻変動のあとも更新します。AI で白線の抽出などを自動化しても、北海道の「馬横断あり」のような珍しい標識は人が確認する必要が残り、まだ外注の手作業が多い、と書いています。\n\n費用の例として、埼玉県和光市の自動運転バス実証では、令和6年度の総事業費が約4,600万円で、そのうち3次元地図データ作成の契約金額は737万円、約16％だった、としています。受託したアイサンテクノロジーの説明では、約5kmを計測し、バス専用車線の工事の前後で、往路と復路の合計4つの地図を作った、とあります。\n\n「HDマップレス」については、目的地まで行くには何らかの地図が要るので、多くの場合はナビ地図に車線数などを足した「SDマップ＋α」を使っている、というのが著者の見立てです。経済産業省の資料の位置精度の比較例では、SDマップ＋αは50cm程度、高精度3次元地図は10cm未満ですが、SDマップ＋αの仕様は会社ごとに違う、という注記もあります。ISO/TS 5083:2025 も精度や詳細度が高い地図、と定義するだけで、何cmから HD なのかは書いていません。そのため、境目が曖昧なまま「HDマップレス」と呼んでいる例がある、というのが著者の考えです。\n\n結論は、ベクターマップそのものは当面残る、というものです。工場や物流施設、決まった経路を回る自動運転バスのように走行範囲が限られる場面では、地図に経路や停止位置を書いておけば、比較的単純なルールベースでも走らせやすい、としています。HDマップを使わない方向へ振るだけでなく、ベクターマップを自動で作って作成・更新の費用を下げる研究も要る、と結んでいます。\n\nそのためのサンプルとして、[lidar_mobility_map_generator](https://github.com/KariControl/lidar_mobility_map_generator)を公開しています。LiDAR SLAM の点群と走行軌跡、または rosbag2 から、分岐や交差のない一方向の走路について、道路中心線と左右の仮想的な車線境界を作り、Lanelet2 形式で出します。確認時点でスターは3、ライセンスは Apache-2.0 です。記事では、駐車場で Hesai の LiDAR を積んだ車両が計測したデータを GLIM で処理し、作った地図を Autoware の Planning Simulator に読み込ませ、模擬車両が制限速度を守って目的地まで走った、と書いています。",
+    "followUps": []
+  },
+  {
+    "id": "2134890006582087883",
+    "cardId": "r38_875",
+    "datetime": "2026-12-22T09:54:00+09:00",
+    "postedAt": "2026-12-21T14:53:36+09:00",
+    "source": "likes",
+    "title": "やなぎさんが、Meta の個人向けエージェント Muse に旅の手配を任せている、と報告しています。",
+    "summary": "やなぎ さん（いいね）。新幹線チケット、駅からのルート検索、ホテルの予約を全部 Muse に任せた。",
+    "tweetId": "2134890006582087883",
+    "tweetIds": [
+      "2134890006582087883"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/Yanagi_1112/status/2134890006582087883",
+    "author": {
+      "handle": "Yanagi_1112",
+      "name": "やなぎ"
+    },
+    "via": null,
+    "text": "それにしてもmuseもう手放せないな\n\n京都への行き帰りの新幹線チケットも、駅からのルート検索も、泊まるホテルの予約も全部museまかせになってしまった\nついでに競馬まで遊んでもらった\n\n正直もうアプリとか予約サイト使いたくない、自分でやるの面倒すぎる",
+    "images": [],
+    "deepDive": "#やなぎさんが、Meta の個人向けエージェント Muse に旅の手配を任せている、と報告しています。\nいいねから、やなぎさん（@Yanagi_1112）が、Meta の個人向けエージェント Muse に旅の手配を任せている、という報告です。[投稿](https://x.com/Yanagi_1112/status/2134890006582087883)（12/21 14:53、日本時間）は、「それにしてもmuseもう手放せないな」に続いて、京都への行き帰りの新幹線チケット、駅からのルート検索、泊まるホテルの予約を全部 Muse に任せ、ついでに競馬まで遊んでもらった、と書いています。最後は「正直もうアプリとか予約サイト使いたくない、自分でやるの面倒すぎる」です。確認した時点で、いいねは148件、ブックマークは38件です。\n\n自分への返信（12/21 15:02、日本時間）では、「museというかパーソナルアシスタント?が手放せない」と書き足しています。返信欄では、ゆきむらさん（@yuki_mura00）が「飲食店の定休日はよく嘘付かれるので気を付けてください！ｗ」と注意しています（15:32、日本時間）。やなぎさんの返答は「ほんとその通りなんですが自分のハルシネーション率より低いのでヨシとしてますw」でした（15:40、日本時間）。予約やお金の判断を任せる使い方でも、定休日のような事実確認は、人が見たほうがよい、という注意です（私の見方です）。",
+    "followUps": []
+  },
+  {
     "id": "2135097185549070631",
     "cardId": "r38_874",
     "datetime": "2026-12-22T08:52:00+09:00",
@@ -2293,7 +2500,17 @@
       }
     ],
     "deepDive": "#Mihura さんが、AI エージェントと一緒に計画や進捗を管理するボード「Kanvas」を紹介しています。\nいいねから、Kanvas です。Mihura さん（@XMihura）の[投稿](https://x.com/XMihura/status/2115110716629987376)は、10/28 00:57（日本時間）のものです。AI エージェントと一緒に、計画し、進捗を追い、作業を調整するボードで、無料のオープンソース（MIT）だと書いています。\n\n[GitHub の README](https://github.com/XMihura/Kanvas) によると、中身は 'kanvas.json'、操作する小さな CLI、ブラウザのボードです。アカウントもビルドも依存パッケージも要らない、とあります。計画はコードの隣の JSON に残り、1回のチャットが終わっても続きます。エージェントはタスクを提案し、人が承認します。エージェントが終わったタスクも、人がレビューします。エージェントは 'kanvas.py' 経由でしかボードを変えられず、手順に合わない操作は拒否されます。Claude Code、Codex、Cursor、Gemini CLI、GitHub Copilot など、シェルを実行できるものなら使えます。JSON は安定した形式なので、コードと一緒にコミットできます。\n\n始め方は、プロジェクトのフォルダでエージェントにセットアップを頼むか、'uv tool install kanvas-board' のあと 'kanvas init' と 'kanvas serve' です。リポジトリの作成は 2026年3月11日、スターは 546 です。",
-    "followUps": []
+    "followUps": [
+      {
+        "datetime": "2026-12-22T11:51:00+09:00",
+        "clock": "11:51",
+        "title": "",
+        "text": "もう1件のいいねは、Kanvas のタスクボードを Orca の中で開けるようにした、コミュニティ製のプラグイン「Kanvas for Orca」です。gabi delco さん（@gdelcoo）の[投稿](https://x.com/gdelcoo/status/2135041142735462821)（12/22 00:54、日本時間）は、スペイン語で、@XMihura さんの Kanvas のボードを @orca_build にネイティブに組み込んだ、と書いています。12/19 にお伝えした Kanvas そのものの続きにあたります。\n\n[プラグインのページ](https://orca.dev/plugins/gdelco/kanvas-for-orca)と [README](https://github.com/gdelco/kanvas-for-orca) によると、版は 1.0.1 で、Orca 1.4.248 以降が必要です。更新日は 12/21 です。中身は Kanvas 0.5.0 の画面で、タスクと依存関係を矢印で示すグラフ表示と、Proposed、Blocked、To do、Doing、Review、Done の列を持つボード表示があります。プロジェクトのフォルダごとに1つのボードを、Orca のエディタのタブで開きます。編集は1秒以内に 'kanvas.json' へ保存され、Kanvas CLI やエージェントによる変更も、見ているあいだに反映されます。書き込みでは Kanvas CLI と同じロックファイルを使い、途中でエージェントがボードを変えていた場合は、その版の上に自分の変更を重ねる、とあります。ボードのメニューから、Orca の複数のプロジェクトのボードを切り替えられます。\n\nエージェントとの流れは、エージェントがタスクを提案し、人がボードで承認し、エージェントが着手してメモを足し、レビュー用に終える、というものです。任意の機能として、提案されたカードを承認すると、指定した Orca の自動化を始められます。これは設定するまでオフです。\n\n注意点もあります。Orca チームと Kanvas の作者のどちらも、このプラグインを作っても推奨してもいない、と README に明記されています。ページでは「Community · unreviewed」で、アクセスは「Full access」です。コミュニティのプラグインは Orca の検証と安全性のチェックは通るものの、Orca の担当者は確認していない、という説明です。一方 README は、ネットワーク通信もテレメトリもなく、実行するコマンドは、承認の自動化を設定したときの 'orca automations run' だけだ、と書いています。対象は手元のプロジェクトだけで、リモートや SSH の作業場所は選べません。1つのリポジトリの worktree は、同じボードを共有します。確認した時点で、インストールは10件、GitHub のスターは0です。プラグインのページと README はライセンスを MIT としています。",
+        "tweetIds": [
+          "2135041142735462821"
+        ]
+      }
+    ]
   },
   {
     "id": "2133336120599666705",

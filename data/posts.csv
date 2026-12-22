@@ -1,4 +1,54 @@
 id,datetime,source,author,url,text,summary
+2135198889166991614,2026-12-22T11:51:00+09:00,timeline,KimiAI_Japan,https://x.com/KimiAI_Japan/status/2135198889166991614,"Kimi初のFlashモデル「Kimi K3.2 Flash」が登場。
+日々の業務に向けて、処理速度とコスト効率を追求しました。
+
+100万トークンのコンテキスト長に対応。画像・動画の入力もネイティブにサポート。
+
+本日より、Kimi Work、Kimi Code、[Kimi.ai](http://Kimi.ai)、Kimiアプリで順次提供を開始します。
+
+🔗 技術ブログ：[kimi.ai/blog/kimi-k3-2…](https://www.kimi.ai/blog/kimi-k3-2-flash)",Kimi 日本公式（タイムライン）。日々の業務に向けて処理速度とコスト効率を追求した、としています。
+2135193607527125410,2026-12-22T11:51:00+09:00,timeline,mskkpr,https://x.com/mskkpr/status/2135193607527125410,"マイクロソフトは、将来を見据えた暗号の強化に向けて、耐量子暗号（PQC）への移行目標を 2027 年末に前倒しして取り組みます。
+
+ハイブリッド暗号の導入、業界との連携、暗号リスクを可視化する新しい取り組みなど、全体像と今すぐできる対策を紹介します。
+
+[msft.it/6015xjH1z](https://msft.it/6015xjH1z)",日本マイクロソフト株式会社（タイムライン）。6月の時点では、重要な製品とサービスの移行目標は2029年だった。
+2135014448427565210,2026-12-22T11:51:00+09:00,likes,OpenAI,https://x.com/OpenAI/status/2135014448427565210,"We are extending the frontier of AI beyond our lab with a new program, OpenAI Voyager, giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.
+
+The first model in this program is GPT-Ada. In early testing, it has already been transformative in areas including:
+- Chip design
+- Kernel optimization
+- Software engineering
+- Animation and game development
+- Physical engineering
+- Forecasting and quantitative research
+- Cosmology
+- Particle physics
+…and more.
+
+To help partners achieve breakthroughs on their most important projects, we’ll give them access to emerging AI capabilities and work alongside them to develop entirely new ones. We’re excited to explore it in many real-world applications.
+
+We named GPT-Ada after Ada Lovelace, the 19th-century mathematician who imagined that a machine designed to do arithmetic could one day compose music. Her spirit of discovery embodies what we aim to accelerate with this model.
+
+Voyager builds on the principle of iterative deployment. As our research advances, we'll continue to bring new models and capabilities to Voyager partners. We’ll use what we learn across these partnerships to advance the models we make available to everyone as quickly and safely as we can.
+
+[openai.com/index/voyager](https://openai.com/index/voyager)",OpenAI（いいね）。少数の企業と研究機関から始まる。
+2135182253642916161,2026-12-22T10:53:00+09:00,timeline,GOROman,https://x.com/GOROman/status/2135182253642916161,他社が全然やってこなかった機能だけどなかなかエグいなw Facebookで誰がMuse使ってて使ってないかがわかってしまうなw,GOROman さん（タイムライン）。信頼する人の Muse と自分の Muse をつなげ、共通の目的に向けて動かす。
+2135179261610791269,2026-12-22T10:53:00+09:00,timeline,MacopeninSUTABA,https://x.com/MacopeninSUTABA/status/2135179261610791269,"『Claude Code実践入門』著者が公開した「Claude Codeの2026年の振り返りと、2027年の展望」。
+
+1年前の予想の答え合わせから月ごとの新機能、そして開発現場の変化まで網羅。この1年を総まとめ。
+
+こちら👉
+[speakerdeck.com/oikon48/claude…](https://speakerdeck.com/oikon48/claude-code-2026-2027)",かずなり さん（タイムライン）。Speaker Deck は全32枚。
+2135179055028662577,2026-12-22T10:53:00+09:00,timeline,sama,https://x.com/sama/status/2135179055028662577,"AI can help make the internet much more secure than it is today, and we want to work with the cryptography community to do that:",Sam Altman さん（タイムライン）。開始時期、対象になる人、使えるモデルはまだ決めていない。
+2135162357831840079,2026-12-22T09:54:00+09:00,timeline,KariControl,https://x.com/KariControl/status/2135162357831840079,"公開されました。なお、わりと観測範囲の偏見です。
+
+自動運転におけるHDマップ（高精度地図）の光と闇 ～HDマップ不要論を考える～ [qiita.com/KariControl/it…](https://qiita.com/KariControl/items/35834f39ce5cb88bc759) #Qiitaアドカレ #Qiita @KariControlさん経由",趣味メカトロエンジニア さん（タイムライン）。「自動運転におけるHDマップ（高精度地図）の光と闇 ～HDマップ不要論を考える～」。
+2134890006582087883,2026-12-22T09:54:00+09:00,likes,Yanagi_1112,https://x.com/Yanagi_1112/status/2134890006582087883,"それにしてもmuseもう手放せないな
+
+京都への行き帰りの新幹線チケットも、駅からのルート検索も、泊まるホテルの予約も全部museまかせになってしまった
+ついでに競馬まで遊んでもらった
+
+正直もうアプリとか予約サイト使いたくない、自分でやるの面倒すぎる",やなぎ さん（いいね）。新幹線チケット、駅からのルート検索、ホテルの予約を全部 Muse に任せた。
 2135097185549070631,2026-12-22T08:52:00+09:00,timeline,claudeai,https://x.com/claudeai/status/2135097185549070631,"Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas.",Claude（タイムライン）。価格は前の世代と同じで、無料プランでは Sonnet 5.6 が既定のモデルになった。
 2135116570699657491,2026-12-22T07:50:00+09:00,timeline,ClaudeDevs,https://x.com/ClaudeDevs/status/2135116570699657491,"You can hand Opus 5.6 bigger jobs once you give it the full problem and a way to check its own work.
 
