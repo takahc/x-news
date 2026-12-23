@@ -1,5 +1,217 @@
 [
   {
+    "id": "2135578644542112188",
+    "cardId": "r38_914",
+    "datetime": "2026-12-23T12:51:00+09:00",
+    "postedAt": "2026-12-23T12:30:00+09:00",
+    "source": "timeline",
+    "title": "サイボウズが公開している新人研修の資料「Git/GitHub を使う上で知っておくと嬉しいかも Tips」です。",
+    "summary": "かずなり さん（タイムライン）。force push の事故を防ぐ設定や、大きなリポジトリで Git を速くする設定がまとまっています。",
+    "tweetId": "2135578644542112188",
+    "tweetIds": [
+      "2135578644542112188"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/MacopeninSUTABA/status/2135578644542112188",
+    "author": {
+      "handle": "MacopeninSUTABA",
+      "name": "かずなり | 生成AI活用術"
+    },
+    "via": null,
+    "text": "サイボウズが公開している新人研修資料「Git/GitHub を使う上で知っておくと嬉しいかも Tips」。\n\nGitのおさらいとチーム開発のつまずき解消から、force push事故の防止、コミット署名、status/cloneの高速化、GitHubの生産性向上Tipsまでを実践目線で網羅している。\n\nこちら👉\n[speakerdeck.com/cybozuinsideou…](https://speakerdeck.com/cybozuinsideout/git-github-tips)",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaLanhraoAAELOp.jpg"
+      }
+    ],
+    "deepDive": "#サイボウズが公開している新人研修の資料「Git/GitHub を使う上で知っておくと嬉しいかも Tips」です。\nもう1件は、サイボウズが公開している新人研修の資料「Git/GitHub を使う上で知っておくと嬉しいかも Tips」です。force push の事故を防ぐ設定や、大きなリポジトリで Git を速くする設定がまとまっています。\n\nかずなりさん（@MacopeninSUTABA）の[投稿](https://x.com/MacopeninSUTABA/status/2135578644542112188)（12/23 12:30、日本時間）は、Git のおさらいとチーム開発のつまずき解消から、force push 事故の防止、コミット署名、status と clone の高速化、GitHub の生産性向上の Tips まで、実践目線で網羅している、と紹介しています。\n\n[Speaker Deck](https://speakerdeck.com/cybozuinsideout/git-github-tips) の公開日は July 06, 2025 です。表紙は「開運研修 2025 社外公開版 2025.05.01」で、サイボウズ株式会社 開発本部 技術支援部 生産性向上チームの平木場風太さんです。自己紹介では、技術支援部の副部長、GitHub は @korosuke613 とあります。対象は、Git/GitHub を使って何かしらの開発をしてきたくらいの人、とあります。\n\nforce push については、'--force' はリモートの他人の変更を無視して上書きする危険がある、としています。\n- '--force-with-lease' は、リモート追跡用の参照と、手元の参照が一致しているときだけ force push します。\n- ただし '--force-with-lease' だけだと、'git fetch' をしただけで force push できてしまうので不十分、とあります。\n- '--force-if-includes' を併用すると、リモートブランチの最新コミットが、ローカルブランチの reflog に含まれているときだけ force push します。このオプションは '--force-with-lease' と一緒に使わないと効きません。\n- 注意書きもあります。reflog にリモートの参照が含まれるかだけを見ているので、pull したあとに 'git reset --hard' などでリモートの最新コミットを消した場合は、force push できてしまいます。\n\n最後のおまけにある、平木場さん自身のエイリアスでは、'gpsf' に 'git push --force-if-includes --force-with-lease' が登録されています。\n\nコミット署名は、committer のなりすましを防ぐためのもの、とあります。平木場さんは SSH 鍵と 1Password を使い、署名のときに 1Password の認証を挟むようにしています。背景として、tj-actions/changed-files などの GitHub Actions が改ざんされた件を挙げ、攻撃者は書き込みできる GitHub トークンで、Renovate の bot になりすました悪意のあるコミットを足した、と報告されている、とあります。GitHub の Rulesets で、署名のないコミットの push を拒否するルールを足せる、という画面例も載っています。\n\n'git status' を速くする設定は2つです。\n- 'core.untrackedCache' は、追跡していないファイルがあるディレクトリの更新日時をキャッシュし、更新日時が変わったときだけ調べ直します。追跡していないファイルやディレクトリが多いときに効き、更新日時が正しく動かないシステムでは予期しない動きになる可能性がある、とあります。総評は、基本的に有効にしておいて損はない（と思う）、です。\n- 'core.fsmonitor' は、ファイルシステムを監視する常駐プロセスを起動し、変わったファイルだけを 'git status' で調べます。追跡しているファイルが大量にあるときに効き、常駐するのでシステム資源を使います。常に大規模なリポジトリで開発するなら有効にしておくとよい、とあります。\n\nclone を速くする方法は3つで、組み合わせても使えます。\n- shallow clone（'git clone --depth 1'）は、指定した数のコミットだけを取ります。速いですが過去の履歴を持たないので、一時的な実験、動作確認、CI には便利で、継続的な開発には不向き、とあります。GitHub Actions の 'actions/checkout' は、既定で '--depth 1' の shallow clone をする、という注記もあります。\n- partial clone のうち 'git clone --filter blob:none' は、tree と commit のオブジェクトだけを取り、ファイルの中身は必要になったときに取ります。過去のコミットは残ります。欠点は、オフラインで別のブランチに切り替えると、必要な中身がなくて開発できないことです。総評は、欠点が少なくバランスが良い、です。\n- sparse checkout は、指定したディレクトリだけをチェックアウトします。リポジトリ内の依存関係を把握して使う必要があり、大規模なモノレポで特に有効、とあります。\n\n'scalar' は、Microsoft が開発した、大規模な Git リポジトリの管理ツールです。高速化のための Git の設定を自動で有効にし、'git maintenance start' も実行します。いろいろな設定が入るので、本当にその設定でよいか確かめた方がよい、とあります。スライドには、普通に clone した git.git と、scalar で clone したもののローカル設定の差分があり、'core.untrackedcache'、'core.fsmonitor'、'remote.origin.partialclonefilter=blob:none' などが増えています。\n\nGitHub の設定では、プルリクエストをマージしたあと、マージ元のブランチを自動で消す「Automatically delete head branches」と、Issue や PR の中の 'TASK-123' のような文字列を、タスク管理ツールの URL へ自動でリンクする「Autolink references」を紹介しています。セキュリティ機能では、依存関係の脆弱性を知らせる Dependabot alerts と、更新の PR を自動で作る security updates は無料、secret scanning と code scanning は Advanced Security の課金機能で、一部は公開リポジトリなら無料、とあります。",
+    "followUps": []
+  },
+  {
+    "id": "2135571848926482479",
+    "cardId": "r38_913",
+    "datetime": "2026-12-23T12:51:00+09:00",
+    "postedAt": "2026-12-23T12:03:00+09:00",
+    "source": "timeline",
+    "title": "ファインディの西澤恭介さんが、AI への投資を「どれだけ使ったか」ではなく「何が残ったか」で見よう、と書いた記事です。",
+    "summary": "かずなり さん（タイムライン）。日本企業の AI 活用の現在地から「開発資本」という考え方、2027年の戦略まで。",
+    "tweetId": "2135571848926482479",
+    "tweetIds": [
+      "2135571848926482479"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/MacopeninSUTABA/status/2135571848926482479",
+    "author": {
+      "handle": "MacopeninSUTABA",
+      "name": "かずなり | 生成AI活用術"
+    },
+    "via": null,
+    "text": "「AIを『どれだけ使ったか』から、『何が残ったか』へ。」。\n\n日本企業のAI活用の現在地から「開発資本」という考え方、そして2027年の戦略まで1万文字で解説している。\n\nこちら👉\n[note.com/kyosukenishiza…](https://note.com/kyosukenishizawa/n/ndd90f95873f9)",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZ6CL6-akAApXGC.png"
+      }
+    ],
+    "deepDive": "#ファインディの西澤恭介さんが、AI への投資を「どれだけ使ったか」ではなく「何が残ったか」で見よう、と書いた記事です。\nタイムラインから、ファインディの西澤恭介さんが、AI への投資を「どれだけ使ったか」ではなく「何が残ったか」で見よう、と書いた記事です。\n\nかずなりさん（@MacopeninSUTABA）の[投稿](https://x.com/MacopeninSUTABA/status/2135571848926482479)（12/23 12:03、日本時間）は、日本企業の AI 活用の現在地から「開発資本」という考え方、2027年の戦略まで、1万文字で解説している、と紹介しています。リンク先の note「[AIを「どれだけ使ったか」から、「何が残ったか」へ。2027年、ファインディが日本で勝ちにいく理由。](https://note.com/kyosukenishizawa/n/ndd90f95873f9)」は 2026年12月14日 09:30 の公開で、書いたのはファインディ執行役員で、AI Accelerate、Findy Team+、Findy Context、Findy Insights を担当する西澤恭介さんです。社内向けでもある、来期の戦略の文章です。\n\n出発点の数字は次のとおりです。\n- PwC Japan が今年6月に出した6カ国比較では、日本企業の生成AIの活用・推進度は87%で、米国の90%とほとんど変わりません。一方、「期待を大きく上回る効果が出ている」と答えた企業は、日本が9%で6カ国中もっとも低く、米国は38%です。\n- ファインディ自身も9月に、従業員300名以上の企業で AI 予算に関わる435人に調査しました。AI への投資を前年より増やした企業は81.3%でした。AI 投資の大きな費目の66.4%は、ライセンスや利用料など、AI を使うためのコストでした。開発領域の AI 投資の効果について、40.7%が「データはあるが、経営と開発で見ている指標が違う」と答えています。\n\n「開発資本」は、2026年5月に発表した考え方です。企業がソフトウェアで価値を生み続けるために、組織に積み上がった能力、知識、基盤のことで、Speed（速さ）、Quality（品質）、Control（統制）の3つの軸で測ります。6月末に「開発資本スコア」のα版を Findy Team+ で出し始め、秋のβ版では指標を5つ足しました。その中の「ハーネス整備度」は、AI エージェントが迷わず働けるように、ルール、手順、文脈をどこまで整えているかを見る指標です。西澤さんは、AI は増幅器で、土台が整った組織では成果を広げ、そうでない組織では、もともとあった摩擦を大きくする、と書いています。\n\n12月8日に発表した「Findy Team+ Award 2026」は、約550社から34社を選びました。表彰の基準を「開発生産性」から「開発資本」に変えた初めての年です。Findy Team+ の利用企業は、トライアルを含めて約1,500社、とあります。\n\n2027年の話では、AI 時代の開発をめぐる競争を4つの層で見ています。\n- 一番下は、GitHub、GitLab、MCP のような、開発データと実行の基盤です。\n- その上は、Cursor、Claude Code、Devin、Factory、Codex のように、AI が実際に開発する層です。\n- さらに上は、Port や Atlassian のように、工程、権限、ガードレールで AI エージェントを統制する層です。\n- 一番上は、開発への投資、AI の効果、品質、事業成果を測り、経営判断につなげる層で、Findy Team+ はここにいる、としています。\n\n統制する層と測る層の境目は溶け始めている、とも書いています。例として、Port が12月10日に出した「Factory Lines」は、統制の仕組みの中にコスト、品質、速度の計測を取り込み始めています。GitHub も12月11日に、Copilot の利用状況の集計を見直し、1月からは組織が AI をどの段階まで使いこなしているかの分け方も新しくする、と発表したそうです。統制や実行の会社が測るのは基本的に自社の仕組みの中のことなので、複数の道具を横断して同じものさしで測れる中立の立場は、境目が溶けるほど価値が上がる、というのが西澤さんの見方です。\n\nチームの形については、3人の人と10体の AI エージェントで1つのチーム、のような形になっていく、と考えています。IDC Japan の調査では、コードの大半か全部を AI が書いている国内企業は11.4%で、3年後の見込みでも35.1%です。そのため、日本の多くの会社、とくに大企業にとって、これから数年の現実は人と AI の混成チームだ、と見ています。そのうえで、人と AI の両方について、コスト、仕事の分担、残った資本、他社との比較、事業への貢献までを1つのデータでつなげたい、と書いています。\n\nAI の役割の変化として、GitHub が12月12日に公開した「Decision Models」と、Anthropic が12月10日に一般提供を始めた「Claude Duet」も挙げています。前者は、課題を上に上げるべきか、成果物が基準を満たしているか、といった問いに、はい・いいえや選択肢、点数で、確からしさを添えて答えるものです。後者は、メールやカレンダーなどを確認して、頼まれる前に仕事を拾うエージェントです。人は手を動かす時間が減り、AI に何を任せるかを決め、AI の判断を確かめ、結果に責任を持つ時間が増える、としています。",
+    "followUps": []
+  },
+  {
+    "id": "2135567318331556184",
+    "cardId": "r38_912",
+    "datetime": "2026-12-23T11:51:00+09:00",
+    "postedAt": "2026-12-23T11:45:00+09:00",
+    "source": "timeline",
+    "title": "Sakana AI の「Fugu Max v2」が、Sakana Chat と Sakana AI アプリでも使えるようになりました。",
+    "summary": "Sakana AI（タイムライン）。API に続き、ブラウザとスマホからも無料で試せる、とあります。",
+    "tweetId": "2135567318331556184",
+    "tweetIds": [
+      "2135567318331556184"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/SakanaAILabs/status/2135567318331556184",
+    "author": {
+      "handle": "SakanaAILabs",
+      "name": "Sakana AI"
+    },
+    "via": null,
+    "text": "Fugu Max v2が、Sakana ChatとSakana AIアプリでも使えるようになりました🐡\n\nSakana Codeと同時に公開した、最新のオーケストレーションモデルです。API に続き、ブラウザとスマホからも無料でお試しいただけます。チャットの回答はさらに賢く、速く。進化したFugu Maxを、ぜひ体感してください。\n\nSakana AIアプリ：[sakana.go.link/l8i4d](https://sakana.go.link/l8i4d)\nSakana Chat：[chat.sakana.ai](https://chat.sakana.ai)",
+    "images": [
+      {
+        "type": "video_preview",
+        "url": "https://pbs.twimg.com/tweet_video_thumb/HaL9l-pa0AAwmUs.jpg"
+      }
+    ],
+    "deepDive": "#Sakana AI の「Fugu Max v2」が、Sakana Chat と Sakana AI アプリでも使えるようになりました。\nもう1件は、Sakana AI の「Fugu Max v2」が、Sakana Chat と Sakana AI アプリでも使えるようになった、という発表です。\n\nSakana AI 公式（@SakanaAILabs）の[投稿](https://x.com/SakanaAILabs/status/2135567318331556184)（12/23 11:45、日本時間）は、Fugu Max v2 が Sakana Chat と Sakana AI アプリでも使えるようになった、Sakana Code と同時に公開した最新のオーケストレーションモデルで、API に続き、ブラウザとスマホからも無料で試せる、チャットの回答はさらに賢く、速くなった、と書いています。\n\nFugu Max v2 と Sakana Code の中身、料金、ベンチマークは、12/15 にお伝えしたとおりです。今回新しく確認できたのは、これまで API で使えた Fugu Max v2 が、ブラウザのチャットとアプリからも試せるようになった、という点です。",
+    "followUps": []
+  },
+  {
+    "id": "2135563551267815872",
+    "cardId": "r38_911",
+    "datetime": "2026-12-23T11:51:00+09:00",
+    "postedAt": "2026-12-23T11:30:02+09:00",
+    "source": "timeline",
+    "title": "Git 2.98 の公開です。",
+    "summary": "GitHub（タイムライン）。大きなリポジトリへの push を速くする変更が入り、バージョン番号を飛ばしたのは Git 3.0 が近いという合図だ、と GitHub が書いています。",
+    "tweetId": "2135563551267815872",
+    "tweetIds": [
+      "2135563551267815872"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/github/status/2135563551267815872",
+    "author": {
+      "handle": "github",
+      "name": "GitHub"
+    },
+    "via": null,
+    "text": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0.\n\nLearn more ⬇️\n[blog.github.com/open-source/gi…](https://blog.github.com/open-source/git/highlights-from-git-2-98/)",
+    "images": [],
+    "deepDive": "#Git 2.98 の公開です。\nタイムラインから、Git 2.98 の公開です。大きなリポジトリへの push を速くする変更が入り、バージョン番号を飛ばしたのは Git 3.0 が近いという合図だ、と GitHub が書いています。\n\nGitHub 公式（@github）の[投稿](https://x.com/github/status/2135563551267815872)（12/23 11:30、日本時間）は、Git 2.98 は大きなリポジトリへの push を速くし、alternates でオブジェクトを共有するリポジトリの性能も上げる、そのあいだにプロジェクトは Git 3.0 の準備をしている、という紹介です。\n\n[GitHub Blog の記事](https://blog.github.com/open-source/git/highlights-from-git-2-98/)は December 21, 2026 付けで、書いたのは GitHub のスタッフエンジニア Elijah Newren さんです。リリースはマージを除いて707コミット、貢献者は161人です。前回の紹介は Git 2.56 のときで、2.56.1 の修正リリースの次の機能リリースが 2.98 になったのは、途中の番号をわざと飛ばしたため、とあります。\n\nこの飛ばし方は、Git 3.0 が近いことの合図です。3.0 では、Git を前提にした外部ツールにとって互換性が壊れる変更が、少なくとも次の3つ入る、とあります。\n- 新しく作るリポジトリで、オブジェクト ID の既定が SHA-256 になる\n- 新しく作るリポジトリで、ブランチやタグなどの参照の保存形式の既定が reftable になる\n- ソースからビルドするのに Rust が必要になる\n\nいまの予定は、今回の v2.98.0 と次の v2.99.0 は通常の機能リリースで、その次は修正リリースを2種類同時に出す、というものです。v3.0.0 は v2.99.0 以降の修正に加えて、メジャー番号に見合う既定の変更を入れ、v2.99.1 は同じ修正だけで既定は変えません。そのあとは v3.x で通常のリリースを続け、一部の修正リリースは v2.99 系にも出す、とあります。時期は確定ではないが、固まりつつある、とも書かれています。SHA-1 を前提にした道具や、ディスク上の参照を直接読む道具を持っているなら、いまのうちに SHA-256 と reftable で試せる、ソースからビルドするなら、ビルド環境に Rust があるか確かめてほしい、とあります。\n\npush を速くする仕組みは、受け取る側が、届いたデータが揃っているかを確かめる接続性チェックです。これまでは、新しい履歴の境目にある既存のコミットについて、ディレクトリツリー全体を読んでいました。数十万ファイルのリポジトリでは、1コミットで2ファイルだけ変えた push でも、親コミットのすべてのディレクトリを読むので、費用は push の大きさではなくリポジトリの大きさで決まっていた、とあります。\n\nKristofer Karlsson さんが入れた方式は、新しい設定 'transfer.connectivityCheck' で選び、fetch と push の両方に効きます。incremental では、入ってきたコミットを古い順に見て、親のツリーとトップレベルのツリーを比べ、オブジェクト ID が違う項目だけを下へたどります。変わっていないサブディレクトリは、どれだけ大きくても比較1回で済みます。一方、入ってきたコミットを1つずつ見るので、まとめて大量のコミットが来ると、これまでの方式より遅くなることがあります。auto は両者を選び、いまは入ってきたコミットが1,000以下なら incremental、それより多ければ full です。境目は 'auto=<n>' で変えられます。クローン、空のリポジトリへの push、'--depth' などで浅い境界を新しく置く fetch は、常に full です。既定はまだ full で、使うには 'git config transfer.connectivityCheck auto' を設定します。\n\n数字は次のとおりです。\n- 20万ファイルを200ディレクトリに置いた合成リポジトリで、1ファイルの変更をローカルの bare コピーへ push すると、全体で full が68〜72ミリ秒、incremental が19〜20ミリ秒でした。各3回、Git 2.98.0-rc1 です。記事は、この負荷は変わらない部分が多いので incremental に有利だ、と書いています。\n- GitHub は自社の Git にこの変更を入れ、auto で動かしています。大きなモノレポ11個では、接続性チェックに使った CPU が68%から98%減りました。いくつかのリポジトリでは、サーバーが push の処理に使った時間の中央値が1.5〜3.3秒短くなりました。GitHub 全体では、チェック時間の95パーセンタイルが147ミリ秒から58ミリ秒になりました。\n\nalternates は、あるリポジトリが別のリポジトリのオブジェクトを借りる仕組みで、'git clone --reference' や '--shared'、1つの大きなクローンを短いジョブで分け合う CI、フォークを複製せずに置くホスティングで使われます。Git 2.98 には、これを安くする修正が3つあります。報告や実装は、Atlassian、GitLab、Spotify で Git を動かしている人たちです。\n- オブジェクトを探す順番です。Git 2.53 の内部変更で、ディレクトリごとに pack と loose を見るようになり、オブジェクトの大半が借り先の pack にあるリポジトリでは、ほぼ毎回余分なファイル確認が入りました。pack を先に見る順番に戻した結果、借り先から git.git の全コミットを読むベンチマークで、'git cat-file --batch-check --unordered' が1.89倍速く、179ミリ秒が95ミリ秒になりました。\n- 浅い fetch です。700万オブジェクトの借り先がある CI では、'git fetch --depth 1' が1秒未満で空の pack を受け取ったあと、接続性チェックに227秒かかっていました。修正後は、同じチェックがすぐ終わります。借り先自体が浅い、または graft されている場合、その参照は無視するようにもなりました。以前は fetch が成功したあと、あとからの 'git log' が 'Could not read' で失敗することがあった、とあります。\n- push の一時置き場です。受け取り側は、検査が終わるまで届いたオブジェクトを一時ディレクトリに置き、本体をその借り先として扱います。そのため、本体の参照をもう一度、借り先の参照として数えていました。隠している参照まで含みます。本体の参照を借り先の参照として扱わないようにした結果、隠した参照が約20万あるリポジトリへの1コミットの push は0.29秒から0.10秒、同じ参照が見えるコピーでは1.20秒から1.00秒になりました。\n\nほかにも、開発で使いそうな変更があります。\n- 実験的な 'git history' に 'squash' が付き、'base..tip' の範囲を1つにまとめ、そのあとのコミットを載せ直します。対話的な rebase と違い、マージの載せ直しはまだできず、衝突したときは止まって直させるのではなく中止します。\n- 衝突を解消したマージのあと、'git status' が 'git merge --continue' を案内するようになりました。'git commit' でも終えられます。直したのは Julia Evans さんです。\n- 'git blame' が、作業ツリーのルートにある '.git-blame-ignore-revs' を自動で読みます。GitHub の blame 表示が2022年から読んでいるのと同じファイルです。ただし完全なコミット ID である必要があり、省略した ID などが入っていると、普通の 'git blame' が失敗します。\n- 'git log --follow' がまた速くなりました。Git 2.56 で、マージの親ごとにパスを追う変更が入り、linux.git で1ファイルを 'git log --stat --follow' で追うと、約28秒が6分43秒になっていました。2.98 では普通の '--follow' が以前の動きに戻り、親ごとの追跡は '--follow=merges' か 'log.follow=merges' で使います。\n- reflog の期限が、説明どおりに戻りました。既定は90日、参照から届かなくなったコミットは30日ですが、Git 2.50 からこの2つが入れ替わっていて、届くコミットの記録が30日で消えることがありました。'gc.reflogExpire' と 'gc.reflogExpireUnreachable' を自分で設定していた場合は影響を受けません。",
+    "followUps": []
+  },
+  {
+    "id": "2135551168264937967",
+    "cardId": "r38_910",
+    "datetime": "2026-12-23T10:52:00+09:00",
+    "postedAt": "2026-12-23T10:40:49+09:00",
+    "source": "timeline",
+    "title": "GitHub の immutable release と attestation です。",
+    "summary": "暗黒美無王 さん（タイムライン）。配布物が公開後に差し替えられていないかを、チェックサムを手元で管理せずに確かめたい、という話。",
+    "tweetId": "2135551168264937967",
+    "tweetIds": [
+      "2135551168264937967"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/ShougoMatsu/status/2135551168264937967",
+    "author": {
+      "handle": "ShougoMatsu",
+      "name": "暗黒美無王 dark Vim"
+    },
+    "via": null,
+    "text": "これ知らなかったので、セキュリティ強化のため対応させることにしました。",
+    "images": [],
+    "deepDive": "#GitHub の immutable release と attestation です。\n3件目は、GitHub の immutable release と attestation です。配布物が公開後に差し替えられていないかを、チェックサムを手元で管理せずに確かめたい、という話です。\n\n暗黒美無王さん（@ShougoMatsu）の[投稿](https://x.com/ShougoMatsu/status/2135551168264937967)（12/23 10:40、日本時間）は、これ知らなかったので、セキュリティ強化のため対応させることにした、と書いています。引用しているやぎはしゅさん（@yagihashoo）の[投稿](https://x.com/yagihashoo/status/2135347954286575969)（12/22 21:13、日本時間）は、GitHub でいろいろ配布するリポジトリは immutable release と attestation をやってほしい、チェックサムではなく attestation で検証したい、チェックサムを検証する側で持って管理するのが面倒すぎる、という内容です。暗黒美無王さんが、すでに設定を終えた、とは投稿には書かれていません。\n\n[GitHub のドキュメント](https://docs.github.com/en/code-security/supply-chain-security/understanding-your-software-supply-chain/immutable-releases)では、immutable release は、公開したあとに、添付ファイルと対応する Git タグを変えられないリリースです。タグは特定のコミットに固定され、そのリリースがあるあいだは動かせず、削除もできません。リリースを削除すればタグは消せますが、同じタグ名は再利用できません。添付のバイナリやアーカイブは、変更も削除もできません。タイトルとリリースノートはあとから編集でき、プレリリースか最新リリースかの印も変えられます。\n\nimmutable release を作ると、release attestation が自動で作られます。リリースのタグ、コミットの SHA、添付ファイルを含む、暗号で確かめられる記録です。使う側は、手元のものが公開された GitHub のリリースと一致するかを、これで確かめられます。リポジトリを削除して同じ名前で作り直しても、元の immutable release に付いていたタグは再利用できない、という保護もあります。\n\n公開の手順としては、下書きとして作り、添付ファイルをすべて付けてから公開する、とあります。有効にした設定は、これからのリリースにだけ効き、すでにあるリリースには遡らない、と[設定の手順](https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/establish-provenance-and-integrity/prevent-release-changes)にあります。確かめる側のコマンドは、[検証の手順](https://docs.github.com/en/code-security/supply-chain-security/understanding-your-software-supply-chain/verifying-the-integrity-of-a-release)に、'gh release verify RELEASE-TAG' と 'gh release verify-asset RELEASE-TAG ARTIFACT-PATH' があります。後者は、ソースコードの zip や tarball には使えません。それらは、ダウンロードが要求されたときに作られるからです。一般提供になったのは、GitHub の変更履歴の題名どおり、2025年10月28日です。",
+    "followUps": []
+  },
+  {
+    "id": "2135547586996220232",
+    "cardId": "r38_908",
+    "datetime": "2026-12-23T10:52:00+09:00",
+    "postedAt": "2026-12-23T10:26:35+09:00",
+    "source": "timeline",
+    "title": "Muse が許可を待ったまま止まる問題に対する、非公式の Chrome 拡張「Auto Approve for Muse」です。",
+    "summary": "Taishi さん（タイムライン）。muse.ai の承認カードの Allow を代わりに押す、Meta とは関係のない拡張。",
+    "tweetId": "2135547586996220232",
+    "tweetIds": [
+      "2135547586996220232"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/taishiyade/status/2135547586996220232",
+    "author": {
+      "handle": "taishiyade",
+      "name": "Taishi | AI Language Learning App 🧞‍♂️"
+    },
+    "via": null,
+    "text": "Museがカス以下のクソゴミなのは間違いないけど、毎回許可待ちになるクソウザいデフォルトの設定アンロックしたら1ミクロンくらいまともになる説",
+    "images": [],
+    "deepDive": "#Muse が許可を待ったまま止まる問題に対する、非公式の Chrome 拡張「Auto Approve for Muse」です。\nタイムラインから、Muse が許可を待ったまま止まる問題に対する、非公式の Chrome 拡張「Auto Approve for Muse」です。\n\nTaishi さん（@taishiyade）の[投稿](https://x.com/taishiyade/status/2135547586996220232)（12/23 10:26、日本時間）は、Muse をかなり厳しく評したうえで、毎回許可待ちになる初期設定を外せば、少しはましになるのでは、という内容です。引用している洛阳さん（@littleluoyang）の[投稿](https://x.com/littleluoyang/status/2135330147926503431)（12/22 20:02、日本時間）は、2時間後に戻ると、Muse はずっと許可を待っていた、という体験から、無料のオープンソース拡張を紹介しています。確認した時点で、引用元はいいね114件、ブックマーク179件でした。\n\n[GitHub](https://github.com/homieyangg/muse-auto-approve) の説明は、muse.ai の承認カードの Allow を代わりに押す Chrome 拡張で、Meta とは関係のない非公式のツール、です。確認した時点で、スターは155、フォークは27、ライセンスは MIT でした。リポジトリができたのは 2026年9月29日です。[Chrome ウェブストア](https://chromewebstore.google.com/detail/auto-approve-for-muse/hbcimibdadjhancbpjibbhnhlcflmoii)では、版は 1.6.0、更新は December 1, 2026、利用者は 2K、評価は4.8で、評価の件数は4件です。\n\nモードは2つです。\n- 「Only what I trust」が推奨です。まだ認めていないサイト、操作、チャットは止め、ツールバーのアイコンに赤い数字を出します。ポップアップで、このサイトをどのチャットからでも、このサイトをこのチャットからだけ、このチャットからの依頼をすべて、今回だけ、のいずれかを選べます。\n- 「Allow everything」は、サイトを開く承認カードをすべて通します。投稿やメッセージ送信のような操作のカードは、初期状態では通しません。投稿やメッセージは取り消せないからです。通すには、設定で「Include actions」を入れる必要があります。\n\nカードに「Always allow」が出ている場合は、それを選び、同じサイトがまた聞いてこないようにします。別のチャットや定期実行からの承認は、Review のバナーとして出るので、それも開きます。お金が動くチェックアウトや購入のカードは、設定に関係なく自動では通しません。対象は、Allow と Deny の両方があり、アクセスについての承認カードだけ、とストアにあります。\n\n制限として、muse.ai のタブを開いたままにする必要があります。閉じると、何も承認されません。拡張は Muse 本体の設定を変えません。カードが出るかどうかは、Muse 側のアクセス許可の設定によります。独自のサーバーはなく、拡張自身は通信しない、と README にあります。モードと信頼リストは Chrome の同期に入り、同じ Google アカウントのブラウザ間で同期されます。操作の記録は、そのパソコンの中に残ります。\n\nREADME は、自動承認は、アシスタントが何にアクセスできるかについての人の確認を飛ばすので、それでよいか確かめてほしい、と書いています。画面の表示は日本語にも対応し、日本語のアカウントの承認カードにも対応する、とあります。",
+    "followUps": []
+  },
+  {
+    "id": "2135541398107513311",
+    "cardId": "r38_909",
+    "datetime": "2026-12-23T10:52:00+09:00",
+    "postedAt": "2026-12-23T10:02:00+09:00",
+    "source": "timeline",
+    "title": "Codex を使い始めるところから、チームでの運用までをまとめたスライド「Codex基本 実務ガイド」です。",
+    "summary": "かずなり さん（タイムライン）。アプリ、CLI、IDE、Web の4つの入口から、依頼文の型、安全設定、チームでの運用まで。",
+    "tweetId": "2135541398107513311",
+    "tweetIds": [
+      "2135541398107513311"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/MacopeninSUTABA/status/2135541398107513311",
+    "author": {
+      "handle": "MacopeninSUTABA",
+      "name": "かずなり | 生成AI活用術"
+    },
+    "via": null,
+    "text": "「Codex基本 実務ガイド」が有益。\n\nアプリ・CLI・IDE・Webという4つの入口から、依頼文の型、安全設定、そしてチームでの運用まで徹底解説。\n\nこちら👉\n[docswell.com/s/smile_yukiko…](https://www.docswell.com/s/smile_yukiko_it/5DMLDG-2026-12-18-230711)",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZ6CCDMaYAApSU2.jpg"
+      }
+    ],
+    "deepDive": "#Codex を使い始めるところから、チームでの運用までをまとめたスライド「Codex基本 実務ガイド」です。\nもう1件は、Codex を使い始めるところから、チームでの運用までをまとめたスライド「Codex基本 実務ガイド」です。\n\nかずなりさん（@MacopeninSUTABA）の[投稿](https://x.com/MacopeninSUTABA/status/2135541398107513311)（12/23 10:02、日本時間）は、「Codex基本 実務ガイド」が有益で、アプリ、CLI、IDE、Web という4つの入口から、依頼文の型、安全設定、チームでの運用まで解説している、と書いています。[Docswell](https://www.docswell.com/s/smile_yukiko_it/5DMLDG-2026-12-18-230711) の日付は December 18, 26 で、公開しているのは smile_yukiko_it さんです。表紙には、DXエンジニア向け、初級から中級まで、2026年12月時点の情報、とあります。全22ページで、出典は OpenAI の開発者向けドキュメントなどです。\n\n4つの入口は、デスクトップアプリ、CLI、IDE 拡張、Web（Codex Cloud）です。アプリは Mac と Windows で、複数の作業を並行して進める司令塔、初心者はここから、とあります。CLI はターミナルで、スクリプトや CI にも組み込めます。IDE 拡張は VS Code などで、コードを見ながら頼みます。Web はブラウザと iOS で、OpenAI のクラウドで作業し、PC を閉じても進む、Plus 以上、とあります。どの入口も ChatGPT アカウントでログインし、プランで使える範囲が変わる、とあります。\n\n依頼文の型は、スライド7にあります。見出しは【目的】【場所】【制約】【完了条件】【確認】の5つです。例は、売上 CSV を月別に集計する Python スクリプト、'src/report/' に作る、標準ライブラリと pandas のみで Windows 11 で動く、'sample.csv' で実行して月別合計が Excel の手計算と一致する、テストを書いて実行し結果を報告する、です。悪い例として、「集計スクリプト作って」「いい感じに直して」「バグ直して」が並び、再現手順とエラー文を貼る、とあります。最初の1タスクの流れは、作業させるフォルダだけを開く、依頼する、'/plan' で計画を先に出させる、'/diff' で差分とテスト結果を見る、問題なければコミットする、です。\n\n安全の基本では、ふだんの開発は 'workspace-write'、調査だけなら 'read-only'、'danger-full-access' は外部で隔離した環境だけ、とあります。承認ポリシーの 'never' は自動化用で、初心者は使わない、とあります。チームで導入するときの初期値では、サンドボックスは 'read-only' か 'workspace-write' までで 'danger-full-access' は禁止、ネットワークは初期はオフで必要なドメインだけ許可、個人情報や秘密情報は入れない、AI の変更は必ず人がレビューしてからマージ、とあります。\n\n中級の「やってはいけない5つ」は、'--yolo' を常用する、'AGENTS.md' が巨大、差分を見ずにマージ、秘密情報をそのまま渡す、利用上限を想定していない、です。'AGENTS.md' は、初回に読み込む量に上限があり、既定は 32,768 バイト、とあります。'codex exec' は画面なしで実行し、既定は読み取り専用で、書かせるときだけ '--sandbox workspace-write' を付ける、とあります。",
+    "followUps": []
+  },
+  {
+    "id": "2135537207687753873",
+    "cardId": "r38_907",
+    "datetime": "2026-12-23T09:51:00+09:00",
+    "postedAt": "2026-12-23T09:45:21+09:00",
+    "source": "timeline",
+    "title": "Claude Code を作った Boris Cherny さんのエッセイ「We are entering the software singularity」です。",
+    "summary": "yuki さん（タイムライン）。ソフトウェアを計画するより、作るほうが速くなる地点に入りつつある、という話。",
+    "tweetId": "2135537207687753873",
+    "tweetIds": [
+      "2135537207687753873"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/helloyuki_/status/2135537207687753873",
+    "author": {
+      "handle": "helloyuki_",
+      "name": "yuki"
+    },
+    "via": null,
+    "text": "Claude CodeのBoris Chernyの新作。「イメージできるものは作れる」みたいなフリーレンみたいな世界になってきていて本当に楽しい。ただ私個人の問題は、想像力が乏しいことなんだけど😂\n\nWe are entering the software singularity\n[borischerny.com/ai/2026/12/21/…](https://borischerny.com/ai/2026/12/21/software-singularity.html)",
+    "images": [],
+    "deepDive": "#Claude Code を作った Boris Cherny さんのエッセイ「We are entering the software singularity」です。\nタイムラインから、Claude Code を作った Boris Cherny さんのエッセイ「We are entering the software singularity」です。ソフトウェアを計画するより、作るほうが速くなる地点に入りつつある、という話です。\n\nyuki さん（@helloyuki_）の[投稿](https://x.com/helloyuki_/status/2135537207687753873)（12/23 09:45、日本時間）は、Claude Code の Boris Cherny の新作、「イメージできるものは作れる」みたいな世界になってきていて本当に楽しい、ただ自分の問題は想像力が乏しいこと、と書いています。続く[返信](https://x.com/helloyuki_/status/2135537723440296087)（09:47、日本時間）では、「こういう感じのを何案かちょうだい」と言うと発想の起点になることが多く、想像力がなくても多少補ってもらえる、と書いています。\n\n[エッセイ](https://borischerny.com/ai/2026/12/21/software-singularity.html)は December 21, 2026 付けです。人が欲しいものと、機械がそれをすることのあいだの手間を「friction」と呼び、ソフトウェアの時代を3つに分けています。機械語とアセンブリ（1948〜1957年）、高級言語（1957〜2024年）、AI へのプロンプト（2024年から現在）です。高級言語でこの手間は一桁下がり、プロンプトでも、さらに一桁下がった、とあります。\n\n数字として挙がっているのは次のとおりです。\n- モデルが一人で終えられる作業の長さを、熟練した人の時間で測ると、2025年3月は約50分、いまはおおむね30〜40時間で、実際にはそれよりかなり長いことも多い、とあります。\n- Claude Code が 2025年2月に出たとき、Anthropic でマージされたコードのうち Claude が書いた割合は、1桁の小さいほうでした。15か月後には80%を超え、いまはほぼ100%で、本人は1年以上、手で1行も書いていない、とあります。Google では、AI が書いた新しいコードの割合が、約1年半で3倍になり、4分の3になった、とあります。\n- Anthropic では、プロダクトエンジニア1人の成果が、数年前の10〜100人分になりつつあり、コードは増えたのに、出荷後の不具合はかなり減った、とあります。\n\n失敗の例も一つあります。3月に、Claude が2週間ほど忘れっぽくなるバグを出してしまい、人の確認も自動のチェックもすべて通ってしまった、とあります。あとからコード全体を見せて見直しても、Opus 4.6 は見逃し、10週間後に出た Opus 4.7 は見つけた、とあります。失敗のたびに、それをテストケースとして調べ、繰り返し直し、二度と起きないように解決を自動化している、と書いています。\n\n速くなった理由として、設計、コーディング、権限の確認、コードレビュー、マージ、セキュリティレビューなどのボトルネックを、繰り返し見つけて解消してきたこと、を挙げています。基盤がコードで書かれているので、モデルはコードを書くだけでなく、そのコードを届ける仕組み自体も速く安くできる、という「二重の効き目」がある、とあります。\n\nロードマップの話では、Claude Code チームを始めたころは6か月のロードマップを作っていた、最初のものは4〜6か月で終わり、次は2〜3か月、その次は1か月で終わった、その後は長期のロードマップをやめ、次に何を作るかを決める繰り返しの進め方を磨くほうに移った、とあります。チームで目標と共通の方針を決め、どう到達するかは個人や小さなチームに任せる、とのことです。ソフトウェアを作る仕事の大半は、もうコーディングではなく、何を作るべきかを言葉にすることだ、とも書いています。具体的には、プロダクトの課題、全体の設計、仮説を確かめる手順です。それをはっきり書けたら、実行は Claude に渡し、自分たちは次の大きなアイデアを考える、とあります。\n\nタイトルの「software singularity」は、ソフトウェアを計画するより、作るほうが速くなる地点、と定義されています。Good、Vinge、Kurzweil、Hanson の言うシンギュラリティより狭い考えで、自分たちより賢い機械は要らず、アイデアを動くソフトウェアにするのが、次に何をするか決めるより速い機械があれば足りる、とあります。最後は、毎日、限界はもうコードではなく、次を想像する自分の力のように感じる、と結んでいます。",
+    "followUps": []
+  },
+  {
     "id": "2135516758631121327",
     "cardId": "r38_905",
     "datetime": "2026-12-23T08:55:00+09:00",

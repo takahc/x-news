@@ -1,4 +1,38 @@
 id,datetime,source,author,url,text,summary
+2135578644542112188,2026-12-23T12:51:00+09:00,timeline,MacopeninSUTABA,https://x.com/MacopeninSUTABA/status/2135578644542112188,"サイボウズが公開している新人研修資料「Git/GitHub を使う上で知っておくと嬉しいかも Tips」。
+
+Gitのおさらいとチーム開発のつまずき解消から、force push事故の防止、コミット署名、status/cloneの高速化、GitHubの生産性向上Tipsまでを実践目線で網羅している。
+
+こちら👉
+[speakerdeck.com/cybozuinsideou…](https://speakerdeck.com/cybozuinsideout/git-github-tips)",かずなり さん（タイムライン）。force push の事故を防ぐ設定や、大きなリポジトリで Git を速くする設定がまとまっています。
+2135571848926482479,2026-12-23T12:51:00+09:00,timeline,MacopeninSUTABA,https://x.com/MacopeninSUTABA/status/2135571848926482479,"「AIを『どれだけ使ったか』から、『何が残ったか』へ。」。
+
+日本企業のAI活用の現在地から「開発資本」という考え方、そして2027年の戦略まで1万文字で解説している。
+
+こちら👉
+[note.com/kyosukenishiza…](https://note.com/kyosukenishizawa/n/ndd90f95873f9)",かずなり さん（タイムライン）。日本企業の AI 活用の現在地から「開発資本」という考え方、2027年の戦略まで。
+2135567318331556184,2026-12-23T11:51:00+09:00,timeline,SakanaAILabs,https://x.com/SakanaAILabs/status/2135567318331556184,"Fugu Max v2が、Sakana ChatとSakana AIアプリでも使えるようになりました🐡
+
+Sakana Codeと同時に公開した、最新のオーケストレーションモデルです。API に続き、ブラウザとスマホからも無料でお試しいただけます。チャットの回答はさらに賢く、速く。進化したFugu Maxを、ぜひ体感してください。
+
+Sakana AIアプリ：[sakana.go.link/l8i4d](https://sakana.go.link/l8i4d)
+Sakana Chat：[chat.sakana.ai](https://chat.sakana.ai)",Sakana AI（タイムライン）。API に続き、ブラウザとスマホからも無料で試せる、とあります。
+2135563551267815872,2026-12-23T11:51:00+09:00,timeline,github,https://x.com/github/status/2135563551267815872,"Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0.
+
+Learn more ⬇️
+[blog.github.com/open-source/gi…](https://blog.github.com/open-source/git/highlights-from-git-2-98/)",GitHub（タイムライン）。大きなリポジトリへの push を速くする変更が入り、バージョン番号を飛ばしたのは Git 3.0 が近いという合図だ、と GitHub が書いています。
+2135551168264937967,2026-12-23T10:52:00+09:00,timeline,ShougoMatsu,https://x.com/ShougoMatsu/status/2135551168264937967,これ知らなかったので、セキュリティ強化のため対応させることにしました。,暗黒美無王 さん（タイムライン）。配布物が公開後に差し替えられていないかを、チェックサムを手元で管理せずに確かめたい、という話。
+2135547586996220232,2026-12-23T10:52:00+09:00,timeline,taishiyade,https://x.com/taishiyade/status/2135547586996220232,Museがカス以下のクソゴミなのは間違いないけど、毎回許可待ちになるクソウザいデフォルトの設定アンロックしたら1ミクロンくらいまともになる説,Taishi さん（タイムライン）。muse.ai の承認カードの Allow を代わりに押す、Meta とは関係のない拡張。
+2135541398107513311,2026-12-23T10:52:00+09:00,timeline,MacopeninSUTABA,https://x.com/MacopeninSUTABA/status/2135541398107513311,"「Codex基本 実務ガイド」が有益。
+
+アプリ・CLI・IDE・Webという4つの入口から、依頼文の型、安全設定、そしてチームでの運用まで徹底解説。
+
+こちら👉
+[docswell.com/s/smile_yukiko…](https://www.docswell.com/s/smile_yukiko_it/5DMLDG-2026-12-18-230711)",かずなり さん（タイムライン）。アプリ、CLI、IDE、Web の4つの入口から、依頼文の型、安全設定、チームでの運用まで。
+2135537207687753873,2026-12-23T09:51:00+09:00,timeline,helloyuki_,https://x.com/helloyuki_/status/2135537207687753873,"Claude CodeのBoris Chernyの新作。「イメージできるものは作れる」みたいなフリーレンみたいな世界になってきていて本当に楽しい。ただ私個人の問題は、想像力が乏しいことなんだけど😂
+
+We are entering the software singularity
+[borischerny.com/ai/2026/12/21/…](https://borischerny.com/ai/2026/12/21/software-singularity.html)",yuki さん（タイムライン）。ソフトウェアを計画するより、作るほうが速くなる地点に入りつつある、という話。
 2135516758631121327,2026-12-23T08:55:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2135516758631121327,"実装までAIに任せる開発リードは、仕様書の外にある判断を拾うことになる。
 食べログの販売管理チームは、Claude Codeに切り替えて約9カ月で、観点別レビューをコードから要件定義書や設計書に広げ、実装まで自動で進める仕組みを組んだ。
 そこで相次いだのが、業務上の考慮漏れ。記事で追いたいのは、自動開発で浮かんだ要確認事項をログに残す運用だ。
