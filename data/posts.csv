@@ -1,4 +1,36 @@
 id,datetime,source,author,url,text,summary
+2135516758631121327,2026-12-23T08:55:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2135516758631121327,"実装までAIに任せる開発リードは、仕様書の外にある判断を拾うことになる。
+食べログの販売管理チームは、Claude Codeに切り替えて約9カ月で、観点別レビューをコードから要件定義書や設計書に広げ、実装まで自動で進める仕組みを組んだ。
+そこで相次いだのが、業務上の考慮漏れ。記事で追いたいのは、自動開発で浮かんだ要確認事項をログに残す運用だ。
+AIに任せる範囲を広げるほど、チームの暗黙知を仕様に落とす仕事が増える。
+
+[tech-blog.tabelog.com/entry/advent-c…](https://tech-blog.tabelog.com/entry/advent-calendar-20261222)",connect24h さん（タイムライン）。スキルは30本、エージェントは66本になった、とあります。
+2135511198778966408,2026-12-23T08:55:00+09:00,timeline,MacopeninSUTABA,https://x.com/MacopeninSUTABA/status/2135511198778966408,"アクセンチュアのエンジニアが公開した「『一人スクラム開発』のすゝめ」が勉強になる。
+
+仕様書駆動からチケット駆動、ADR駆動、そしてスクラム開発へ。
+
+AIに任せる範囲を広げた4段階をわかりやすく解説している。
+
+こちら👉
+[speakerdeck.com/harukasakihara…](https://speakerdeck.com/harukasakihara/261215-aiengineeringsummittokyowinter2026)",かずなり さん（タイムライン）。仕様書駆動からチケット駆動、ADR 駆動、一人スクラム開発へ、AI に任せる範囲を広げた流れ。
+2135497794446372898,2026-12-23T07:51:00+09:00,timeline,claudeai,https://x.com/claudeai/status/2135497794446372898,"Claude 3D Builds is now in beta. Describe an object, try it out in a simulation, then print it or build it yourself. Here’s what people are already making:
+
+A winged unicorn toy. Push it along, and the gears make its legs trot and its wings flap.",Claude（タイムライン）。オブジェクトを説明し、シミュレーションで試し、印刷するか自分で組み立てる。Pro、Max、Ultra でベータ提供。
+2135495906405532006,2026-12-23T07:51:00+09:00,timeline,OpenAI,https://x.com/OpenAI/status/2135495906405532006,"GPT-Ada is world-class at game development.
+
+In just two weeks, we built two games with GPT-Ada, the first model in the OpenAI Voyager program.
+
+Faster prototyping allows developers to have more time to explore their creative ideas in parallel.
+
+[openai.com/index/next-gen…](https://openai.com/index/next-generation-game-development/)",OpenAI（タイムライン）。『CRITTERZ』を遊べるゲームにしたものと、ゼロから作った『Bite Size Town』。
+2135361498356789402,2026-12-22T22:52:00+09:00,timeline,iwiwi,https://x.com/iwiwi/status/2135361498356789402,"8/
+平面グラフ上の動的最短路問題を Õ(n¹⁵ᐟ²³) 時間で捌くデータ構造を作りました。n 頂点の平面有向グラフが与えられ、辺の重みの変更と、指定された2頂点間の最短距離を答えるクエリをオンラインで捌くという問題。従来の Õ(n²ᐟ³) から Õ(n¹⁵ᐟ²³) に改善（更新は償却、クエリは最悪）。
+
+15/23 って 2/3 よりたった 1/69 小さいだけなんですが、実は更新とクエリの両方でこの 2/3 を切るのがFOCS'01以来四半世紀もopenだったらしい。2/3 は比較的シンプルな領域分割＋Dense Distance Graph (DDG) でいけて、そこから指数が一向に改善されなかったんですね。SODA'22の先行研究ではこの問題について ""maybe the most notorious open problem in planar dynamic graph algorithms"" と書かれてる。
+
+今回は平面グラフ上での最短路の合流の仕方に関する規則性を利用して、辺の重みを変更した際にDDGを丸ごと作り直さずに部分的な修復で済ませているらしい（動画）。Leanで証明済み。
+
+[github.com/iwiwi/algorith…](https://github.com/iwiwi/algorithm-proofs/tree/main/10-Breaking-the-two-thirds-barrier-for-online-dynamic-planar-distances)",iwiwi さん（タイムライン）。平面グラフ上の動的最短路と、有向平面グラフの動的到達可能性。どちらも証明は Lean で書かれています。12/20 にお伝えしたのは4本目まで。
 2135335670646452544,2026-12-22T20:56:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2135335670646452544,Koinchiさんがskills[.]shの調査結果を出されています。難読化されたJSON、インフォスティーラーでクレデンシャル情報や鍵などを盗っていくようです。みなさん、自分の環境の棚卸しを。,connect24h さん（タイムライン）。Koinchi さんの調査と、JFrog Security Research の報告を紹介しています。
 2135328453721559078,2026-12-22T20:56:00+09:00,timeline,koduki,https://x.com/koduki/status/2135328453721559078,この��のジャンルも少し気になるのよね。ハーネスとしてどうなんだろ？,紅月さん（タイムライン）。GIGAZINE の紹介を引用し、ハーネスとしてどうなのだろう、と書いています。
 2135326911735935386,2026-12-22T19:55:00+09:00,timeline,tszzl,https://x.com/tszzl/status/2135326911735935386,"shocking to me that people don’t learn this information and rejoice at how good RL(H/AI)F is such that it is effective across so many orders of magnitude of model scaling, from models that could barely spell to models that one shot Millenium prize problems",roon さん（タイムライン）。RL(H/AI)F が何桁ものスケールにわたって効いていることに喜ばない人がいるのは驚きだ、という投稿。
