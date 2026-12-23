@@ -1,4 +1,34 @@
 id,datetime,source,author,url,text,summary
+2135642815581352290,2026-12-23T16:53:00+09:00,timeline,SakanaAILabs,https://x.com/SakanaAILabs/status/2135642815581352290,"monoAI Robotics様に、介護施設の配膳ロボット向け自律判断AIの検証で Sakana Namazu をご活用いただきました。日本語の条件から判断し、通知文を生成する用途です。これからも、さまざまな現場へ当社モデルの活用を広げてまいります。 @monoai_robotics
+[monoai-robotics.co.jp/news-20261218-…](https://monoai-robotics.co.jp/news-20261218-sakana-ai)",Sakana AI（タイムライン）。AI の判断を、あらかじめ決めたルールで検査する構成で試験しています。
+2135642132195184895,2026-12-23T16:53:00+09:00,timeline,KimiAI_Japan,https://x.com/KimiAI_Japan/status/2135642132195184895,⚡️,Kimi 日本公式（タイムライン）。12/22 にお伝えした K3.2 Flash の発表には、この順位はまだ含まれていませんでした。
+2135640236873179437,2026-12-23T16:53:00+09:00,timeline,gorilla0513,https://x.com/gorilla0513/status/2135640236873179437,"fireworks nexus の deepseek 4.1 flash 1214 ultraって何をどうしたら1000tok/sも出るのかとても気になる
+強いGPUは間違いないだろうけど、何を使っているんだろ",ゴリラ さん（タイムライン）。Fireworks のブログにある、速さの理由の説明を確かめています。
+2135627936892064164,2026-12-23T15:49:00+09:00,timeline,h1nase,https://x.com/h1nase/status/2135627936892064164,"現時点でもっともAstraとOpus含むClaudeモデルで差を感じるのはcompactの品質
+
+Claudeのモデルはコンパクトの品質がとても高く、コンパクトの後に以前指示したことを忘れることがほぼない
+
+Astraは圧縮後すぐ指示した内容を忘れるので何度も同じことを言わないといけない
+
+これはかなり大きな差",ひなせ さん（タイムライン）。Claude は compact のあとに以前の指示を忘れることがほぼないが、Astra は圧縮のすぐあとに忘れる、という使用感。
+2135625238868377733,2026-12-23T15:49:00+09:00,timeline,GOROman,https://x.com/GOROman/status/2135625238868377733,おお,GOROman さん（タイムライン）。取引や固定資産の登録、帳簿の確認など、2026年分の確定申告に向けた準備ができる。
+2135517741427675439,2026-12-23T14:58:00+09:00,likes,shoto_afi,https://x.com/shoto_afi/status/2135517741427675439,すぐ消す。Museに、「毎朝YouTubeを巡回して、登録者が少ないのに伸びてるショート動画を洗い出して」って指示すると、お宝のネタやジャンルがザクザク見つかる。,轟@YouTube さん（いいね）。登録者の少ないチャンネルで伸びているショートを、毎朝くり返し見に行かせる。
+2135449955280224266,2026-12-23T14:58:00+09:00,likes,benln,https://x.com/benln/status/2135449955280224266,"You can now chat with @Bot in:
+
+• iMessage
+• Mobile apps
+• Slack, Microsoft Teams
+• Apple Watch, CarPlay",Ben Lang さん（いいね）。Messages から直接話しかけられるほか、友だちとのグループチャットにも入れられます。
+2135370390566539299,2026-12-23T14:58:00+09:00,likes,mita08971,https://x.com/mita08971/status/2135370390566539299,"いい求人。
+データ職で当てはまる人多そう。
+[forwarddeployedengineer.biz/companies/sans…](https://forwarddeployedengineer.biz/companies/sansan/)
+
+Sansan データ FDE",mitta さん（いいね）。いい求人で、データ職で当てはまる人が多そう、という投稿。
+2135287840775024641,2026-12-23T14:58:00+09:00,likes,gemmaiuts2,https://x.com/gemmaiuts2/status/2135287840775024641,ガチでえぐいこと起きてる,"玄米オムライス さん（いいね）。Kiro の月1,000クレジットを最大12か月、無償で使える、という内容。"
+2135258550255665529,2026-12-23T14:58:00+09:00,likes,kbhiro0106,https://x.com/kbhiro0106/status/2135258550255665529,このレポジトリ使わせてもらってるけど、本当に良い。図が非常に良くなる。,Hro さん（いいね）。URL を渡すだけで、エージェントが参考になる図を探し、配色を取り出せます。
+2135282458706985273,2026-12-23T13:56:00+09:00,likes,chomado,https://x.com/chomado/status/2135282458706985273,"Azure Functions Hosted Skills の紹介👀
+
+[learn.microsoft.com/ja-jp/azure/az…](https://learn.microsoft.com/ja-jp/azure/azure-functions/functions-hosted-skills)",ちょまど さん（いいね）。Markdown のファイル1つで、イベントをきっかけに動く AI の処理を1つの関数として置けます。
 2135578644542112188,2026-12-23T12:51:00+09:00,timeline,MacopeninSUTABA,https://x.com/MacopeninSUTABA/status/2135578644542112188,"サイボウズが公開している新人研修資料「Git/GitHub を使う上で知っておくと嬉しいかも Tips」。
 
 Gitのおさらいとチーム開発のつまずき解消から、force push事故の防止、コミット署名、status/cloneの高速化、GitHubの生産性向上Tipsまでを実践目線で網羅している。
