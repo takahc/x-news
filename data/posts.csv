@@ -1,4 +1,25 @@
 id,datetime,source,author,url,text,summary
+2136956687580099041,2026-12-27T07:50:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2136956687580099041,"AIに実装を任せる開発者に、推論をhighで止める理由ができた。
+約5日かけてOpus 5.6とSonnet 5.6の全reasoning effortをTerminal-Bench 4.1で比較した人がいる。
+評価者の実測では、両モデルともhighを超えても性能はほぼ横ばい。しかも、処理時間と性能のパレートフロンティアに残ったのはOpus 5.6 highだけ。
+この結果なら、実装待ちの時間まで考えると、迷ったときの第一候補はOpus 5.6 high。
+次の実装タスクを1件、Opus 5.6 highに任せてみる。",connect24h さん（タイムライン）。どちらのモデルも、high より上げても解決率は伸びていない、という測定。
+2136851169041580259,2026-12-27T07:50:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2136851169041580259,"外部のLoRAを受け付ける開発者にとって、取り込み処理そのものが攻撃の入口になる。
+JFrogがHugging Faceで見つけたのは、AI基盤の弱点を試すのに使われた40超のモデルリポジトリ。公開したのはわずか2アカウントで、送信先もテンプレートも共通していた。
+厄介なのは、同じ相手がファイルを変えて何度も取り込み処理を試せる点だ。
+仮に自社で1アカウントからLoRAを40件、個別に受け付ければ、その1人に取り込み処理を40回試す機会を渡すことになる。
+
+[thehackernews.com/2026/12/resear…](https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html)",connect24h さん（タイムライン）。外部の LoRA を受け付ける開発者にとって、取り込み処理そのものが攻撃の入口になる、という投稿。
+2136850086693138438,2026-12-27T07:50:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2136850086693138438,"PRレビューをOpusに任せる開発者は、再レビューでも同じバグを見逃すリスクがある。
+約330行のPythonファイルにバグを8個仕込んだ比較。見出しの「40回」にはバグなしの試行も含まれる。円表示のバグを仕込んでOpus 5.6にレビューさせたのは、lowとmediumで計10回。検出は0回。Sonnet 5.6のhighは5回とも検出した。
+面白いのは、別のバグで逆転したこと。レビュー役を選ぶなら、平均検出数だけではこの差が見えない。
+Sonnetのhighが1回取りこぼしたバグも、Opusのmediumならレビュー5回で5回とも拾った。
+
+[zenn.dev/matt_cheegyuu/…](https://zenn.dev/matt_cheegyuu/articles/721aac1d31b0d0)",connect24h さん（タイムライン）。前回の Qiita 記事で Opus 5.6 と 5.5 を比べた記事の続きにあたる Zenn 記事の紹介。
+2136814109010407797,2026-12-26T22:54:00+09:00,timeline,shadcnlabs,https://x.com/shadcnlabs/status/2136814109010407797,"Bloomberg terminal, but it's a shadcn page.
+
+[paneloui.com](https://paneloui.com)",Shadcn Labs（タイムライン）。画面をクリックして直させる Panelo Studio は 12/21 にお伝えしたので、今回はライブラリ本体のほう。
+2136811226118468036,2026-12-26T22:54:00+09:00,timeline,nrslib,https://x.com/nrslib/status/2136811226118468036,codex reset されるせいで年末年始もずっと仕事してないと損するのマジ？,nrs さん（タイムライン）。codex reset されるせいで年末年始もずっと仕事してないと損するのマジ？という一文。
 2136804523872276780,2026-12-26T21:53:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2136804523872276780,"一番重要なパワポ操作はモデルをOpus5.5を選ぶが埋もれている。ちなみにExcel操作はSol6.2ね。大切なことなので覚えておこう！
 Microsoft Copilotで質の高いPower Pointスライドを作成するには - NTT WEST Engineers' Blog [engineers.ntt-west.co.jp/entry/2026/12/…](https://engineers.ntt-west.co.jp/entry/2026/12/25/093000) #生成_AI",connect24h さん（タイムライン）。検証では「自動」ではなく Claude Opus 5.5 を指定すると品質が上がる傾向があった、とあります。
 2136793402939486441,2026-12-26T21:53:00+09:00,timeline,GithubProjects,https://x.com/GithubProjects/status/2136793402939486441,"Open-source tool for sending files between a Windows PC and an iPhone over AirDrop without dropping your Wi-Fi.

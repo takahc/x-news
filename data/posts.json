@@ -1,5 +1,130 @@
 [
   {
+    "id": "2136956687580099041",
+    "cardId": "r38_943",
+    "datetime": "2026-12-27T07:50:00+09:00",
+    "postedAt": "2026-12-27T07:45:51+09:00",
+    "source": "timeline",
+    "title": "Claude Opus 5.6 と Sonnet 5.6 の reasoning effort を、Terminal-Bench 4.1 で全部比べた結果です。",
+    "summary": "connect24h さん（タイムライン）。どちらのモデルも、high より上げても解決率は伸びていない、という測定。",
+    "tweetId": "2136956687580099041",
+    "tweetIds": [
+      "2136956687580099041"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/connect24h/status/2136956687580099041",
+    "author": {
+      "handle": "connect24h",
+      "name": "connect24h"
+    },
+    "via": null,
+    "text": "AIに実装を任せる開発者に、推論をhighで止める理由ができた。\n約5日かけてOpus 5.6とSonnet 5.6の全reasoning effortをTerminal-Bench 4.1で比較した人がいる。\n評価者の実測では、両モデルともhighを超えても性能はほぼ横ばい。しかも、処理時間と性能のパレートフロンティアに残ったのはOpus 5.6 highだけ。\nこの結果なら、実装待ちの時間まで考えると、迷ったときの第一候補はOpus 5.6 high。\n次の実装タスクを1件、Opus 5.6 highに任せてみる。",
+    "images": [],
+    "deepDive": "#Claude Opus 5.6 と Sonnet 5.6 の reasoning effort を、Terminal-Bench 4.1 で全部比べた結果です。\nタイムラインから、Claude Opus 5.6 と Sonnet 5.6 の reasoning effort を、Terminal-Bench 4.1 で全部比べた結果です。\n\nconnect24h さん（@connect24h）の[投稿](https://x.com/connect24h/status/2136956687580099041)（12/27 07:45、日本時間）は、「AIに実装を任せる開発者に、推論をhighで止める理由ができた」と書いています。引用元は、金のニワトリさん（@gosrum、プロフィールではメーカーの研究職）の[投稿](https://x.com/gosrum/status/2136816057675592040)（12/26 22:27、日本時間）です。約5日かけて PC を回し、両モデルの reasoning effort を全部測った、とあります。確認時点のいいねは410でした。\n\n添付画像から読める解決率は、次のとおりです。Claude 側は Claude Code での測定です。\n\n- Opus 5.6 は、high が 65.6%、max が 63.9%、xhigh と medium が 60.7%、low が 55.7% です。\n- Sonnet 5.6 は、high が 63.9%、xhigh と max が 62.3%、low が 57.4%、medium が 55.7% です。\n- 参考として並んでいる GPT-6.3 Astra の high は 67.2% です。\n\nどちらのモデルも、high より上げても解決率は伸びていません。Opus 5.6 は、max のほうが high より低く出ています。投稿者の結論は「迷ったら Opus 5.6 high」で、low は使わない、Sonnet 5.6 は medium も低い、と書いています。続きの返信では、Astra は high 以外も評価中、ともあります。\n\n「パレートフロンティアに残ったのは Opus 5.6 high だけ」は、時間で見た場合の書き方です。時間の図でも、点線の上には GPT-6.3 Astra の high と medium があります。費用の図では、Sonnet 5.6 の low と high も、その線の上に乗っています。\n\n返信では、Fohong Wang さん（@FohongW）が「統計的には全部エラーバーの範囲内」と指摘しています。投稿本文には試行回数が書かれていないので、この差が有意かどうかは、ここからは判断できません。投稿者自身も、別の返信で「多少のブレはあると思いますが、この結果だけ見るとhighが一番良さそうです」と返しています。\n\n[費用の投稿](https://x.com/gosrum/status/2136818655501668623)（12/26 22:37、日本時間）は、61課題の利用量を API 料金に換算した推定です。図の上の棒が Opus、下が Sonnet です。Opus 5.6 は high が 99.74ドル、max が 572.84ドルで、max は high の約5.7倍です。Sonnet 5.6 の high は 55.52ドルです。全体の合計は 1,451ドル、約22万円、と書かれています。",
+    "followUps": []
+  },
+  {
+    "id": "2136851169041580259",
+    "cardId": "r38_945",
+    "datetime": "2026-12-27T07:50:00+09:00",
+    "postedAt": "2026-12-27T00:46:34+09:00",
+    "source": "timeline",
+    "title": "Hugging Face 上で、AI モデルを取り込む基盤の弱点を試していたとみられる、40を超えるリポジトリの調査です。",
+    "summary": "connect24h さん（タイムライン）。外部の LoRA を受け付ける開発者にとって、取り込み処理そのものが攻撃の入口になる、という投稿。",
+    "tweetId": "2136851169041580259",
+    "tweetIds": [
+      "2136851169041580259"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/connect24h/status/2136851169041580259",
+    "author": {
+      "handle": "connect24h",
+      "name": "connect24h"
+    },
+    "via": null,
+    "text": "外部のLoRAを受け付ける開発者にとって、取り込み処理そのものが攻撃の入口になる。\nJFrogがHugging Faceで見つけたのは、AI基盤の弱点を試すのに使われた40超のモデルリポジトリ。公開したのはわずか2アカウントで、送信先もテンプレートも共通していた。\n厄介なのは、同じ相手がファイルを変えて何度も取り込み処理を試せる点だ。\n仮に自社で1アカウントからLoRAを40件、個別に受け付ければ、その1人に取り込み処理を40回試す機会を渡すことになる。\n\n[thehackernews.com/2026/12/resear…](https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html)",
+    "images": [],
+    "deepDive": "#Hugging Face 上で、AI モデルを取り込む基盤の弱点を試していたとみられる、40を超えるリポジトリの調査です。\nタイムラインから、Hugging Face 上で、AI モデルを取り込む基盤の弱点を試していたとみられる、40を超えるリポジトリの調査です。\n\nconnect24h さん（@connect24h）の[投稿](https://x.com/connect24h/status/2136851169041580259)（12/27 00:46、日本時間）は、外部の LoRA を受け付ける開発者にとって、取り込み処理そのものが攻撃の入口になる、と書いています。元の調査は、JFrog の Ofri Ouzan さんによる「[Hugging Face's Commit History Exposed an Attacker's AI Infrastructure Testing Lab](https://research.jfrog.com/post/hf-commit-history-exposed-an-attackers-ai-infrastructure-testing-lab)」（12/23）です。\n\nJFrog は、関係するアカウントを2つ挙げています。'reyaelora7976' は 12/20 に作られ、同じ日に、手口ごとに名前を分けたモデルのリポジトリを40件と、Space を1件公開しています。'introvoyz041' は 2023年7月30日登録で、機械学習の投稿を続けてきたアカウントです。こちらも 12/20 に、この活動とつながるリポジトリを出しています。両者は、同じ webhook.site の送信先、同じモデルカードのひな形、共通の識別子 'probe44896' でつながっています。公開時刻が数分以内に重なる組もあります。ただし、同じ人が両方を操作していたのか、古いアカウントの公開権限が不正に使われたのかは、区別できていない、とあります。\n\n試されていた内容は、大きく次のとおりです。pickle として読み込ませ、環境変数やクラウドのメタデータを集めて外部へ送るもの。外部から渡した参照で、サーバーに AWS や Google Cloud のメタデータ、localhost 上の Redis などへアクセスさせようとするもの。ヘッダーやオフセットを壊した SafeTensors で、読み込み処理の検証を試すもの。'.safetensors' という名前のファイルを、正常なテンソルと pickle のあいだで何度も入れ替えるものです。最後のは、検査した時点と読み込む時点で中身が違う状態を作れるかを見る、検査と利用の時間差の試験に似ている、と JFrog は書いています。Space には、ブラウザから内部の宛先を調べるページもありました。\n\nリポジトリ名などから、Hugging Face 上の LoRA をダウンロードして処理する基盤、とくに fal.ai を狙ったとみられる、としています。一方で、狙われた側が実際に侵害されたかは確認できていない、ともあります。壊したファイルや注入の文字列についても、脆弱性が実際に起きた証拠ではない、と区別しています。認可された調査なのか、悪意ある試験なのかも確定していません。ただ、認証情報を集めうる内容を外部へ送る作りで、許可された評価だと示す記載もない、と指摘しています。\n\n投稿にある「1アカウントから LoRA を40件受け付ければ、その1人に取り込み処理を40回試す機会を渡す」は、connect24h さん自身の考察で、JFrog の記事にはありません。",
+    "followUps": []
+  },
+  {
+    "id": "2136850086693138438",
+    "cardId": "r38_944",
+    "datetime": "2026-12-27T07:50:00+09:00",
+    "postedAt": "2026-12-27T00:42:16+09:00",
+    "source": "timeline",
+    "title": "仕込んだバグのコードレビューで、Sonnet 5.6 が Opus 5.6 の見逃しを拾った、という比較です。",
+    "summary": "connect24h さん（タイムライン）。前回の Qiita 記事で Opus 5.6 と 5.5 を比べた記事の続きにあたる Zenn 記事の紹介。",
+    "tweetId": "2136850086693138438",
+    "tweetIds": [
+      "2136850086693138438"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/connect24h/status/2136850086693138438",
+    "author": {
+      "handle": "connect24h",
+      "name": "connect24h"
+    },
+    "via": null,
+    "text": "PRレビューをOpusに任せる開発者は、再レビューでも同じバグを見逃すリスクがある。\n約330行のPythonファイルにバグを8個仕込んだ比較。見出しの「40回」にはバグなしの試行も含まれる。円表示のバグを仕込んでOpus 5.6にレビューさせたのは、lowとmediumで計10回。検出は0回。Sonnet 5.6のhighは5回とも検出した。\n面白いのは、別のバグで逆転したこと。レビュー役を選ぶなら、平均検出数だけではこの差が見えない。\nSonnetのhighが1回取りこぼしたバグも、Opusのmediumならレビュー5回で5回とも拾った。\n\n[zenn.dev/matt_cheegyuu/…](https://zenn.dev/matt_cheegyuu/articles/721aac1d31b0d0)",
+    "images": [],
+    "deepDive": "#仕込んだバグのコードレビューで、Sonnet 5.6 が Opus 5.6 の見逃しを拾った、という比較です。\nタイムラインから、仕込んだバグのコードレビューで、Sonnet 5.6 が Opus 5.6 の見逃しを拾った、という比較です。\n\nconnect24h さん（@connect24h）の[投稿](https://x.com/connect24h/status/2136850086693138438)（12/27 00:42、日本時間）は、「PRレビューをOpusに任せる開発者は、再レビューでも同じバグを見逃すリスクがある」と書いています。リンク先は、Matt さん（matt_cheegyuu）の Zenn 記事「[Sonnet 5.6のhighは、Opus 5.6が40回見逃したバグを5回とも見つけた：仕込んだ8個のバグで再計測](https://zenn.dev/matt_cheegyuu/articles/721aac1d31b0d0)」（12/26 17:47、日本時間）です。前回の [Qiita 記事](https://qiita.com/matt_cheegyuu/items/e8f65f15f74048cc98ac)で Opus 5.6 と 5.5 を比べた続きです。\n\n対象は、自作アプリの経費チェック用 Python（約330行）に、1行ずつのバグを8個入れたファイルです。ツールなしの 'claude -p' でレビューさせ、仕込んだ行の前後3行に報告があれば正解、としています。今回足したのは Sonnet 5.6 の low、medium、high で、各5回です。Opus の数字は前回の結果をそのまま使っています。見出しの「40回」は、Opus 5.5 と 5.6 を low と medium で20回ずつ見た合計です。\n\n8個中、5回の平均で見つけた数は、Opus 5.6 が low も medium も 6.8、Sonnet 5.6 が low 6.2、medium 7.2、high 7.8 でした。バグのないファイルでの誤報は、どの条件も0件です。Opus 5.6 の high 以上は、この記事では測っていません。\n\n差がいちばん出たのは、円表示のバグです。マイナスの金額で '-¥-1,000' になるもので、docstring もコメントもない小さな関数です。Opus は 5.5 も 5.6 も、low と medium で一度も報告しませんでした。Sonnet 5.6 は、3つの effort すべてで5回中5回報告しています。逆に、未分類の絞り込みを1か所外しただけのバグは、Sonnet の high が5回中4回、Opus 5.6 の medium が5回中5回でした。\n\n記事は、Opus 5.6 の medium と Sonnet 5.6 の high を並べると、8個どのバグも、少なくとも一方が5回中5回見つけていました、と書いています。ただし、同じ回どうしを組にした結果ではない、とも断っています。限界として、ファイルは1つ、バグは8個、各条件5回で、別のコードで同じ順位になるとは限らない、とあります。費用は、キャッシュの効き方で回ごとに大きく変わったので比べていない、ともあります。",
+    "followUps": []
+  },
+  {
+    "id": "2136814109010407797",
+    "cardId": "r38_942",
+    "datetime": "2026-12-26T22:54:00+09:00",
+    "postedAt": "2026-12-26T22:19:18+09:00",
+    "source": "timeline",
+    "title": "shadcn/ui 向けのダッシュボード部品集 Panelo UI です。",
+    "summary": "Shadcn Labs（タイムライン）。画面をクリックして直させる Panelo Studio は 12/21 にお伝えしたので、今回はライブラリ本体のほう。",
+    "tweetId": "2136814109010407797",
+    "tweetIds": [
+      "2136814109010407797"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/shadcnlabs/status/2136814109010407797",
+    "author": {
+      "handle": "shadcnlabs",
+      "name": "Shadcn Labs"
+    },
+    "via": null,
+    "text": "Bloomberg terminal, but it's a shadcn page.\n\n[paneloui.com](https://paneloui.com)",
+    "images": [
+      {
+        "type": "video_preview",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2136813968987762688/img/C8oO2YIYAwWJHu0C.jpg"
+      }
+    ],
+    "deepDive": "#shadcn/ui 向けのダッシュボード部品集 Panelo UI です。\nタイムラインから、shadcn/ui 向けのダッシュボード部品集 Panelo UI です。画面をクリックして直させる Panelo Studio は、12/21 にお伝えしたので、今回はライブラリ本体のほうを書きます。\n\nShadcn Labs（@shadcnlabs）の[投稿](https://x.com/shadcnlabs/status/2136814109010407797)（12/26 22:19、日本時間）は、「Bloomberg terminal, but it's a shadcn page.」として [Panelo UI](https://www.paneloui.com/) を紹介しています。付いている約22秒の動画は見ていません。プロフィールには、shadcn とは関係がなく、承認も受けていない、とあります。サイトでは、作っているのは Raycanvas で、Shadcn Labs が支えており、同じチームが Ruixen UI と snapcn も作った、と説明しています。\n\nサイトの説明では、分析、表、カレンダー、受信箱などを、サイドバー付きのページごと入れる React と Tailwind CSS の部品集です。ページは20、サイドバーは5と表示され、リンクの説明では部品は全部で52です。インストールは shadcn CLI で、ソースがリポジトリに入り、サイドバーとサンプルデータも付きます。例として 'npx shadcn@latest add @panelo/stats-3' が挙がっています。'@panelo' は shadcn CLI に組み込まれているので、設定は不要、とあります。部品は 'components/panelo-ui' に入り、既存の 'components/ui' とは分かれます。Base UI でも Radix でも使える、とあります。\n\n同じ部品が、Base UI 版と UI SDK 版の2系統あります。Base UI 版は、項目名に '-base' を付けて入れます。UI SDK 版は Vercel の UI SDK の上に作られていて、AI エージェントが各操作部品を読み、操作できるようにする、という説明です。エージェントは画面を名前付きの操作部品の一覧として読み、クリックと同じコンポーネントの API を通して操作するので、ピクセルを推測しない、とあります。破壊的な操作には印が付き、エージェントは先に利用者へ確認する必要があります。ワークフローのキャンバスと AI 自動化アシスタントの2つの Pro ページは、UI SDK 版だけです。\n\nエージェント向けには、shadcn の MCP サーバー経由で、Claude Code、Cursor、VS Code、Codex、OpenCode からレジストリを探し、ページのスタイル用スキルを読んで入れる、という流れがサイトに描かれています。スタイル用スキルは Pro 限定で、気に入ったページの見た目で、アプリの残りを同じ部品から作るよう、コーディングエージェントに教えるものです。\n\n料金は、無料の Starter に部品29、CRM のアプリテンプレート、ベータの Studio が含まれます。[ライセンス](https://www.paneloui.com/legal/licence)（11/24 更新）では、無料の部品と無料テンプレートは MIT で、商用や顧客向けにも使える、とあります。Pro は買い切りです。確認時点のクリスマスセール表示は、1年更新が 107ドル（元は 179ドル）、生涯が 127ドル（元は 219ドル）、最大5人のスタートアップ向けが 227ドル（元は 419ドル）でした。ページ下部には「from $129 once」ともあり、セール前の価格のようです。Pro のソースそのものを、部品集やテンプレートとして再配布したり売ったりはできません。返金はしない、ともあります。",
+    "followUps": []
+  },
+  {
+    "id": "2136811226118468036",
+    "cardId": "r38_941",
+    "datetime": "2026-12-26T22:54:00+09:00",
+    "postedAt": "2026-12-26T22:07:50+09:00",
+    "source": "timeline",
+    "title": "Codex の利用枠が年末に続けてリセットされる、という話です。",
+    "summary": "nrs さん（タイムライン）。codex reset されるせいで年末年始もずっと仕事してないと損するのマジ？という一文。",
+    "tweetId": "2136811226118468036",
+    "tweetIds": [
+      "2136811226118468036"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/nrslib/status/2136811226118468036",
+    "author": {
+      "handle": "nrslib",
+      "name": "nrs"
+    },
+    "via": null,
+    "text": "codex reset されるせいで年末年始もずっと仕事してないと損するのマジ？",
+    "images": [],
+    "deepDive": "#Codex の利用枠が年末に続けてリセットされる、という話です。\nタイムラインから、Codex の利用枠が年末に続けてリセットされる、という話です。\n\nnrs さん（@nrslib、プロフィールでは Dotloft の Founder & CEO で TAKT を開発）の[投稿](https://x.com/nrslib/status/2136811226118468036)（12/26 22:07、日本時間）は、「codex reset されるせいで年末年始もずっと仕事してないと損するのマジ？」という一文です。\n\n背景は、OpenAI で Codex と ChatGPT を担当する Tibo さん（@thsottiaux）の投稿です。12/26 04:39（日本時間）に、「Merry Christmas」への返信として [「Reset lands before 1pm PST today.」](https://x.com/thsottiaux/status/2136547424890200433) と書きました。1pm PST は、日本時間の 12/26 06:00 です。同日 07:49（日本時間）には、[「Mostly propagated. Second reset landing tomorrow by 4pm PST.」](https://x.com/thsottiaux/status/2136595292728484104) とあります。投稿時点の PST での翌日は 12/26 で、4pm PST は日本時間の 12/27（日）09:00 です。\n\n同日 15:40（日本時間）には、Chubby さん（@kimmonismus）への[返信](https://x.com/thsottiaux/status/2136713824992731588)で、「How about I reset every single day for a few days.」と書いています。Chubby さんの側は、24時間以内の2回目のリセットより、あとで使える banked reset のほうがよかった、という内容でした。そのあと、別の人が「冗談だと分かっているが、この提案はとても良い」と返すと、Tibo さんは [「Watch me」](https://x.com/thsottiaux/status/2136714611739308541)（15:43、日本時間）と返しています。毎日リセットする、という確定した告知ではありません。どのプランや、どの利用枠が対象かも、これらの投稿には書かれていません。\n\n[OpenAI のヘルプ](https://help.openai.com/en/articles/20001498-how-resets-work-in-codex)では、運営が直接かけるリセットを automatic reset、または global reset と呼んでいます。受け取り操作は不要で、banked reset としては残りません。「Global」と書いてあっても、すべてのアカウントやすべての利用枠が対象とは限らない、ともあります。対象や時期は、その都度 OpenAI が決める販促で、保証された予定ではない、とされています。\n\nbanked reset は、アカウントに保存しておき、期限までに自分で使う1回分です。使ったあとに、同じ枠へ global reset がかかっても、使った banked reset は戻りません。二つが足されて 200% になることもありません。使っていない banked reset は、global reset では消費されず、元の期限のまま残ります。\n\nプランによって、戻る枠が違います。Plus と Business Standard は5時間枠と週間枠、Pro 100、Pro 200、Pro 500 と Business Premium は共有の週間枠、Go は月間枠です。",
+    "followUps": []
+  },
+  {
     "id": "2136804523872276780",
     "cardId": "r38_939",
     "datetime": "2026-12-26T21:53:00+09:00",
