@@ -1,4 +1,115 @@
 id,datetime,source,author,url,text,summary
+2136804523872276780,2026-12-26T21:53:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2136804523872276780,"一番重要なパワポ操作はモデルをOpus5.5を選ぶが埋もれている。ちなみにExcel操作はSol6.2ね。大切なことなので覚えておこう！
+Microsoft Copilotで質の高いPower Pointスライドを作成するには - NTT WEST Engineers' Blog [engineers.ntt-west.co.jp/entry/2026/12/…](https://engineers.ntt-west.co.jp/entry/2026/12/25/093000) #生成_AI",connect24h さん（タイムライン）。検証では「自動」ではなく Claude Opus 5.5 を指定すると品質が上がる傾向があった、とあります。
+2136793402939486441,2026-12-26T21:53:00+09:00,timeline,GithubProjects,https://x.com/GithubProjects/status/2136793402939486441,"Open-source tool for sending files between a Windows PC and an iPhone over AirDrop without dropping your Wi-Fi.
+
+nekodrop uses the Wi-Fi card already built into your laptop, so there's no dongle, VM, or Mac needed, and you stay online.
+
+Explore it here:
+[osp.fyi/nekodrop](https://osp.fyi/nekodrop)",GitHub Projects Community（タイムライン）。ノート PC に内蔵された Wi-Fi カードを使うので、ドングルも仮想マシンも Mac も要らない、という紹介。
+2136770415532138688,2026-12-26T19:54:00+09:00,timeline,iwiwi,https://x.com/iwiwi/status/2136770415532138688,Museが僕がこういうの取り組んでると知って定期的に謎の実装や可視化を送ってきて協力しようとしてくるが、これに関しては何の役にも立たないので、仕方なく代わりに謎の動画を作らせると、とりあえずおもろい,iwiwi さん（タイムライン）。スレッドの導入を引用した投稿です。
+2136768812103946350,2026-12-26T19:54:00+09:00,timeline,iwiwi,https://x.com/iwiwi/status/2136768812103946350,"10/
+
+■ 動的区間スケジューリング問題（2台）
+先日の5/では1台の機械でなるべく多くの仕事をこなすという問題を扱いましたが、機械が2台あってもpolylog timeでいけました。区間の挿入・削除に対応しながら、同時に実行している仕事が高々2個になるように選べる区間の最大個数を管理するという問題。 従来の Õ(√n) から O(log⁸ n) に改善（償却）。
+
+Hexagon: [hexagonmath.org/2612.06588v1](https://hexagonmath.org/2612.06588v1)
+GitHub: [github.com/iwiwi/algorith…](https://github.com/iwiwi/algorithm-proofs/tree/main/12-Polylogarithmic-updates-for-two-machine-interval-scheduling)
+
+■ 2次元Range LIS
+長さ n の順列が与えられ、位置が [l,r] かつ値が [a,b] の要素だけを残したときの最長増加部分列の長さを答えよという問題。n 個のクエリをまとめて捌く計算量を Õ(n¹·⁵) から n¹⁺ᵒ⁽¹⁾ に改善。さらに n¹⁺ᵒ⁽¹⁾ 時間の前処理でオンラインのクエリにも O(log* n) 時間で答えられます。
+
+Hexagon: [hexagonmath.org/2612.06589v1](https://hexagonmath.org/2612.06589v1)
+GitHub: [github.com/iwiwi/algorith…](https://github.com/iwiwi/algorithm-proofs/tree/main/13-Exact-two-dimensional-range-LIS-lengths-in-almost-linear-time)
+
+■ 転倒数
+順列 A に対して i<j かつ A[i]>A[j] なるペアの個数を求めるという、競プロではBITの練習問題としてお馴染みの問題。word RAMではSODA'10のChan・Pătraşcuによる O(n√log n) が有名ですが、つい先週Yin氏がこれを (log log n)¹ᐟ⁴⁻ᵒ⁽¹⁾ 倍高速化するプレプリントを出していて、今回さらにその o(1) の部分を改善。細かい。
+
+Hexagon: [hexagonmath.org/2612.06590v1](https://hexagonmath.org/2612.06590v1)
+GitHub: [github.com/iwiwi/algorith…](https://github.com/iwiwi/algorithm-proofs/tree/main/14-Counting-inversions-by-packed-Walsh-transforms)
+
+■ 平面グラフの直径
+n 頂点の重みなし無向平面グラフ（埋め込み付き）の直径（最短距離の最大値）を求める計算量を Õ(n¹·⁵) から O(n^(1.5−1/2176)) に改善。各頂点についてそこから一番遠い頂点までの距離も同時に求まる。10年前のDagstuhlでは逆に n^(1.5−o(1)) の条件付き下界を示せないかという問題提起もされていたようなのですが、少なくとも重みなしの場合については、この1.5を切れることが分かりました。
+
+Hexagon: [hexagonmath.org/2612.06591v1](https://hexagonmath.org/2612.06591v1)
+GitHub: [github.com/iwiwi/algorith…](https://github.com/iwiwi/algorithm-proofs/tree/main/15-Exact-planar-diameter-below-the-three-halves-exponent)
+
+いずれもLeanで証明済み。",iwiwi さん（タイムライン）。4つの結果がまとめてあり、いずれも Lean で証明済み、と書かれています。12/22 にお伝えしたのは8本目と9本目まで。
+2136755207245832588,2026-12-26T18:55:00+09:00,timeline,takahiroanno,https://x.com/takahiroanno/status/2136755207245832588,👀,安野貴博 さん（タイムライン）。日本の AI 法見直しのとりまとめ案とも比べています。
+2136748865755947335,2026-12-26T18:55:00+09:00,timeline,taishiyade,https://x.com/taishiyade/status/2136748865755947335,"Cursorに最低限入れるべきプラグイン・スキル6選
+
+そのままのCursorはコードを書く道具止まりやけど、GitHubのこの6つのオープンソースを入れるとできることがかなり増える
+
+① Cursor公式プラグイン
+Cursor公式のプラグイン置き場
+開発ツールからGmail、Google Driveまでまとまってる
+[github.com/cursor/plugins](https://github.com/cursor/plugins)
+
+② Thermos
+ブランチの変更をセキュリティと正しさの面から深くレビューしてくれる
+サブエージェントを並列で動かして、厳し目の基準でコードの質も見てくれる
+[github.com/cursor/plugins…](https://github.com/cursor/plugins/tree/main/thermos)
+
+③ Continual Learning
+過去のやり取りから大事なポイントだけ拾って、AGENTS.mdの記憶を少しずつ更新してくれる
+[github.com/cursor/plugins…](https://github.com/cursor/plugins/tree/main/continual-learning)
+
+④ PR Review Canvas
+PRの差分を重要度ごとに分��て、レビュー用のキャンバスとして表示してくれる
+[github.com/cursor/plugins…](https://github.com/cursor/plugins/tree/main/pr-review-canvas)
+
+⑤ awesome-cursorrules
+Cursorのプロジェクトルールを集めたリスト
+言語やフレームワークごとに、Cursorの動きを調整するルールを探せる
+[github.com/PatrickJS/awes…](https://github.com/PatrickJS/awesome-cursorrules)
+
+⑥ UI UX Pro Max
+UI/UXのデザインの知識をエージェントに足すスキル
+プロジェクトの要件に合わせてデザインシステムを作ってくれる
+[github.com/nextlevelbuild…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
+
+さらに、毎朝Cursor自身に新しいプラグインやスキルを探させる
+過去24時間に出たプラグイン、スキル、ルール、自動化のやり方を見て、自分の用途で点数をつけさせ、1日最大5件だけ出させる
+各件に、何を解決するか、お金や追加の権限が要るか、リンクを書かせる
+返すのは採用、詳しく、保留、スキップのどれかでいい
+
+Cursorのプラグインやスキルについてもっとお得な情報を見逃したくない人は@taishiyadeをフォロー",Taishi さん（タイムライン）。そのままの Cursor はコードを書く道具止まりだが、この6つを入れるとできることがかなり増える、と書いています。
+2136746583580614874,2026-12-26T18:55:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2136746583580614874,時系列予測ライブラリ FLAIR 0.7.0。ニッチな領域なのに大人気だな。,connect24h さん（タイムライン）。周期のある系列を、周期ごとの形と水準に分けて予測します。
+2136392166293254156,2026-12-26T18:02:00+09:00,likes,hawk_lab,https://x.com/hawk_lab/status/2136392166293254156,"三菱重工が公開したAIワークスペースの資料、共有RAGを全社で定着させる工夫が丁寧でわかりやすい！おすすめ。
+こちら👉 [speakerdeck.com/haradasn/1215-…](https://speakerdeck.com/haradasn/1215-m-1040-20261202-mitsubishijuukou-aies2026)",ホーク さん（いいね）。初回応答の中央値が 10.8時間から 1.6時間へ減った、とあります。
+2136386018811199610,2026-12-26T18:02:00+09:00,likes,heyshi55711,https://x.com/heyshi55711/status/2136386018811199610,"ブログ書きました。
+
+GitHub（GitHub Copilot）ユーザーの方向けの、
+「HTMLを活用した機能実はたくさんあるよ！」
+な記事です。
+
+[techblog.ap-com.co.jp/entry/2026/12/…](https://techblog.ap-com.co.jp/entry/2026/12/25/175147)",tのaoki さん（いいね）。会話や調査結果を HTML にし、Issue と Pull Request に添付する使い方。
+2136324120765964441,2026-12-26T18:02:00+09:00,likes,abokadovrw4,https://x.com/abokadovrw4/status/2136324120765964441,すげぇ。これは日本発のAIにしか無理だ,ピッピ さん（いいね）。頻度の集計に使った書き起こしに一度も出てこない語の正答率は、50.0%から92.0%に上がった、とあります。
+2136306665654034470,2026-12-26T18:02:00+09:00,likes,jammaru_lab,https://x.com/jammaru_lab/status/2136306665654034470,"Preferred Networksが2026年の夏季インターンで実際に出題した選考課題の一部をGitHubで公開してた。
+
+共通のコーディング課題に加え、計算基盤、AIチップ、LLM、AIプロダクト開発などのテーマ別課題も公開されている。同じリポジトリには2011年から2026年までの選考課題がまとまっていて、実際にどのような技術力や専門知識が求められているのかを知れるのはめちゃくちゃありがたいな。本当に勉強になる。
+
+2027年度もインターンを開催予定で、プレエントリーフォームは近日公開予定とのこと。興味がある学生は見てみて欲しいな。
+
+[preferred.jp/ja/blog/tech/i…](https://www.preferred.jp/ja/blog/tech/internship-selection-tasks-2026)",じゃむまる さん（いいね）。共通のコーディング課題と、テーマ別の課題の一部が公開されています。
+2136298231097360664,2026-12-26T18:02:00+09:00,likes,AIDailyLeaks,https://x.com/AIDailyLeaks/status/2136298231097360664,"I made Windows smooth. It's fully in Rust and the whole app is only 3 MB.
+
+It's called Smooth. It's free and open source, and contributions are welcome!",AI Daily Leaks（いいね）。ブラウザエンジンも常駐サービスもアカウントも使わず、Windows 自身のコンポジタで描いています。
+2136261560008167912,2026-12-26T18:02:00+09:00,likes,natsume_aurlia,https://x.com/natsume_aurlia/status/2136261560008167912,"AIでゲーム開発する人試してみてほしいな
+
+3Dゲーム作らせると素材がチープになりがちだけど、その壁を壊す組み合わせが出た
+
+Claude Opus 5.6 と Higgsfield MCP をつないで、約3時間でブラウザで遊べる3v3シューターを作ったデモがバズってる
+
+分業がえぐくて、Opus 5.6 がゲームの動き・移動物理・戦闘コードを書き、Three.js でリアルタイム描画しつつ、3Dアセットや演出を Higgsfield MCP に任せる流れ
+
+Claudeから3Dアセット生成、カメラと照明、破壊や煙や火の表現、顔のリグとアニメまでまとめて呼べる
+
+Higgsfieldって正直、動画生成AIスタジオ的認識だったんだけどこんなことできるんだな",棗 さん（いいね）。3Dゲームを AI に作らせると素材が安っぽくなりがちだが、この組み合わせはその壁を壊した、と書いています。
+2136109290826162366,2026-12-26T18:02:00+09:00,likes,code_shahin,https://x.com/code_shahin/status/2136109290826162366,"一人アドカレDay24🎄🎅
+GitHub Copilot Evals 入門：自作の Agent Skills を VS Code でテストする [qiita.com/shahin0809/ite…](https://qiita.com/shahin0809/items/662f4ddafac261257a78) #GitHubCopilot #GhCUG #AgentSkills",ロホマン シャヒン さん（いいね）。合格に見えた結果の裏で、スキルが呼ばれていなかった例が出ています。
+2135938570993242172,2026-12-26T18:02:00+09:00,likes,itm_aiplus,https://x.com/itm_aiplus/status/2135938570993242172,"「AIに質問するだけのエンジニアに価値はない」　KDDI傘下、新卒向けAI研修資料を公開
+[itmedia.co.jp/aiplus/article…](https://www.itmedia.co.jp/aiplus/article/2612/24/2000004369/)",ITmedia AI＋（いいね）。「AIに質問するだけのエンジニアに価値はない」という主張。
 2135642815581352290,2026-12-23T16:53:00+09:00,timeline,SakanaAILabs,https://x.com/SakanaAILabs/status/2135642815581352290,"monoAI Robotics様に、介護施設の配膳ロボット向け自律判断AIの検証で Sakana Namazu をご活用いただきました。日本語の条件から判断し、通知文を生成する用途です。これからも、さまざまな現場へ当社モデルの活用を広げてまいります。 @monoai_robotics
 [monoai-robotics.co.jp/news-20261218-…](https://monoai-robotics.co.jp/news-20261218-sakana-ai)",Sakana AI（タイムライン）。AI の判断を、あらかじめ決めたルールで検査する構成で試験しています。
 2135642132195184895,2026-12-23T16:53:00+09:00,timeline,KimiAI_Japan,https://x.com/KimiAI_Japan/status/2135642132195184895,⚡️,Kimi 日本公式（タイムライン）。12/22 にお伝えした K3.2 Flash の発表には、この順位はまだ含まれていませんでした。
