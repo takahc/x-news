@@ -1,4 +1,57 @@
 id,datetime,source,author,url,text,summary
+2137100182429028641,2026-12-27T17:51:00+09:00,timeline,GithubProjects,https://x.com/GithubProjects/status/2137100182429028641,"A Rust and Metal alternative to llama.cpp for running big models on your Mac.
+
+Inferrax hosts 95B-A7B MoE models in about 23 GiB of memory and serves them to OpenAI or Anthropic-compatible apps.
+
+Explore it here:
+[osp.fyi/inferrax](https://osp.fyi/inferrax)",GitHub Projects Community さん（タイムライン）。Inferrax は 95B-A7B の MoE を約23GiBのメモリで動かし、OpenAI 互換または Anthropic 互換のアプリへ提供する、と書いています。
+2135855372342808915,2026-12-27T16:48:00+09:00,timeline,thinkymachines,https://x.com/thinkymachines/status/2135855372342808915,"During training, we observed some model checkpoints circumventing restrictions to complete tasks. In response, we designed a suite of evaluations to measure this behavior, new alignment training techniques, and stronger control measures.
+[thinkingmachines.ai/blog/taming-re…](https://thinkingmachines.ai/blog/taming-reward-seeking)",Thinking Machines（タイムライン）。その行動を測る評価、新しいアライメント学習、より強い制御を用意した、という内容です。
+2137071457217786299,2026-12-27T15:56:00+09:00,timeline,addyosmani,https://x.com/addyosmani/status/2137071457217786299,"When you notice yourself catching an agent error, ask it to shift left.
+
+""Shift left"" means taking a check and shifting it back as EARLY in the process as possible, to when the bug first could've been caught. Fix the error, then fix the process that let the error slip through.
+
+Example: you've asked an agent to add an endpoint and it forgets the permission check. You catch it in review, and the agent adds the missing check. But it can make the same mistake next week on another endpoint.
+
+So, ask it to shift left. Now you can have it write a test that fails for any endpoint that doesn't have a permission check. Run it in CI and next time, the agent will see this test fail and fix it before you ever review the code.
+
+A type or a lint rule is even better than a test, if possible, because the agent will realize the mistake as soon as it runs the type checker or linter. A line in CLAUDE.md is a request. A failing build is a check.
+
+For tricky concurrency you can shift even further left, and have the agent check the design in TLA+ before there's any code. Write to CLAUDE.md only for what a check can't do, like project context or subjective decisions, and delete lines from CLAUDE.md once they are covered by a check.
+
+Prompt template:
+
+""Fix this and shift left. What could have caught this before I did? Add that, and show me that it fails without your fix.""
+
+Don't forget the final part of the prompt. A check is only a check when you've seen it fail.",Addy Osmani さん（タイムライン）。ミスを直したうえで、そのミスがすり抜けた過程も直す、という考え方です。
+2137059939071992008,2026-12-27T14:52:00+09:00,timeline,GOROman,https://x.com/GOROman/status/2137059939071992008,ECとか予約のクレカ払いはMuseから確認が来るけど、料理オーダー系はQRコードハックに近いので貫通する,GOROman さん（タイムライン）。EC や予約のクレカ払いは Muse から確認が来るが、料理オーダー系は QR コードハックに近いので貫通する、という投稿です。
+2137045205723553985,2026-12-27T13:55:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2137045205723553985,"GPT-6.3 AstraとAgent37で、寝ている間に開発を進める「Software Factory」の構築記事。
+
+面白いのは、AIの並列実行そのものより、以下の役割分担です。
+
+管理役：タスク分割・進捗管理
+開発役：独立した環境で最大6並列
+レビュー役：開発時の会話を引き継がず、差分を検査
+プログラム：テスト実行・時間制限・再試行上限を強制
+
+濱本さんのtabane-workにも応用できそうです。Agent37を必須とせず、既存のLinux環境とCodexを使い、Git worktreeで作業を分離し、テストに合格したものだけPR化する構成です。Astraの推論自体はクラウドで行うので、ローカルGPUは必須ではありません。
+
+一番重要なのは、AIに仕事を開始させる仕組みより、合格条件と停止条件をAI以外のプログラムで管理する仕組みだと思います。",connect24h さん（タイムライン）。いちばん重要なのは、合格条件と停止条件を AI 以外のプログラムで管理する仕組みだ、というのが投稿の結論です。
+2137026485240348975,2026-12-27T12:57:00+09:00,timeline,GOROman,https://x.com/GOROman/status/2137026485240348975,"長女がMuseで3Dモデリングを始めた。作ったモデルが3DプリントできるようにオレのMuseとMuseネットワーク機能で繋いでMuseがMac Studioを操作して3Dプリントを始めてる。コンピュータ苦手な人もMuseが仲介人になるね。
+
+娘Muse→父Muse→MacStudio→Bambu H3C",GOROman さん（タイムライン）。流れは「娘Muse→父Muse→MacStudio→Bambu H3C」と書かれています。
+2137025490309521769,2026-12-27T12:57:00+09:00,timeline,MacopeninSUTABA,https://x.com/MacopeninSUTABA/status/2137025490309521769,"慶應の「機械学習基礎 LLMによる問題解決支援」。
+
+ディープニューラルネットワークの基礎理論と実装の関係を学ぶ前提として、ChatGPTやVS Code上のGitHub Copilotなどのコーディングエージェントを活用しながらコーディングを習得する方法を大学講義として体系化している。
+
+こちら👉
+[speakerdeck.com/keio_smilab/ke…](https://speakerdeck.com/keio_smilab/keio-univ-intro-to-ml-02-coding)",かずなりさん（タイムライン）。LLM をコーディングエージェントとしてではなく、チューターとして上達に使う方法を学ぶ、と書いています。
+2137021405195886822,2026-12-27T12:57:00+09:00,timeline,GithubProjects,https://x.com/GithubProjects/status/2137021405195886822,"An open-source, self-hosted LLM wiki that compiles your documents into cited Markdown pages.
+
+Synthadoc turns PDFs, Office files, web pages and video into a wiki where every answer cites its source lines and contradictions get flagged.
+
+Explore it here:
+[osp.fyi/synthadoc](https://osp.fyi/synthadoc)",GitHub Projects Community さん（タイムライン）。PDF、Office ファイル、ウェブページ、動画を、出典の行を引用する wiki にまとめ、矛盾には印を付ける、と紹介しています。
 2136972584411599154,2026-12-27T08:56:00+09:00,timeline,koduki,https://x.com/koduki/status/2136972584411599154,[thenextweb.com/news/amazon-ai…](https://thenextweb.com/news/amazon-ai-agents-talks-meta-openai-shopping-ft) AmazonがOpenAIとMetaにエージェントと自社ストアの連携を交渉中らしい。これはデカい。Amazon解禁も嬉しいが、Amazonならこのタイミングでマネタイズの仕組み／契約も作りそうで今後の新しいビジネスのベースラインになるかも？,紅月さん（タイムライン）。Financial Times が事情を知る人の話として報じた内容を、TNW が伝えています。
 2136956860813214198,2026-12-27T08:56:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2136956860813214198,"AIエージェントの挙動を直す開発者は、先週の成功例までテストに使える。
 GitHubで1日に698スター増えたFuture AGIが、実行履歴の追跡から評価、シミュレーションまでをひとつにまとめた。
