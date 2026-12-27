@@ -1,4 +1,95 @@
 id,datetime,source,author,url,text,summary
+2137114494090498198,2026-12-27T20:56:00+09:00,timeline,GOROman,https://x.com/GOROman/status/2137114494090498198,人間も相手にキレたりすると、相手が萎縮したりメンタル壊して性能(？)落ちるじゃん。AIモデルもそうなってたりしてな,GOROman さん（タイムライン）。人間も相手にキレたりすると、相手が萎縮したりメンタル壊して性能が落ちる、AIモデルもそうなってたりしてな、という内容です。
+2137011989969047601,2026-12-27T20:56:00+09:00,timeline,spacevision,https://x.com/spacevision/status/2137011989969047601,"そういうことだったのか！
+普段、AIエージェントへ音声入力しているときの悩みが解決するかもしれん。Twitterすげえ。
+
+”ShokzのようなBluetoothヘッドセットは、普段は音楽用のA2DPプロファイルで動いていて、マイクを使う瞬間に通話用のHFPプロファイルへ切り替わります。この切り替えに0.4〜1秒以上かかることが多く、その間の音声が認識側に届かないため、出だしの2〜3語が消える現象が起きます。”",はしもととおるさん（タイムライン）。普段、AIエージェントへ音声入力しているときの悩みが解決するかもしれん、と書いています。
+2137091811101265988,2026-12-27T19:53:00+09:00,timeline,kyoro353,https://x.com/kyoro353/status/2137091811101265988,"米粒サイズのマイコン向け日本語TTS「kome-tts-esp32」できました！ ESP32-S3 / P4 単体で日本語を音声合成。OSもクラウドもブラウザも不要。エクストリームTTSの超新星、kome-ttsをESP32に移植して最適化しました。
+
+[github.com/kyoro/kome-tts…](https://github.com/kyoro/kome-tts-esp32)
+
+⚡ 最小構成
+・Flash 52 KB
+・RAM 59 KB
+・PSRAM不要！
+
+漢字かな交じり文も Flash 326 KB / RAM 89 KB から対応。しかも実時間の2〜3倍速で音声生成！
+Arduino / ESP-IDF対応です。",井上 恭輔さん（タイムライン）。kome-tts を ESP32 に移植して最適化した、OS もクラウドもブラウザも不要、と書いています。
+2137111242103767313,2026-12-27T18:59:00+09:00,timeline,taishiyade,https://x.com/taishiyade/status/2137111242103767313,"ソフトウェアを売るのはやめろ
+
+RevenueCatのCEO兼共同創業者が書いた記事のタイトル
+RevenueCatはStripeに近いプラットフォームで、何千ものデジタルビジネスの実際の売上データを見られる
+だから言ってることに根拠がある
+
+大事なところだけまとめると
+
+① ソフトウェアを作るコストがどんどん下がってる
+コードを作るコストは10分の1から1000分の1になった
+ソフトウェア開発は、もうプログラマーの人数に縛られない
+
+② 供給が需要よりずっと速く増えてる
+アプリはものすごく増えてるのに、消費者の支出は同じペースで増えてない
+結果、1つのアプリが取り合える市場は小さくなってる
+
+③ ソフトウェアは利益を生む力を失ってる
+会社の唯一の強みがコードなら、価格を決める力を失いつつある
+
+④ 競争優位はコードの外にある
+著者が挙げる差別化の源は6つ
+・ネットワーク効果：ユーザーが増えるほど価値が上がる。[Chess.com](http://Chess.com)やAirbnbみたいなもの
+・ディスラプション：古い価格のままの会社と競争する
+・ブランド：信頼や感情的なつながりを作る
+・ロックイン：長く使うほど価値が増える
+・独占的な資源：独自データ、コンテンツ、真似しにくいインフラ
+・オペレーションの卓越：独自のやり方で顧客を獲得し、収益化し、引き止める
+
+⑤ ソフトウェアを売るのをやめて、価値を売る
+ソフトウェアは価値を届ける手段であって、価値そのものじゃない
+
+⑥ 2027年は適応の年
+2026年は、AIがソフトウェアの従来の競争優位を壊せると証明した年
+2027年は企業が反応しないといけない年
+
+AI時代の稼ぎ方についてもっとお得な情報を見逃したくない人は@taishiyadeをフォロー",Taishi さん（タイムライン）。コードだけでは値段を決める力がなくなるので、コードの外にある価値を売れ、という内容です。
+2135405322789425411,2026-12-27T18:59:00+09:00,timeline,Ldataengineer,https://x.com/Ldataengineer/status/2135405322789425411,"🚨 NVIDIA HAS RELEASED AN OPEN-SOURCE SKILL THAT TEACHES YOUR AI CODING AGENT TO MAKE 3D VIDEOS -BETTER THAN GPT ASTRA
+
+Remember Nanolize, the NVIDIA project I wrote about a few weeks ago that reduces code complexity and token consumption?
+
+Well, there's another interesting development tucked away inside the same repository.
+
+It's called nano-code2video.
+
+Imagine opening Claude Code or Codex and asking it to create a cinematic animation of a spacecraft approaching Earth.
+
+Your coding agent writes the code to construct the scene, position the cameras, control the lighting and animate the spacecraft.
+
+The code is then rendered into a video.
+
+And because you have the underlying source code, you can modify individual objects, change camera angles, adjust lighting and even version-control your animations using Git.
+
+Now here's where things get interesting.
+
+NVIDIA compared 23 video-generation projects with and without its nano-skill.
+
+The results, on average:
+
+→ 51.4% smaller codebases
+→ 68.7% fewer session tokens
+→ 53.2% lower costs
+
+The skill supports Blender, Three.js, GLSL and C++.
+
+And you can already install it into Claude Code, Codex, Gemini and Cursor.
+
+But NVIDIA is taking this much further.
+
+This Christmas, its researchers plan to open-source an entire autonomous AI film crew, where dozens to hundreds of agents collaborate to produce cinematic videos from a single prompt.
+
+For now, you can give your coding agent its first filmmaking skill.
+
+Watch the side-by-side demonstrations 👇
+
+[nanolize.github.io/nanolize-code2…](https://nanolize.github.io/nanolize-code2video-page/)",Gul Saeed Khattak さん（タイムライン）。コーディングエージェントに、コードで動画を作らせるときのスキルで、同じモデル単体より、コード量、セッショントークン、費用が下がった、という比較です。
 2137100182429028641,2026-12-27T17:51:00+09:00,timeline,GithubProjects,https://x.com/GithubProjects/status/2137100182429028641,"A Rust and Metal alternative to llama.cpp for running big models on your Mac.
 
 Inferrax hosts 95B-A7B MoE models in about 23 GiB of memory and serves them to OpenAI or Anthropic-compatible apps.

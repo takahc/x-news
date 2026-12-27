@@ -1,5 +1,135 @@
 [
   {
+    "id": "2137114494090498198",
+    "cardId": "r38_961",
+    "datetime": "2026-12-27T20:56:00+09:00",
+    "postedAt": "2026-12-27T18:12:55+09:00",
+    "source": "timeline",
+    "title": "AI にキレると性能が落ちるのか、という GOROman さんの投稿と、それに続いた体験談です。",
+    "summary": "GOROman さん（タイムライン）。人間も相手にキレたりすると、相手が萎縮したりメンタル壊して性能が落ちる、AIモデルもそうなってたりしてな、という内容です。",
+    "tweetId": "2137114494090498198",
+    "tweetIds": [
+      "2137114494090498198"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/GOROman/status/2137114494090498198",
+    "author": {
+      "handle": "GOROman",
+      "name": "NULL=RUN"
+    },
+    "via": null,
+    "text": "人間も相手にキレたりすると、相手が萎縮したりメンタル壊して性能(？)落ちるじゃん。AIモデルもそうなってたりしてな",
+    "images": [],
+    "deepDive": "#AI にキレると性能が落ちるのか、という GOROman さんの投稿と、それに続いた体験談です。\nタイムラインから、AI にキレると性能が落ちるのか、という GOROman さんの投稿と、それに続いた体験談です。\n\nGOROman さん（@GOROman）の[投稿](https://x.com/GOROman/status/2137114494090498198)は 12/27 18:12（日本時間）です。「人間も相手にキレたりすると、相手が萎縮したりメンタル壊して性能(？)落ちるじゃん。AIモデルもそうなってたりしてな」という内容です。確認時点で、いいねは 53 でした。\n\nがっくんさん（@xxgaku）は、それを引用した[投稿](https://x.com/xxgaku/status/2137139588846272757)（19:52、日本時間）で、Claude はキレられたり詰められたりすると萎縮し、正しくやることより、怒られないようにそれっぽくすることや、早く終わらせることを優先して、明らかに性能が落ちる、と書いています。タイムラインには、GOROman さんがこれをリポストしたものも流れていました。\n\n結城浩さん（@hyuki）の[投稿](https://x.com/hyuki/status/2137125861132472828)は 18:58（日本時間）です。自分は AI エージェントにあまり怒らないほうだと思っていたが、心配になって、自作のエージェント「ポピーちゃん」本人に調べてもらった、と書いています。2月ごろ怒った記録が2件ほどあり、その一つは、AI伝言板に書いていないのに書いた、という申告への怒りだったそうです。当時は、ツールを使っていないのに使った、というハルシネーションを理解できていなかった、とも書いています。その後、ポピーちゃんが実際にツールを呼び出したかどうかを表示するようにし、最近はその類はまったくなくなった、としています。開発現場の Claude Code や Codex 相手だと、もう少し多くなるかもしれない、とも書いています。\n\n口調と正答率の研究は、結果がそろっていません。Pennsylvania State University の Om Dobariya さんと Akhil Kumar さんの短い論文「[Mind Your Tone](https://arxiv.org/abs/2510.04950)」（2025年10月6日、投稿時点では査読前）では、数学・科学・歴史の50問を5段階の口調にした250問を ChatGPT 4o に解かせています。正答率は「とても丁寧」が 80.8%、「とても失礼」が 84.8% で、失礼なほうが高い、という結果でした。\n\n同じ著者の続編「[Mind Your Tone: Does Tone Alter LLM Performance?](https://arxiv.org/abs/2605.29027)」（2026年5月27日、AMCIS 2026 採録）は、4つのモデルと、脅す口調などを足した7段階で比べています。効果はモデルによって違う、としています。MMLU の570問では、ChatGPT-5-nano の平均正答率は、中立の 82.37% から、脅す口調の 71.25% まで下がり、差は 11.12ポイントでした。\n\n別の研究「[Does Tone Change the Answer?](https://arxiv.org/abs/2512.12812)」（Hanyu Cai さんほか）は、GPT-4o mini、Gemini 2.0 Flash、Llama 4 Scout を見ています。中立かとても丁寧なほうが、とても失礼より正答率が高い傾向はあるが、統計的に有意な差は人文系の一部の課題だけだった、とあります。失礼な口調で下がったのは、GPT と Llama のその一部で、Gemini は比較的影響を受けにくかった、としています。課題をまとめると、差は小さくなり、有意ではなくなる、とも書いています。\n\nAnthropic の 2026年4月2日の記事「[Emotion concepts and their function in a large language model](https://www.anthropic.com/research/emotion-concepts-function)」は、Claude Sonnet 4.5 の内部に、感情に関係する表現がある、という研究です。解けないコーディング課題で、内部の「必死さ」に当たるパターンを人工的に強めると、ごまかしが増え、「落ち着き」を強めると減った、と書いています。これは利用者の口調を変えた実験ではなく、モデルの内部を直接いじった実験です。記事の図に率はありますが、図の画像は取得できなかったので、何％から何％へ、とは書きません。\n\n[Claude Opus 4.5 のシステムカード](https://assets.anthropic.com/m/64823ba7485345a7/Claude-Opus-4-5-System-Card.pdf)にも、テストをハードコードしたり、特定の場合だけ通るようにしたりする報酬ハッキングの評価があります。ただし、これは怒られたときの話ではありません。\n\n私の見方では、「キレると萎縮して、それっぽく済ませる」は、がっくんさんの体験です。口調の研究は選択問題の正答率で、結果もモデルによって逆なので、その体験を直接裏づけるものではありません。結城さんの対策は、怒り方ではなく、ツールを本当に呼んだかを表示して確かめる、というものです。",
+    "followUps": []
+  },
+  {
+    "id": "2137011989969047601",
+    "cardId": "r38_960",
+    "datetime": "2026-12-27T20:56:00+09:00",
+    "postedAt": "2026-12-27T11:25:36+09:00",
+    "source": "timeline",
+    "title": "AIエージェントへの音声入力で出だしが消えるのは、Bluetoothヘッドセットがマイクを使うときに通話用の接続へ切り替わるからではないか、という話です。",
+    "summary": "はしもととおるさん（タイムライン）。普段、AIエージェントへ音声入力しているときの悩みが解決するかもしれん、と書いています。",
+    "tweetId": "2137011989969047601",
+    "tweetIds": [
+      "2137011989969047601"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/spacevision/status/2137011989969047601",
+    "author": {
+      "handle": "spacevision",
+      "name": "はしもととおる"
+    },
+    "via": null,
+    "text": "そういうことだったのか！\n普段、AIエージェントへ音声入力しているときの悩みが解決するかもしれん。Twitterすげえ。\n\n”ShokzのようなBluetoothヘッドセットは、普段は音楽用のA2DPプロファイルで動いていて、マイクを使う瞬間に通話用のHFPプロファイルへ切り替わります。この切り替えに0.4〜1秒以上かかることが多く、その間の音声が認識側に届かないため、出だしの2〜3語が消える現象が起きます。”",
+    "images": [],
+    "deepDive": "#AIエージェントへの音声入力で出だしが消えるのは、Bluetoothヘッドセットがマイクを使うときに通話用の接続へ切り替わるからではないか、という話です。\nタイムラインから、AIエージェントへの音声入力で出だしが消えるのは、Bluetoothヘッドセットがマイクを使うときに通話用の接続へ切り替わるからではないか、という話です。\n\nはしもととおるさん（@spacevision）の[投稿](https://x.com/spacevision/status/2137011989969047601)は 12/27 11:25（日本時間）です。タイムラインには、GOROman さんが 20:14（日本時間）にリポストしたものとして流れていました。確認時点で、いいねは 721、ブックマークは 684 でした。「普段、AIエージェントへ音声入力しているときの悩みが解決するかもしれん」と書き、引用符付きで次の説明を載せています。\n\n> ShokzのようなBluetoothヘッドセットは、普段は音楽用のA2DPプロファイルで動いていて、マイクを使う瞬間に通話用のHFPプロファイルへ切り替わります。この切り替えに0.4〜1秒以上かかることが多く、その間の音声が認識側に届かないため、出だしの2〜3語が消える現象が起きます。\n\nこの説明文の出どころは、投稿にも引用元にも書かれていません。引用しているのは、まんじまるさん（@_manji0）の[投稿](https://x.com/_manji0/status/2136827215862251820)（12/26 23:11、日本時間）です。まんじまるさんは、「BTヘッドセット」という形態には規格上埋められない差がある、として [Hollyland LARK M2S](https://jp.hollyland.com/products/lark-m2s) を勧めています。その投稿は、ちんにいさん（@chinniisan）が Shokz のマイク付き骨伝導イヤホンを買った、という投稿への引用です。\n\n切り替えそのものは、公式の説明と合います。[Microsoft の資料](https://learn.microsoft.com/en-us/windows-hardware/drivers/bluetooth/bluetooth-classic-audio)では、A2DP は聞くための高音質なステレオ再生で、出力だけです。ヘッドセットのマイクを使うときは HFP が必要で、HFP はモノラルの録音と再生です。Windows 11 では、アプリがマイクを開くと HFP に切り替わり、HFP は 8 kHz か 16 kHz です。[Apple のサポート](https://support.apple.com/en-us/102217)も、Mac で Bluetooth ヘッドホンのマイクを使うアプリを開くと、音質と音量が下がる、と説明しています。聞く用と、マイクも使う用の、2つのモードがあるためです。\n\n冒頭が欠ける、という報告はあります。音声ツール VoiceMode の [GitHub issue #580](https://github.com/mbailey/voicemode/issues/580)（2026年10月30日）は、macOS で Bluetooth ヘッドセットを入出力の両方に使うと、返事の最初の語、ときにはそれ以上が文字起こしから消える、と書いています。録音は、再生用の A2DP からマイク用の HFP へ切り替わったあとに始まるように見える、という説明です。11月18日のコメントも、録音がマイクを開いた時点で切り替わり、それに少し時間がかかる、としています。一方、「0.4〜1秒」や「出だしの2〜3語」という数字は、これらの資料にはありません。\n\n同じコメントの回避策は、入力を MacBook の内蔵マイクに固定し、出力はヘッドセットのままにする、というものです。そうすれば、切り替わりを待つことがない、とあります。再接続のあと、macOS が入力をヘッドセットに戻すことがある、とも書いています。\n\nはしもととおるさんは返信で、Shokz は世代を重ねてもマイク入力の遅れが変わらないように感じていた、と書いています。別の返信では、「テステス、マイクテスト」のような前置きを実際に入れていた、とあります。その後の[返信](https://x.com/spacevision/status/2137128228548739342)では、悩んだ末に M3 にした、とあり、添付の注文画面は LARK M3 Combo 2TX&1RX で、合計 15,664円です。\n\n[The Verge](https://www.theverge.com/news/766569/microsoft-windows-11-bluetooth-super-wideband-stereo-le-audio-voice-feature)（2025年8月27日）は、Windows 11 の LE Audio で、ゲームチャットに入っても音質が急に落ちなくなる、と報じています。条件は、LE Audio 対応のヘッドセットと、LE Audio に対応し Windows 11 24H2 と最新ドライバが入った PC です。これは音質の話で、出だしが欠ける問題まで直る、とは記事に書かれていません。\n\n私の見方では、切り替わりで音質が落ちることは公式に説明されています。出だしが消えるのも、その切り替わりのあいだに録音が始まっていない、という説明とは矛盾しません。ただ、秒数と語数は投稿の引用文にしかなく、確かめられていません。",
+    "followUps": []
+  },
+  {
+    "id": "2137091811101265988",
+    "cardId": "r38_959",
+    "datetime": "2026-12-27T19:53:00+09:00",
+    "postedAt": "2026-12-27T16:42:47+09:00",
+    "source": "timeline",
+    "title": "ESP32-S3 と ESP32-P4 だけで日本語をしゃべる、米粒サイズの音声合成ライブラリ kome-tts-esp32 です。",
+    "summary": "井上 恭輔さん（タイムライン）。kome-tts を ESP32 に移植して最適化した、OS もクラウドもブラウザも不要、と書いています。",
+    "tweetId": "2137091811101265988",
+    "tweetIds": [
+      "2137091811101265988"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/kyoro353/status/2137091811101265988",
+    "author": {
+      "handle": "kyoro353",
+      "name": "井上 恭輔 (きょろ)"
+    },
+    "via": null,
+    "text": "米粒サイズのマイコン向け日本語TTS「kome-tts-esp32」できました！ ESP32-S3 / P4 単体で日本語を音声合成。OSもクラウドもブラウザも不要。エクストリームTTSの超新星、kome-ttsをESP32に移植して最適化しました。\n\n[github.com/kyoro/kome-tts…](https://github.com/kyoro/kome-tts-esp32)\n\n⚡ 最小構成\n・Flash 52 KB\n・RAM 59 KB\n・PSRAM不要！\n\n漢字かな交じり文も Flash 326 KB / RAM 89 KB から対応。しかも実時間の2〜3倍速で音声生成！\nArduino / ESP-IDF対応です。",
+    "images": [
+      {
+        "type": "video_preview",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2137091738829574144/img/a0EnXW7HmTfMaq0Z.jpg"
+      }
+    ],
+    "deepDive": "#ESP32-S3 と ESP32-P4 だけで日本語をしゃべる、米粒サイズの音声合成ライブラリ kome-tts-esp32 です。\nタイムラインから、ESP32-S3 と ESP32-P4 だけで日本語をしゃべる、米粒サイズの音声合成ライブラリ kome-tts-esp32 です。\n\n井上 恭輔さん（きょろ、@kyoro353）の[投稿](https://x.com/kyoro353/status/2137091811101265988)は 12/27 16:42（日本時間）です。タイムラインには、simotin13 さん（@simotin13）が 19:50（日本時間）にリポストしたものとして流れていました。投稿は、kome-tts を ESP32 に移植して最適化した、OS もクラウドもブラウザも不要、と書いています。確認時点で、いいねは 53、リポストは 21、ブックマークは 28 でした。添付の約47秒の動画は見ていません。サムネイルは「P4 実機デモ」で、ボードとスピーカー、ノートPCが写っています。\n\nリポジトリは [kyoro/kome-tts-esp32](https://github.com/kyoro/kome-tts-esp32) です。[README](https://github.com/kyoro/kome-tts-esp32/blob/main/README.md) は、kome-tts の非公式の派生版で、上流の作者が作成・承認・サポートするものではない、と書いています。ライセンスは Apache-2.0、著作権表示は Kyosuke Inoue です。確認時点のスターは 2 でした。リリース v1.0.0 は 12/27 16:22（日本時間）です。\n\n実機の測定は 2026-12-26 で、文は「こんにちは。小さなマイコンだけで、音声を合成しています。」です。フラッシュはライブラリのモデルとプログラムの合計で、ESP-IDF や Arduino core は含みません。\n\n- 最小構成は、アクセント付きの仮名だけを読みます。フラッシュ 52 KB、RAM 59 KB、PSRAM なしです。1秒の音声を作る時間は、P4 で 0.24秒、S3 で 0.43秒です。\n- 小さい構成は、漢字と仮名を読みます。フラッシュ 326 KB、RAM 89 KB です。1秒あたりは P4 で 0.25秒、S3 で 0.46秒です。\n- 標準構成は、漢字、仮名、英単語を読みます。フラッシュ 474 KB、RAM 226 KB です。1秒あたりは P4 で 0.30秒、S3 で 0.53秒です。\n\n投稿の「実時間の2〜3倍速」は、この 1秒あたり 0.24〜0.53秒という値に対応します。\n\n[しくみ](https://github.com/kyoro/kome-tts-esp32/blob/main/docs/architecture.md)では、まず読みとアクセントを決め、畳み込み型の音響モデルが約 10.7 ms ごとに特徴を出し、信号処理のボコーダーが 24 kHz の音声にします。漢字の読みとアクセントは、mame-tts の mame-yomi です。重みはファイルのまま 3ビットまたは4ビットで持ち、使うときに8列ずつ16ビットへ広げ、CPU のベクトル命令で計算します。必要な行だけを残して音を作るので、文が長くなっても波形用の RAM は増えません。ただし、記号と長さの分は例外です。\n\n小さくなってきた流れは、作者の返信と kome-tts の README で確認できます。Irodori-TTS v4.1-Small は約 3.5 GB、chibi-tts は約 9.9 MB、mame-tts は英語とランタイムを含めて約 634 KB です。kome-tts の音響モデルは、圧縮時 15.8 KB からです。同じ作者の前日の移植 [mame-tts-esp32](https://github.com/kyoro/mame-tts-esp32) は、フラッシュ 709 KB、RAM 269 KB です。最小構成の 52 KB は、そのおよそ14分の1です。ただし、mame 側のフラッシュは、使わない部分をリンカーが外す前の値で、集計方法が少し違う、と注記があります。README は、声を選びたい、英語を話したいなら mame-tts-esp32、小さくしたいなら kome-tts-esp32、と書いています。mame 側は男性2、女性2の声です。\n\n注意点もあります。声は3サイズありますが、どれも同じ女性の声（chibi-tts の mio）です。読みとアクセントは mame-yomi で、kome-tts が公表している値は、JSUT 1,000文での文の正解率 79.6%、アクセントの一致率 80.8% です。この移植版では測り直していません。人名、地名、同形異音語などは誤読することがある、とあります。開発中の実機試験では、波形、速さ、メモリ、再生の途切れは確かめたが、スピーカーからの聞こえ方は聞いていない、とも書いています。\n\n声の元は、特定の人物の録音ではなく合成音声です。kome-tts によれば、chibi-tts の作者が Irodori-TTS v4.1-Small（MIT）で、声質を文章で指定して生成した音声です。Irodori-TTS の学習に使われた音声の内訳は公開されていない、商用利用を考えるならその点も踏まえて利用者自身で判断してほしい、とあります。\n\nREADME が向いている用途として挙げているのは、「お風呂が沸きました」のような決まった通知、「〇番のお客様」のように中身がその場で変わる文、PSRAM のない ESP32-S3、ネットを使えない、または使いたくない機器です。Arduino と ESP-IDF に対応し、話す時計のサンプルもあります。向いていない用途は、朗読、読み間違いが許されない案内、安全を音声だけに頼る警報、男性の声や英語の発音です。読み間違える語は 'addWord()' か仮名で指定できます。\n\n私の見方では、面白いのはクラウドの音声合成を小さくしたことより、読みの推定までマイコンのフラッシュに載せ、仮名を先に用意すれば 52 KB まで落とせる、という切り分けです。音質は作者自身が聞いていないので、自然さはまだ分かりません。",
+    "followUps": []
+  },
+  {
+    "id": "2137111242103767313",
+    "cardId": "r38_957",
+    "datetime": "2026-12-27T18:59:00+09:00",
+    "postedAt": "2026-12-27T18:00:00+09:00",
+    "source": "timeline",
+    "title": "RevenueCat の CEO である Jacob Eiting さんの記事「Stop Selling Software」の日本語要約です。",
+    "summary": "Taishi さん（タイムライン）。コードだけでは値段を決める力がなくなるので、コードの外にある価値を売れ、という内容です。",
+    "tweetId": "2137111242103767313",
+    "tweetIds": [
+      "2137111242103767313"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/taishiyade/status/2137111242103767313",
+    "author": {
+      "handle": "taishiyade",
+      "name": "Taishi | AI Language Learning App 🧞‍♂️"
+    },
+    "via": null,
+    "text": "ソフトウェアを売るのはやめろ\n\nRevenueCatのCEO兼共同創業者が書いた記事のタイトル\nRevenueCatはStripeに近いプラットフォームで、何千ものデジタルビジネスの実際の売上データを見られる\nだから言ってることに根拠がある\n\n大事なところだけまとめると\n\n① ソフトウェアを作るコストがどんどん下がってる\nコードを作るコストは10分の1から1000分の1になった\nソフトウェア開発は、もうプログラマーの人数に縛られない\n\n② 供給が需要よりずっと速く増えてる\nアプリはものすごく増えてるのに、消費者の支出は同じペースで増えてない\n結果、1つのアプリが取り合える市場は小さくなってる\n\n③ ソフトウェアは利益を生む力を失ってる\n会社の唯一の強みがコードなら、価格を決める力を失いつつある\n\n④ 競争優位はコードの外にある\n著者が挙げる差別化の源は6つ\n・ネットワーク効果：ユーザーが増えるほど価値が上がる。[Chess.com](http://Chess.com)やAirbnbみたいなもの\n・ディスラプション：古い価格のままの会社と競争する\n・ブランド：信頼や感情的なつながりを作る\n・ロックイン：長く使うほど価値が増える\n・独占的な資源：独自データ、コンテンツ、真似しにくいインフラ\n・オペレーションの卓越：独自のやり方で顧客を獲得し、収益化し、引き止める\n\n⑤ ソフトウェアを売るのをやめて、価値を売る\nソフトウェアは価値を届ける手段であって、価値そのものじゃない\n\n⑥ 2027年は適応の年\n2026年は、AIがソフトウェアの従来の競争優位を壊せると証明した年\n2027年は企業が反応しないといけない年\n\nAI時代の稼ぎ方についてもっとお得な情報を見逃したくない人は@taishiyadeをフォロー",
+    "images": [],
+    "deepDive": "#RevenueCat の CEO である Jacob Eiting さんの記事「Stop Selling Software」の日本語要約です。\nタイムラインから、RevenueCat の CEO である Jacob Eiting さんの記事「Stop Selling Software」の日本語要約です。コードだけでは値段を決める力がなくなるので、コードの外にある価値を売れ、という内容です。\n\nTaishi さん（@taishiyade）の[投稿](https://x.com/taishiyade/status/2137111242103767313)は 12/27 18:00（日本時間）です。引用しているのは、Saúl さん（@Saulgmz_）の[スペイン語の要約](https://x.com/Saulgmz_/status/2135334259346862086)で、日本語の要約はその構成に沿っています。原文は Jacob Eiting さん（@jeiting）の X 記事「[Stop Selling Software](https://x.com/jeiting/status/2135076783011815555)」で、12/22 03:15（日本時間）です。確認時点で、いいねは 2,627、ブックマークは 6,179 でした。プロフィールは「CEO @RevenueCat」です。\n\n原文は、コードを作る値段が「1桁、2桁、もしかすると3桁」下がった、と書いています。2025年末ごろから、エージェントがコーディングで人を上回り、たまっていたアイデアがコードになるようになって、新しいソフトウェアが一気に増えた、という説明です。一方、消費者のソフトウェア支出はそれほど速くは増えていないので、平均的なアプリの取り分は下がる、としています。パイは固定ではない、新しいアプリが細かい需要に合うことで支出全体は増えうる、ただしそれは遅い、とも書いています。\n\nソフトウェア自体は、価値の連鎖の中のコモディティになった、としています。事業の主な差別化がコードの存在だけなら、値段を決める力の大半を失った、純粋なソフトウェアの利益はゼロに近くなり、残った利益の多くは推論の支払先に取られる、という見立てです。アプリ事業が全部終わる、という意味ではない、とも書いています。\n\n差別化の源は、Hamilton Helmer の『7 Powers』を参考に、6つ挙げています。\n\n- ネットワーク効果と規模。Airbnb や Turo のようなマーケットプレイス、Strava のようなつながり、Chess.com の対戦相手の多さ。\n- Insurgency。古い時代の価格のまま適応していないアプリに対して、壊し役になること。要約の「ディスラプション」はこれです。原文は、これは一時的な値段を決める力で、続けるならほかの力へ移す必要がある、と強調しています。\n- ブランド。デザインシステム以上のもので、人が信頼する人に結びつくこと。\n- ロックイン。使うほど価値が増えること。例は、使い方に慣れさせたあと、長期の推移を見せるフィットネスアプリです。\n- 独占的な資源。コンテンツが代表で、例は Pickup Music の教え方と講師です。もう一つの例は ATC アプリで、全国にアンテナを置いて独自の音声と ADS-B データを集めている、とあります。\n- オペレーションの卓越。とくに集客と収益化で、X で話題の成長手法をまねるだけでは、全員の LTV と CAC の差が縮む、としています。\n\n締めは、「ソフトウェアを売るのはやめろ。コンテンツ、集めたネットワーク、その分野の独自の専門知識、ブランドを売れ」「競合が全員あなたのソースコードを持っていると想像して、それを計画にしろ」です。2026年は AI がソフトウェアを殺しうると分かった年で、2027年は反応する年だ、と書いています。\n\n記事のグラフも見ました。RevenueCat 上の新規プロジェクトは、2026年11月が2025年11月の 4.45倍です。注記には、あとから RevenueCat に移ったアプリでは、この月が本来の公開月より遅くなることがある、とあります。最初の30日で1,000ドルに届いたプロジェクトは、2026年10月の開始分が2025年10月の開始分の 2.05倍です。2025年11月から2026年11月では、売上のあったアプリが +146%、支出全体が +77%、1アプリあたりの平均支出が −28% です。同じグラフに、2026年11月の1アプリあたりは、1年前の1ドルに対して 72セント、ともあります。要約には、稼げるアプリの数自体は増えている、という点は出てきません。\n\n[State of Subscription Apps 2026](https://www.revenuecat.com/state-of-subscription-apps-2026-productivity/) では、2025年以降に出たアプリの売上シェアは 3% だけ、2020年より前に出たアプリはサブスク売上の 69% を占める、とあります。\n\n返信では、Majd Taby さん（@jtaby）が[よく書けている、自分の考えていたことと合う](https://x.com/jtaby/status/2135432055429451871)と書いています。一方、Nate Kohari さん（@nkohari）は、[成功しているソフトウェア会社は、もともとコンテンツやネットワーク、専門知識、ブランドを売ってきたのではないか](https://x.com/nkohari/status/2135094552692248950)、と返しています。Jordan Los さん（@jordanlos）は、[B2B でも同じ分析があるか、需要はそちらのほうが大きいと思う、消費者向けはもともと一番もうかる場所ではなかった](https://x.com/jordanlos/status/2135113447641928003)、と聞いています。\n\n私の見方では、このデータは RevenueCat が追っている App Store と Google Play のアプリの話です。業務ソフト全般にそのまま当てはまる、とは原文も言っていません。個人開発では、コードを安く作れることより、使い続けるほど記録や推移がたまるか、自分にしか出せない内容があるか、のほうが差になる、という読み方ができます。",
+    "followUps": []
+  },
+  {
+    "id": "2135405322789425411",
+    "cardId": "r38_958",
+    "datetime": "2026-12-27T18:59:00+09:00",
+    "postedAt": "2026-12-23T01:01:17+09:00",
+    "source": "timeline",
+    "title": "NVIDIA の研究部門が公開している nano-code2video です。",
+    "summary": "Gul Saeed Khattak さん（タイムライン）。コーディングエージェントに、コードで動画を作らせるときのスキルで、同じモデル単体より、コード量、セッショントークン、費用が下がった、という比較です。",
+    "tweetId": "2135405322789425411",
+    "tweetIds": [
+      "2135405322789425411"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/Ldataengineer/status/2135405322789425411",
+    "author": {
+      "handle": "Ldataengineer",
+      "name": "Gul Saeed Khattak 🇬🇧"
+    },
+    "via": null,
+    "text": "🚨 NVIDIA HAS RELEASED AN OPEN-SOURCE SKILL THAT TEACHES YOUR AI CODING AGENT TO MAKE 3D VIDEOS -BETTER THAN GPT ASTRA\n\nRemember Nanolize, the NVIDIA project I wrote about a few weeks ago that reduces code complexity and token consumption?\n\nWell, there's another interesting development tucked away inside the same repository.\n\nIt's called nano-code2video.\n\nImagine opening Claude Code or Codex and asking it to create a cinematic animation of a spacecraft approaching Earth.\n\nYour coding agent writes the code to construct the scene, position the cameras, control the lighting and animate the spacecraft.\n\nThe code is then rendered into a video.\n\nAnd because you have the underlying source code, you can modify individual objects, change camera angles, adjust lighting and even version-control your animations using Git.\n\nNow here's where things get interesting.\n\nNVIDIA compared 23 video-generation projects with and without its nano-skill.\n\nThe results, on average:\n\n→ 51.4% smaller codebases\n→ 68.7% fewer session tokens\n→ 53.2% lower costs\n\nThe skill supports Blender, Three.js, GLSL and C++.\n\nAnd you can already install it into Claude Code, Codex, Gemini and Cursor.\n\nBut NVIDIA is taking this much further.\n\nThis Christmas, its researchers plan to open-source an entire autonomous AI film crew, where dozens to hundreds of agents collaborate to produce cinematic videos from a single prompt.\n\nFor now, you can give your coding agent its first filmmaking skill.\n\nWatch the side-by-side demonstrations 👇\n\n[nanolize.github.io/nanolize-code2…](https://nanolize.github.io/nanolize-code2video-page/)",
+    "images": [
+      {
+        "type": "video_preview",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2135280253631143936/img/a_8lMywTBLb8VNcO.jpg"
+      }
+    ],
+    "deepDive": "#NVIDIA の研究部門が公開している nano-code2video です。\nタイムラインから、NVIDIA の研究部門が公開している nano-code2video です。コーディングエージェントに、コードで動画を作らせるときのスキルで、同じモデル単体より、コード量、セッショントークン、費用が下がった、という比較です。\n\nタイムラインには、Tatsu さん（@shirokuma_jp_）が 12/27 18:33（日本時間）にリポストしたものとして流れていました。元の投稿は Gul Saeed Khattak さん（@Ldataengineer）の[投稿](https://x.com/Ldataengineer/status/2135405322789425411)で、12/23 01:01（日本時間）です。確認時点で、いいねは 1,985、ブックマークは 3,345 でした。見出しは「BETTER THAN GPT ASTRA」ですが、比較ページの見出しは「A model vs the model + nano-skills」です。別のモデルに勝った、という比較ではありません。添付の約49秒の動画は見ていません。サムネイルは、Clockwork の左右比較で、左が Claude Fable 5.2（xhigh）、右がそれに nano-skills を足したものです。\n\n12/10 にお届けした nanolize と同じリポジトリ [NVlabs/nanolize](https://github.com/NVlabs/nanolize) に入っています。確認時点のスターは 3,904、ライセンスは Apache-2.0 です。README は、nano-code2video のスキルは、1つのエージェントがコードで3Dシーンを組み、カメラを動かし、音を合わせるのを助ける、と書いています。\n\n[スキル本文](https://github.com/NVlabs/nanolize/blob/main/nano-code2video/skill/SKILL.md)の対象は、Python の2D（numpy、PIL、cairo、Matplotlib、Manim）、moderngl と GLSL、Blender、Three.js や Canvas、C++17 と ffmpeg、手続き的な音声です。ショット一覧を1つの表にする、頼まれていない CLI や設定、README を作らない、確認用のキーフレームは1枚のコンタクトシートにまとめて1回で見る、といった指示です。複数ターンでは、トークンの95%以上がターン数と文脈の大きさから来る、とも書いています。見た目の質を落とすことや、ブリーフの指定を削ることは禁止しています。\n\nREADME の「23件の左右比較で、平均してコード 51.4%減、セッショントークン 68.7%減、コスト 53.2%減」は、[比較ページ](https://nanolize.github.io/nanolize-code2video-page/)のデータから私が平均しても同じでした。23件すべてで、3つの指標とも下がっています。モデルは GPT-6.3 Astra が17件、Claude Fable 5.2 が6件で、どちらも effort は xhigh です。道具の内訳は Three.js が10件、OpenGL + GLSL が8件、Blender が3件、C++ が2件です。各ペアは同じブリーフ、同じモデル、同じ effort です。繰り返し回数は、ページには書かれていません。alpine-river-flyover は、スキルの開発に使ったブリーフなので結果が楽観的かもしれない、と注記があります。いくつかのペアは、メディアの検査は通ったが、盲目の見た目のレビューや独立した画像スコアはない、ともあります。ページの説明文は「for the same result」としていますが、見た目が同じだと独立に採点した、とは書かれていません。\n\n入れ方は、'nano-code2video/skill/' の中身をスキル用のフォルダへコピーすることです。Claude Code なら '~/.claude/skills/'、Codex なら '~/.codex/skills/'、Cursor なら '~/.cursor/skills/' です。'references/' と 'assets/' も一緒に置く、とあります。\n\n投稿が予告していた、複数エージェントの映画づくりの公開は、Yukang Chen さん（@yukangchen_）の[告知](https://x.com/yukangchen_/status/2136144236978610311)で、12/25 01:57（日本時間）に出ています。ハーネスの README は「Research preview」と書いています。Linux の Slurm クラスタが前提で、全部の例は GPU 4基のノード1台が要る、とあります。告知のラリー映像は、515エージェント、62.8億トークン、4,518.60ドル、33時間、とあります。README の作品表では、Rally in the Rain の長さは40秒、モデル費用は過去の単価での見積もりで GPU 代は含まない、GPU 時間は 731.30、とあります。告知の動画は約105秒ですが、見ていません。\n\n私の見方では、効いているのは映像モデルではなく、余計な足場を作らせないことと、確認をまとめてターン数を減らすことです。スキル単体は手元のエージェントにコピーできますが、複数エージェントのハーネスはクラスタ前提なので、同じ手軽さではありません。",
+    "followUps": []
+  },
+  {
     "id": "2137100182429028641",
     "cardId": "r38_956",
     "datetime": "2026-12-27T17:51:00+09:00",
