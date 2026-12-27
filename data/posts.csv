@@ -1,4 +1,22 @@
 id,datetime,source,author,url,text,summary
+2136972584411599154,2026-12-27T08:56:00+09:00,timeline,koduki,https://x.com/koduki/status/2136972584411599154,[thenextweb.com/news/amazon-ai…](https://thenextweb.com/news/amazon-ai-agents-talks-meta-openai-shopping-ft) AmazonがOpenAIとMetaにエージェントと自社ストアの連携を交渉中らしい。これはデカい。Amazon解禁も嬉しいが、Amazonならこのタイミングでマネタイズの仕組み／契約も作りそうで今後の新しいビジネスのベースラインになるかも？,紅月さん（タイムライン）。Financial Times が事情を知る人の話として報じた内容を、TNW が伝えています。
+2136956860813214198,2026-12-27T08:56:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2136956860813214198,"AIエージェントの挙動を直す開発者は、先週の成功例までテストに使える。
+GitHubで1日に698スター増えたFuture AGIが、実行履歴の追跡から評価、シミュレーションまでをひとつにまとめた。
+たとえば、ツールを呼ぶべき場面で即答したエージェントのプロンプトを直す。
+今度は即答で済む場面でも毎回ツールを呼び出す。
+この手の修正が厄介だ。
+開発元は、修正候補を試して過去の成功例を壊す変更を却下する仕組み「Epoch」を掲げている。
+【要確認：試した結果】
+※公開資料からは、修正前後の成績や、成功例が失敗に変わったのを何件見逃したかまでは読み取れない。
+修正案の採用までAIに任せるなら、次に欲しくなるのはEpoch自身の回帰テスト結果だ。
+
+[github.com/future-agi/fut…](https://github.com/future-agi/future-agi)",connect24h さん（タイムライン）。失敗したケースを直しつつ、成功していたケースを壊さない版を探します。
+2136956766059692141,2026-12-27T08:56:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2136956766059692141,"ClaudeにUIを作らせる人は、青の濃さまで番号で指定できる。
+デジタル庁デザインシステムを渡してClaudeに画面を作らせた実験で、配色の比較表に出てくるのがBlue-900。色コードは#0017C1。
+これ、チームのレビューで効く。「ボタンの青をもう少し濃く」を「ボタンはBlue-900に」に変えれば、そのままClaudeへの修正指示に使える。
+比較表で色と名前の対応は追えるが、Claudeが自分で配色を説明する応答例までは載っていない。
+
+[zenn.dev/gixo/articles/…](https://zenn.dev/gixo/articles/ai-digital-design-system)",connect24h さん（タイムライン）。デザインシステムを渡したほうは、3回とも画面に出ている色がすべてトークンの色だった、とあります。
 2136956687580099041,2026-12-27T07:50:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2136956687580099041,"AIに実装を任せる開発者に、推論をhighで止める理由ができた。
 約5日かけてOpus 5.6とSonnet 5.6の全reasoning effortをTerminal-Bench 4.1で比較した人がいる。
 評価者の実測では、両モデルともhighを超えても性能はほぼ横ばい。しかも、処理時間と性能のパレートフロンティアに残ったのはOpus 5.6 highだけ。
