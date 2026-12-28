@@ -1,4 +1,44 @@
 id,datetime,source,author,url,text,summary
+2137323138153390404,2026-12-28T08:48:00+09:00,timeline,MacopeninSUTABA,https://x.com/MacopeninSUTABA/status/2137323138153390404,"Algomaticのた「ハーネスエンジニアリングの概要と設計思想」。
+
+2024年の評価基盤から2026年のAnthropic・LangChainの定義（Agent = Model + Harness）まで、主要文献・事例を時系列で並べながらハーネスの位置付けと設計思想を簡潔に整理している。
+
+こちら👉 [speakerdeck.com/sergicalsix/ha…](https://speakerdeck.com/sergicalsix/hanesuenziniaringunogai-yao-toshe-ji-si-xiang)",かずなりさん（タイムライン）。文献と事例を時系列で並べ、ハーネスの位置づけと設計思想を整理している、と書いています。
+2137206002734735667,2026-12-28T08:48:00+09:00,likes,omarships,https://x.com/omarships/status/2137206002734735667,"yesterday we fully open sourced our software factory. any sub, any CLI
+
+today we bring factories to entire companies: an org chart in [agently.dev](https://agently.dev) with factories running operations
+
+engineering ships, support answers, sales follows up. just approve what needs you",Omar Ghandour さん（いいね）。agently.dev の組織図で、工場が業務を回す、と書いています。
+2137228533793763364,2026-12-28T07:47:00+09:00,timeline,GithubProjects,https://x.com/GithubProjects/status/2137228533793763364,"An open-source HUD that shows every coding agent's status and quotas in one place, so you can approve requests from anywhere.
+
+Agent HUD covers Claude Code, Codex and 25 more agents across desktop, phone and watch.",GitHub Projects Community さん（タイムライン）。どのコーディングエージェントの状態と枠も一か所で見え、どこからでも承認できる、という紹介です。
+2137227225854365799,2026-12-28T07:47:00+09:00,timeline,poteto,https://x.com/poteto/status/2137227225854365799,"this is what a lot of people miss about the number of PRs meme. accelerating your team's velocity without compromise to quality is what decides the race in the long run
+
+and doing so requires commitment to doing hard engineering work",lauren さん（タイムライン）。長い目で勝負を分けるのは、品質を落とさずにチームの速度を上げ続けられるかで、それには地道で骨の折れるエンジニアリングが要る、という主張です。
+2137192878145245495,2026-12-28T07:47:00+09:00,timeline,hikalium,https://x.com/hikalium/status/2137192878145245495,"まだ荒削りですが、サクサク動くLinuxカーネルソース閲覧ツールを公開しました。
+[github.com/hikalium/kex](https://github.com/hikalium/kex)
+
+ウェブUIだけでなく、同じバックエンドデータにCLIツールからもアクセスできるようにしてあります。一応LKMLの投稿へ飛んだり、相互参照を辿ったり検索もできます。
+[kex.hikalium.dev](https://kex.hikalium.dev/)",hikalium さん（タイムライン）。ウェブ UI だけでなく、同じバックエンドのデータに CLI からもアクセスできる、と書いています。
+2136985071739691429,2026-12-27T22:56:00+09:00,likes,2020_hira,https://x.com/2020_hira/status/2136985071739691429,"gh run watchよりgh event listen！
+gh run watchよりgh event listen！
+gh run watchよりgh event listen！
+
+大事なことなので3回言うといた。笑
+
+AIエージェントがCIを待つとき、gh run watch のポーリングでAPI枠を食う問題があった。
+
+GitHub CLIの新しい gh event listen は、PRの変化をイベントで受け取って待てる。待ってる間のAPI消費はほぼゼロ。
+
+エージェント時代の「待ち方」が変わりそう。",hiraoku さん（いいね）。エージェントが CI を待つときに、状態を繰り返し問い合わせる代わりに、プルリクエストの変化を通知として受け取れる、という紹介です。
+2136982611696496712,2026-12-27T22:56:00+09:00,likes,shi3z,https://x.com/shi3z/status/2136982611696496712,AIエージェントハーネスをメールサーバーとして書き直したら劇的に使いやすくなった,清水亮さん（いいね）。エージェントごとの tmux セッション別にメールアドレスを発行し、それぞれのセッションとメールで会話できるサーバーを書いた、とあります。
+2136870371681095874,2026-12-27T22:56:00+09:00,likes,ai_butler_,https://x.com/ai_butler_/status/2136870371681095874,"こういう情報マジ助かる
+
+AIがイけてないときは
+だいたい人間の指示が悪い",AIハック主夫さん（いいね）。公式のデザインシステムを読ませた結果、生成される UI の一貫性と完成度が明らかに変わった、という体験談を引用しています。
+2136771586825056597,2026-12-27T21:54:00+09:00,timeline,kouhei_kanazawa,https://x.com/kouhei_kanazawa/status/2136771586825056597,"自動配線ツールKouRouterを作りました。AIと基板作っていてオートルーターで配線が通らないことがあったので自動配線アルゴリズムや先行研究を調べて作りました。Githubに上げて見たのでご参考まで。無いものは作って進めて楽しい
+[github.com/kouhei1970/Kou…](https://github.com/kouhei1970/KouRoute)",こうへいさん（タイムライン）。既存の自動配線で線がつながらなかったので、先行研究を調べて作った、という投稿です。
+2136306394458706054,2026-12-27T21:54:00+09:00,timeline,rui314,https://x.com/rui314/status/2136306394458706054,Software DesignにWeb記事を寄稿しました。AIについて最近思っていることを書いています。,植山類さん（タイムライン）。コードを大切にしすぎるのをやめるべきだ、という主張です。
 2137114494090498198,2026-12-27T20:56:00+09:00,timeline,GOROman,https://x.com/GOROman/status/2137114494090498198,人間も相手にキレたりすると、相手が萎縮したりメンタル壊して性能(？)落ちるじゃん。AIモデルもそうなってたりしてな,GOROman さん（タイムライン）。人間も相手にキレたりすると、相手が萎縮したりメンタル壊して性能が落ちる、AIモデルもそうなってたりしてな、という内容です。
 2137011989969047601,2026-12-27T20:56:00+09:00,timeline,spacevision,https://x.com/spacevision/status/2137011989969047601,"そういうことだったのか！
 普段、AIエージェントへ音声入力しているときの悩みが解決するかもしれん。Twitterすげえ。
