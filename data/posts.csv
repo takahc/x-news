@@ -1,4 +1,88 @@
 id,datetime,source,author,url,text,summary
+2137679900421300481,2026-12-29T07:55:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2137679900421300481,"素晴らしい！素晴らしい！素晴らしい！AI脆弱性診断を導入したいCSIRT・AppSec担当者向けです！ありがとうございます！お宝です！参考にさせていただきます。これ、ARTEXとか、ソースコード診断の網羅性の担保と、反証、メモリ化のループですわよ！参考にさせていただきます！
+
+STORESが内製した「aka」。面白いのは、AIが出した指摘を、どこまで信用できるか判断する仕組みです。
+
+探索　時間切れで調べられなかった範囲を残し、次回に回す。新モデルで候補が増えた一方、主要３サービスでは12時間で予定範囲の１〜３割しか回れなかった。
+反証　「誤検知の可能性あり」とされた候補も検証に回す。実際、再現できた候補の１割弱にこの判定が付いていた。
+検証　別のAIが実行記録を確認する。手前のプロキシで止まった場合は「未到達」と扱う。検証先の制限はプログラム側で強制する。
+修正　効果を確認できなければPRに「判定できず」と書く。マージは開発者が判断する。
+記録　Issueを閉じた理由やPRでの指摘を次回に活かす。検出対象から外すルールは、人が承認する。
+
+自分たちの診断で一つ取り入れるなら、「未確認の範囲」と「指摘を閉じた理由」を残すところからです。次の担当者が、どこから調べ直すべきか分かります。",connect24h さん（タイムライン）。面白いのは、AI が出した指摘をどこまで信用できるかを判断する仕組みだ、と書いています。
+2137630422595231887,2026-12-29T07:55:00+09:00,timeline,poteto,https://x.com/poteto/status/2137630422595231887,"i've been enjoying using these 3 skills in my new project
+
+- /design-principles: durable principles that you use to make decisions
+- /project-goals: how do you measure success of the overall project and its subsystems?
+- /empirical-research: research new asks and ideas against your principles and skills, empirically checked
+
+i think in 2027 you will probably only need these 3 elemental ones so your agents can work more autonomously. you will need to stay in the loop in the beginning as you flesh these principles and goals out, but when you have enough, and you eval them, you will find that models become very capable at making decisions on your behalf",lauren さん（タイムライン）。2027年には、エージェントにもっと自律的に動いてもらうのに、この3つの基本になるスキルだけで足りるのではないか、という見通しです。
+2137585630419058983,2026-12-29T07:55:00+09:00,timeline,Reputeless,https://x.com/Reputeless/status/2137585630419058983,"今日は古くからの友人（全員 ChatGPT Pro アカウント持ち）と Siv3D の研究会をして、Siv3D v0.8 + 6.3 Astra で十数個のゲームを作った。
+結論:
+「作れないゲームは無くなった」
+「企画力・審美眼・言語化能力と、開発 PC の性能だけがボトルネック」",Ryo Suzuki さん（タイムライン）。全員 ChatGPT Pro を使う古くからの友人と Siv3D の研究会を開き、Siv3D v0.8 と 6.3 Astra で作ったそうです。
+2137542210438775243,2026-12-28T22:52:00+09:00,timeline,nyosubro0706,https://x.com/nyosubro0706/status/2137542210438775243,"1時間の音声を0.52秒で、$0.01で文字起こしする、音声認識API「MachSTT（マッハSTT）」を公開しました！
+
+おそらく商用APIの中では世界最安で、最速だと思います！なのに品質が良いです！
+
+普段「無限もじおこし」を運営しており、文字起こしコストがとてつもなく高い...という課題意識から生まれました。
+
+Apache 2.0のCohere Transcribe 2をベースに、推論エンジンをRustとTensorRT FP8で一から自作し、公式実装から約20倍高速化しています。
+
+自分も一人の利用者なので、開発者が気にする様々なことに対して、行き届いているという自負があります。
+
+簡単にモデルを紹介すると、
+
+Mach-1 Fast：
+・速度重視の文字起こし。音声1時間あたり$0.01
+・1時間音声のGPU推論：0.52秒
+・日本語の文字誤り率（FLEURS）：4.17%（Whisper-1：4.61%）
+
+Mach-1 Standard：
+・精度重視の文字起こし。音声1時間あたり$0.03
+・1時間音声のGPU推論：1.25秒
+・日本語の文字誤り率（FLEURS）：2.28%（Whisper-1：4.61%）
+
+Mach-1 Diarize：
+・話者を分けて文字起こし。音声1時間あたり$0.05
+・1時間音声のGPU推論：11.2秒
+・日本語の文字誤り率（FLEURS）：2.28%（Whisper-1：4.61%）
+
+加えて、ここら辺もこだわりました。
+
+・徹底的なデータ保持ゼロ：同期はメモリ上のみで処理。非同期は音声を暗号化し処理後に削除（結果も初回取得で即削除・最大60分で失効）
+
+・音声ファイルのアップロード上限：同期は100MBかつ4時間、非同期は2GBかつ24時間
+
+・対応音声形式：mp3、mp4、m4a、wav、flac、ogg、opus、webm、aac
+
+・対応言語：14言語。自動判定（auto）にも対応
+
+・カスタム単語帳：最大5万語（2MB）に対応
+
+・最大24時間の話者分離に対応
+
+登録不要で試せるPlaygroundはリプ欄に置きました。
+
+ぜひシェアしてもらえると泣いて喜びます！
+（伸びてほしい...！🙏）",にょすさん（タイムライン）。1時間の音声を、GPU の処理だけで 0.52秒、料金は 0.01ドル、という告知です。
+2137494809892073833,2026-12-28T19:48:00+09:00,timeline,GithubProjects,https://x.com/GithubProjects/status/2137494809892073833,"Your coding agent can't see how a transition feels, so you still tune the motion by hand.
+
+[Transitions.dev](https://Transitions.dev) ships 66 copy-ready CSS transitions plus an agent skill, so one command drops a polished transition into your project.
+
+Explore it here:
+[osp.fyi/transitions-dev](https://osp.fyi/transitions-dev)",GitHub Projects Community さん（タイムライン）。コーディングエージェントは、動きの気持ちよさを見て判断できないので、人が手で調整することになる、という問題に対して、コピーして使える CSS のトランジションと、エージェント用のスキルを配っている、という紹介です。
+2137491246385963119,2026-12-28T19:48:00+09:00,timeline,helloyuki_,https://x.com/helloyuki_/status/2137491246385963119,"2026年の仕事を振り返りました✍🏻
+
+・コードを手書きしなくなった話
+・エージェント主体のコードレビューへの組み替え
+・AIエージェント構築やLLMOpsへの挑戦
+・OSS
+・英語での面接官、育児との両立 など
+
+よかったらどうぞ〜
+
+2026年の仕事 - Don't Repeat Yourself [blog-dry.com/entry/2026/12/…](https://blog-dry.com/entry/2026/12/28/101750)",yuki さん（タイムライン）。5月ごろからコードを手で書かなくなり、コードレビューは、エージェントが主体の流れに組み替えた、という内容です。
 2137405903565701439,2026-12-28T16:51:00+09:00,timeline,jun1228909,https://x.com/jun1228909/status/2137405903565701439,"ガチのマルウェアで草も生えない
 
 ＞ざっくり Anthropicが仕込んでいた暗号化スキャナーが取っていた情報の概要はこんな感じ。
