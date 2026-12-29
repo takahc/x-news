@@ -1,5 +1,111 @@
 [
   {
+    "id": "2137862371767144553",
+    "cardId": "r38_1002",
+    "datetime": "2026-12-29T19:52:00+09:00",
+    "postedAt": "2026-12-29T19:44:43+09:00",
+    "source": "timeline",
+    "title": "dji-vibe-mic に、DJI Mic 3 向けの派生版 Vibe Mic 3 が登場しました。",
+    "summary": "GOROman さん（タイムライン）。DJI Mic 3 の2つのボタンで音声入力の開始と停止、送信、取り消しを操作できます。",
+    "tweetId": "2137862371767144553",
+    "tweetIds": [
+      "2137862371767144553"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/GOROman/status/2137862371767144553",
+    "author": {
+      "handle": "GOROman",
+      "name": "NULL=RUN"
+    },
+    "via": null,
+    "text": "タイムリーすぎる",
+    "images": [],
+    "deepDive": "#dji-vibe-mic に、DJI Mic 3 向けの派生版 Vibe Mic 3 が登場しました。\n先ほどお伝えした dji-vibe-mic に、DJI Mic 3 向けの派生版 [Vibe Mic 3](https://github.com/JosssphZhou/dji-vibe-mic) が登場しました。@GOROman の[投稿](https://x.com/GOROman/status/2137862371767144553)（12/29 19:44、日本時間）で紹介されていたもので、作成者の @openmys が[19:04 に発表](https://x.com/openmys/status/2137852280418468260)しています。\n\n元のアプリは初代 DJI Mic Mini の1つのボタンに3つの操作を割り当てていましたが、こちらは DJI Mic 3 の2つのボタンを使います。初期設定では、接続ボタンを押すたびに音声入力を開始または停止し、電源ボタンを1回押すと送信、2回押すと取り消しになります。どのショートカットも変更できます。USB で受信機につないで使い、元のアプリにあった仮想マイクはインストールしません。\n\n電源ボタンの操作は、送信機の録音やノイズキャンセリングの状態変化から判断しています。そのため、短い録音ファイルが残ることがあり、受信機の画面での操作でもショートカットが実行される場合があります。対応環境は同じ macOS 26 以降の Apple Silicon の Mac です。Apple の公証を受けたビルド済みの試験版が配布されていますが、README によると、現在の統合版を DJI Mic 3 の実機で確認するテストはまだ終わっていません。",
+    "followUps": []
+  },
+  {
+    "id": "2137826359749812263",
+    "cardId": "r38_1001",
+    "datetime": "2026-12-29T19:52:00+09:00",
+    "postedAt": "2026-12-29T17:21:37+09:00",
+    "source": "timeline",
+    "title": "ほーりーふぉっくすさん（@Holy_fox_LLM）が、複数のコーディングエージェントの作業ログをまとめて調べられるデスクトップアプリ Stratum を公開しました。",
+    "summary": "ほーりーふぉっくすさん（タイムライン）。手元に保存されたログを SQLite に保存して全文検索できるようにし、エージェント同士の親子関係もたどれます。",
+    "tweetId": "2137826359749812263",
+    "tweetIds": [
+      "2137826359749812263"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/Holy_fox_LLM/status/2137826359749812263",
+    "author": {
+      "handle": "Holy_fox_LLM",
+      "name": "ほーりーふぉっくす"
+    },
+    "via": null,
+    "text": "CodexやClaude Codeなどの軌跡を推論中心で横断閲覧・分析できるRust製アプリ「Stratum」を公開しました。1万件超の履歴もミリ秒で高速検索でき、サブエージェント系譜追跡やHFデータセット分析に対応。Mac / Win / Linuxで動きます。",
+    "images": [
+      {
+        "type": "video_preview",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2137826091930988544/img/J9fqq_ZsDRLgoW7Q.jpg"
+      }
+    ],
+    "deepDive": "#ほーりーふぉっくすさん（@Holy_fox_LLM）が、複数のコーディングエージェントの作業ログをまとめて調べられるデスクトップアプリ Stratum を公開しました。\nタイムラインから、ほーりーふぉっくすさん（@Holy_fox_LLM）が、複数のコーディングエージェントの作業ログをまとめて調べられるデスクトップアプリ [Stratum](https://github.com/foxn2000/stratum) を公開しました。[公開投稿](https://x.com/Holy_fox_LLM/status/2137826359749812263)は 12/29 17:21（日本時間）で、@connect24h が[19:26 の投稿](https://x.com/connect24h/status/2137857829977665907)で、自分が作っている開発環境の管理ツールと連携させたいと紹介していました。\n\nCodex、Claude Code、OpenCode、Pi、mini-swe-agent、DeepSeek Harness が手元に保存したログを自動で読み込み、SQLite に保存して全文検索できるようにします。推論、ファイル編集、シェル、サブエージェント、エラーごとに絞り込んで表示でき、実行中のセッションも追えます。GitHub Copilot CLI は現時点の対応一覧に入っていません。\n\n特徴的なのは、エージェント同士の親子関係をたどれることです。各ツールのサブエージェントだけでなく、エージェントがシェルから 'codex exec' や 'claude -p' で別のエージェントを呼び出したケースも、親子としてつなげて表示します。[設計ドキュメント](https://github.com/foxn2000/stratum/blob/main/docs/architecture.ja.md)によると、まずツールの出力に含まれるセッション ID で照合します。それで見つからない場合は、作業ディレクトリと開始時刻が近いセッションを候補にして推定し、その根拠も表示します。\n\n複数のセッションをまとめた分析では、内容や作業の進め方が似たものをグループに分け、ツールごとのエラー数も集計します。クラスタリングなどの分析対象は直近1,000件です。警告は決まったルールで検出し、シェルコマンドの連続失敗、編集とテスト失敗の繰り返し、調査が進まない状態、編集後にテストやビルドをせず終了した場合、エラーの集中、の5種類があります。Hugging Face と互換性のあるデータセットの読み込みと書き出しにも対応し、初期設定では書き出し時に秘密情報とホームディレクトリのパスが伏せられます。秘密情報は保存前にもある程度伏せられますが、独自の形式のものは検出できない場合があるため、[プライバシーの説明](https://github.com/foxn2000/stratum/blob/main/docs/harnesses-and-datasets.ja.md)では共有前に内容を確認するよう勧めています。\n\nmacOS、Windows、Linux に対応した Rust 製で、ライセンスは AGPL-3.0 です。GitHub にはまだ配布用のリリースがなく、README では Rust と Node.js などを使ってソースからビルドする手順が案内されています。",
+    "followUps": []
+  },
+  {
+    "id": "2137842753472250288",
+    "cardId": "r38_999",
+    "datetime": "2026-12-29T18:49:00+09:00",
+    "postedAt": "2026-12-29T18:26:46+09:00",
+    "source": "timeline",
+    "title": "@GOROman が、DJI Mic Mini のボタンで Mac の音声入力などを操作できる dji-vibe-mic をビルドしたと書いています。",
+    "summary": "GOROman さん（タイムライン）。DJI Mic Mini の送信機のペアリングボタンで、音声入力の開始と停止、Return、取り消しを操作できます。",
+    "tweetId": "2137842753472250288",
+    "tweetIds": [
+      "2137842753472250288"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/GOROman/status/2137842753472250288",
+    "author": {
+      "handle": "GOROman",
+      "name": "NULL=RUN"
+    },
+    "via": null,
+    "text": "ビルドしてみた　あとで試してみます",
+    "images": [],
+    "deepDive": "#@GOROman が、DJI Mic Mini のボタンで Mac の音声入力などを操作できる dji-vibe-mic をビルドしたと書いています。\nタイムラインから、@GOROman が、DJI Mic Mini のボタンで Mac の音声入力などを操作できる [dji-vibe-mic](https://github.com/Misakago/dji-vibe-mic) をビルドしたと書いています。[投稿](https://x.com/GOROman/status/2137842753472250288)は 12/29 18:26（日本時間）で、実際に試すのはこれからだそうです。作ったのは @misakagogogo で、[12/28 の公開投稿](https://x.com/misakagogogo/status/2137479005444210735)では、自分の DJI Mic Mini が届く前に Codex 用のリモコンマイクとして作ったと説明しています。\n\n対象は初代 DJI Mic Mini です。送信機のペアリングボタンを1回押すと音声入力が始まり、もう1回押すと止まります。2回押すと Return、3回押すと取り消しの ⌘Z を送ります。ボタンの操作をキー入力に変えているだけなので、Codex 以外でも、いま手前にあるアプリで使えます。文字起こしはこのアプリではなく Codex などの音声入力機能が担当し、音声は専用の仮想マイクを通して渡されます。Bluetooth 接続が優先され、切れた場合は設定済みの USB 受信機に切り替えられます。\n\nまだ初期段階のツールで、README にも初代の送信機と USB 受信機の実機テストがまだ必要だと書かれています。3回目の押下が認識されないと、最初の2回が送信操作と判断される可能性があります。また、文字起こしが終わったかどうかはこのアプリからは分からないため、文字が表示されるのを待ってから送信するよう案内されています。操作中に別のウィンドウへ移ったり、ほかのキーやマウスを操作したりすると、判定途中のボタン操作は取り消されます。\n\n対応環境は macOS 26 以降の Apple Silicon の Mac です。'brew install --cask misakago/tap/dji-vibe-mic' を実行すると、手元の Mac でアプリと音声プラグインをビルドします。音声プラグインのインストールには管理者権限が、物理ボタンからキー入力を送るにはアクセシビリティの許可が必要です。Apple の公証は受けていません。ライセンスは本体が MIT で、DJI、OpenAI、Apple とは関係のない個人のプロジェクトです。",
+    "followUps": []
+  },
+  {
+    "id": "2137836028975042816",
+    "cardId": "r38_1000",
+    "datetime": "2026-12-29T18:49:00+09:00",
+    "postedAt": "2026-12-29T18:00:03+09:00",
+    "source": "timeline",
+    "title": "Taishi さん（@taishiyade）が、AI にサイトを作らせるときに見た目を良くできる UI 部品のサイトを6つ紹介しています。",
+    "summary": "Taishi さん（タイムライン）。どのサイトもコードをコピーして自分のプロジェクトに組み込め、一部は MCP にも対応しています。",
+    "tweetId": "2137836028975042816",
+    "tweetIds": [
+      "2137836028975042816"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/taishiyade/status/2137836028975042816",
+    "author": {
+      "handle": "taishiyade",
+      "name": "Taishi | AI Language Learning App 🧞‍♂️"
+    },
+    "via": null,
+    "text": "Vibe Codingのサイトを一気にかっこよくするコンポーネントサイトまとめ\n\n① Originkit\nアニメーション付きのコンポーネントが870個以上\nコードをコピーして使うほか、FramerやMCPでも使える\n[originkit.dev](https://www.originkit.dev)\n\n② Bencho\n触って調整できるReactのインタラクティブUI集\nマイクロインタラクションのコードをそのままコピーできる\n[bencho.dev](https://bencho.dev)\n\n③ Aceternity UI\nLP向けのReactコンポーネント、ブロック、テンプレートが200以上\nコピペするか、MCP経由でAIエージェントに入れてもらえる\n[ui.aceternity.com](https://ui.aceternity.com)\n\n④ UI Layouts\nReact、Next.js、Tailwindのオープンソースのコンポーネントとブロック集\n動きをプレビューしてコードをコピーできる\n[ui-layouts.com](https://www.ui-layouts.com)\n\n⑤ Pattern Craft\n背景パターンとグラデーションが250種類以上\nCSSとTailwindのコードをワンクリックでコピーできる\n[patterncraft.fun](https://patterncraft.fun)\n\n⑥ Shader Gradient\n動くグラデーション背景を作れる\nFramer、Figma、Reactで使える\n[shadergradient.co](https://shadergradient.co)",
+    "images": [
+      {
+        "type": "video_preview",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2135889395446386688/img/fS6AExLFhWzM7meX.jpg"
+      }
+    ],
+    "deepDive": "#Taishi さん（@taishiyade）が、AI にサイトを作らせるときに見た目を良くできる UI 部品のサイトを6つ紹介しています。\nタイムラインから、Taishi さん（@taishiyade）が、AI にサイトを作らせるときに見た目を良くできる UI 部品のサイトを6つ紹介しています。[投稿](https://x.com/taishiyade/status/2137836028975042816)は 12/29 18:00（日本時間）です。どのサイトもコードをコピーして自分のプロジェクトに組み込め、一部は AI エージェントと外部ツールをつなぐ MCP にも対応しています。\n\n- [Originkit](https://www.originkit.dev)、アニメーション付きの React と Framer 向け部品集で、現在のサイトには931個と表示されています\n- [Bencho](https://bencho.dev)、スライダーやスワイプ操作など、細かな操作に反応する React の部品を、実際に触って調整できます\n- [Aceternity UI](https://ui.aceternity.com/)、紹介ページ向けの React の部品、まとまった区画、テンプレートが200以上あります\n- [UI Layouts](https://www.ui-layouts.com)、React、Next.js、Tailwind CSS 向けの部品と区画の集まりで、動きをプレビューできます\n- [Pattern Craft](https://patterncraft.fun)、現在257種類の背景パターンとグラデーションを、CSS と Tailwind のコードで取得できます\n- [Shader Gradient](https://shadergradient.co)、動くグラデーション背景を作り、Framer、Figma、React で使えます\n\nOriginkit、Bencho、Aceternity UI、UI Layouts は、MCP からエージェントが部品を取得できます。投稿では Originkit の部品が870個以上と紹介されていましたが、現在はそれより増えています。\n\n利用条件はそれぞれ異なります。[UI Layouts のリポジトリ](https://github.com/ui-layouts/uilayouts)と [Pattern Craft のリポジトリ](https://github.com/megh-bari/pattern-craft)は MIT ライセンスで、Pattern Craft はすべて無料です。一方、Bencho と UI Layouts には有料の Pro もあります。[Aceternity UI Pro のライセンス](https://ui.aceternity.com/licence)では、商用サイトやアプリに組み込んで販売できますが、部品そのものを再配布したり、それを使ったテンプレートを販売したりすることは禁止されています。",
+    "followUps": []
+  },
+  {
     "id": "2137814511923134702",
     "cardId": "r38_998",
     "datetime": "2026-12-29T16:55:00+09:00",

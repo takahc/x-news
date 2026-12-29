@@ -1,4 +1,38 @@
 id,datetime,source,author,url,text,summary
+2137862371767144553,2026-12-29T19:52:00+09:00,timeline,GOROman,https://x.com/GOROman/status/2137862371767144553,タイムリーすぎる,GOROman さん（タイムライン）。DJI Mic 3 の2つのボタンで音声入力の開始と停止、送信、取り消しを操作できます。
+2137826359749812263,2026-12-29T19:52:00+09:00,timeline,Holy_fox_LLM,https://x.com/Holy_fox_LLM/status/2137826359749812263,CodexやClaude Codeなどの軌跡を推論中心で横断閲覧・分析できるRust製アプリ「Stratum」を公開しました。1万件超の履歴もミリ秒で高速検索でき、サブエージェント系譜追跡やHFデータセット分析に対応。Mac / Win / Linuxで動きます。,ほーりーふぉっくすさん（タイムライン）。手元に保存されたログを SQLite に保存して全文検索できるようにし、エージェント同士の親子関係もたどれます。
+2137842753472250288,2026-12-29T18:49:00+09:00,timeline,GOROman,https://x.com/GOROman/status/2137842753472250288,ビルドしてみた　あとで試してみます,GOROman さん（タイムライン）。DJI Mic Mini の送信機のペアリングボタンで、音声入力の開始と停止、Return、取り消しを操作できます。
+2137836028975042816,2026-12-29T18:49:00+09:00,timeline,taishiyade,https://x.com/taishiyade/status/2137836028975042816,"Vibe Codingのサイトを一気にかっこよくするコンポーネントサイトまとめ
+
+① Originkit
+アニメーション付きのコンポーネントが870個以上
+コードをコピーして使うほか、FramerやMCPでも使える
+[originkit.dev](https://www.originkit.dev)
+
+② Bencho
+触って調整できるReactのインタラクティブUI集
+マイクロインタラクションのコードをそのままコピーできる
+[bencho.dev](https://bencho.dev)
+
+③ Aceternity UI
+LP向けのReactコンポーネント、ブロック、テンプレートが200以上
+コピペするか、MCP経由でAIエージェントに入れてもらえる
+[ui.aceternity.com](https://ui.aceternity.com)
+
+④ UI Layouts
+React、Next.js、Tailwindのオープンソースのコンポーネントとブロック集
+動きをプレビューしてコードをコピーできる
+[ui-layouts.com](https://www.ui-layouts.com)
+
+⑤ Pattern Craft
+背景パターンとグラデーションが250種類以上
+CSSとTailwindのコードをワンクリックでコピーできる
+[patterncraft.fun](https://patterncraft.fun)
+
+⑥ Shader Gradient
+動くグラデーション背景を作れる
+Framer、Figma、Reactで使える
+[shadergradient.co](https://shadergradient.co)",Taishi さん（タイムライン）。どのサイトもコードをコピーして自分のプロジェクトに組み込め、一部は MCP にも対応しています。
 2137814511923134702,2026-12-29T16:55:00+09:00,timeline,gorilla0513,https://x.com/gorilla0513/status/2137814511923134702,自作ADEに定期タスク機能を追加して、勝手にアーキ改善案とパフォーマンス改善案を出させているが、便利,ゴリラさん（タイムライン）。「アーキテクチャレビュー」が毎日 09:00、「パフォーマンス改善提案」が毎日 10:00 に実行される設定になっています。
 2137814380683350465,2026-12-29T16:55:00+09:00,timeline,GithubProjects,https://x.com/GithubProjects/status/2137814380683350465,"An open-source macOS terminal that keeps each agent session named and scriptable over a local socket.
 
