@@ -1,4 +1,26 @@
 id,datetime,source,author,url,text,summary
+2137814511923134702,2026-12-29T16:55:00+09:00,timeline,gorilla0513,https://x.com/gorilla0513/status/2137814511923134702,自作ADEに定期タスク機能を追加して、勝手にアーキ改善案とパフォーマンス改善案を出させているが、便利,ゴリラさん（タイムライン）。「アーキテクチャレビュー」が毎日 09:00、「パフォーマンス改善提案」が毎日 10:00 に実行される設定になっています。
+2137814380683350465,2026-12-29T16:55:00+09:00,timeline,GithubProjects,https://x.com/GithubProjects/status/2137814380683350465,"An open-source macOS terminal that keeps each agent session named and scriptable over a local socket.
+
+agterm shows which coding agent is blocked or done, and agtermctl lets scripts create, type into, and read sessions.
+
+Explore it here:
+[osp.fyi/agterm](https://osp.fyi/agterm)",GitHub Projects Community さん（タイムライン）。agterm は MIT ライセンスのオープンソースで、内部では Ghostty のターミナルエンジンを使っています。
+2137793901771833401,2026-12-29T15:48:00+09:00,timeline,KimiAI_Japan,https://x.com/KimiAI_Japan/status/2137793901771833401,"Kimi APIで「Kimi K3.2 Flash」の提供を開始。
+
+コーディングや推論、AIエージェントのワークフローを高速・低コストで実行できます。100万トークンのコンテキスト長に対応し、画像・動画の入力もネイティブにサポートします。
+
+100万トークンあたりの料金：
+🔹 入力：$0.30 USD
+🔹 入力（キャッシュヒット時）：$0.006 USD
+🔹 出力：$1.20 USD
+
+開発を始める → [platform.kimi.ai/docs/guide/kim…](https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart)",Kimi 日本公式（タイムライン）。グローバル公式は同じ日の 01:03（日本時間）に先に発表していました。
+2137789399815594164,2026-12-29T15:48:00+09:00,timeline,Fumiya_Kume,https://x.com/Fumiya_Kume/status/2137789399815594164,"Agentic codingにおいて、複数のworktreeのAndroid アプリをAndroid emulatorで検証する場合、Android emulatorのStorage専有と検証コストが問題になる。
+そこで、APFSのクローン(Copy on write)を使って複製すると効率が上がる。",Kuu さん（タイムライン）。エミュレータがストレージを占有することと、検証のコストを問題として挙げています。
+2137765462574596262,2026-12-29T13:54:00+09:00,timeline,ykamit,https://x.com/ykamit/status/2137765462574596262,"Our reanalysis of the highly publicized Koide-Majima et al. (2024) study is accepted in Neural Networks:
+  ""Apparent and actual evidence in brain-to-image reconstruction: A reanalysis of Koide-Majima et al. (Neural Networks, 2024)"" by  Shirakawa, Nagano, Tanaka, Cheng, & Kamitani",Yuki Kamitani さん（タイムライン）。公開されたコードを使って再解析したところ、思い描いた画像の復元が良くなったことを示す根拠は得られなかった、というのが今回の結論です。
+2137758216574619910,2026-12-29T13:54:00+09:00,timeline,gorilla0513,https://x.com/gorilla0513/status/2137758216574619910,wasm2goはマジですごい,ゴリラさん（タイムライン）。WebAssembly のバイナリを事前に Go のソースコードに変換するツールで、作者による変換の経緯と AI エージェントの隔離への使い道を紹介しています。
 2137753435877573092,2026-12-29T12:47:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2137753435877573092,"Claude Codeにバグ修正を頼む開発者は、同じ原因の別のバグを報告だけで止められる。
 小さなJavaScriptのプログラム4種類に、同じ原因のバグを2か所ずつ仕込んで片方だけ伝えた。全288回の検証のうち、筆者の集計で差がついたのがこの一文。
 「直してください」だけで両方直したのは24回中6回。残り18回も、もう片方に気づいて返答で知らせていた。

@@ -1,5 +1,164 @@
 [
   {
+    "id": "2137814511923134702",
+    "cardId": "r38_998",
+    "datetime": "2026-12-29T16:55:00+09:00",
+    "postedAt": "2026-12-29T16:34:32+09:00",
+    "source": "timeline",
+    "title": "ゴリラさん（@gorilla0513）が、自作のエージェント開発環境（ADE）に定期タスク機能を追加し、アーキテクチャとパフォーマンスの改善案をエージェントに自動で出させていて、便利だと書いています。",
+    "summary": "ゴリラさん（タイムライン）。「アーキテクチャレビュー」が毎日 09:00、「パフォーマンス改善提案」が毎日 10:00 に実行される設定になっています。",
+    "tweetId": "2137814511923134702",
+    "tweetIds": [
+      "2137814511923134702"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/gorilla0513/status/2137814511923134702",
+    "author": {
+      "handle": "gorilla0513",
+      "name": "ゴリラ - 時代はDGX Sparkです"
+    },
+    "via": null,
+    "text": "自作ADEに定期タスク機能を追加して、勝手にアーキ改善案とパフォーマンス改善案を出させているが、便利",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HasKzc6bsAAQBqj.png"
+      }
+    ],
+    "deepDive": "#ゴリラさん（@gorilla0513）が、自作のエージェント開発環境（ADE）に定期タスク機能を追加し、アーキテクチャとパフォーマンスの改善案をエージェントに自動で出させていて、便利だと書いています。\nタイムラインから、ゴリラさん（@gorilla0513）が、自作のエージェント開発環境（ADE）に定期タスク機能を追加し、アーキテクチャとパフォーマンスの改善案をエージェントに自動で出させていて、便利だと書いています。[投稿](https://x.com/gorilla0513/status/2137814511923134702)は 12/29 16:34（日本時間）です。\n\n添付の画面を見ると、「アーキテクチャレビュー」が毎日 09:00、「パフォーマンス改善提案」が毎日 10:00 に実行される設定になっています。どちらのタスクも有効で、次の実行は 12/30 です。エージェントに与えている具体的な指示や、出てきた改善案の内容は公開されていません。\n\nゴリラさんは 11/23 に、herdr を使っていて不便な点があったため、Vim を使う人向けの ADE を作ると[宣言](https://x.com/gorilla0513/status/2124769703298306511)していました。その後、12/16 には、この自作環境で作業時間を集計するとレビューの時間が大きな割合を占めていたと[報告](https://x.com/gorilla0513/status/2133114389108830450)しています。毎日同じ改善案が繰り返し出ると、確認する手間が増えそうです。同じように定期実行するなら、前回までの提案と、前回以降に変更された箇所を次の実行に渡し、新しい提案だけを出させると読みやすくなると思います（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2137814380683350465",
+    "cardId": "r38_997",
+    "datetime": "2026-12-29T16:55:00+09:00",
+    "postedAt": "2026-12-29T16:34:01+09:00",
+    "source": "timeline",
+    "title": "GitHub Projects Community（@GithubProjects）が、複数のコーディングエージェントを並行して動かすための macOS ターミナル agterm を紹介しています。",
+    "summary": "GitHub Projects Community さん（タイムライン）。agterm は MIT ライセンスのオープンソースで、内部では Ghostty のターミナルエンジンを使っています。",
+    "tweetId": "2137814380683350465",
+    "tweetIds": [
+      "2137814380683350465"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/GithubProjects/status/2137814380683350465",
+    "author": {
+      "handle": "GithubProjects",
+      "name": "GitHub Projects Community"
+    },
+    "via": null,
+    "text": "An open-source macOS terminal that keeps each agent session named and scriptable over a local socket.\n\nagterm shows which coding agent is blocked or done, and agtermctl lets scripts create, type into, and read sessions.\n\nExplore it here:\n[osp.fyi/agterm](https://osp.fyi/agterm)",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HasK2ZubUAEPzcQ.png"
+      }
+    ],
+    "deepDive": "#GitHub Projects Community（@GithubProjects）が、複数のコーディングエージェントを並行して動かすための macOS ターミナル agterm を紹介しています。\nタイムラインから、GitHub Projects Community（@GithubProjects）が、複数のコーディングエージェントを並行して動かすための macOS ターミナル [agterm](https://github.com/umputun/agterm) を紹介しています。[投稿](https://x.com/GithubProjects/status/2137814380683350465)は 12/29 16:34（日本時間）です。agterm は MIT ライセンスのオープンソースで、内部では Ghostty のターミナルエンジンを使っています。\n\nセッションには名前を付けて、プロジェクトごとのワークスペースにまとめられます。サイドバーには各エージェントが作業中か、ユーザーの対応を待っているか、完了したかが表示されます。この状態表示は、[ヘルプメニュー](https://agterm.com/docs#status)から状態通知用のフックを入れると有効になり、GitHub Copilot CLI、Claude Code、Codex、OpenCode、Antigravity CLI などに対応しています。付属の 'agtermctl' を使えば、スクリプトやエージェント自身が、ローカルソケット経由でセッションを作成し、入力を送り、表示内容を読み取れます。エージェントにこの操作を教えるスキルを入れると、ショートカットの設定も文章で頼むだけで書いてもらえます。また、別の Mac や Linux サーバーで動いているセッションも、SSH で接続して扱えます。\n\nGitHub Copilot CLI については、[ドキュメント](https://agterm.com/docs#status)に挙動の制限も書かれています。実行許可を求める画面では待ち状態として表示されますが、Copilot がユーザーに質問しているときは作業中と表示されます。また、バックグラウンドでサブエージェントが動いていても、メインのエージェントが作業を一度終えると完了扱いになります。\n\n公式の配布版は Apple Silicon の Mac（macOS 14 以降）向けで、'brew install --cask umputun/apps/agterm' でインストールできます。設定で Live sessions を選ぶと、エージェントの実行中に agterm を終了したり更新したりしても、処理は止まらず、再起動後に元のセッションに戻れます。この機能には zsh または fish が必要です。",
+    "followUps": []
+  },
+  {
+    "id": "2137793901771833401",
+    "cardId": "r38_996",
+    "datetime": "2026-12-29T15:48:00+09:00",
+    "postedAt": "2026-12-29T15:12:39+09:00",
+    "source": "timeline",
+    "title": "Kimi 日本公式（@KimiAI_Japan）が、Kimi K3.2 Flash を Kimi API で提供開始したと発表しています。",
+    "summary": "Kimi 日本公式（タイムライン）。グローバル公式は同じ日の 01:03（日本時間）に先に発表していました。",
+    "tweetId": "2137793901771833401",
+    "tweetIds": [
+      "2137793901771833401"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/KimiAI_Japan/status/2137793901771833401",
+    "author": {
+      "handle": "KimiAI_Japan",
+      "name": "Kimi 日本公式"
+    },
+    "via": null,
+    "text": "Kimi APIで「Kimi K3.2 Flash」の提供を開始。\n\nコーディングや推論、AIエージェントのワークフローを高速・低コストで実行できます。100万トークンのコンテキスト長に対応し、画像・動画の入力もネイティブにサポートします。\n\n100万トークンあたりの料金：\n🔹 入力：$0.30 USD\n🔹 入力（キャッシュヒット時）：$0.006 USD\n🔹 出力：$1.20 USD\n\n開発を始める → [platform.kimi.ai/docs/guide/kim…](https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart)",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HarxmbfbAAAtSdE.jpg"
+      }
+    ],
+    "deepDive": "#Kimi 日本公式（@KimiAI_Japan）が、Kimi K3.2 Flash を Kimi API で提供開始したと発表しています。\nタイムラインから、Kimi 日本公式（@KimiAI_Japan）が、Kimi K3.2 Flash を Kimi API で提供開始したと発表しています。[投稿](https://x.com/KimiAI_Japan/status/2137793901771833401)は 12/29 15:12（日本時間）で、グローバル公式は同じ日の 01:03（日本時間）に先に[発表](https://x.com/Kimi_Moonshot/status/2137580165806903682)していました。12/22 のモデル発表時には、API は数週間以内の予定でした。\n\n[API のドキュメント](https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart)によると、モデル名は 'kimi-k3.2-flash' で、OpenAI の SDK から呼び出せます。料金は 100 万トークンあたり、入力が 0.30 ドル、キャッシュされた入力が 0.006 ドル、出力が 1.20 ドルで、発表時に予告されていた価格と同じです。100 万トークンのコンテキストのどの長さでも単価は変わりません。使うには、Kimi の月額プランとは別に、API 用のアカウントに最低 1 ドルを入金する必要があります。\n\n注意したいのは、推論量の既定値です。K3.2 Flash は常に思考する設定で、'reasoning_effort' を指定しないと最大の 'max' になります。公式は 'max' では考えすぎる傾向があるとして、日常的な処理では 'low'、'medium'、'high' のいずれかを明示するよう勧めています。また、複数ターンの会話やツールの呼び出しでは、返答の 'content' だけでなく、API が返したメッセージ全体を次のリクエストに含める必要があります。\n\n12/22 に Artificial Analysis が公開した[評価](https://x.com/ArtificialAnlys/status/2135204301094150176)を見ると、単価ほど実際の費用は下がらない可能性があります。同社の総合指標 Intelligence Index では、K3.2 Flash と上位モデルの K3.1 Pro はどちらも 43 でした。ただ、1 タスクあたりの出力は K3.2 Flash が 27.7 万トークンで、K3.1 Pro の 3.4 倍でした。K3.1 Pro の[出力価格](https://platform.kimi.ai/docs/pricing/chat)は 100 万トークンあたり 10 ドルなので、Flash の単価は約 8 分の 1 ですが、この出力トークン数で計算すると、出力の費用は約 40% になります。この計算に入力の費用は含まれていません。\n\n私の見方では、この評価は発表直後のものなので、推論量を下げて自分のタスクで試すと、費用の比率は変わるはずです。大量の抽出や分類に使うなら、構造化出力で返してほしい形式を決めておくと、説明が長くなりがちな傾向も抑えられます。",
+    "followUps": []
+  },
+  {
+    "id": "2137789399815594164",
+    "cardId": "r38_995",
+    "datetime": "2026-12-29T15:48:00+09:00",
+    "postedAt": "2026-12-29T14:54:45+09:00",
+    "source": "timeline",
+    "title": "Kuu さん（@Fumiya_Kume）が、複数の git worktree にある Android アプリを並列で検証するとき、APFS のクローン機能で Android エミュレータを複製すると効率が上がる、と書いています。",
+    "summary": "Kuu さん（タイムライン）。エミュレータがストレージを占有することと、検証のコストを問題として挙げています。",
+    "tweetId": "2137789399815594164",
+    "tweetIds": [
+      "2137789399815594164"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/Fumiya_Kume/status/2137789399815594164",
+    "author": {
+      "handle": "Fumiya_Kume",
+      "name": "Kuu🍣"
+    },
+    "via": null,
+    "text": "Agentic codingにおいて、複数のworktreeのAndroid アプリをAndroid emulatorで検証する場合、Android emulatorのStorage専有と検証コストが問題になる。\nそこで、APFSのクローン(Copy on write)を使って複製すると効率が上がる。",
+    "images": [],
+    "deepDive": "#Kuu さん（@Fumiya_Kume）が、複数の git worktree にある Android アプリを並列で検証するとき、APFS のクローン機能で Android エミュレータを複製すると効率が上がる、と書いています。\nタイムラインから、Kuu さん（@Fumiya_Kume）が、複数の git worktree にある Android アプリをコーディングエージェントに並列で検証させるとき、macOS のファイルシステム APFS のクローン機能で Android エミュレータを複製すると効率が上がる、と書いています。[投稿](https://x.com/Fumiya_Kume/status/2137789399815594164)は 12/29 14:54（日本時間）で、エミュレータがストレージを占有することと、検証のコストを問題として挙げています。具体的なコマンドや容量の計測値は書かれていません。\n\nAPFS のクローンは、複製した時点では元のファイルと同じデータを共有し、どちらかに書き込みがあった部分だけを別に保存します（Copy-on-Write）。[Android の公式ドキュメント](https://developer.android.com/studio/run/emulator-commandline)によると、Android 本体のシステムイメージは同じ種類の仮想デバイス（AVD）間で共有されていますが、インストールしたアプリ、設定、データベースなどは、AVD ごとに '~/.android/avd/<名前>.avd/' に保存されます。macOS の 'cp -c' はこのクローンを作るオプションです。ただし、別のボリュームへのコピーなど、クローンを作れない場合は通常のコピーに切り替わります。\n\n同じ方法を git worktree 自体に使った例もあります。[Juriy Zaytsev さん](https://x.com/kangax/status/2133638360145252807)（@kangax）は 12/18 に、通常の worktree が約 930MB だったのに対し、APFS のクローンを使うと約 7MB になり、Git も同じように動いて、編集しても元のファイルには影響しなかったと報告しています。[git-coworktree](https://github.com/dwisiswant0/git-coworktree) は、これを 'git worktree' と同じ使い方で実現するツールで、APFS のほか Linux の btrfs と XFS に対応しています。'.worktreeinclude' に書けば、Git の管理対象外の 'node_modules/' なども新しい worktree に複製できます。Android エミュレータを管理する [avdctl](https://github.com/forkbombeu/avdctl) は、ファイルシステムではなく仮想ディスクの形式である QCOW2 を使い、元の AVD との差分だけを保存する複製を作れます。\n\n私の見方では、必要なアプリを入れて設定した AVD を一つ用意し、エミュレータを止めた状態でエージェントごとに複製すれば、各エージェントが同じ状態から検証を始められ、変更も互いに影響しません。ただ、この方法で減るのはディスクの使用量で、同時に起動するエミュレータのメモリは減りません。また、テストで別々のデータを書き込むほど、複製ごとのディスク使用量も増えていきます。",
+    "followUps": []
+  },
+  {
+    "id": "2137765462574596262",
+    "cardId": "r38_994",
+    "datetime": "2026-12-29T13:54:00+09:00",
+    "postedAt": "2026-12-29T13:19:38+09:00",
+    "source": "timeline",
+    "title": "神谷之康さん（@ykamit）が、心に思い描いた画像を脳の信号から復元したとして話題になった研究の再解析が、学術誌 Neural Networks に採択されたと発表しています。",
+    "summary": "Yuki Kamitani さん（タイムライン）。公開されたコードを使って再解析したところ、思い描いた画像の復元が良くなったことを示す根拠は得られなかった、というのが今回の結論です。",
+    "tweetId": "2137765462574596262",
+    "tweetIds": [
+      "2137765462574596262"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/ykamit/status/2137765462574596262",
+    "author": {
+      "handle": "ykamit",
+      "name": "Yuki Kamitani"
+    },
+    "via": null,
+    "text": "Our reanalysis of the highly publicized Koide-Majima et al. (2024) study is accepted in Neural Networks:\n  \"Apparent and actual evidence in brain-to-image reconstruction: A reanalysis of Koide-Majima et al. (Neural Networks, 2024)\" by  Shirakawa, Nagano, Tanaka, Cheng, & Kamitani",
+    "images": [],
+    "deepDive": "#神谷之康さん（@ykamit）が、心に思い描いた画像を脳の信号から復元したとして話題になった研究の再解析が、学術誌 Neural Networks に採択されたと発表しています。\nタイムラインから、脳の活動から内容を読み取る研究をしている神谷之康さん（@ykamit）が、心に思い描いた画像を脳の信号から復元したとして話題になった研究の再解析が、学術誌 Neural Networks に採択されたと発表しています。[投稿](https://x.com/ykamit/status/2137765462574596262)は 12/29 13:19（日本時間）です。[再解析の論文](https://doi.org/10.1016/j.neunet.2026.110079)の筆頭著者は Ken Shirakawa さんで、[再現用のコード](https://github.com/KamitaniLab/repro_mental_image_recon)も公開されています。\n\n対象は Koide-Majima らが 2024 年に発表した研究です。2023年11月の [JST などのプレスリリース](https://www.jst.go.jp/pr/announce/20231130-2/index.html)では、生成 AI、ベイズ推定、ランジュバン動力学を組み合わせ、画像の種類を限定せずに、心に思い描いたイメージを復元することに世界で初めて成功した、とされていました。公開されたコードを使って再解析したところ、思い描いた画像の復元が良くなったことを示す根拠は得られなかった、というのが今回の結論です。論文に載っている例は代表的なものではなく、実行し直すと同じ結果が安定して出ない、とも書かれています。\n\n特に評価の仕方が問題として挙げられています。元の手法は、脳の信号から読み取った画像の特徴に、生成した画像の特徴が近づくように繰り返し調整します。そして、できた画像の評価にも、この調整で使ったものと同じ特徴を使っていました。神谷さんによると、この同じ特徴で採点すると、ランダムなノイズでも 0.98〜1.00 の点数になりますが、別の指標で測ると約 0.50 になります。コードの README を見ると、ランダムな色のノイズ画像を目標にして画像を生成し、二つの候補から元の画像を当てられるかで評価しています。二択なので、0.50 は当てずっぽうと同じ正解率です。\n\nまた、元の研究が新しく加えた二つの要素を外して比べても、一貫した改善は見られなかったそうです。二つの要素とは、調整の途中でランダムなゆらぎを加える SGLD と、画像の意味を表す特徴を取り出す CLIP です。SGLD を適用しても、その前の段階の通常の最適化（Adam）でできた画像はほとんど変わらなかった、とされています。\n\n神谷さんによると、元の論文はすでに広く引用され、2025年の日本神経回路学会の論文賞も受賞しています。発表の直後に、大げさなプレスリリースを公に批判したところ、批判を抑えようとするさまざまな圧力を受けたと書いています。最後は、ようやく公開できたが、すでに何年も経ってしまい、起きたことは元に戻せない、と結んでいます。再解析の以前の版は、2025年11月に [arXiv](https://arxiv.org/abs/2511.07960) で公開されていました。\n\n元の研究の発表元も、2023年12月に[補足説明](https://www.jst.go.jp/pr/announce/20231130-2/pdf/20231130-2-2.pdf)を出しています。そこでは、復元された画像は元の画像にそっくりとは言えず、元の画像の特徴を捉えたものにとどまる、と説明していました。これは今回の再解析に対する回答ではありません。\n\n私の見方では、AI の出力を評価する仕組みにも同じことが起こり得ます。生成するときに目標にした指標だけで採点すると、実際には役に立たない出力でも高い点数が付いてしまいます。意味のない入力を与えたときに点数はどうなるか、別の方法で採点しても同じ傾向になるか、何度か実行して結果が安定するかを確かめると、こうした問題に気づけます。",
+    "followUps": []
+  },
+  {
+    "id": "2137758216574619910",
+    "cardId": "r38_993",
+    "datetime": "2026-12-29T13:54:00+09:00",
+    "postedAt": "2026-12-29T12:50:51+09:00",
+    "source": "timeline",
+    "title": "ゴリラさん（@gorilla0513）が wasm2go を「マジですごい」と紹介しています。",
+    "summary": "ゴリラさん（タイムライン）。WebAssembly のバイナリを事前に Go のソースコードに変換するツールで、作者による変換の経緯と AI エージェントの隔離への使い道を紹介しています。",
+    "tweetId": "2137758216574619910",
+    "tweetIds": [
+      "2137758216574619910"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/gorilla0513/status/2137758216574619910",
+    "author": {
+      "handle": "gorilla0513",
+      "name": "ゴリラ - 時代はDGX Sparkです"
+    },
+    "via": null,
+    "text": "wasm2goはマジですごい",
+    "images": [],
+    "deepDive": "#ゴリラさん（@gorilla0513）が wasm2go を「マジですごい」と紹介しています。\nタイムラインから、ゴリラさん（@gorilla0513）が [wasm2go](https://github.com/goccy/wasm2go) を「マジですごい」と紹介しています。[投稿](https://x.com/gorilla0513/status/2137758216574619910)は 12/29 12:50（日本時間）で、引用しているのは作者の五嶋壮晃さん（@goccy54）が 12/28 に公開した[記事](https://goccy54.hatenablog.com/entry/2026/12/28/153631)です。12/10 にお伝えした、Go のプログラムの中で Linux を動かす go-linux も、このツールで作られています。今回の記事では、変換の経緯と、AI エージェントを隔離するための使い道が説明されています。\n\nwasm2go は、WebAssembly（WASM）のバイナリを事前に Go のソースコードに変換するツールです。生成された Go のパッケージをビルドすれば、WASM の実行環境も、Go から C を呼び出す cgo も使わずに動きます。確認時点のスターは 135 で、ライセンスは MIT です。\n\n五嶋さんは以前、cgo を使って go-graphviz や go-zetasql を作っていました。cgo には、別の OS 向けにビルドするのが面倒なことや、C の側で不正なメモリアクセスが起きると Go のプロセスごと落ちることに加え、元のライブラリの更新に追従し続ける手間がありました。まず C/C++ から WASM を自動で作る wasmify を用意し、それを wazero という Go 向けの WASM 実行環境で動かしましたが、bigquery-emulator に組み込んだところ、性能が落ちたという報告が相次ぎました。既存の ncruces/wasm2go も試したものの、巨大な GoogleSQL の WASM では途中で異常終了したため、一から自作したそうです。\n\n記事によると、変換できたものには GoogleSQL、SpiderMonkey（Firefox の JavaScript エンジン）、Python、Perl、llama.cpp、Linux があります。品質は元のソフトウェアのテストで確かめていて、go-spidermonkey は JavaScript のテスト集 test262 の 98% を通過し、go-perl では Perl のモジュール集 CPAN のモジュールの 96% 以上が動くと書いています。\n\n五嶋さんが一番の価値だとしているのは、変換の便利さよりも隔離です。WASM を経由すると元のコードの型情報などが失われるので、clang で直接コンパイルした場合より遅くなり、生成されるコードやバイナリも大きくなります。それでもこの方法を選んでいるのは、変換後のコードが Go 側とは別のメモリ領域だけで動き、その範囲の外にアクセスすると処理が止まるからです。Firefox も、一部の外部ライブラリを WASM にしてから C に変換する wasm2c で、同じように隔離しています。\n\nさらに、ファイルやネットワークなど外部へのアクセスは、WASI（WASM から OS の機能を使うための仕組み）を通して Go 側ですべて制御できます。[README](https://github.com/goccy/wasm2go#features)によると、初期状態ではファイル、ネットワーク、環境変数、プロセスの起動のいずれも使えず、必要な権限だけを渡します。メモリの上限や実行ステップ数の上限も決められ、Go の context をキャンセルして止めることもできます。今日お伝えした Anthropic の sandbox-runtime は、読み込みが初期状態ではすべて許可されていたので、この点は初期値から違います。\n\n具体例として挙がっているのは、Go のバックエンドの中で、AI エージェントに JavaScript を書かせて実行する Code Mode です。go-spidermonkey で実行すれば、無限ループやメモリの使いすぎを止められ、ホスト側のメモリも守られます。この仕組みを使って、Go のバックエンドでエージェントを動かすためのサンドボックスライブラリ [Sheena](https://github.com/goccy/sheena) も作っていて、現在は内部で go-spidermonkey と go-python が動いています。go-linux への対応は近日中の予定です。\n\nなお、変換はビルド前に行うので、実行中に新しい WASM を読み込むことはできません。README は、実行時にモジュールが渡される場合は WASM の実行環境を、モジュールがプログラムの一部になっている場合は wasm2go を使うよう勧めています。エージェントが書いたコードを動かす場合も、固定されているのは言語の実行エンジンのほうで、その中で新しいコードを実行する形になります。",
+    "followUps": []
+  },
+  {
     "id": "2137753435877573092",
     "cardId": "r38_990",
     "datetime": "2026-12-29T12:47:00+09:00",
