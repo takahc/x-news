@@ -1,4 +1,24 @@
 id,datetime,source,author,url,text,summary
+2138033996894441822,2026-12-30T07:49:00+09:00,timeline,GOROman,https://x.com/GOROman/status/2138033996894441822,Google、AI「ジェミニ」のコードがサイバー攻撃で流出　FBIは捜査 - 日本経済新聞 [nikkei.com/article/DGXZQO…](https://www.nikkei.com/article/DGXZQOGN293JW0Z21C26A2000000/),GOROman さん（タイムライン）。Gemini 4 Hydrogen と Gemini 4 Carbon のコードが持ち出され、Google は侵入者のアクセスを遮断済みとしています。
+2137984022286303728,2026-12-30T07:49:00+09:00,timeline,ashtom,https://x.com/ashtom/status/2137984022286303728,"Over the Christmas & New Year holidays 2010, I was working on the first version of HockeyApp. This photo is from that holiday in the Maldives. Fast forward to 2026 and HockeyApp is long retired. But the need is still there.
+
+I was recently building an iOS app with ChatGPT, mostly via Remote Control on my iPhone. So I needed an install page to download new builds and try them. Unsurprisingly, it’s really easy to set up beta distribution with agents on @vercel even crash reporting works.
+
+You may say, HockeyApp is back as HockeyAgent: [lnkd.in/drqHCDzF](https://lnkd.in/drqHCDzF)
+
+What are you building over the holidays?",Thomas Dohmke さん（タイムライン）。HockeyApp をエージェント向けに形を変えて復活させたもので、エージェントに渡す指示文、設定手順書、スクリプトのセットです。
+2137782466043654191,2026-12-30T07:49:00+09:00,timeline,addyosmani,https://x.com/addyosmani/status/2137782466043654191,"I want to say that we're sorry.
+
+This system fingerprinting check in the Claude apps is something we should have been way more transparent about and the code was broader than it needed to be. That wasn't okay at all, whatever our reasons were.
+
+People have every right to be upset based on the code they found, and the lack of communication from us. You shouldn't have to rely on extra tools or scripts to understand how Claude is using your data. I don't think that's right and you deserve a better developer experience.
+
+Many of you have asked how this happened. Humans here decide what we ship and this change shouldn't have gone out the way it did. We're strengthening how we review changes before they ship. We'll still need to test ways to prevent fraud and we'll find ways to be more transparent when we do.
+
+The tests are off for everyone.
+
+I know some of you trust us less now. I get it and an apology won't fix that alone. We'll work really hard to earn that back and it's going to be my top priority going into the new year.",Addy Osmani さん（タイムライン）。Anthropic が公式の説明を公開し、Addy Osmani さんも謝罪して、公開前の変更を確認する審査を強化すると述べています。
+2137894517852541176,2026-12-29T22:53:00+09:00,timeline,GOROman,https://x.com/GOROman/status/2137894517852541176,メガデモじゃんw,GOROman さん（タイムライン）。追加チップのない 4MB のカートリッジで、炎や髪の毛など12種類の技術デモが59秒間自動再生されます。
 2137862371767144553,2026-12-29T19:52:00+09:00,timeline,GOROman,https://x.com/GOROman/status/2137862371767144553,タイムリーすぎる,GOROman さん（タイムライン）。DJI Mic 3 の2つのボタンで音声入力の開始と停止、送信、取り消しを操作できます。
 2137826359749812263,2026-12-29T19:52:00+09:00,timeline,Holy_fox_LLM,https://x.com/Holy_fox_LLM/status/2137826359749812263,CodexやClaude Codeなどの軌跡を推論中心で横断閲覧・分析できるRust製アプリ「Stratum」を公開しました。1万件超の履歴もミリ秒で高速検索でき、サブエージェント系譜追跡やHFデータセット分析に対応。Mac / Win / Linuxで動きます。,ほーりーふぉっくすさん（タイムライン）。手元に保存されたログを SQLite に保存して全文検索できるようにし、エージェント同士の親子関係もたどれます。
 2137842753472250288,2026-12-29T18:49:00+09:00,timeline,GOROman,https://x.com/GOROman/status/2137842753472250288,ビルドしてみた　あとで試してみます,GOROman さん（タイムライン）。DJI Mic Mini の送信機のペアリングボタンで、音声入力の開始と停止、Return、取り消しを操作できます。

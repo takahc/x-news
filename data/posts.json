@@ -1,5 +1,107 @@
 [
   {
+    "id": "2138033996894441822",
+    "cardId": "r38_1005",
+    "datetime": "2026-12-30T07:49:00+09:00",
+    "postedAt": "2026-12-30T07:06:42+09:00",
+    "source": "timeline",
+    "title": "Google が、Gemini の2つのモデルに関するコードが外部の攻撃者にコピーされたと発表しました。",
+    "summary": "GOROman さん（タイムライン）。Gemini 4 Hydrogen と Gemini 4 Carbon のコードが持ち出され、Google は侵入者のアクセスを遮断済みとしています。",
+    "tweetId": "2138033996894441822",
+    "tweetIds": [
+      "2138033996894441822"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/GOROman/status/2138033996894441822",
+    "author": {
+      "handle": "GOROman",
+      "name": "NULL=RUN"
+    },
+    "via": null,
+    "text": "Google、AI「ジェミニ」のコードがサイバー攻撃で流出　FBIは捜査 - 日本経済新聞 [nikkei.com/article/DGXZQO…](https://www.nikkei.com/article/DGXZQOGN293JW0Z21C26A2000000/)",
+    "images": [],
+    "deepDive": "#Google が、Gemini の2つのモデルに関するコードが外部の攻撃者にコピーされたと発表しました。\nタイムラインから、Google が、Gemini の2つのモデルに関するコードが外部の攻撃者にコピーされたと発表しました。@GOROman が[日経の記事](https://www.nikkei.com/article/DGXZQOGN293JW0Z21C26A2000000/)を紹介した[投稿](https://x.com/GOROman/status/2138033996894441822)は 12/30 07:06（日本時間）です。\n\n親会社 Alphabet が米証券取引委員会に提出した[開示文書](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm)によると、12/24 と 12/25 に、Gemini のモデルを置く独立したクラウド上のテスト環境へ侵入されました。原因は従業員の認証情報に関わる脆弱性と説明されていますが、詳しい内容は公表されていません。持ち出されたのは、広く提供されている Gemini 4 Hydrogen と Gemini 4 Carbon のコードです。Alphabet はこれを重大なサイバーセキュリティ事案として届け出ています。\n\nGoogle は侵入者のアクセスを遮断済みで、モデルの改ざんや内部関係者の関与の形跡はないとしています。顧客やユーザーのデータ、学習データ、未発表モデルを含むほかのモデルへの不正アクセスを示す兆候もなく、サービスは通常どおり稼働しているそうです。\n\n[Decrypt の記事](https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model)によると、AI が学習した結果である重みまで盗まれたかどうかは明らかになっていません。調査に詳しい人物は、盗まれたコードだけでモデルを再現するのは難しいと Financial Times に話しています。FBI が捜査していると報じたのも Financial Times で、FBI 自身は捜査の有無を明らかにしていません。攻撃者が誰なのかも公表されていません。",
+    "followUps": []
+  },
+  {
+    "id": "2137984022286303728",
+    "cardId": "r38_1004",
+    "datetime": "2026-12-30T07:49:00+09:00",
+    "postedAt": "2026-12-30T03:48:07+09:00",
+    "source": "timeline",
+    "title": "Thomas Dohmke さん（@ashtom）が、iPhone、iPad、Mac のアプリをテストユーザーに配布する仕組みを AI エージェントに作らせる HockeyAgent を公開しました。",
+    "summary": "Thomas Dohmke さん（タイムライン）。HockeyApp をエージェント向けに形を変えて復活させたもので、エージェントに渡す指示文、設定手順書、スクリプトのセットです。",
+    "tweetId": "2137984022286303728",
+    "tweetIds": [
+      "2137984022286303728"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/ashtom/status/2137984022286303728",
+    "author": {
+      "handle": "ashtom",
+      "name": "Thomas Dohmke"
+    },
+    "via": null,
+    "text": "Over the Christmas & New Year holidays 2010, I was working on the first version of HockeyApp. This photo is from that holiday in the Maldives. Fast forward to 2026 and HockeyApp is long retired. But the need is still there.\n\nI was recently building an iOS app with ChatGPT, mostly via Remote Control on my iPhone. So I needed an install page to download new builds and try them. Unsurprisingly, it’s really easy to set up beta distribution with agents on @vercel even crash reporting works.\n\nYou may say, HockeyApp is back as HockeyAgent: [lnkd.in/drqHCDzF](https://lnkd.in/drqHCDzF)\n\nWhat are you building over the holidays?",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaulCqLWoAA3REE.jpg"
+      }
+    ],
+    "deepDive": "#Thomas Dohmke さん（@ashtom）が、iPhone、iPad、Mac のアプリをテストユーザーに配布する仕組みを AI エージェントに作らせる HockeyAgent を公開しました。\nタイムラインから、元 GitHub CEO の Thomas Dohmke さん（@ashtom）が、iPhone、iPad、Mac のアプリをテストユーザーに配布する仕組みを AI エージェントに作らせる [HockeyAgent](https://github.com/ashtom/hockey-agent) を公開しました。[投稿](https://x.com/ashtom/status/2137984022286303728)は 12/30 03:48（日本時間）です。2010年に作り始めたアプリのベータ配布とクラッシュ報告のサービス HockeyApp を、エージェント向けに形を変えて復活させたものだそうです。本人は iPhone から ChatGPT の Codex を遠隔操作して iOS アプリを作り、[続きの投稿](https://x.com/ashtom/status/2137984026527068210)では、Xcode を一度も開かずに開発から配布までを iPhone 上で行ったと書いています。\n\nHockeyAgent 自体は、エージェントに渡す指示文と[設定手順書](https://github.com/ashtom/hockey-agent/blob/main/SETUP.md)、それに必要なスクリプトのセットです。手順書の URL をエージェントに渡すと、Xcode のプロジェクトを調べて対象のプラットフォームを確認し、判断が必要なことを1つずつ質問しながら進めます。そのうえで、利用者本人の Vercel アカウントにインストール用ページを作り、アプリに更新確認機能と、同意したユーザーだけが診断情報を送る機能を組み込みます。診断情報にはクラッシュのほか、アプリの停止や CPU 使用量などが含まれ、非公開の Vercel Blob に保存されます。\n\n2回目以降は「Ship the next beta with HockeyAgent」と頼むだけで、保存された設定を使ってビルド番号を付け、配布用にまとめて同じページに公開します。設定ファイル 'beta.local.json' は Git の管理対象から外すよう指定されています。Mac 版は Sparkle を通じて自動更新され、保存していない作業があるウィンドウがあれば再起動を待ちます。\n\n操作は iPhone からでもできますが、実際のビルドと署名には Xcode が入った Mac が必要です。iPhone と iPad では、事前に登録された端末でのみインストールできます。また、インストール用ページの URL を知っている人なら誰でもダウンロードできるため、公開前に配布範囲を確認する手順になっています。ライセンスは MIT です。",
+    "followUps": []
+  },
+  {
+    "id": "2137782466043654191",
+    "cardId": "r38_1006",
+    "datetime": "2026-12-30T07:49:00+09:00",
+    "postedAt": "2026-12-29T14:27:12+09:00",
+    "source": "timeline",
+    "title": "Claude Desktop の端末チェック「Umber Finch」について、Anthropic がテストの終了、収集データの削除、コードの撤去を発表しました。",
+    "summary": "Addy Osmani さん（タイムライン）。Anthropic が公式の説明を公開し、Addy Osmani さんも謝罪して、公開前の変更を確認する審査を強化すると述べています。",
+    "tweetId": "2137782466043654191",
+    "tweetIds": [
+      "2137782466043654191",
+      "2137717905844519226"
+    ],
+    "quoteTweetId": "2137717905844519226",
+    "url": "https://x.com/addyosmani/status/2137782466043654191",
+    "author": {
+      "handle": "addyosmani",
+      "name": "Addy Osmani"
+    },
+    "via": null,
+    "text": "I want to say that we're sorry.\n\nThis system fingerprinting check in the Claude apps is something we should have been way more transparent about and the code was broader than it needed to be. That wasn't okay at all, whatever our reasons were.\n\nPeople have every right to be upset based on the code they found, and the lack of communication from us. You shouldn't have to rely on extra tools or scripts to understand how Claude is using your data. I don't think that's right and you deserve a better developer experience.\n\nMany of you have asked how this happened. Humans here decide what we ship and this change shouldn't have gone out the way it did. We're strengthening how we review changes before they ship. We'll still need to test ways to prevent fraud and we'll find ways to be more transparent when we do.\n\nThe tests are off for everyone.\n\nI know some of you trust us less now. I get it and an apology won't fix that alone. We'll work really hard to earn that back and it's going to be my top priority going into the new year.",
+    "images": [],
+    "deepDive": "#Claude Desktop の端末チェック「Umber Finch」について、Anthropic がテストの終了、収集データの削除、コードの撤去を発表しました。\n12/28 にお伝えした Claude Desktop の端末チェック「Umber Finch」について、Anthropic が[公式の説明](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)を公開し、テストの終了、収集データの削除、コードの撤去を発表しました。Claude Code チームの Addy Osmani さんも、12/29 14:27（日本時間）の[投稿](https://x.com/addyosmani/status/2137782466043654191)で謝罪し、公開前の変更を確認する審査を強化すると述べています。\n\nAnthropic によると、偽アカウントの大量作成や転売を防ぐためのテストで、12/15〜12/27 に Free、Pro、Max、Ultra の Claude Desktop ユーザーのうち10%未満を対象に行われました。Team、Enterprise、API、ターミナルで使う Claude Code は対象外です。ただし、仕事用の端末でも個人アカウントで使っていた場合は対象になり得たとされています。\n\n収集した情報は、マシン ID、ハードウェアのシリアル番号、セキュリティチップの公開鍵（大半は送信前にハッシュ化）に加え、ハードウェアの仕様、ディスク暗号化やウイルス対策ソフトの状態、VPN やプロキシの利用状況、地域設定などです。チャットや文書、入力内容は読んでいないとしています。一方で、コードはテストに必要な範囲より広く作られており、実際には収集しなかった情報にもアクセスできる状態だったと認めています。データは法律上保存が必要な限られた場合を除いて削除を進めており、すでに無効化されたコードは、Claude Desktop を最新版に更新すると消えます。\n\niOS と Android のアプリにも同様のテストに関するコードがありました。こちらも停止済みで、データの削除が進められており、今後のアップデートでコードが削除されます。なお、パソコンに Umber Finch という名前のファイルが残っていても、実際にデータが収集されたことを意味するわけではありません。このファイルは、収集を始める前にサーバーへ実行の許可を問い合わせた時点で作られていたそうです。",
+    "followUps": []
+  },
+  {
+    "id": "2137894517852541176",
+    "cardId": "r38_1003",
+    "datetime": "2026-12-29T22:53:00+09:00",
+    "postedAt": "2026-12-29T21:52:27+09:00",
+    "source": "timeline",
+    "title": "@GOROman が、Claude Opus 5.6 を使って作られたスーパーファミコン用のデモ「IMPOSSIBLE」を紹介しています。",
+    "summary": "GOROman さん（タイムライン）。追加チップのない 4MB のカートリッジで、炎や髪の毛など12種類の技術デモが59秒間自動再生されます。",
+    "tweetId": "2137894517852541176",
+    "tweetIds": [
+      "2137894517852541176"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/GOROman/status/2137894517852541176",
+    "author": {
+      "handle": "GOROman",
+      "name": "NULL=RUN"
+    },
+    "via": null,
+    "text": "メガデモじゃんw",
+    "images": [],
+    "deepDive": "#@GOROman が、Claude Opus 5.6 を使って作られたスーパーファミコン用のデモ「IMPOSSIBLE」を紹介しています。\nタイムラインから、@GOROman が、Claude Opus 5.6 を使って作られたスーパーファミコン用のデモ「IMPOSSIBLE」を紹介しています。[投稿](https://x.com/GOROman/status/2137894517852541176)は 12/29 21:52（日本時間）です。[公開されている ROM とソースコード](https://github.com/Kodoque1/super-demo)によると、追加チップのない 4MB のカートリッジで、炎、ワイン、髪の毛、絹の布、崩れるブロックなど12種類の技術デモが59秒間自動再生されます。\n\n作者の [Reddit の投稿](https://www.reddit.com/r/ClaudeAI/comments/1ytylr8/my_ai_benchmark_ask_for_the_impossible_on_a_super/)では、最初の指示はおおむね次の内容だったそうです。「普通の人間にはスーパーファミコン向けに書くことが絶対に不可能な技術を選び、できるだけ見た目を印象的にしてほしい。機械学習、物理、CG の学会 SIGGRAPH の論文も歓迎する」。技術の選択自体を Claude に任せたわけです。Claude はスーパーファミコンのアセンブリ言語に加え、機械学習のスクリプトと、計算結果を照合するための PC 側のプログラムも書きました。作者は方向性を決め、各バージョンを見て不自然な箇所を伝えており、ワインは3つ目のバージョンでようやく自然に見えるようになったといいます。\n\n処理は、事前に PC で計算する部分と、ゲーム機上でその場で計算する部分に分けられています。たとえば長い髪の場面では、頭の画像は事前に用意したもので、18束の髪の動きをゲーム機が計算しています。絹の布は、PC で420パターンの布のシミュレーションを使って学習させた小さなニューラルネットワークが動かします。こうした物理シミュレーションの更新は多くの場面で毎秒10〜16回ですが、海は毎秒9.6回、クロムの球や大理石の像は毎秒60回です。README には、炎は粗い格子で空気の流れを計算したり、髪の束同士は干渉しなかったりと、計算量を減らすための簡略化も明記されています。\n\n2種類のエミュレーターで、人物の位置、ワインの液面、髪の各点などを PC 側の計算結果と照合し、一致したと報告されています。公開当初はエミュレーターでの確認だけでしたが、その後 @Pcb_du_der が[実機でも動いたと報告](https://x.com/Pcb_du_der/status/2137426545551761568)し、README にも記載されました。なお、GitHub ではプロジェクト全体のライセンスは確認できませんでした。\n\nAI に実装と照合用のプログラムを一緒に作らせ、計算の正しさは自動で確かめ、人は見た目や目的に合っているかを判断するという分担は、一般的な開発にも応用できます（私の見方です）。ただ、両方を同じ AI が作ると共通の誤解が入り込む可能性があるため、照合の基準は人が確認するのが安全です。",
+    "followUps": []
+  },
+  {
     "id": "2137862371767144553",
     "cardId": "r38_1002",
     "datetime": "2026-12-29T19:52:00+09:00",
