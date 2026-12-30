@@ -1,5 +1,294 @@
 [
   {
+    "id": "2138229611620348295",
+    "cardId": "r38_1023",
+    "datetime": "2026-12-30T20:49:00+09:00",
+    "postedAt": "2026-12-30T20:04:00+09:00",
+    "source": "timeline",
+    "title": "かずなりさん（@MacopeninSUTABA）が、過去の成果物を正解データにして Claude Code の Skills を繰り返し改善する Algomatic の社内事例を紹介しています。",
+    "summary": "かずなりさん（タイムライン）。過去の顧客の要望とデザイナーの試作品を正解データにして、生成された試作品と作業ログを評価し、Skills とルールを改善しています。",
+    "tweetId": "2138229611620348295",
+    "tweetIds": [
+      "2138229611620348295"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/MacopeninSUTABA/status/2138229611620348295",
+    "author": {
+      "handle": "MacopeninSUTABA",
+      "name": "かずなり | 生成AI活用術"
+    },
+    "via": null,
+    "text": "Algomaticの『教師あり学習を用いたSkillsの最適化』。\n\n過去のFigmaモックを正解データに、Claude CodeのSkillsを実行・評価・改善する社内事例。Skillsを作った後の改善に悩む人に刺さる資料。\n\nこちら👉\n[speakerdeck.com/shuredev/jiao-…](https://speakerdeck.com/shuredev/jiao-shi-arixue-xi-woyong-itaskillsnozui-shi-hua)",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HawyMPWbkAAEirK.jpg"
+      }
+    ],
+    "deepDive": "#かずなりさん（@MacopeninSUTABA）が、過去の成果物を正解データにして Claude Code の Skills を繰り返し改善する Algomatic の社内事例を紹介しています。\nタイムラインから、かずなりさん（@MacopeninSUTABA）が、過去の成果物を正解データにして Claude Code の Skills を繰り返し改善する Algomatic の社内事例を紹介しています。[投稿](https://x.com/MacopeninSUTABA/status/2138229611620348295)は 12/30 20:04（日本時間）です。[スライド](https://speakerdeck.com/shuredev/jiao-shi-arixue-xi-woyong-itaskillsnozui-shi-hua)は、同社の AI エンジニア三上有祐さん（@yusuke_post）が 2026/5/14 の Claude Code Meetup #5 で発表したものです。\n\n背景にあるのは、AI に任せる仕事が高度になるほど、成果物の良し悪しを専門家しか判断できなくなるという問題です。そこで、専門家が過去に作った成果物を使って AI に評価させ、専門家でなくても適切なフィードバックが得られるようにしようとしています。対象になったのは、デザイナーが顧客の要望を理解して、既存の製品に新機能を追加した試作品を作る作業です。\n\n1. 過去の顧客の要望と、その要望をもとに社内のデザイナーが作った Figma の試作品を1対1で組み合わせ、テストデータを作ります。\n2. 要望と既存製品の実装を、Skills（AI に作業手順を教えるファイル）とルールに従って Claude Code に渡して、試作品を作らせます。\n3. 評価役が、生成された試作品と作業ログを正解の試作品と比較し、評価基準に沿って誤りを指摘します。最初は人による手作業のフィードバックも加えていました。\n4. その指摘を Skills とルールに反映させて改善します。\n\nこの方法で、次のような問題が見つかりました。\n\n- **要望の裏にある意図を読み取れていなかった**：書かれた内容をそのまま実装せず、その背景にある意図を理解するよう指示を加えました。\n- **頼まれていない項目や機能を勝手に追加していた**：「ユーザーの要望の中で、応えなくていいところには応えない」という、余計な実装を抑える指示を加えました。\n- **既存のデザインシステムを使っていなかった**：Figma 上のデザインシステムを積極的に使うよう指示を加えました。\n\nうまくいった事例では、改善前には不要な機能が実装され、絵文字が多用され、余白の多いレイアウトになっていました。改善後は絵文字の使い方とレイアウト中の情報量が適切になり、デザインの共通部品も使われるようになりました。\n\n三上さんによると、まだ多くの課題が残っています。適切な評価基準を決めるのが難しく、生成時に AI が正解データを見てしまわないよう管理する必要もあります。テストケースが多いため、トークンの消費量と実行時間も大きくなります。さらに、改善が早く安定して進むとは限らず、かえって結果が悪くなる場合もあったそうです。\n\nなお、スライドでは Anthropic 自身も [skill-creator](https://claude.com/blog/improving-skill-creator-test-measure-and-refine-agent-skills) でテストケースを作成して Skills を評価していることに触れています。モデルが賢くなるにつれて、具体的な作業方法よりも、何をなぜ作るのか、どのような基準で評価するのかを定めることが重要になるのではないか、と三上さんは述べています。",
+    "followUps": []
+  },
+  {
+    "id": "2138215295911395425",
+    "cardId": "r38_1022",
+    "datetime": "2026-12-30T19:51:00+09:00",
+    "postedAt": "2026-12-30T19:07:07+09:00",
+    "source": "timeline",
+    "title": "catatsuy さん（@catatsuy）が、nginx で TLS 証明書の圧縮を試したときに遭遇した2つのビルドの問題を Zenn の記事にまとめています。",
+    "summary": "健康さん（タイムライン）。OpenSSL と zlib のビルド順序と、インストールのたびに OpenSSL 全体が再ビルドされる問題について説明しています。",
+    "tweetId": "2138215295911395425",
+    "tweetIds": [
+      "2138215295911395425"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/catatsuy/status/2138215295911395425",
+    "author": {
+      "handle": "catatsuy",
+      "name": "健康"
+    },
+    "via": null,
+    "text": "Zennにまとめました。本家にissueとPRを作っているので対応されるといいなー\nnginxでTLS証明書圧縮を試したら踏んだ2つの問題とnginx-buildの回避策｜catatsuy [zenn.dev/catatsuy/artic…](https://zenn.dev/catatsuy/articles/82d7787f109645) #zenn",
+    "images": [],
+    "deepDive": "#catatsuy さん（@catatsuy）が、nginx で TLS 証明書の圧縮を試したときに遭遇した2つのビルドの問題を Zenn の記事にまとめています。\nタイムラインから、catatsuy さん（@catatsuy）が、nginx で TLS 証明書の圧縮を試したときに遭遇した2つのビルドの問題を [Zenn の記事](https://zenn.dev/catatsuy/articles/82d7787f109645)にまとめています。[投稿](https://x.com/catatsuy/status/2138215295911395425)は 12/30 19:07（日本時間）です。耐量子暗号を調べる中で、HTTPS の接続開始時にサーバーが送る証明書を圧縮する規格 RFC 8879 を試したそうです。\n\nnginx 1.31.11、OpenSSL 4.1.1、圧縮ライブラリの zlib 1.4 を組み合わせ、ライブラリを実行ファイルに組み込む静的リンクでビルドしようとしました。証明書の圧縮は OpenSSL が担当しますが、OpenSSL では zlib が標準で無効になっています。そこで 'enable-zlib' を指定し、nginx がビルドする zlib を OpenSSL からも使うようにしました。\n\n- **OpenSSL と zlib のビルド順序が保証されていなかった**：並列に実行する 'make -j 4' では成功するのに、1つずつ実行する 'make -j 1' では zlib が見つからず失敗しました。nginx が生成する Makefile に、OpenSSL より先に zlib をビルドするという依存関係が書かれていなかったためです。並列ビルドで成功していたのは、たまたま zlib のビルドが間に合っていたからでした。catatsuy さんは、この依存関係を追加する[修正案](https://github.com/nginx/nginx/pull/2223)を nginx に出しています。\n- **インストールのたびに OpenSSL 全体が再ビルドされていた**：OpenSSL 4.1 から、内容が変わっていないヘッダーファイルは再インストールされなくなりました。そのため、再設定したビルドディレクトリを再利用すると、'ssl.h' が Makefile より古いままになり、make が毎回 OpenSSL を作り直していました。検証環境では1回に約500秒かかり、証明書の圧縮を有効にしていなくても発生しました。nginx から派生した freenginx では修正済みで、nginx 本家には[問題として報告](https://github.com/nginx/nginx/issues/2222)しています。\n\n本家に修正が入るまでの回避策として、nginx のビルドツール 'nginx-build' の '-patch' オプションで、zlib への依存関係を追加し、ビルド前に古い 'ssl.h' を削除するパッチを当てています。これで 'make -j 1' でもビルドできるようになり、続く2回の 'make install' はそれぞれ0.250秒と0.149秒で終わりました。現時点では、nginx への修正案と問題の報告はどちらも未対応です。\n\n記事では、実際のサイトで証明書チェーンが3,440バイトから2,370バイトに減り、約31%小さくなったことも確認しています。その後の[別の投稿](https://x.com/catatsuy/status/2138222222343114814)ならぬ、[圧縮効果についての投稿](https://x.com/catatsuy/status/2138219088820461840)では、証明書には乱数も多く含まれるため圧縮はあまり効かないと思っていたのに、予想以上によく圧縮されたと書いています。不思議に思って調べたところ、不要な証明書を結合していて、同じ証明書が重複していることが分かったそうです。\n\nすみません、最後の段落に書きかけの文章が残っていました。証明書の重複について書かれているのは、[catatsuy さんのこちらの投稿](https://x.com/catatsuy/status/2138219088820461840)です。",
+    "followUps": []
+  },
+  {
+    "id": "2138198427099857060",
+    "cardId": "r38_1021",
+    "datetime": "2026-12-30T18:49:00+09:00",
+    "postedAt": "2026-12-30T18:00:05+09:00",
+    "source": "timeline",
+    "title": "Taishi さん（@taishiyade）が、AI に指示してアプリやサイトを作る際に、デザインの参考になるギャラリーサイトを6つ紹介しています。",
+    "summary": "Taishi さん（タイムライン）。Inspora、Refero Styles、Lapa Ninja、SaaS Landing Page、Navbar Gallery、One Page Love を紹介しています。",
+    "tweetId": "2138198427099857060",
+    "tweetIds": [
+      "2138198427099857060"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/taishiyade/status/2138198427099857060",
+    "author": {
+      "handle": "taishiyade",
+      "name": "Taishi | AI Language Learning App 🧞‍♂️"
+    },
+    "via": null,
+    "text": "Vibe Codingのデザインの参考になるギャラリーサイトまとめ\n\n① Inspora\nWeb、ロゴ、アプリなどのデザインを集めた参考アーカイブ\n[inspora.design](https://www.inspora.design)\n\n② Refero Styles\n実在サイトのデザインをAIが読めるDESIGN.md付きで見られる\n2,000以上のスタイルから、CursorやClaude Codeに渡す方向性を探せる\n[styles.refero.design](https://styles.refero.design)\n\n③ Lapa Ninja\nLPのデザイン例が7,500以上\nページ全体のスクショや動画でも確認できる\n[lapa.ninja](https://www.lapa.ninja)\n\n④ SaaS Landing Page\nSaaSのLP事例が870件\n料金ページや機能ページだけを絞って見られる\n[saaslandingpage.com](https://saaslandingpage.com)\n\n⑤ Navbar Gallery\n実際のサイトのナビバーを集めたデザイン集\nメガメニューやドロップダウンなど種類別に見られる\n[navbar.gallery](https://www.navbar.gallery)\n\n⑥ One Page Love\n1ページで完結するサイトのデザインとテンプレート集\n料金やFAQなどセクションごとの参考もある\n[onepagelove.com](https://onepagelove.com)",
+    "images": [
+      {
+        "type": "video_preview",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2135891083288825856/img/ZGFlHSoXxEQtT3Qc.jpg"
+      }
+    ],
+    "deepDive": "#Taishi さん（@taishiyade）が、AI に指示してアプリやサイトを作る際に、デザインの参考になるギャラリーサイトを6つ紹介しています。\nタイムラインから、Taishi さん（@taishiyade）が、AI に指示してアプリやサイトを作る際に、デザインの参考になるギャラリーサイトを6つ紹介しています。[投稿](https://x.com/taishiyade/status/2138198427099857060)は 12/30 18:00（日本時間）です。\n\n- [Inspora](https://www.inspora.design)、Web、ブランディング、ロゴ、イラスト、3D、動画などのデザインを集めたアーカイブです。\n- [Refero Styles](https://styles.refero.design)、実在するサイトをもとにした2,000以上のデザインを掲載しています。配色、フォント、余白、UI 部品を確認でき、Cursor や Claude Code などに渡せる 'DESIGN.md' も用意されています。\n- [Lapa Ninja](https://www.lapa.ninja)、製品紹介ページなどの Web サイトを7,500以上掲載しています。業種、デザインのスタイル、色、ページ内のセクションの種類などから探せます。\n- [SaaS Landing Page](https://saaslandingpage.com)、SaaS 企業やスタートアップの紹介ページを870件掲載しています。料金、機能、よくある質問など、ページの種類ごとに絞り込めます。\n- [Navbar Gallery](https://www.navbar.gallery)、実際のサイトのナビゲーションバーを537件掲載しています。パソコンとモバイルの両方を収録し、大きなメニューを展開するメガメニューやドロップダウンなど、種類別に見られます。\n- [One Page Love](https://onepagelove.com)、1ページで完結するサイトの事例とテンプレートを集めています。料金表やよくある質問などのセクション単位で探せます。\n\n[Refero Styles の DESIGN.md](https://styles.refero.design/ai-agents/design-md-examples)には、単に色の一覧を載せるのではなく、背景、文字、選択中の項目など、色ごとの用途が書かれています。見出しと本文で使うフォントの違いや、本文の幅なども記録されています。Refero が独自に作成したもので、各ブランドの公式デザインガイドではないと注記されています。\n\nまた、[Lapa Ninja](https://www.lapa.ninja/mcp/) と [One Page Love](https://onepagelove.com/mcp) は、AI エージェントを外部サービスにつなぐ MCP にも対応しています。Lapa Ninja の MCP では、エージェント自身がサイトを検索し、実際のスクリーンショットを確認したり、各セクションの文章、サイズ、色を読み取ったりできます。",
+    "followUps": []
+  },
+  {
+    "id": "2138126378239475729",
+    "cardId": "r38_1020",
+    "datetime": "2026-12-30T18:49:00+09:00",
+    "postedAt": "2026-12-30T13:13:47+09:00",
+    "source": "timeline",
+    "title": "ところてんさん（@tokoroten）が、NVIDIA の GPU で C 言語のコンパイルを行う実験的なコンパイラ「gpucc」の記事を紹介しています。",
+    "summary": "ところてんさん（タイムライン）。gpucc は CUDA で書かれた MIT ライセンスのコンパイラで、コンパイルの多くの処理を GPU で実行します。",
+    "tweetId": "2138126378239475729",
+    "tweetIds": [
+      "2138126378239475729"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/tokoroten/status/2138126378239475729",
+    "author": {
+      "handle": "tokoroten",
+      "name": "ところてん"
+    },
+    "via": null,
+    "text": "GPUを低速な超並列コンピュータとして取り扱ってぶん回すという記事\n1コアあたり1/50の性能だが、コアは600個みたいな環境を使うと、いろいろと爆速になる\n\n面白いので、Claudeで手元のプログラムをGPU移植するのを指示してみたが、似たような結果で笑ってる\n\n[wccftech.com/nvidias-rtx-30…](https://wccftech.com/nvidias-rtx-3090-compiles-1-46-million-lines-of-linux-kernel-code-in-just-0-57-seconds-nearly-49x-faster-than-amds-epyc-cpu/)",
+    "images": [],
+    "deepDive": "#ところてんさん（@tokoroten）が、NVIDIA の GPU で C 言語のコンパイルを行う実験的なコンパイラ「gpucc」の記事を紹介しています。\nタイムラインから、ところてんさん（@tokoroten）が、NVIDIA の GPU で C 言語のコンパイルを行う実験的なコンパイラ「gpucc」の記事を紹介しています。[投稿](https://x.com/tokoroten/status/2138126378239475729)は 12/30 13:13（日本時間）で、koduki さんのリポストで流れてきました。ところてんさんは、1コアあたりの処理は遅くても膨大な数のコアを持つコンピューターとして GPU を使うと、さまざまな処理が大幅に速くなると述べています。手元のプログラムも Claude に指示して GPU 向けに移植したところ、同じような結果になったそうです。\n\n[gpucc](https://github.com/kklemon/gpucc) は CUDA で書かれた MIT ライセンスのコンパイラで、x86_64 の Linux と NVIDIA の GPU が必要です。プリプロセッサによる処理、ソースコードを単語に分ける字句解析、構文解析、最適化、レジスタ割り当てから、x86-64 の機械語を含むオブジェクトファイルの出力までを GPU で実行します。CPU はソースコードを GPU に送り、結果をディスクに書き出すほか、実行ファイルにまとめるリンク処理などを担当します。\n\n大幅に並列化するために、ソースコードを細かく分けて同時に字句解析したり、波括弧の対応関係を先に計算して関数の中身を読み飛ばしたりしています。Linux カーネルのヘッダーファイルなど、多くのファイルで共通して使われる部分は一度だけ解析して GPU 上で再利用します。関数ごとに別々の GPU コアへ処理を割り当て、SQLite にあるような巨大な関数では、'switch' 文の分岐ごとに分けて処理します。\n\n作者が公開した[ベンチマーク](https://github.com/kklemon/gpucc/blob/HEAD/docs/benchmarks.md)では、RTX 3090 で動かした gpucc と、31個ほどの仮想 CPU を割り当てた AMD EPYC 7H12 で動かした GCC を比較しています。\n\n| 対象 | gpucc | GCC | 倍率 |\n| --- | --- | --- | --- |\n| SQLite 3.47 | 0.063秒 | 3.84秒（'-O0'） | 約61倍 |\n| FFmpeg 7.1 | 0.215秒 | 7.49秒（'-O0'） | 約35倍 |\n| Linux 6.12.6（複数 CPU 対応） | 0.567秒 | 27.60秒（'-O2'） | 約49倍 |\n\nLinux カーネルは1,648ファイル、約146万行で、コンパイルしたカーネルは仮想環境の QEMU で起動しています。この時間は、GPU の初期化を省くために常駐プロセスを起動した状態で測ったものです。常駐プロセスを使わない初回のコンパイルでは、同じカーネルに1.10秒かかります。\n\nただし、gpucc はまだ開発初期の試作版で、対応していない言語機能もあり、本番のビルドには使わないよう作者が注意しています。コンパイルの速さを優先しているため、生成されたプログラムは計算の多いループでは GCC の '-O2' で作ったものより約2〜7倍遅くなります。また、複雑なインラインアセンブリを含むカーネルの関数（約8%）は、CPU 側で機械語に変換されます。",
+    "followUps": []
+  },
+  {
+    "id": "2138184689110405281",
+    "cardId": "r38_1018",
+    "datetime": "2026-12-30T17:55:00+09:00",
+    "postedAt": "2026-12-30T17:05:30+09:00",
+    "source": "timeline",
+    "title": "Alibaba の Qwen チームが、背景が透明な画像を直接生成できる画像生成・編集モデル「Qwen-Image-3.5」を発表しています。",
+    "summary": "Qwen（タイムライン）。文章からの画像生成、既存の画像をもとにした生成、対話をしながら繰り返し行う編集に対応しています。",
+    "tweetId": "2138184689110405281",
+    "tweetIds": [
+      "2138184689110405281"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/Alibaba_Qwen/status/2138184689110405281",
+    "author": {
+      "handle": "Alibaba_Qwen",
+      "name": "Qwen"
+    },
+    "via": null,
+    "text": "🎨 Today we are releasing Qwen-Image-3.5, a new image generation and editing model!\n\nIt supports text-to-image, image-to-image, and multi-turn editing, with a significant leap in visual intelligence, bringing deeper understanding, stronger reasoning, and more precise execution.\n\nMain upgrades:\n- Stable through 100+ edit rounds: pixel-level consistency holds even after a hundred rounds of changes.\n- Up to 10 reference images: fuse people, objects, scenes, and styles into one image, and edit exactly what you point to.\n- Native RGBA transparency: outputs four-channel transparent images directly, ready to drop into posters and game engines.\n- Multilingual and world-aware: renders dozens of languages natively for cross-market localization, with stronger world knowledge and reasoning.\n\nPrice:\n- Input: $0.008 / image (both 1K and 2K)\n- Output: $0.012 / image (1K), $0.024 / image (2K)\n\nLearn more about Qwen-Image-3.5 and try it out! 👀\n- Blog:\n[qwen.ai/blog?id=qwen-i…](https://qwen.ai/blog?id=qwen-image-3.5)\n- QwenCloud:\n[qwencloud.com/models/qwen-im…](http://www.qwencloud.com/models/qwen-image-3.5)",
+    "images": [
+      {
+        "type": "video_preview",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2138183185632759808/img/N56aqS4-DWhZj_fD.jpg"
+      }
+    ],
+    "deepDive": "#Alibaba の Qwen チームが、背景が透明な画像を直接生成できる画像生成・編集モデル「Qwen-Image-3.5」を発表しています。\nタイムラインから、Alibaba の Qwen チームが、背景が透明な画像を直接生成できる画像生成・編集モデル「Qwen-Image-3.5」を発表しています。[公式の投稿](https://x.com/Alibaba_Qwen/status/2138184689110405281)は 12/30 17:05（日本時間）で、kun432 さんのリポストで流れてきました。文章から画像を作ること、既存の画像をもとに新しい画像を作ること、対話をしながら何度も編集することに対応しています。\n\n- **繰り返し編集しても画像が崩れにくい**：Qwen によると、100回以上編集を重ねても、変更していない部分がピクセル単位で維持されます。\n- **参照画像を最大10枚使える**：人物、物、背景、画風をそれぞれ別の画像から取り込んで、1枚に合成できます。[QwenCloud のモデルページ](https://www.qwencloud.com/models/qwen-image-3.5)によると、範囲の選択、マスク、ブラシでの指定によって、編集する場所を指示できます。\n- **背景が透明な画像を出力できる**：透明度を表すアルファチャンネルを含む画像を直接生成するため、商品画像、ロゴ、アイコン、ゲーム用のキャラクター画像などを作る際に、後から背景を切り抜く必要がありません。\n- **多言語の文字を描ける**：数十の言語の文字を画像内に描画できます。また、新しいエージェント型の仕組みを採用し、知識や現実世界についての理解を強化したと説明されています。\n\n料金は、入力画像1枚につき解像度にかかわらず0.008ドル、出力画像1枚につき1Kが0.012ドル、2Kが0.024ドルです。[前の Qwen-Image-3.0](https://www.qwencloud.com/models/qwen-image-3.0)と比べると、1Kの出力料金は0.03ドルから0.012ドルに下がりましたが、入力料金は0.003ドルから0.008ドルに上がりました。そのため、参照画像1枚から1Kの画像を1枚作ると合計0.02ドルで、3.0の0.033ドルより安くなります。一方、参照画像を10枚使って2Kの画像を1枚作ると0.104ドルになり、そのうち0.08ドルが入力画像の料金です。API の利用上限は、入力する画像の内容などを含めて別に定められており、1分間に60リクエスト、同時に10件まで実行できます。\n\nこのモデルは QwenCloud から利用できます。以前の Qwen-Image-2.1 は Hugging Face でモデルの重みが公開されていますが、今回の公式発表には重みを公開するという記載がなく、現時点で Qwen 公式の Hugging Face にも掲載されていません。\n\nAI モデルを比較する [Arena の発表](https://x.com/arena/status/2138185083374764109)では、画像編集のランキングで1,481点を獲得し、モデル別で同率3位でした。開発元別に見ると、Alibaba はこの結果によって2位になっています。31…ではなく、同ランキングで26位の Qwen-Image-2.1 と比べて118点上昇しました。分野別では、アニメ・カートゥーン・ファンタジーが2位、文字の描画と人物の肖像が3位です。また、複数の画像を使う編集では[4位](https://x.com/arena/status/2138185097605972349)、文章から画像を生成するランキングでは[8位](https://x.com/arena/status/2138185100260975048)でした。\n\nすみません、先ほどのメッセージに不要な文字と分かりにくい説明が入っていました。Arena の画像編集ランキングで26位の Qwen-Image-2.1 から、Qwen-Image-3.5 は118点上昇しています。また、API の利用上限については、QwenCloud に1分間60リクエスト、同時10件までと記載されています。",
+    "followUps": []
+  },
+  {
+    "id": "2138183114568630505",
+    "cardId": "r38_1019",
+    "datetime": "2026-12-30T17:55:00+09:00",
+    "postedAt": "2026-12-30T16:59:14+09:00",
+    "source": "timeline",
+    "title": "所 友太さん（@tokorom）が、再現できない不具合を報告したときの Codex の対応を、受託開発者も見習ったほうがよいと投稿しています。",
+    "summary": "所 友太さん（タイムライン）。Codex は再現しないことを理由に対応を拒まず、プログラミングの能力だけでなく人としての対応力でも AI に負けていると書いています。",
+    "tweetId": "2138183114568630505",
+    "tweetIds": [
+      "2138183114568630505"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/tokorom/status/2138183114568630505",
+    "author": {
+      "handle": "tokorom",
+      "name": "所 友太 | Spinners Inc."
+    },
+    "via": null,
+    "text": "Codexに再現できない不具合を報告したときのCodexの対応も受託開発者は見習ったほうが良さそう。\n「再現しません。もっと条件を絞らないとなにもできません。」とかで終わらせたりしない。\n\nというかプログラミング能力のみならず人間力？でももう負けてるわ。",
+    "images": [],
+    "deepDive": "#所 友太さん（@tokorom）が、再現できない不具合を報告したときの Codex の対応を、受託開発者も見習ったほうがよいと投稿しています。\nタイムラインから、Spinners の iOS アプリ開発者である所 友太さん（@tokorom）が、再現できない不具合を報告したときの Codex の対応を、受託開発者も見習ったほうがよいと投稿しています。[投稿](https://x.com/tokorom/status/2138183114568630505)は 12/30 16:59（日本時間）で、ShougoMatsu さんのリポストで流れてきました。\n\n所さんによると、Codex は「再現しないので、もっと条件を絞ってもらわないと何もできない」とは言わずに対応してくれるそうです。プログラミングの能力だけでなく、人としての対応力でももう AI に負けている、と書いています。Codex が具体的にどのような調査をしたのかは、この投稿には書かれていません。",
+    "followUps": []
+  },
+  {
+    "id": "2138171961398460788",
+    "cardId": "r38_1017",
+    "datetime": "2026-12-30T16:52:00+09:00",
+    "postedAt": "2026-12-30T16:14:55+09:00",
+    "source": "timeline",
+    "title": "ISUCON2026 で優勝した川崎さん（@kawasy）が、Software Design の次号に ISUCON の記事が載りそうだと気づいて投稿しています。",
+    "summary": "Yoshinori Kawasaki さん（タイムライン）。2027年2月号には、特別企画「ISUCON優勝者に学ぶ エージェントに性能改善を任せる技術」が掲載される予定です。",
+    "tweetId": "2138171961398460788",
+    "tweetIds": [
+      "2138171961398460788"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/kawasy/status/2138171961398460788",
+    "author": {
+      "handle": "kawasy",
+      "name": "Yoshinori Kawasaki"
+    },
+    "via": null,
+    "text": "表紙に ISUCON って書いてあるのが見えるぞ…？！",
+    "images": [],
+    "deepDive": "#ISUCON2026 で優勝した川崎さん（@kawasy）が、Software Design の次号に ISUCON の記事が載りそうだと気づいて投稿しています。\nタイムラインから、ISUCON2026 で優勝した川崎さん（@kawasy）が、Software Design の次号に ISUCON の記事が載りそうだと気づいて投稿しています。[投稿](https://x.com/kawasy/status/2138171961398460788)は 12/30 16:14（日本時間）で、[Software Design 編集部の年末のあいさつ](https://x.com/gihyosd/status/2137477183027437797)を引用して「表紙に ISUCON って書いてあるのが見えるぞ…？！」と書いています。\n\n[書店サイト Fujisan の次号予告](https://www.fujisan.co.jp/product/1535/next/)によると、2027年2月号は2027年1月18日発売です。特別企画に「ISUCON優勝者に学ぶ エージェントに性能改善を任せる技術」が掲載される予定なので、川崎さんが見つけた文字もこの企画のことだと思われます（私の推測です）。執筆者や記事の詳細はまだ掲載されておらず、技術評論社のサイトでは年明けに情報が公開される予定です。\n\n同じ号のメイン特集は2つあります。「最新ゼロトラストのしくみ」は、不正の検知と遮断、データそのものを保護する方法を扱い、「いま求められるGitの知識」は、Git の内部構造の可視化と実践的な運用方法を扱います。ほかの特別企画として、「オープンウェイトLLMの社内導入・運用・活用」と「高速＆安定なモバイルE2Eテストの自動化」も予定されています。",
+    "followUps": []
+  },
+  {
+    "id": "2138168991764058211",
+    "cardId": "r38_1016",
+    "datetime": "2026-12-30T16:52:00+09:00",
+    "postedAt": "2026-12-30T16:03:07+09:00",
+    "source": "timeline",
+    "title": "ゴリラさん（@gorilla0513）が、AI エージェント向けのスキルを細かい手順で固めると、実質的に if 文になってしまうと指摘しています。",
+    "summary": "ゴリラさん（タイムライン）。最初はある程度丁寧に手順を書き、定期的にベンチマークを取って、AI に任せられる部分を削っていくのがよいと提案しています。",
+    "tweetId": "2138168991764058211",
+    "tweetIds": [
+      "2138168991764058211"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/gorilla0513/status/2138168991764058211",
+    "author": {
+      "handle": "gorilla0513",
+      "name": "ゴリラ - 時代はDGX Sparkです"
+    },
+    "via": null,
+    "text": "スキルを手順でカチカチに固めると実質if文になる問題\nモデル特性によって挙動は変わるが、基本的に普段はある程度丁寧に手順を記述して使っていき、任せられる部分がどこなのかを定期的にベンチマークとって削っていくのがいいんじゃないかなと思う\nこれも含めて自己改善ループに組んでやればよさそう",
+    "images": [],
+    "deepDive": "#ゴリラさん（@gorilla0513）が、AI エージェント向けのスキルを細かい手順で固めると、実質的に if 文になってしまうと指摘しています。\nタイムラインから、CLI ツールや Vim プラグインを開発しているゴリラさん（@gorilla0513）が、AI エージェント向けのスキルを細かい手順で固めると、実質的に if 文になってしまうと指摘しています。[投稿](https://x.com/gorilla0513/status/2138168991764058211)は 12/30 16:03（日本時間）です。モデルによって挙動は違うものの、最初はある程度丁寧に手順を書いて使い、定期的にベンチマークを取って、AI に任せられると判断できた部分を削っていくのがよいと提案しています。この見直し自体も、AI が自分の作業を改善し続ける仕組みに組み込めそうだと書いています。\n\n[Anthropic のスキル作成ガイド](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices)も、作業の内容によって指示の細かさを変えるよう勧めています。状況によって最適な方法が変わるコードレビューでは大まかな方針だけを示し、決まった順序で実行しなければならないデータベース移行では、バックアップと検証を行う特定のスクリプトをそのまま実行させる例を挙げています。同じガイドでは、使う予定のすべてのモデルでスキルを試すことも勧めています。Opus でうまく動くスキルでも Haiku には説明が足りないことがあり、逆に Opus には過剰な説明になりがちだからです。\n\nまた、[Anthropic のコンテキスト設計に関する記事](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)では、複雑な条件分岐をプロンプトに直接書き込むと、想定外の状況に対応しにくくなり、保守もしにくくなると説明されています。一方で、抽象的すぎる指示も望ましくないとして、具体的な判断の指針になる程度の説明が適切だとしています。なお、Anthropic の[スキル作成ガイド](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices)は、評価用のテストを先に作るよう提案しています。まずスキルなしで Claude が失敗する部分を確認し、その部分を試す3つのテストを作ってから、最小限の指示を書いてスキルなしの場合と比較する、という順序です。",
+    "followUps": []
+  },
+  {
+    "id": "2138164101830660494",
+    "cardId": "r38_1014",
+    "datetime": "2026-12-30T16:00:00+09:00",
+    "postedAt": "2026-12-30T15:43:41+09:00",
+    "source": "timeline",
+    "title": "GOROman さん（@GOROman）が、Humane Ai Pin を復活させるとして、電子部品を取り付けた基板の発注をすべて Meta の AI エージェント Muse に任せたと投稿しています。",
+    "summary": "GOROman さん（タイムライン）。Muse は JLCPCB への注文について、支払いまで終わって生産に入ったと報告しています。",
+    "tweetId": "2138164101830660494",
+    "tweetIds": [
+      "2138164101830660494"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/GOROman/status/2138164101830660494",
+    "author": {
+      "handle": "GOROman",
+      "name": "NULL=RUN"
+    },
+    "via": null,
+    "text": "というわけでJLCPCBでPCBA発注(全部Museが\n\nHumane Ai Pin復活させる",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaxI6quawAASWdk.jpg"
+      }
+    ],
+    "deepDive": "#GOROman さん（@GOROman）が、Humane Ai Pin を復活させるとして、電子部品を取り付けた基板の発注をすべて Meta の AI エージェント Muse に任せたと投稿しています。\nタイムラインから、GOROman さん（@GOROman）が、Humane Ai Pin を復活させるとして、電子部品を取り付けた基板の発注をすべて Meta の AI エージェント Muse に任せたと投稿しています。[投稿](https://x.com/GOROman/status/2138164101830660494)は 12/30 15:43（日本時間）です。\n\n添付された画像では、Muse が基板製造サービス JLCPCB への注文について、支払いまで終わって生産に入ったと報告しています。注文は基板5枚と、そのうち2枚への部品の取り付けです。アカウントに保存されていた PayPal で割引やクーポンを適用して15.40ドルを支払い、新しいカード情報の入力はなかったと書かれています。基板自体の設計まで Muse が行ったのか、支払いの前に GOROman さんが承認したのかは、この投稿からは分かりません。\n\nHumane Ai Pin は、スマートフォンの代わりとして2024年に発売された、衣服に取り付けて使う AI 端末です。[TechCrunch の報道](https://techcrunch.com/2025/02/18/humanes-ai-pin-is-dead-as-hp-buys-startups-assets-for-116m/)によると、2025年2月に HP が Humane の資産の大半を1億1,600万ドルで買収し、2025年3月1日5:00（日本時間）にサーバーへの接続が終了しました。これにより通話や AI とのやり取りができなくなっています。GOROman さんは直前に、Humane の元社員が開発当時を振り返った投稿をリポストしていました。どのように復活させるつもりなのかは、まだ説明されていません。",
+    "followUps": []
+  },
+  {
+    "id": "2138162090422780170",
+    "cardId": "r38_1015",
+    "datetime": "2026-12-30T16:00:00+09:00",
+    "postedAt": "2026-12-30T15:35:42+09:00",
+    "source": "timeline",
+    "title": "Sakana AI が2027年に向けて、次世代の AI モデルを低コストで作り続ける「基盤モデル工場」と、複数のモデルを組み合わせる方針を示しています。",
+    "summary": "Sakana AI（タイムライン）。CEO の David Ha さんは、2027年に製造業、重要インフラ、サイバーセキュリティへの展開を本格化させるとしています。",
+    "tweetId": "2138162090422780170",
+    "tweetIds": [
+      "2138162090422780170"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/SakanaAILabs/status/2138162090422780170",
+    "author": {
+      "handle": "SakanaAILabs",
+      "name": "Sakana AI"
+    },
+    "via": null,
+    "text": "「基盤モデルは人類史上もっとも早く価値が目減りする資産」\n\n日本経済新聞の連載「Leader's Voice 展望2027」に弊社CEO David Ha（@hardmaru）のインタビューが掲載されました🐟\n\n「基盤モデル工場」や2027年の製造業・サイバー領域への展開を語っています。\n[nikkei.com/article/DGXZQO…](https://www.nikkei.com/article/DGXZQOUC106IH0Q6A211C2000000/)\n\nインタビュー でお話しした、2027年に向けた主なビジョンは以下の通りです。\n\n・モデル単体ではなく「基盤モデル工場」をつくる：新しいモデルも数カ月で古くなり得るからこそ、1回の巨大投資に頼るのではなく、AI自身の力も活用して開発プロセスそのものを効率化し、低コストで継続的に次世代モデルを生み出せる体制（現在開発中の国産事前学習モデル「Sawara」など）を構築します。\n\n・孤立しないAI主権とマルチモデル編成：すべてを国内だけで抱え込むのではなく、国内外の優れたモデルを「Sakana Fugu」のようにチームとして適材適所で編成することで、海外モデルへの過度な依存リスクを抑えつつ、高い性能とコスト効率を両立します。\n\n・金融から「ものづくり」とサイバーセキュリティへ：これまで金融機関との取り組みで培った信頼を土台に、2027年は日立製作所との提携をはじめ、日本が世界に誇る製造業や重要インフラの生産性向上、そしてサイバーセキュリティ分野での事業展開を本格化させます。\n\n高い志を持って日本から世界水準の技術と事業を生み出し、国内外の人材や資本を惹きつけることで、日本のスタートアップ・エコシステム全体にも貢献してまいります。2026年も多くのご支援をいただき、ありがとうございました🐟",
+    "images": [],
+    "deepDive": "#Sakana AI が2027年に向けて、次世代の AI モデルを低コストで作り続ける「基盤モデル工場」と、複数のモデルを組み合わせる方針を示しています。\nタイムラインから、Sakana AI が2027年に向けて、次世代の AI モデルを低コストで作り続ける「基盤モデル工場」と、複数のモデルを組み合わせる方針を示しています。[公式アカウントの投稿](https://x.com/SakanaAILabs/status/2138162090422780170)は 12/30 15:35（日本時間）です。CEO の David Ha さんの[日経新聞のインタビュー](https://www.nikkei.com/article/DGXZQOUC106IH0Q6A211C2000000/)を紹介したもので、記事は会員限定のため、以下は Sakana AI の投稿で説明されている内容です。\n\nHa さんは、基盤モデルを「人類史上もっとも早く価値が目減りする資産」と捉えています。新しいモデルも数か月で古くなることがあるため、一度の巨額投資に頼るのではなく、AI 自身も開発に使って効率化を進め、次のモデルを安く継続的に作れる体制を目指しています。その一例が、現在開発中の国産の事前学習モデル「Sawara」です。\n\nまた、すべてを国内で作ろうとはせず、国内外の優れたモデルを用途に応じて組み合わせるとしています。その例が [Sakana Fugu](https://sakana.ai/fugu-release/) で、Fugu 自体が複数の AI モデルに作業を振り分けるよう訓練された言語モデルです。利用者は1つの API から使えて、どれかの提供元のモデルが使えなくなっても、別のモデルに切り替えられます。輸出規制などによって特定の企業の AI が突然使えなくなるリスクを減らす狙いもあります。\n\n2027年は、金融機関との取り組みで築いた信頼をもとに、製造業、重要インフラ、サイバーセキュリティへの展開を本格化させます。[12月11日に発表された日立製作所との提携](https://prtimes.jp/main/html/rd/p/000000665.000067590.html)では、工場や設備の制御システムについて、AI が脆弱性を見つけ、設備への影響を分析し、修正コードを作って検証する仕組みを共同開発する予定です。実際に修正を適用するかどうかは、専門家が最終的に判断します。同じ発表によると、Sawara は Sakana AI が事前学習から自社で手がけており、2027年春に小規模なモデルを公開する予定です。",
+    "followUps": []
+  },
+  {
+    "id": "2138138848630911276",
+    "cardId": "r38_1013",
+    "datetime": "2026-12-30T14:50:00+09:00",
+    "postedAt": "2026-12-30T14:03:20+09:00",
+    "source": "timeline",
+    "title": "かずなりさん（@MacopeninSUTABA）が、メルカリで AI エージェントを安全に使うための仕組みを紹介したスライドを「有益」と共有しています。",
+    "summary": "かずなりさん（タイムライン）。メルカリは全端末への設定配布や MCP Gateway など、危険な操作を技術的に防ぐ仕組みに取り組んでいます。",
+    "tweetId": "2138138848630911276",
+    "tweetIds": [
+      "2138138848630911276"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/MacopeninSUTABA/status/2138138848630911276",
+    "author": {
+      "handle": "MacopeninSUTABA",
+      "name": "かずなり | 生成AI活用術"
+    },
+    "via": null,
+    "text": "メルカリの『全社エージェント活用を加速するAIセキュリティ&ガバナンス実践』が有益。\n\nClaude Enterpriseのガードレール、MCP Gateway、Shadow AIの可視化という3つの取り組みを紹介。\n\nこちら👉\n[speakerdeck.com/hi120ki/mercar…](https://speakerdeck.com/hi120ki/mercari-ai-security-conference-2026)",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Hawx8zBacAAjVmr.jpg"
+      }
+    ],
+    "deepDive": "#かずなりさん（@MacopeninSUTABA）が、メルカリで AI エージェントを安全に使うための仕組みを紹介したスライドを「有益」と共有しています。\nタイムラインから、かずなりさん（@MacopeninSUTABA）が、メルカリで AI エージェントを安全に使うための仕組みを紹介したスライドを「有益」と共有しています。[投稿](https://x.com/MacopeninSUTABA/status/2138138848630911276)は 12/30 14:03（日本時間）です。[全34枚のスライド](https://speakerdeck.com/hi120ki/mercari-ai-security-conference-2026)は、メルカリ AI Security Team の Hiroki Akamatsu さん（[@hi120ki](https://x.com/hi120ki)）が 2026年10月27日の AI×Security Conference 2026 で発表したものです。\n\nメルカリには3段階の AI 利用ルールがありますが、ルールやガイドラインだけでは十分な効果がないため、危険な操作を技術的に防ぐ仕組みへの投資が重要だとしています。\n\n- **Claude Enterprise の設定を全端末に配布する**：会社の端末管理システムを通じて、管理者権限での実行、強制削除、秘密鍵や '.env' の読み取りを禁止しています。確認を省略して実行するモードも無効にし、エージェントを制限された環境（サンドボックス）で動かしています。全社員共通の 'CLAUDE.md' も配布し、部署ごとに使えるコネクタを制限しています。エージェントの行動を監視して不審な操作を見つけたら、通常の業務に必要かを判断し、不要なら禁止設定や 'CLAUDE.md' に反映します。この反映作業はスキルで半自動化されています。導入初期には、Claude Code がデバッグのために Chrome のプロファイルを開き、Cookie やログイン中のセッション情報にアクセスできる状態になったことを検知したため、該当フォルダの読み取りを禁止しました。\n- **MCP の接続を1か所に集めて管理する**：Cursor、VS Code、Claude Code、社内エージェントが外部サービスに接続するときは、すべて MCP Gateway を通します。Okta で本人を確認し、リクエストごとにアクセスを許可するかを判断し、認証情報を暗号化して一元管理しています。誰がどのエージェントで何をしたかも記録されます。利用者は一度登録すればどのツールからも使えるようになりました。今後は、削除など取り消せない操作の前に人が確認する機能や、危険なツールの実行をすぐ止める機能を追加する予定です。\n- **会社が把握していない AI の利用を見つける**：各端末から AI ツールと MCP の設定を集めて許可リストと照合し、許可されていないものを使っている人には通知して是正を促します。会社の端末では個人契約の AI を使えないようにもしています。以前は Google Drive の MCP に個人の Gmail アカウントも接続できていましたが、接続に使う OAuth クライアントを社内で発行するものに変え、社内の Google Workspace アカウントだけに限定しました。\n\n一方で、こうした対策をしても残る課題も挙げています。OAuth で与えられる権限は読み取りや書き込みといった大まかな区分なので、エージェントに1つの資料だけを読ませたい場合でも、利用者が見られる人事情報やほかのプロジェクトの資料にまでアクセスできてしまいます。どのツールを、どの引数や対象データに限って使わせるかは、用途ごとに決めて維持する必要があります。\n\n最後に Akamatsu さんは、セキュリティチームの役割は AI の利用を止めることではなく、安全に使えるようにすることだと述べています。利用者が意識しなくても普段どおりに使うだけで安全になる状態を目指しています。関連資料として、同氏の[エージェント基盤のセキュリティチェックリスト](https://hi120ki.github.io/docs/ai-security/agent-platform-security-checklist)へのリンクもスライドに掲載されています。",
+    "followUps": []
+  },
+  {
     "id": "2138108312428093517",
     "cardId": "r38_1012",
     "datetime": "2026-12-30T12:48:00+09:00",

@@ -1,4 +1,100 @@
 id,datetime,source,author,url,text,summary
+2138229611620348295,2026-12-30T20:49:00+09:00,timeline,MacopeninSUTABA,https://x.com/MacopeninSUTABA/status/2138229611620348295,"Algomaticの『教師あり学習を用いたSkillsの最適化』。
+
+過去のFigmaモックを正解データに、Claude CodeのSkillsを実行・評価・改善する社内事例。Skillsを作った後の改善に悩む人に刺さる資料。
+
+こちら👉
+[speakerdeck.com/shuredev/jiao-…](https://speakerdeck.com/shuredev/jiao-shi-arixue-xi-woyong-itaskillsnozui-shi-hua)",かずなりさん（タイムライン）。過去の顧客の要望とデザイナーの試作品を正解データにして、生成された試作品と作業ログを評価し、Skills とルールを改善しています。
+2138215295911395425,2026-12-30T19:51:00+09:00,timeline,catatsuy,https://x.com/catatsuy/status/2138215295911395425,"Zennにまとめました。本家にissueとPRを作っているので対応されるといいなー
+nginxでTLS証明書圧縮を試したら踏んだ2つの問題とnginx-buildの回避策｜catatsuy [zenn.dev/catatsuy/artic…](https://zenn.dev/catatsuy/articles/82d7787f109645) #zenn",健康さん（タイムライン）。OpenSSL と zlib のビルド順序と、インストールのたびに OpenSSL 全体が再ビルドされる問題について説明しています。
+2138198427099857060,2026-12-30T18:49:00+09:00,timeline,taishiyade,https://x.com/taishiyade/status/2138198427099857060,"Vibe Codingのデザインの参考になるギャラリーサイトまとめ
+
+① Inspora
+Web、ロゴ、アプリなどのデザインを集めた参考アーカイブ
+[inspora.design](https://www.inspora.design)
+
+② Refero Styles
+実在サイトのデザインをAIが読めるDESIGN.md付きで見られる
+2,000以上のスタイルから、CursorやClaude Codeに渡す方向性を探せる
+[styles.refero.design](https://styles.refero.design)
+
+③ Lapa Ninja
+LPのデザイン例が7,500以上
+ページ全体のスクショや動画でも確認できる
+[lapa.ninja](https://www.lapa.ninja)
+
+④ SaaS Landing Page
+SaaSのLP事例が870件
+料金ページや機能ページだけを絞って見られる
+[saaslandingpage.com](https://saaslandingpage.com)
+
+⑤ Navbar Gallery
+実際のサイトのナビバーを集めたデザイン集
+メガメニューやドロップダウンなど種類別に見られる
+[navbar.gallery](https://www.navbar.gallery)
+
+⑥ One Page Love
+1ページで完結するサイトのデザインとテンプレート集
+料金やFAQなどセクションごとの参考もある
+[onepagelove.com](https://onepagelove.com)",Taishi さん（タイムライン）。Inspora、Refero Styles、Lapa Ninja、SaaS Landing Page、Navbar Gallery、One Page Love を紹介しています。
+2138126378239475729,2026-12-30T18:49:00+09:00,timeline,tokoroten,https://x.com/tokoroten/status/2138126378239475729,"GPUを低速な超並列コンピュータとして取り扱ってぶん回すという記事
+1コアあたり1/50の性能だが、コアは600個みたいな環境を使うと、いろいろと爆速になる
+
+面白いので、Claudeで手元のプログラムをGPU移植するのを指示してみたが、似たような結果で笑ってる
+
+[wccftech.com/nvidias-rtx-30…](https://wccftech.com/nvidias-rtx-3090-compiles-1-46-million-lines-of-linux-kernel-code-in-just-0-57-seconds-nearly-49x-faster-than-amds-epyc-cpu/)",ところてんさん（タイムライン）。gpucc は CUDA で書かれた MIT ライセンスのコンパイラで、コンパイルの多くの処理を GPU で実行します。
+2138184689110405281,2026-12-30T17:55:00+09:00,timeline,Alibaba_Qwen,https://x.com/Alibaba_Qwen/status/2138184689110405281,"🎨 Today we are releasing Qwen-Image-3.5, a new image generation and editing model!
+
+It supports text-to-image, image-to-image, and multi-turn editing, with a significant leap in visual intelligence, bringing deeper understanding, stronger reasoning, and more precise execution.
+
+Main upgrades:
+- Stable through 100+ edit rounds: pixel-level consistency holds even after a hundred rounds of changes.
+- Up to 10 reference images: fuse people, objects, scenes, and styles into one image, and edit exactly what you point to.
+- Native RGBA transparency: outputs four-channel transparent images directly, ready to drop into posters and game engines.
+- Multilingual and world-aware: renders dozens of languages natively for cross-market localization, with stronger world knowledge and reasoning.
+
+Price:
+- Input: $0.008 / image (both 1K and 2K)
+- Output: $0.012 / image (1K), $0.024 / image (2K)
+
+Learn more about Qwen-Image-3.5 and try it out! 👀
+- Blog:
+[qwen.ai/blog?id=qwen-i…](https://qwen.ai/blog?id=qwen-image-3.5)
+- QwenCloud:
+[qwencloud.com/models/qwen-im…](http://www.qwencloud.com/models/qwen-image-3.5)",Qwen（タイムライン）。文章からの画像生成、既存の画像をもとにした生成、対話をしながら繰り返し行う編集に対応しています。
+2138183114568630505,2026-12-30T17:55:00+09:00,timeline,tokorom,https://x.com/tokorom/status/2138183114568630505,"Codexに再現できない不具合を報告したときのCodexの対応も受託開発者は見習ったほうが良さそう。
+「再現しません。もっと条件を絞らないとなにもできません。」とかで終わらせたりしない。
+
+というかプログラミング能力のみならず人間力？でももう負けてるわ。",所 友太さん（タイムライン）。Codex は再現しないことを理由に対応を拒まず、プログラミングの能力だけでなく人としての対応力でも AI に負けていると書いています。
+2138171961398460788,2026-12-30T16:52:00+09:00,timeline,kawasy,https://x.com/kawasy/status/2138171961398460788,表紙に ISUCON って書いてあるのが見えるぞ…？！,Yoshinori Kawasaki さん（タイムライン）。2027年2月号には、特別企画「ISUCON優勝者に学ぶ エージェントに性能改善を任せる技術」が掲載される予定です。
+2138168991764058211,2026-12-30T16:52:00+09:00,timeline,gorilla0513,https://x.com/gorilla0513/status/2138168991764058211,"スキルを手順でカチカチに固めると実質if文になる問題
+モデル特性によって挙動は変わるが、基本的に普段はある程度丁寧に手順を記述して使っていき、任せられる部分がどこなのかを定期的にベンチマークとって削っていくのがいいんじゃないかなと思う
+これも含めて自己改善ループに組んでやればよさそう",ゴリラさん（タイムライン）。最初はある程度丁寧に手順を書き、定期的にベンチマークを取って、AI に任せられる部分を削っていくのがよいと提案しています。
+2138164101830660494,2026-12-30T16:00:00+09:00,timeline,GOROman,https://x.com/GOROman/status/2138164101830660494,"というわけでJLCPCBでPCBA発注(全部Museが
+
+Humane Ai Pin復活させる",GOROman さん（タイムライン）。Muse は JLCPCB への注文について、支払いまで終わって生産に入ったと報告しています。
+2138162090422780170,2026-12-30T16:00:00+09:00,timeline,SakanaAILabs,https://x.com/SakanaAILabs/status/2138162090422780170,"「基盤モデルは人類史上もっとも早く価値が目減りする資産」
+
+日本経済新聞の連載「Leader's Voice 展望2027」に弊社CEO David Ha（@hardmaru）のインタビューが掲載されました🐟
+
+「基盤モデル工場」や2027年の製造業・サイバー領域への展開を語っています。
+[nikkei.com/article/DGXZQO…](https://www.nikkei.com/article/DGXZQOUC106IH0Q6A211C2000000/)
+
+インタビュー でお話しした、2027年に向けた主なビジョンは以下の通りです。
+
+・モデル単体ではなく「基盤モデル工場」をつくる：新しいモデルも数カ月で古くなり得るからこそ、1回の巨大投資に頼るのではなく、AI自身の力も活用して開発プロセスそのものを効率化し、低コストで継続的に次世代モデルを生み出せる体制（現在開発中の国産事前学習モデル「Sawara」など）を構築します。
+
+・孤立しないAI主権とマルチモデル編成：すべてを国内だけで抱え込むのではなく、国内外の優れたモデルを「Sakana Fugu」のようにチームとして適材適所で編成することで、海外モデルへの過度な依存リスクを抑えつつ、高い性能とコスト効率を両立します。
+
+・金融から「ものづくり」とサイバーセキュリティへ：これまで金融機関との取り組みで培った信頼を土台に、2027年は日立製作所との提携をはじめ、日本が世界に誇る製造業や重要インフラの生産性向上、そしてサイバーセキュリティ分野での事業展開を本格化させます。
+
+高い志を持って日本から世界水準の技術と事業を生み出し、国内外の人材や資本を惹きつけることで、日本のスタートアップ・エコシステム全体にも貢献してまいります。2026年も多くのご支援をいただき、ありがとうございました🐟",Sakana AI（タイムライン）。CEO の David Ha さんは、2027年に製造業、重要インフラ、サイバーセキュリティへの展開を本格化させるとしています。
+2138138848630911276,2026-12-30T14:50:00+09:00,timeline,MacopeninSUTABA,https://x.com/MacopeninSUTABA/status/2138138848630911276,"メルカリの『全社エージェント活用を加速するAIセキュリティ&ガバナンス実践』が有益。
+
+Claude Enterpriseのガードレール、MCP Gateway、Shadow AIの可視化という3つの取り組みを紹介。
+
+こちら👉
+[speakerdeck.com/hi120ki/mercar…](https://speakerdeck.com/hi120ki/mercari-ai-security-conference-2026)",かずなりさん（タイムライン）。メルカリは全端末への設定配布や MCP Gateway など、危険な操作を技術的に防ぐ仕組みに取り組んでいます。
 2138108312428093517,2026-12-30T12:48:00+09:00,timeline,MacopeninSUTABA,https://x.com/MacopeninSUTABA/status/2138108312428093517,"『仕様通り動くの先へ。Claude Codeで「使える」を検証する』がかなり勉強になる。
 
 3つのサブエージェントで自律実行し、UXまで自動評価する仕組みを紹介。「動く」と「使える」を切り分ける構成が巧い。
