@@ -1,5 +1,171 @@
 [
   {
+    "id": "2138108312428093517",
+    "cardId": "r38_1012",
+    "datetime": "2026-12-30T12:48:00+09:00",
+    "postedAt": "2026-12-30T12:02:00+09:00",
+    "source": "timeline",
+    "title": "かずなりさん（@MacopeninSUTABA）が、AI で作ったアプリを利用者目線で自動評価する仕組みを紹介したスライドを「かなり勉強になる」と共有しています。",
+    "summary": "かずなりさん（タイムライン）。gota さんが、計画、実装、機能の評価、使い勝手の評価を分ける Claude Code の仕組みを紹介しています。",
+    "tweetId": "2138108312428093517",
+    "tweetIds": [
+      "2138108312428093517"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/MacopeninSUTABA/status/2138108312428093517",
+    "author": {
+      "handle": "MacopeninSUTABA",
+      "name": "かずなり | 生成AI活用術"
+    },
+    "via": null,
+    "text": "『仕様通り動くの先へ。Claude Codeで「使える」を検証する』がかなり勉強になる。\n\n3つのサブエージェントで自律実行し、UXまで自動評価する仕組みを紹介。「動く」と「使える」を切り分ける構成が巧い。\n\nこちら👉\n[speakerdeck.com/gotalab555/shi…](https://speakerdeck.com/gotalab555/shi-yang-tong-ridong-kunoxian-he-claude-codede-shi-eru-wojian-zheng-suru)",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HawPf7FaUAEJ7Hv.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HawPiBjawAEra5X.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HawPkDfa0AA_uSZ.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HawPmFzagAINRSb.jpg"
+      }
+    ],
+    "deepDive": "#かずなりさん（@MacopeninSUTABA）が、AI で作ったアプリを利用者目線で自動評価する仕組みを紹介したスライドを「かなり勉強になる」と共有しています。\nタイムラインから、かずなりさん（@MacopeninSUTABA）が、AI で作ったアプリを利用者目線で自動評価する仕組みを紹介したスライドを「かなり勉強になる」と共有しています。[投稿](https://x.com/MacopeninSUTABA/status/2138108312428093517)は 12/30 12:02（日本時間）です。[全25枚のスライド](https://speakerdeck.com/gotalab555/shi-yang-tong-ridong-kunoxian-he-claude-codede-shi-eru-wojian-zheng-suru)は、仕様駆動開発ツール [cc-sdd](https://github.com/gotalab/cc-sdd) の作者 gota さん（[@gota_bara](https://x.com/gota_bara)）が 2026年4月10日に Claude Code Meetup Japan #4 で発表したものです。\n\nClaude Code を使えば、テストが通って仕様どおりに動くアプリはかなり作れるようになりました。それでも、操作しても成功したことが表示されない、機能が多すぎて中心となる使い方が分からない、ボタンが HTML 上にはあるのに画面から見つからない、フォームは送信できるのに初めての人が使い始められない、といった問題が残っていました。\n\nそこで gota さんは、4つの役割に分けた Claude Code の仕組みを作りました。どの役割も Opus で動きます。\n\n- **計画役（Planner）**：何を作るかだけを書き、作り方は実装役に任せます。正常な操作、エラーが起きる場合、特殊な条件の検証シナリオも最初にすべて作成します。シナリオは操作手順ではなく達成すべき目的の形で書き、中心となるものと追加のものに分類しています。\n- **実装役（Builder）**：最初に lint、型チェック、開発サーバー、ログを用意し、環境に問題があればすぐ止まります。そのうえで中心となる操作の流れを最初から最後まで1本通し、動作を確認しながら機能を広げていきます。\n- **機能の評価役（Evaluator）**：Playwright MCP でブラウザを操作し、機能を4つの観点で採点します。\n- **使い勝手の評価役（UX Reviewer）**：Computer Use で画面を見て、マウスやキーボードで実際に操作し、使い勝手を3つの観点で採点します。HTML の要素を直接操作するだけでは、利用者がその要素を見つけられるか、次に何をすればよいか判断できるかが分からないためです。\n\n2つの評価役は同じシナリオをそれぞれ独立に実行し、10点満点ですべての観点が7点以上なら合格です。どれかが7点未満なら実装役に戻して作り直し、Claude Code の Stop hook と SubagentStop hook でこの繰り返しを自動化しています。gota さんが作りたいものを音声で話すと、1〜3時間で使えるプロトタイプができるそうです。すべてのサブエージェントには、共通の5原則をスキルとして読ませています。たとえば「洗練された1つの流れは、浅い10個の機能に勝つ」や、個々の部品を飾る前に部品同士をつないで動作を確かめることなどです。\n\nただ、Computer Use は画面の確認と操作を順番に繰り返すため遅く、複数のシナリオを同時に実行できません。そこで gota さんは、Claude Code のプラグイン [uxaudit](https://github.com/gotalab/uxaudit) を作りました。uxaudit は README や仕様書から評価すべき利用の流れを洗い出し、軽い検査から順に進めます。CSS と HTML の確認、Playwright によるアクセシビリティなどの確認、スクリーンショット1枚の判定、複数のスクリーンショットによる一連の操作の判定という順番です。画面の判定ではスクリーンショットだけを見て、コードも仕様も参照しません。利用者が画面を理解し、判断し、目的を達成し、失敗から立て直せるかを評価し、1つでも基準に満たなければその利用の流れ全体を不合格にします。結果は優先順位を付けた2〜3個の改善案にまとめられ、ダッシュボードで修正の前後を比較できます。\n\n現在の README では、uxaudit はまだ試験的なプラグインで、対応しているのは Claude Code のみとされています。対象はウェブアプリや Electron アプリで、全体の検査には通常30〜60分かかります。gota さんはスライドの最後で、利用者がそのアプリを使い続けるかどうかの評価は今後の課題で、実際の利用者のログが必要だとまとめています。",
+    "followUps": []
+  },
+  {
+    "id": "2138100860181979489",
+    "cardId": "r38_1010",
+    "datetime": "2026-12-30T11:47:00+09:00",
+    "postedAt": "2026-12-30T11:32:23+09:00",
+    "source": "timeline",
+    "title": "かずなりさん（@MacopeninSUTABA）が、Claude Code を日常業務の AI 秘書として育てる方法をまとめたスライドを紹介しています。",
+    "summary": "かずなりさん（タイムライン）。みのるんさんが公開した全74枚のスライドで、仕事の情報を1つのフォルダにまとめるなどの工夫を紹介しています。",
+    "tweetId": "2138100860181979489",
+    "tweetIds": [
+      "2138100860181979489"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/MacopeninSUTABA/status/2138100860181979489",
+    "author": {
+      "handle": "MacopeninSUTABA",
+      "name": "かずなり | 生成AI活用術"
+    },
+    "via": null,
+    "text": "『Claude Codeを「使うほど育つ」AI秘書にするノウハウ』は年末に読みたい。\n\nCLAUDE.md・Rules・Skills・コネクタをClaude Code自身に書かせて育てる方法を、経費精算の実例付きで解説。\n\nこちら👉\n[speakerdeck.com/minorun365/cla…](https://speakerdeck.com/minorun365/claude-code-o-tsukau-hodo-sodatsu-ai-hisho-ni-suru-nouhau)",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HawPZUJbgAA76rm.jpg"
+      }
+    ],
+    "deepDive": "#かずなりさん（@MacopeninSUTABA）が、Claude Code を日常業務の AI 秘書として育てる方法をまとめたスライドを紹介しています。\nタイムラインから、かずなりさん（@MacopeninSUTABA）が、Claude Code を日常業務の AI 秘書として育てる方法をまとめたスライドを紹介しています。[投稿](https://x.com/MacopeninSUTABA/status/2138100860181979489)は 12/30 11:32（日本時間）です。[全74枚のスライド](https://speakerdeck.com/minorun365/claude-code-o-tsukau-hodo-sodatsu-ai-hisho-ni-suru-nouhau)は、KDDIアジャイル開発センターの御田稔さん（みのるん、@minorun365）が 2026年9月17日に公開したものです。\n\nみのるんさんは、経費精算、勤怠申請、出張手配、議事録の整理、資料作成などを最初から最後まで Claude Code に任せています。仕事用 PC 1台の直近3か月で、会話は800本以上、やり取りは約3,500回あり、そのうち約4割は別の作業を並行して進めている最中のものでした。\n\n- **仕事の情報を1つのフォルダにまとめる**：機密案件を除き、すべての仕事を 'work/' に置いています。ある仕事で伝えた好みや背景が別の仕事にも生かされ、たとえば稟議書で伝えた文章のこだわりを、後日の提案書でも守ってくれるそうです。設定ファイル、ルール、スキルの内容はすべて Claude Code 自身に書かせ、つまずいたときは「学習しといて」と伝えて追記させています。設定が増えすぎたら「大掃除して」と頼みます。\n- **整理せずに伝えて、手順を残す**：背景や事情は音声入力で思いつくままに話し、整理は AI に任せます。修正を指示した内容は AI に手順ファイルとして記録させ、次からは最初の出力で7〜8割の品質になるそうです。経費精算も、初回は細かく説明していましたが、3回目以降は「経費精算お願い」だけで済むようになりました。さらに毎晩22時には、その日の会話を横断して見直し、設定に反映する学びの候補をレポートにまとめさせ、翌朝自分で確認してから反映しています。\n- **取り消せない操作の直前に確認する**：下書きや資料の読み込みは自動で任せ、送信、申請、削除、社外公開は直前に人が確認します。以前は「リスクの低い細かいことは確認せず進めてよい」としていたため、Slack の依頼者への返信が確認なしで送信されたことがありました。送信のように他の人に届く操作は確認する、と具体的に書き直してからは事故が起きなくなったそうです。一方で、確認を増やしすぎると読まずに承認する癖がつくので、確認の数は絞っています。\n- **成果物は自分で確認する**：直近3か月で、一度で狙いどおりに仕上がったのは約6割で、20回に1回ほどは失敗に終わっています。ファイルを開いていないのに内容を報告してきたこともあったため、完了報告だけで終わらせず、成果物を開いて確かめるよう勧めています。会話が参照できる情報量の半分ほどまで長くなったら、要約で細部が失われる前に '引き継ぎ.md' を書かせて新しい会話に移ります。\n\n社内システムに AI を接続できない場合は、各入力欄に入れる内容をコピーしやすい表にまとめさせ、実際の入力と申請は人が行っています。この方法でも、経費精算が30分から5分になったと書かれています。著者自身が Claude Code と Codex を毎日併用しており、ほかのエージェントでも同じ考え方を使えるとしています。",
+    "followUps": []
+  },
+  {
+    "id": "2138091180613398757",
+    "cardId": "r38_1011",
+    "datetime": "2026-12-30T11:47:00+09:00",
+    "postedAt": "2026-12-30T10:53:55+09:00",
+    "source": "timeline",
+    "title": "Guillermo Rauch さん（@rauchg）が、コーディングエージェントによって、利用者ごとに専用のソフトウェアを作る時代が来ると投稿しています。",
+    "summary": "Guillermo Rauch さん（タイムライン）。エージェントが利用者ごとにソフトウェアを作り、セキュリティを確保し、動作を検証するようになると予測しています。",
+    "tweetId": "2138091180613398757",
+    "tweetIds": [
+      "2138091180613398757"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/rauchg/status/2138091180613398757",
+    "author": {
+      "handle": "rauchg",
+      "name": "Guillermo Rauch"
+    },
+    "via": null,
+    "text": "20+ years ago I switched to Gentoo, a Linux distribution that made you ultra-cool.\n\nThe pitch was that instead of that \"easy mode\" installing of .𝚍𝚎𝚋 / .𝚛𝚙𝚖 binaries, you used Portage to compile everything from source.\n\nIn return you got architecture-optimized programs and you got to feel hardcore 😂\n\nI think Gentoo never fully took off beyond a niche of early adopters, because the time spent literally compiling your entire operating system + all applications was not tenable. I went back to Debian.\n\nFast forward, it does feel like we're headed to (already in?) a Gentoo-esque era of personal computing. This time, all software personalized to you, secured, built and verified by coding agents.\n\nI suspect this won't just be 'cool', but necessary. Foundational building blocks will come from open source, and not every wheel will be reinvented. But there'll be a last mile of software composition that'll continuously make your computer ultra-fast, ultra-custom and more secure than trusting opaque third-party binaries.",
+    "images": [],
+    "deepDive": "#Guillermo Rauch さん（@rauchg）が、コーディングエージェントによって、利用者ごとに専用のソフトウェアを作る時代が来ると投稿しています。\nタイムラインから、Vercel CEO の Guillermo Rauch さん（@rauchg）が、コーディングエージェントによって、利用者ごとに専用のソフトウェアを作る時代が来ると投稿しています。[投稿](https://x.com/rauchg/status/2138091180613398757)は 12/30 10:53（日本時間）です。\n\n20年以上前、Rauch さんは、OS やアプリをすべてソースコードからコンパイルして自分の環境に最適化できる Linux ディストリビューションの Gentoo を使っていました。しかし、コンパイルにかかる時間が現実的ではなく、Gentoo は一部の利用者にしか広がらなかったと考えており、本人も Debian に戻ったそうです。\n\nこれからは、コーディングエージェントが利用者ごとにソフトウェアを作り、セキュリティを確保し、動作を検証するようになり、Gentoo に似た時代が再び来ると予測しています。自分ではすでに始まっているのかもしれないとも書いています。基本的な部品はオープンソースを使い、最終的にそれらを組み合わせる部分をエージェントが継続的に調整することで、速く、利用者に合わせた環境になるとしています。そうすれば、中身の分からない第三者が配布する実行ファイルを信頼するよりも安全になり、これは便利なだけでなく必要なことにもなるだろう、というのが Rauch さんの見方です。\n\n返信では、検証と保守を心配する声が複数あります。[@shubhy_](https://x.com/shubhy_/status/2138102466239684609) は、個人向けのソフトウェアを作るのは簡単でも信頼するのは難しく、検証こそが難しい部分だと指摘しています。全員が異なるビルドを使うと、ほかの人が同じ不具合を発見してくれず、原因の調査も難しくなります。[@MuseTechLab](https://x.com/MuseTechLab/status/2138095328285032658) は、Gentoo が成り立っていたのはカスタマイズした環境を再現できたからだと述べ、エージェントが作るソフトウェアにも、仕様の明記、使用する部品のバージョン固定、テスト、すぐ元に戻せる仕組みが必要だと提案しています。\n\nRauch さんの構想では、信頼する対象が配布元からエージェントへと移ります。そのため、エージェントや基盤となるモデル自体をどう検証するかが、別に課題として残ります（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2138073840215371882",
+    "cardId": "r38_1007",
+    "datetime": "2026-12-30T09:55:00+09:00",
+    "postedAt": "2026-12-30T09:45:01+09:00",
+    "source": "timeline",
+    "title": "GitHub が社員5人の Copilot スキルの使い方を公式ブログで紹介しています。",
+    "summary": "GitHub（タイムライン）。判断に必要な準備を Copilot に任せ、最終的な判断は人が行うという分担が共通しています。",
+    "tweetId": "2138073840215371882",
+    "tweetIds": [
+      "2138073840215371882"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/github/status/2138073840215371882",
+    "author": {
+      "handle": "github",
+      "name": "GitHub"
+    },
+    "via": null,
+    "text": "How can Copilot help with your work? Get ideas from GitHub employees who use agent skills for recurring tasks, then build your own. 👇\n[github.blog/ai-and-ml/gith…](https://github.blog/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/?utm_source=x-social-sharing-blog-about-skills-employees-use-every-day&utm_medium=social&utm_campaign=employees-copilot-skills-dec-2026)",
+    "images": [],
+    "deepDive": "#GitHub が社員5人の Copilot スキルの使い方を公式ブログで紹介しています。\nタイムラインから、GitHub が社員5人の Copilot スキルの使い方を公式ブログで紹介しています。[GitHub 公式の投稿](https://x.com/github/status/2138073840215371882)は 12/30 09:45（日本時間）で、紹介されているのは Ashley Wolf さんが 12/21 に公開した[記事](https://github.blog/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/)です。\n\n記事に共通しているのは、判断に必要な準備を Copilot に任せ、最終的な判断は人が行うという分担です。テクニカルライターは、複数の文書で再利用している共通の文章を修正したとき、その文章を読み込んでいるページを探して開くところまでを Copilot に任せ、レビューは自分で行っています。共通の文章だけを変更した場合、プルリクエストの差分には利用先のページが表示されないためです。ほかにも次のような例が挙がっています。\n\n- 法務担当者は、AI による要約の各主張について、根拠となる契約の原文をハイライトしたスクリーンショットを Word 文書に並べさせています。\n- SNS 担当者は、縦型動画の字幕を Instagram Reels や TikTok のボタンに重ならない位置に焼き込ませ、完成した動画で表示のタイミングも確認させています。\n- 筆者は「今週、誰の返事を待っているか」と聞くと、会話、メール、GitHub のスレッドから返信を探させています。返信が見つからなければフォローの下書きを作らせ、送るかどうかは自分で決めています。\n- エンジニアリングマネージャーは、サービスの稼働率などの目標値を社内ガイドラインと比べさせ、違いだけを洗い出させています。\n\nスキルは、いつ何をするかを書いた 'SKILL.md' を含むフォルダです。プロジェクトで共有するなら '.github/skills/<スキル名>/SKILL.md'、個人で使うなら '~/.copilot/skills/<スキル名>/SKILL.md' に置きます。Copilot CLI からは '/sort-docs content/start.md' のように、スキル名に続けて引数を渡して呼び出せます。初めて作るときは、入力を1つ、期待する結果、推測せずに人に確認してほしいケースを書き出し、手作業で確かめられる小ささにするよう勧めています。記事の例では、分類ルールに当てはまらないファイルには「Check manually」と返させています。\n\nチームで共有する際は、説明なしで別の人に使ってもらい、最初に出た質問をもとに 'SKILL.md' を直すことを提案しています。なお、スキルの指示文は権限を追加したり制限したりするものではないため、実行できる操作はツール側の権限設定で制限する必要があると明記されています。",
+    "followUps": []
+  },
+  {
+    "id": "2138072164045934882",
+    "cardId": "r38_1008",
+    "datetime": "2026-12-30T09:55:00+09:00",
+    "postedAt": "2026-12-30T09:38:22+09:00",
+    "source": "timeline",
+    "title": "@GOROman が、本の原稿を PDF にして OpenAI の Skydive に全体の赤入れをさせたそうです。",
+    "summary": "GOROman さん（タイムライン）。引用元の Oikon さんも、Skydive や Claude Code を使った執筆や PDF への赤入れについて書いています。",
+    "tweetId": "2138072164045934882",
+    "tweetIds": [
+      "2138072164045934882"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/GOROman/status/2138072164045934882",
+    "author": {
+      "handle": "GOROman",
+      "name": "NULL=RUN"
+    },
+    "via": null,
+    "text": "本の原稿PDFにして、Skydiveで全部赤入れしてもらったw",
+    "images": [],
+    "deepDive": "#@GOROman が、本の原稿を PDF にして OpenAI の Skydive に全体の赤入れをさせたそうです。\nタイムラインから、@GOROman が、本の原稿を PDF にして OpenAI の Skydive に全体の赤入れをさせたそうです。[投稿](https://x.com/GOROman/status/2138072164045934882)は 12/30 09:38（日本時間）です。\n\n引用されているのは、『Claude Code実践入門』の著者 Oikon さん（@oikon48）の[投稿](https://x.com/oikon48/status/2137933914908065935)です。Oikon さんは記事を書くときに Skydive を使っており、話した内容のうち、原稿として文字起こしする部分と、編集の指示、合間に頼んだ作業を見分けて適切に進めてくれる点を評価しています。\n\nOikon さんはさらに[別の投稿](https://x.com/oikon48/status/2138073454457024582)で、これまでも PDF と XFDF を使って Claude Code に赤入れをしてもらっていたと書いています。XFDF は PDF の注釈を書き出すための XML 形式です。次回は、注釈が書き込まれていく様子をリアルタイムで見られる Skydive を試したいそうですが、次の本の予定はないとも添えています。\n\nAI に修正済みの全文を出させるのではなく、元の原稿に注釈として残す方法なら、どの箇所にどんな修正が提案されたのかを確認しやすくなります。この方法は Claude Code のようなコマンドラインのエージェントでも使えるのが利点です（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2138070497934151908",
+    "cardId": "r38_1009",
+    "datetime": "2026-12-30T09:55:00+09:00",
+    "postedAt": "2026-12-30T09:31:44+09:00",
+    "source": "timeline",
+    "title": "ゴリラさん（@gorilla0513）が、DeepSeek 4.1 Flash 1214 を10日間メインで使った感想を投稿しています。",
+    "summary": "ゴリラさん（タイムライン）。依頼の解釈のずれなどが気になり、実装を担当するエージェントとして使うのがよさそうだと結論づけています。",
+    "tweetId": "2138070497934151908",
+    "tweetIds": [
+      "2138070497934151908"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/gorilla0513/status/2138070497934151908",
+    "author": {
+      "handle": "gorilla0513",
+      "name": "ゴリラ - 時代はDGX Sparkです"
+    },
+    "via": null,
+    "text": "DeepSeek 4.1 Flash 1214を10日感メインモデルとして使ってみた感想\n最初はタスクやハーネスが原因かわからないけどOpus5.5と遜色ないじゃんと思っていたけど、解釈が変にズレてたり、言われた通りにやりすぎたりするので、実装エージェントとして使う分には良さそうかなという結論になった",
+    "images": [],
+    "deepDive": "#ゴリラさん（@gorilla0513）が、DeepSeek 4.1 Flash 1214 を10日間メインで使った感想を投稿しています。\nタイムラインから、ゴリラさん（@gorilla0513）が、DeepSeek 4.1 Flash 1214 を10日間メインで使った感想を投稿しています。[投稿](https://x.com/gorilla0513/status/2138070497934151908)は 12/30 09:31（日本時間）です。\n\n最初は、タスクやエージェントの実行環境による影響かもしれないものの、Opus 5.5 と比べても遜色ないと感じたそうです。ただ、使い続けるうちに、依頼の解釈が奇妙にずれたり、言われたとおりに実行しすぎたりすることが気になり、実装を担当するエージェントとして使うのがよさそうだと結論づけています。\n\n12/21 にも、[Opus 並みに賢いという体感](https://x.com/gorilla0513/status/2135011118418710729)を得たと書いていたので、その後の評価が少し変わったことになります。数値による比較ではなく個人の感想ですが、短期間の利用では好みに感じたモデルでも、長めに使うと解釈のずれが見えてくる例といえます（私の見方です）。",
+    "followUps": []
+  },
+  {
     "id": "2138033996894441822",
     "cardId": "r38_1005",
     "datetime": "2026-12-30T07:49:00+09:00",

@@ -1,4 +1,32 @@
 id,datetime,source,author,url,text,summary
+2138108312428093517,2026-12-30T12:48:00+09:00,timeline,MacopeninSUTABA,https://x.com/MacopeninSUTABA/status/2138108312428093517,"『仕様通り動くの先へ。Claude Codeで「使える」を検証する』がかなり勉強になる。
+
+3つのサブエージェントで自律実行し、UXまで自動評価する仕組みを紹介。「動く」と「使える」を切り分ける構成が巧い。
+
+こちら👉
+[speakerdeck.com/gotalab555/shi…](https://speakerdeck.com/gotalab555/shi-yang-tong-ridong-kunoxian-he-claude-codede-shi-eru-wojian-zheng-suru)",かずなりさん（タイムライン）。gota さんが、計画、実装、機能の評価、使い勝手の評価を分ける Claude Code の仕組みを紹介しています。
+2138100860181979489,2026-12-30T11:47:00+09:00,timeline,MacopeninSUTABA,https://x.com/MacopeninSUTABA/status/2138100860181979489,"『Claude Codeを「使うほど育つ」AI秘書にするノウハウ』は年末に読みたい。
+
+CLAUDE.md・Rules・Skills・コネクタをClaude Code自身に書かせて育てる方法を、経費精算の実例付きで解説。
+
+こちら👉
+[speakerdeck.com/minorun365/cla…](https://speakerdeck.com/minorun365/claude-code-o-tsukau-hodo-sodatsu-ai-hisho-ni-suru-nouhau)",かずなりさん（タイムライン）。みのるんさんが公開した全74枚のスライドで、仕事の情報を1つのフォルダにまとめるなどの工夫を紹介しています。
+2138091180613398757,2026-12-30T11:47:00+09:00,timeline,rauchg,https://x.com/rauchg/status/2138091180613398757,"20+ years ago I switched to Gentoo, a Linux distribution that made you ultra-cool.
+
+The pitch was that instead of that ""easy mode"" installing of .𝚍𝚎𝚋 / .𝚛𝚙𝚖 binaries, you used Portage to compile everything from source.
+
+In return you got architecture-optimized programs and you got to feel hardcore 😂
+
+I think Gentoo never fully took off beyond a niche of early adopters, because the time spent literally compiling your entire operating system + all applications was not tenable. I went back to Debian.
+
+Fast forward, it does feel like we're headed to (already in?) a Gentoo-esque era of personal computing. This time, all software personalized to you, secured, built and verified by coding agents.
+
+I suspect this won't just be 'cool', but necessary. Foundational building blocks will come from open source, and not every wheel will be reinvented. But there'll be a last mile of software composition that'll continuously make your computer ultra-fast, ultra-custom and more secure than trusting opaque third-party binaries.",Guillermo Rauch さん（タイムライン）。エージェントが利用者ごとにソフトウェアを作り、セキュリティを確保し、動作を検証するようになると予測しています。
+2138073840215371882,2026-12-30T09:55:00+09:00,timeline,github,https://x.com/github/status/2138073840215371882,"How can Copilot help with your work? Get ideas from GitHub employees who use agent skills for recurring tasks, then build your own. 👇
+[github.blog/ai-and-ml/gith…](https://github.blog/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/?utm_source=x-social-sharing-blog-about-skills-employees-use-every-day&utm_medium=social&utm_campaign=employees-copilot-skills-dec-2026)",GitHub（タイムライン）。判断に必要な準備を Copilot に任せ、最終的な判断は人が行うという分担が共通しています。
+2138072164045934882,2026-12-30T09:55:00+09:00,timeline,GOROman,https://x.com/GOROman/status/2138072164045934882,本の原稿PDFにして、Skydiveで全部赤入れしてもらったw,GOROman さん（タイムライン）。引用元の Oikon さんも、Skydive や Claude Code を使った執筆や PDF への赤入れについて書いています。
+2138070497934151908,2026-12-30T09:55:00+09:00,timeline,gorilla0513,https://x.com/gorilla0513/status/2138070497934151908,"DeepSeek 4.1 Flash 1214を10日感メインモデルとして使ってみた感想
+最初はタスクやハーネスが原因かわからないけどOpus5.5と遜色ないじゃんと思っていたけど、解釈が変にズレてたり、言われた通りにやりすぎたりするので、実装エージェントとして使う分には良さそうかなという結論になった",ゴリラさん（タイムライン）。依頼の解釈のずれなどが気になり、実装を担当するエージェントとして使うのがよさそうだと結論づけています。
 2138033996894441822,2026-12-30T07:49:00+09:00,timeline,GOROman,https://x.com/GOROman/status/2138033996894441822,Google、AI「ジェミニ」のコードがサイバー攻撃で流出　FBIは捜査 - 日本経済新聞 [nikkei.com/article/DGXZQO…](https://www.nikkei.com/article/DGXZQOGN293JW0Z21C26A2000000/),GOROman さん（タイムライン）。Gemini 4 Hydrogen と Gemini 4 Carbon のコードが持ち出され、Google は侵入者のアクセスを遮断済みとしています。
 2137984022286303728,2026-12-30T07:49:00+09:00,timeline,ashtom,https://x.com/ashtom/status/2137984022286303728,"Over the Christmas & New Year holidays 2010, I was working on the first version of HockeyApp. This photo is from that holiday in the Maldives. Fast forward to 2026 and HockeyApp is long retired. But the need is still there.
 
