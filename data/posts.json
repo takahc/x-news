@@ -1,5 +1,115 @@
 [
   {
+    "id": "2138552745787613558",
+    "cardId": "r38_1039",
+    "datetime": "2026-12-31T17:51:00+09:00",
+    "postedAt": "2026-12-31T17:28:01+09:00",
+    "source": "timeline",
+    "title": "AI コーディングエージェントに実機の iPhone や Android のアプリを操作させられるオープンソースツール Lusor が紹介されていました。",
+    "summary": "GitHub Projects Community（タイムライン）。Lusor は MIT ライセンスで、Claude Code、Codex、Cursor などから MCP を通じて使えます。",
+    "tweetId": "2138552745787613558",
+    "tweetIds": [
+      "2138552745787613558"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/GithubProjects/status/2138552745787613558",
+    "author": {
+      "handle": "GithubProjects",
+      "name": "GitHub Projects Community"
+    },
+    "via": null,
+    "text": "An open-source tool that lets an AI coding agent operate real iPhone and Android apps.\n\nLusor runs real consumer apps on physical phones, using fixed scripts or an AI agent when screens change.\n\nExplore it here:\n[osp.fyi/lusor](https://osp.fyi/lusor)",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha2qY6tbAAAfjuj.jpg"
+      }
+    ],
+    "deepDive": "#AI コーディングエージェントに実機の iPhone や Android のアプリを操作させられるオープンソースツール Lusor が紹介されていました。\nタイムラインから、AI コーディングエージェントに実機の iPhone や Android のアプリを操作させられるオープンソースツール [Lusor](https://github.com/lusor-ai/lusor) が紹介されていました。[GitHub Projects Community の投稿](https://x.com/GithubProjects/status/2138552745787613558)は 12/31 17:28（日本時間）です。Lusor は MIT ライセンスで、GitHub のスターは現在約3,200です。Claude Code、Codex、Cursor などから、外部ツールをつなぐ MCP を通じて使ったり、TypeScript の SDK で自分のコードから操作したりできます。README では、iOS シミュレータで動かせるのは自分でビルドしたアプリなのに対し、Lusor はログイン済みの状態なども含め、実際のスマホにあるアプリを操作できる点を特徴に挙げています。\n\n操作の流れが決まっている部分は 'phone.*' のスクリプトで実行し、画面の配置が変わってスクリプトでは進められなくなったときに、同じ操作の続きを AI エージェントに引き継げます。画面を読み取るたびに、画面上の要素には参照番号が、その時点の画面には世代番号が付きます。画面が変わったあとに古い番号でタップしようとすると 'StaleRefError' で止まるため、スクリプトは画面を読み直して対象を探し直せます。Android の Chrome には Playwright も接続できます。\n\nREADME にある購入画面のテスト例では、商品をカートに入れて確認画面まで進み、最後の完了ボタンは押さずに止まって、商品の金額と税額を返します。判断が難しいときや、パスワードや二要素認証のコードが必要なときに、人に操作を引き継いで停止する機能もあります。\n\n必要な環境は端末とツールによって異なります。Lusor 本体の CLI は、Android なら USB 接続、Wi-Fi、エミュレータのいずれでも使え、Mac も Lusor のアカウントも不要です。一方、同じ CLI で iPhone の実機を操作するには、Xcode を入れた Mac が必要です。同じ開発元が別に公開している Rust 製の [phone-cli](https://github.com/lusor-ai/phone-cli) も MIT ライセンスで、こちらは iOS 27 以降なら Xcode を使わず、iOS のアクセシビリティ情報から画面の要素を直接読み取って操作できます。USB、Wi-Fi、Tailscale で接続でき、README に記載されている現在のバージョンは、Mac のデスクトップ操作にも対応しています。\n\nエージェントの評価用ベンチマーク AndroidWorld について、開発元は116タスク中、Google の評価方法で114タスク、Mobilerun の評価方法で116タスクすべてに成功したと公表しています。ただし、これは11月の本番版 Lusor での結果で、GitHub で公開されているローカル実行用の CLI では測定されていないと README に明記されています。手元の端末での利用とは別に、有料のクラウド実機もあり、Android は1台あたり月40ドルです。ログイン済みのスマホをエージェントに任せる場合は、購入やメッセージ送信ができるアプリもあるため、最初はテスト用の端末やアカウントで試すのが安全だと私は考えています。",
+    "followUps": []
+  },
+  {
+    "id": "2138522938555175272",
+    "cardId": "r38_1038",
+    "datetime": "2026-12-31T15:56:00+09:00",
+    "postedAt": "2026-12-31T15:29:35+09:00",
+    "source": "timeline",
+    "title": "瀬良さん（@seratch_ja）が、Codex の Persistent mode で3日以上かけて端島（軍艦島）の3D模型を作っています。",
+    "summary": "Kazuhiro Sera (瀬良) さん（タイムライン）。公開サイトでは、1974年1月の閉山時と現在の島を同じ視点で見比べられます。",
+    "tweetId": "2138522938555175272",
+    "tweetIds": [
+      "2138522938555175272"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/seratch_ja/status/2138522938555175272",
+    "author": {
+      "handle": "seratch_ja",
+      "name": "Kazuhiro Sera (瀬良)"
+    },
+    "via": null,
+    "text": null,
+    "images": [],
+    "deepDive": "#瀬良さん（@seratch_ja）が、Codex の Persistent mode で3日以上かけて端島（軍艦島）の3D模型を作っています。\nタイムラインから、OpenAI で Developer Experience を担当する瀬良さん（@seratch_ja）が、Codex の Persistent mode で3日以上かけて端島（軍艦島）の3D模型を作っています。[瀬良さんの投稿](https://x.com/seratch_ja/status/2138522938555175272)は 12/31 15:29（日本時間）です。冬休みの個人的な制作で、スマホから Codex に指示を出し、Persistent mode の1つのスレッドをメインに使っているそうです。[公開されている端島模型](https://hashima-1974.seratch.chatgpt.site/)は、ChatGPT や Codex で作ったサイトを公開できる Sites にデプロイされています。\n\n信頼できる公開データが十分にある題材なので、最初のプロンプトだけでも模型として十分なものができた一方、細部の正確さや質感、自然さを高めるには調整が必要で、気づいた点を直し続けていると書いています。\n\n公開サイトでは、1974年1月の閉山時と現在の島を同じ視点で見比べられ、島全体を飛行したり、歩いて回ったりできます。3D表示を使わない軽量版もあり、90か所の画像を切り替えて比較できます。模型は Three.js で描画されています。[資料と確度をまとめたページ](https://hashima-1974.seratch.chatgpt.site/sources.html)では、国土地理院の空中写真から護岸や屋根の位置を読み取り、標高データから地形を作ったと説明しています。建物や路地は建築調査の記録と現地の写真をもとにし、壁の質感や光と影はプログラムで表現しています。\n\nこの資料ページでは、30号棟について、確認できたこと、資料から推定したこと、分からないことを分けて記載しています。1916年に建てられた鉄筋コンクリート造で、閉山時は地上7階だったことは確認済みですが、建物の位置や窓の寸法には推定が含まれます。閉山時の塗装や各住戸の室内は分からないとしています。各資料について、どのページの何を模型に使ったかも一覧になっています。AI に公開資料から再現物を作らせるとき、根拠のある部分と推定した部分をこうして残す方法は、ほかの開発でも参考になると私は考えています。\n\n[Codex の公式ドキュメント](https://learn.chatgpt.com/docs/long-running-work)によると、Persistent mode は、改善できるところがあれば Codex が次の指示を待たずに作業を続けるモードです。作業中に修正を伝えても、それを反映したうえで同じ処理の続きに戻れます。3Dシーンについても、Codex 自身が描画結果を確認し、形や照明を直して再び描画する使い方が紹介されています。ただし、瀬良さんが今回この確認方法を指定したかどうかは、投稿には書かれていません。Persistent mode はタスクによってかなり多くのトークンを使い、利用上限に早く達する可能性があると、公式ドキュメントは注意しています。",
+    "followUps": []
+  },
+  {
+    "id": "2138366337223414102",
+    "cardId": "r38_1037",
+    "datetime": "2026-12-31T14:54:00+09:00",
+    "postedAt": "2026-12-31T05:07:18+09:00",
+    "source": "likes",
+    "title": "Codez さん（@0xCodez）が、Lauren Tan さん（@poteto）の AI エージェントによる開発体制を、コピーして使えるプロンプト付きでまとめています。",
+    "summary": "Codez さん（いいね）。判断基準を短い Skill にまとめる、ルールをコードで守らせる、実装とレビューを分けるなどの手順を紹介しています。",
+    "tweetId": "2138366337223414102",
+    "tweetIds": [
+      "2138366337223414102"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/0xCodez/status/2138366337223414102",
+    "author": {
+      "handle": "0xCodez",
+      "name": "Codez"
+    },
+    "via": null,
+    "text": "im begging you, apply this to your Software Factory if you realy want get a dangerous advantage over 99% of all AI devs\n\nLauren Tan shared 7-steps for building software factories in 2027 and its pure gold\n\nit's a 7-setps system that sets you up with a fully autonomous team of agents and saves $20K/month:\n\n• STEP 1 → DECIDE:\n\nmost agents stop every 10 minutes to ask you something:\n\n→ \"which library should I use?\"\n→ \"should I keep the old version?\"\n→ you answer, and tomorrow they ask again\n\nLauren's agents check 3 short files first:\n\n→ /design-principles - how you choose between two good options\n\n→ /project-goals - what matters most and how you measure it\n\n→ /empirical-research - how to test an idea before you build it\n\nif the files don't have the answer, she decides once and it goes into the files\n\nhers aren't in pstack yet, so make your own.\n\npaste this:\n\n\"Interview me until you can write three one-page skills:\ndesign-principles (tradeoffs, defaults, things that must never happen), project-goals (priorities and how we measure each one), empirical-research (how to test an idea before we build it). Ask, don't guess.\"\n\nthen take the skills she already shared:\n\n→ pstack - 60 of them, start with /poteto-mode\n[github.com/cursor/plugins…](http://github.com/cursor/plugins/tree/main/pstack)\n\n→ how - explains old code before anyone touches it\n[github.com/poteto/how](http://github.com/poteto/how)\n\n• STEP 2 → ENFORCE:\n\na rule in a prompt gets forgotten. a rule in a test doesn't\n\n→ you write \"never do X\" in your agent file\n→ it works for two days\n→ then the file gets long and the agent misses it\n\nso she keeps very few rules in text. the rest is checked by code. paste this:\n\n\"Read every rule in our agent files. If a type, a lint rule or a test can enforce it, write that check and delete the text. Then plant 5 bugs on purpose and show me which checks catch them.\"\n\none tool for each kind of bug:\n\n→ oxc - a very fast linter for your own rules\n[github.com/oxc-project/oxc](http://github.com/oxc-project/oxc)\n\n→ stryker - plants bugs to see if your tests notice\n[github.com/stryker-mutato…](http://github.com/stryker-mutator/stryker-js)\n\n→ turmoil - breaks the network on purpose and replays the crash (for Rust)\n[github.com/tokio-rs/turmo…](http://github.com/tokio-rs/turmoil)\n\n→ TLA+ - checks every order things can happen in\n[github.com/tlaplus/tlaplus](http://github.com/tlaplus/tlaplus)\n\n→ Lean - proves the logic is right for every input\n[github.com/leanprover/lea…](http://github.com/leanprover/lean4)\n\nstart with the first two. the last two are only for things that can never break, like payments\n\n• STEP 3 → SPLIT:\n\nan agent that reviews its own code always likes it\n\n→ 2 builders do the same task and can't see each other\n→ 2 reviewers get both results and don't know who wrote what\n→ all 4 run on different models\n→ only a bug you can reproduce blocks the work\n→ 2 rounds max, or they argue all night\n\npaste this:\n\n\"Give this task to 2 builders who can't see each other's work. Then give both results to 2 reviewers on different models, without names. Block only on a bug you can reproduce. 2 rounds max.\"\n\n→ noodle - runs a team of agents from skill files\n[github.com/poteto/noodle](http://github.com/poteto/noodle)\n\n→ verification-skill-example - a map of everything a user can do in your app\n[github.com/poteto/verific…](http://github.com/poteto/verification-skill-example)\n\n→ Playwright - clicks through that map like a user\n[github.com/microsoft/play…](http://github.com/microsoft/playwright)\n\n→ Bombadil - clicks at random until something breaks\n[github.com/antithesishq/b…](http://github.com/antithesishq/bombadil)\n\n• STEP 4 → LAND:\n\n67,223 agents in one week, and only one bot can write to main. she calls it Lander\n\n→ it takes 3 changes or fewer at a time\n→ Linux, macOS and Windows all have to pass\n→ something is red? it splits the group in half until it finds the bad one\n→ the bad one goes back to the builder, the rest still land\n\n227 broken changes were stopped this way in one week. paste this:\n\n\"You are Lander, the only writer to main. Take 3 changes or fewer at a time and test that exact commit on Linux, macOS and Windows. If it fails, bisect, send the broken one back and land the rest.\"\n\nslow checks will kill this step. hers took 22 minutes, now a re-run on the same code takes 2:38\n\n→ hyperfine - measures speed before and after\n[github.com/sharkdp/hyperf…](http://github.com/sharkdp/hyperfine)\n\n→ bors - the merge queue behind the Rust compiler, good one to learn from\n[github.com/rust-lang/bors](http://github.com/rust-lang/bors)\n\n• STEP 5 → IMPROVE:\n\neveryone adds rules for agents. almost nobody checks if they help\n\n→ something annoyed you today? change one rule\n→ run the old and the new version on the same tasks\n→ the judge doesn't know which is which\n→ better - keep it. no difference - delete it\n\npaste this at the end of the day:\n\n\"Turn today's biggest annoyance into one skill edit. Run the old and new version on the same tasks without telling the agents or the judge which is which. Keep the edit only if it wins.\"\n\n→ promptfoo - runs the A/B test for you\n[github.com/promptfoo/prom…](http://github.com/promptfoo/promptfoo)\n\n→ brainmaxxing - keeps the lessons after the chat is closed\n[github.com/poteto/brainma…](http://github.com/poteto/brainmaxxing)\n\n• THE RESULTS:\n\none week of her new project:\n5,386 commits on main, 3 rolled back\n188 commits in the busiest hour\n952 bug and security fixes\n22:18 → 2:38 to re-run all checks\n\nsend this setup to any agentic system you are working with and ask it to build your own Software Factory\n\nthe full factory is drawn in the 8 slides below ↓",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha0An7_WMAAb57T.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha0AmTFWEAAqi57.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha0AmTGWwAAx6NA.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha0AmRaWYAEZd39.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha0AmTJWUAALm-1.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha0AmRaW4AEcmck.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha0AmRZXkAEm1io.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha0AmRXWQAA0gS9.jpg"
+      }
+    ],
+    "deepDive": "#Codez さん（@0xCodez）が、Lauren Tan さん（@poteto）の AI エージェントによる開発体制を、コピーして使えるプロンプト付きでまとめています。\nいいねから、Codez さん（@0xCodez）が、今朝お伝えした Lauren Tan さん（@poteto）の AI エージェントによる開発体制を、コピーして使えるプロンプト付きでまとめています。[投稿](https://x.com/0xCodez/status/2138366337223414102)は 12/31 05:07（日本時間）です。Tan さん本人によるまとめではなく、Codez さんが Tan さんの[12/29 の投稿](https://x.com/poteto/status/2137749795133354178)などをもとに作成したものです。冒頭では「7ステップ」と書かれていますが、本文と画像にあるのは5ステップで、プロンプトも Codez さんが作ったものだと画像の注記に書かれています。主な手順は Tan さんの元の画像でも確認できました。\n\n1. **判断基準を短いファイルにまとめる**：Tan さんは '.agents/skills/' に、判断のための短い Skill を置いています。設計原則には優先順位の付け方、標準の選択、絶対に守ることを書きます。プロジェクト目標には優先順位と達成を確かめる基準を、実験的な調査には一次情報の確認や、アイデアが間違っている可能性を試すプロトタイプについて書きます。エージェントが同じ質問を繰り返さないよう、ファイルに答えがなければ Tan さんが一度判断し、その内容を追記すると Codez さんは説明しています。\n2. **機械的に判定できるルールはコードで守らせる**：型、Lint、テストで確認できることはそちらに任せ、文章には長く使える判断基準だけを残します。Tan さんは自動でバグを埋め込み、テストで検出できなければそのコミットを止めています。性能についても変更前と変更後を交互に測定し、処理速度やメモリ使用量が悪化した変更をマージ前に止めます。Codez さんのプロンプトでは、エージェント向けの指示を読ませ、自動検査にできるものは検査を作って文章を削除し、最後にわざと5つのバグを入れて検出できるか確かめるよう指示しています。\n3. **実装とレビューを分ける**：実装担当の2つが互いの作業を見ずに同じタスクを作り、レビュー担当の2つが作成者を知らない状態で結果を確認します。4つはそれぞれ別のモデルで動きます。取り込みを止めるのは再現できるバグがある場合だけで、レビューのやり取りは最大2回です。\n4. **'main' への書き込みを1か所にまとめる**：12/29 時点の画像では、PR を使わず、マージキューだけが 'main' に書き込んでいます。変更を最大3件ずつまとめ、同じコミットを Linux、macOS、Windows でテストします。失敗した場合はまとめた変更を分割して問題のある変更を特定し、それだけを実装担当に戻して、残りは取り込みます。\n5. **Skill の変更も比較してから採用する**：実際の作業で困ったことをもとに Skill を修正し、新旧のどちらを使っているかを伏せて比較します。改善した場合だけ採用し、効果がなかったルールは削除します。採用後も定期的に点検します。\n\nTan さんの12/29 の画像には、12/22〜12/28 の7日間の数値も載っています。この期間にクラウド上で起動したエージェントは累計67,223個で、'main' に入る前に止めた不具合は227件、バグとセキュリティの修正は952件でした。今朝お伝えした5,386コミットと3件の取り消しは、12/23〜12/29 の数値です。Codez さんの本文はこれらを新しいプロジェクトの1週間の結果としてまとめていますが、画像には集計期間が異なることが書かれています。同じ12/29 の画像では、キャッシュのない状態での読み込み時間が15.81秒から1.55秒に短縮されています。\n\n一方、Codez さんが冒頭で述べている「月2万ドルを節約できる」という点については、根拠が示されていません。また、Tan さん自身も、このプロジェクトの中心となる調整役とは引き続き密にやり取りし、調査や方向性の検討を行っていると書いています。",
+    "followUps": []
+  },
+  {
     "id": "2138479789652721990",
     "cardId": "r38_1036",
     "datetime": "2026-12-31T12:51:00+09:00",

@@ -1,4 +1,158 @@
 id,datetime,source,author,url,text,summary
+2138552745787613558,2026-12-31T17:51:00+09:00,timeline,GithubProjects,https://x.com/GithubProjects/status/2138552745787613558,"An open-source tool that lets an AI coding agent operate real iPhone and Android apps.
+
+Lusor runs real consumer apps on physical phones, using fixed scripts or an AI agent when screens change.
+
+Explore it here:
+[osp.fyi/lusor](https://osp.fyi/lusor)",GitHub Projects Community（タイムライン）。Lusor は MIT ライセンスで、Claude Code、Codex、Cursor などから MCP を通じて使えます。
+2138522938555175272,2026-12-31T15:56:00+09:00,timeline,seratch_ja,https://x.com/seratch_ja/status/2138522938555175272,,Kazuhiro Sera (瀬良) さん（タイムライン）。公開サイトでは、1974年1月の閉山時と現在の島を同じ視点で見比べられます。
+2138366337223414102,2026-12-31T14:54:00+09:00,likes,0xCodez,https://x.com/0xCodez/status/2138366337223414102,"im begging you, apply this to your Software Factory if you realy want get a dangerous advantage over 99% of all AI devs
+
+Lauren Tan shared 7-steps for building software factories in 2027 and its pure gold
+
+it's a 7-setps system that sets you up with a fully autonomous team of agents and saves $20K/month:
+
+• STEP 1 → DECIDE:
+
+most agents stop every 10 minutes to ask you something:
+
+→ ""which library should I use?""
+→ ""should I keep the old version?""
+→ you answer, and tomorrow they ask again
+
+Lauren's agents check 3 short files first:
+
+→ /design-principles - how you choose between two good options
+
+→ /project-goals - what matters most and how you measure it
+
+→ /empirical-research - how to test an idea before you build it
+
+if the files don't have the answer, she decides once and it goes into the files
+
+hers aren't in pstack yet, so make your own.
+
+paste this:
+
+""Interview me until you can write three one-page skills:
+design-principles (tradeoffs, defaults, things that must never happen), project-goals (priorities and how we measure each one), empirical-research (how to test an idea before we build it). Ask, don't guess.""
+
+then take the skills she already shared:
+
+→ pstack - 60 of them, start with /poteto-mode
+[github.com/cursor/plugins…](http://github.com/cursor/plugins/tree/main/pstack)
+
+→ how - explains old code before anyone touches it
+[github.com/poteto/how](http://github.com/poteto/how)
+
+• STEP 2 → ENFORCE:
+
+a rule in a prompt gets forgotten. a rule in a test doesn't
+
+→ you write ""never do X"" in your agent file
+→ it works for two days
+→ then the file gets long and the agent misses it
+
+so she keeps very few rules in text. the rest is checked by code. paste this:
+
+""Read every rule in our agent files. If a type, a lint rule or a test can enforce it, write that check and delete the text. Then plant 5 bugs on purpose and show me which checks catch them.""
+
+one tool for each kind of bug:
+
+→ oxc - a very fast linter for your own rules
+[github.com/oxc-project/oxc](http://github.com/oxc-project/oxc)
+
+→ stryker - plants bugs to see if your tests notice
+[github.com/stryker-mutato…](http://github.com/stryker-mutator/stryker-js)
+
+→ turmoil - breaks the network on purpose and replays the crash (for Rust)
+[github.com/tokio-rs/turmo…](http://github.com/tokio-rs/turmoil)
+
+→ TLA+ - checks every order things can happen in
+[github.com/tlaplus/tlaplus](http://github.com/tlaplus/tlaplus)
+
+→ Lean - proves the logic is right for every input
+[github.com/leanprover/lea…](http://github.com/leanprover/lean4)
+
+start with the first two. the last two are only for things that can never break, like payments
+
+• STEP 3 → SPLIT:
+
+an agent that reviews its own code always likes it
+
+→ 2 builders do the same task and can't see each other
+→ 2 reviewers get both results and don't know who wrote what
+→ all 4 run on different models
+→ only a bug you can reproduce blocks the work
+→ 2 rounds max, or they argue all night
+
+paste this:
+
+""Give this task to 2 builders who can't see each other's work. Then give both results to 2 reviewers on different models, without names. Block only on a bug you can reproduce. 2 rounds max.""
+
+→ noodle - runs a team of agents from skill files
+[github.com/poteto/noodle](http://github.com/poteto/noodle)
+
+→ verification-skill-example - a map of everything a user can do in your app
+[github.com/poteto/verific…](http://github.com/poteto/verification-skill-example)
+
+→ Playwright - clicks through that map like a user
+[github.com/microsoft/play…](http://github.com/microsoft/playwright)
+
+→ Bombadil - clicks at random until something breaks
+[github.com/antithesishq/b…](http://github.com/antithesishq/bombadil)
+
+• STEP 4 → LAND:
+
+67,223 agents in one week, and only one bot can write to main. she calls it Lander
+
+→ it takes 3 changes or fewer at a time
+→ Linux, macOS and Windows all have to pass
+→ something is red? it splits the group in half until it finds the bad one
+→ the bad one goes back to the builder, the rest still land
+
+227 broken changes were stopped this way in one week. paste this:
+
+""You are Lander, the only writer to main. Take 3 changes or fewer at a time and test that exact commit on Linux, macOS and Windows. If it fails, bisect, send the broken one back and land the rest.""
+
+slow checks will kill this step. hers took 22 minutes, now a re-run on the same code takes 2:38
+
+→ hyperfine - measures speed before and after
+[github.com/sharkdp/hyperf…](http://github.com/sharkdp/hyperfine)
+
+→ bors - the merge queue behind the Rust compiler, good one to learn from
+[github.com/rust-lang/bors](http://github.com/rust-lang/bors)
+
+• STEP 5 → IMPROVE:
+
+everyone adds rules for agents. almost nobody checks if they help
+
+→ something annoyed you today? change one rule
+→ run the old and the new version on the same tasks
+→ the judge doesn't know which is which
+→ better - keep it. no difference - delete it
+
+paste this at the end of the day:
+
+""Turn today's biggest annoyance into one skill edit. Run the old and new version on the same tasks without telling the agents or the judge which is which. Keep the edit only if it wins.""
+
+→ promptfoo - runs the A/B test for you
+[github.com/promptfoo/prom…](http://github.com/promptfoo/promptfoo)
+
+→ brainmaxxing - keeps the lessons after the chat is closed
+[github.com/poteto/brainma…](http://github.com/poteto/brainmaxxing)
+
+• THE RESULTS:
+
+one week of her new project:
+5,386 commits on main, 3 rolled back
+188 commits in the busiest hour
+952 bug and security fixes
+22:18 → 2:38 to re-run all checks
+
+send this setup to any agentic system you are working with and ask it to build your own Software Factory
+
+the full factory is drawn in the 8 slides below ↓",Codez さん（いいね）。判断基準を短い Skill にまとめる、ルールをコードで守らせる、実装とレビューを分けるなどの手順を紹介しています。
 2138479789652721990,2026-12-31T12:51:00+09:00,timeline,GOROman,https://x.com/GOROman/status/2138479789652721990,本人に直接聞きづらいことをMuse Network経由で問い合わせるは割と結構ありそうな気がしてる(それ故にあんまようわからんやつとMuse Network繋がん方がいいと思う　インジェクションリスク含めて,GOROman さん（タイムライン）。Meta は Muse 同士の会話で起こり得るプロンプトインジェクションに対し、通信の暗号化や受信メッセージの検査などの対策を説明しています。
 2138470448623239194,2026-12-31T12:51:00+09:00,timeline,MacopeninSUTABA,https://x.com/MacopeninSUTABA/status/2138470448623239194,"『指示待ちから変化に応じるClaude Codeへ!』がかなり勉強になる。
 
