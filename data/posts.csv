@@ -1,4 +1,68 @@
 id,datetime,source,author,url,text,summary
+2138479789652721990,2026-12-31T12:51:00+09:00,timeline,GOROman,https://x.com/GOROman/status/2138479789652721990,本人に直接聞きづらいことをMuse Network経由で問い合わせるは割と結構ありそうな気がしてる(それ故にあんまようわからんやつとMuse Network繋がん方がいいと思う　インジェクションリスク含めて,GOROman さん（タイムライン）。Meta は Muse 同士の会話で起こり得るプロンプトインジェクションに対し、通信の暗号化や受信メッセージの検査などの対策を説明しています。
+2138470448623239194,2026-12-31T12:51:00+09:00,timeline,MacopeninSUTABA,https://x.com/MacopeninSUTABA/status/2138470448623239194,"『指示待ちから変化に応じるClaude Codeへ!』がかなり勉強になる。
+
+CI失敗やレビュー結果をHooksやRoutinesで直接返す仕組みを、コストの実測付きで解説。人が決めることを3つに絞る整理が巧い。
+
+こちら👉
+ [speakerdeck.com/gotalab555/shi…](https://speakerdeck.com/gotalab555/shijimachi-kara-henka-ni-oujiru-claude-code-he-kankyou-kara-agent-heno-kaerimichi-o-tsukuru)",かずなりさん（タイムライン）。変化が起きる場所ごとに、結果を Claude Code へ返す機能を使い分け、人間がすべての作業を中継しないようにします。
+2138466943560753614,2026-12-31T11:53:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2138466943560753614,"決済のE2EをAIに任せる開発者は、仕様どおりの「失敗」でテストを止められる。
+拒否されるはずのカードで珈琲豆を注文。画面に「失敗」と出たところで、注文ボタンを押したAIが返したのはACTION_FAILED。ボタンは押せていた。
+一方、確認項目と期待値を明示してAIに合否を任せた追加実験は、筆者の集計でバグあり6件、正常6件の全12件正解。各条件1回ずつの結果だ。
+この満点でわかるのは、教えた期待値と画面を照合する力までだ。
+まずは決済拒否のテストで、AIへの操作指示に「『失敗』と表示されたら成功」と明記する。
+
+[zenn.dev/egu777/article…](https://zenn.dev/egu777/articles/e2e-analyzer-ai-replay)",connect24h さん（タイムライン）。コーヒー豆を注文するデモアプリに不具合を入れ、ローカルのモデルで複数のテスト方法を試しています。
+2138466307737817316,2026-12-31T11:53:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2138466307737817316,"AIの書いたPRを読む人は、過去のコメントから自動化の候補を拾える。
+サイバーエージェントの小規模チームが、人間のレビューを任意にする前に直近60件のPRを調べた。人間のコメントは9件。規約の議論が7件、返信が2件。コードへの指摘はゼロ。
+黙ってコードを確認した人もいたはずだが、規約の議論にこれだけ人の手が残っていたのが面白い。
+このチームは仕様の承認とTerraformの変更レビューを人間に残した。
+AIに実装を任せるほど、人間の出番は「この差分を通すか」から「どんな変更なら毎回通していいか」に移る。
+
+[developers.cyberagent.co.jp/blog/archives/…](https://developers.cyberagent.co.jp/blog/archives/68357/)",connect24h さん（タイムライン）。人間の承認を待つ時間が開発の遅れにつながっていたため、開発環境やルールを統一するなどして確認作業を前の段階へ移しました。
+2138460115108057535,2026-12-31T11:53:00+09:00,timeline,poteto,https://x.com/poteto/status/2138460115108057535,"new prompt i'm trying
+
+""do you have high conviction in your recommendations? would you be willing to risk your life for these decisions?""",lauren さん（タイムライン）。返信では、この質問で AI の答えが変わることに疑問を示す声もあります。
+2138451209384341939,2026-12-31T10:52:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2138451209384341939,"最初、ジョーク記事かと思ったら、ガチやった。パスワードを聞かれる前に、一般ユーザーがrootになる。きっかけは、Linuxのエラーメッセージを翻訳する処理だったというお話。地味に影響でかい。
+
+glibcのローカル権限昇格、CVE-2026-136270。CVSS 7.8。WakefieldはDebian、Ubuntu Desktop、RHEL、Fedora、Amazon Linux 2023、Archなどの検証環境でroot権限を取得したと報告しています。
+
+■ 26年前の不備が、なぜ今まで残ったのか
+
+翻訳メッセージの文字コードを選ぶ設定が、特権付きで動くプログラムにも一般ユーザーから渡っていました。そこに後年の変更が重なり、認証前のエラー表示が権限昇格につながった、というのがWakefieldの報告です。
+
+上流glibcの影響範囲は2.2〜2.44。一方、Wakefieldが確認した権限昇格の成立には、後年の変更や翻訳データの有無も関わります。古いディストリビューションにも変更がバックポートされているので、glibcの上流バージョンだけで判定すると見誤ります。修正済みかどうかは、ディストリビューション別のパッケージ番号で照合したいところです。
+
+■ 詳細記事が出た時点で、修正公開から3週間
+
+・11月11日　Wakefieldがglibcチームへ報告
+・12月8日　glibcがアドバイザリを公開。Ubuntuも修正パッケージを公開
+・12月29日　Wakefieldが複数ディストリビューションでの検証結果を公開
+
+Ubuntuの修正済みlibc6は、22.04 LTSが2.35-0ubuntu3.19、24.04 LTSが2.39-0ubuntu8.13、26.04 LTSが2.43-2ubuntu2.8、26.10が2.44-1ubuntu2.2。Debian 12は2.36-9+deb12u15で修正されています。
+
+■ CSIRTなら、誰がそのLinux上でコードを実行できるかを見る
+
+悪用には低権限でのローカル実行が前提です。自分なら、複数の利用者が入る踏み台や共有開発サーバー、外部から持ち込まれたコードを実行するCIランナーから、修正済みパッケージの適用状況を確認します。すでに侵入の疑いがあるホストでは、一般アカウントでの実行が確認された時点から、root権限に至った可能性も含めて調査します。
+
+年明けに確認したいのは、12月8日の更新が稼働中のホストにどこまで届いているか。ベースイメージを更新していても、そこから作った既存のVMやランナーには古いglibcが残り得ます。
+
+[wakefield.co/research/glibc…](https://wakefield.co/research/glibc-local-privilege-escalation)",connect24h さん（タイムライン）。CVE-2026-136270 は glibc 2.2〜2.44 に影響し、悪用するには対象マシン上で利用者側の権限が必要です。
+2138440752384311466,2026-12-31T10:52:00+09:00,timeline,MacopeninSUTABA,https://x.com/MacopeninSUTABA/status/2138440752384311466,"『非エンジニア向け Claude Codeの全社展開』が有益。
+
+ヒヤリ・ハット事例から、設定の強制・運用ルール・研修まで5つのアプローチを紹介。非エンジニアに広げる前に必読の資料です。
+
+こちら👉
+[speakerdeck.com/kayato/fei-enz…](https://speakerdeck.com/kayato/fei-enziniaxiang-ke-claude-codenoquan-she-zhan-kai-tui-jin-torisukutong-zhi-noriaru-number-purohisu2026-number-purodakutohisutorikanhuarensu-2026)",かずなりさん（タイムライン）。作業に合ったツールを選ぶなど、5つの方法で AI の利用を広げながらリスクを抑えています。
+2138278712575725580,2026-12-31T09:50:00+09:00,likes,paper2parasol,https://x.com/paper2parasol/status/2138278712575725580,"ポテト姐さんww
+
+まじ世界変わってくな〜",じょーしさん（いいね）。引用された投稿は、統括役の「Matcha」が仕事を割り振り、開発や検証などを別のエージェントが担当する体制を紹介しています。
+2138126085673914706,2026-12-31T09:50:00+09:00,likes,poteto,https://x.com/poteto/status/2138126085673914706,we hired an engineering manager!,lauren さん（いいね）。Tan さんが設計と判断を承認し、その下で Researcher が戦略と優先順位を決め、Engineering Manager がビルド、PR のレビュー、変更の取り込みを担当します。
+2138411056926195907,2026-12-31T08:56:00+09:00,timeline,MacopeninSUTABA,https://x.com/MacopeninSUTABA/status/2138411056926195907,"LINEヤフーの『LINEアプリ開発のための Claude Code活用基盤の構築』。
+
+約235万行の開発で、CLAUDE.mdを150行目安に抑えSkillとSubagentを組み合わせる設計を解説。大規模開発チームに必読。
+
+こちら👉 [speakerdeck.com/lycorptech_jp/…](https://speakerdeck.com/lycorptech_jp/20260218e)",かずなりさん（タイムライン）。AI が一度に読み込める情報を共有の資源と考え、常に読み込まれる CLAUDE.md を最大150行程度にし、機能ごとの知識は Rules に分けています。
 2138377250831835450,2026-12-31T07:57:00+09:00,timeline,GOROman,https://x.com/GOROman/status/2138377250831835450,"Museのself-improvement jobs
 
 ・Memory 会話・メール・チャット・通知・銀行記録・SNSから永続的な事実を拾い、daily memory
