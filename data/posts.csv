@@ -1,4 +1,46 @@
 id,datetime,source,author,url,text,summary
+2138608095404384615,2026-12-31T21:49:00+09:00,timeline,yaneuraou,https://x.com/yaneuraou/status/2138608095404384615,"2026年将棋AI界隈のまとめ記事をブログに書くはずが、今月12月のことを1/10ほど書いただけで3時間かかりました。(残りは後日少しずつ書きます)
+
+> もはや、人間が邪魔なぐらいだ。人間はAstraにGPUを買い与えて、電気代を支払う仕事だけしていればいい。そんな状況である。
+
+[yaneuraou.yaneu.com/2026/12/31/ast…](https://yaneuraou.yaneu.com/2026/12/31/astra-6-3-is-breaking-shogi-ai/)",やねうら王さん（タイムライン）。実験の計画から分析まで Astra に任せる開発者が増えており、やねうら王さん自身も学習器の高速化を任せました。
+2138601468357976469,2026-12-31T20:47:00+09:00,timeline,yaneuraou,https://x.com/yaneuraou/status/2138601468357976469,【速報】 最長の詰将棋ミクロコスモス(1525手)の解図、やねうら王詰将棋エンジンで1秒台を記録。(1.699秒 / Ryzen 9950X 32スレッドにて),やねうら王さん（タイムライン）。測定環境は Ryzen 9950X の32スレッドです。2020年時点のやねうら王は、この問題を解けませんでした。
+2138586045201731594,2026-12-31T19:56:00+09:00,timeline,GOROman,https://x.com/GOROman/status/2138586045201731594,Muse様にeTAを依頼,GOROman さん（タイムライン）。依頼から約13分で申請と支払いが完了しましたが、その時点で eTA 自体の承認はまだ届いていませんでした。
+2138482752546861531,2026-12-31T19:56:00+09:00,timeline,kodam,https://x.com/kodam/status/2138482752546861531,"うへぇ、Ed25519暗号も非推奨になるらしい…
+
+NSA・CISA・NISTなど米国政府5機関が、耐量子暗号への移行を急げという共同声明の続報を出して、優先移行の対象として名指しされたのはDSA、非推奨のDH群、ペアリングベース暗号、そしてP-384・P-521以外の楕円曲線暗号。つまりECDSA P-256やEd25519も含まれるぽい。",進藤こだまさん（タイムライン）。米国政府の5機関が、耐量子暗号へ優先して移行すべき方式を具体的に示しました。
+2138441111459029029,2026-12-31T19:56:00+09:00,likes,Sandolpin14,https://x.com/Sandolpin14/status/2138441111459029029,mapboxのレーンディテール機能エグいわ,さんどるぴんさん（いいね）。車線の区切り線や進行方向の矢印、横断歩道などが、標準の地図そのものに組み込まれました。
+2138413938987749515,2026-12-31T19:56:00+09:00,likes,martiano,https://x.com/martiano/status/2138413938987749515,The app is now fully available in Japanese!,Eduardo さん（いいね）。東京メトロ、都営地下鉄、JR、私鉄の列車を3D地図上に表示し、駅名や路線名、駅番号で検索できます。
+2138560796024361206,2026-12-31T18:50:00+09:00,timeline,taishiyade,https://x.com/taishiyade/status/2138560796024361206,"AIで作ったサイトのデザインを底上げするサイトまとめ
+
+① Impeccable
+AIエージェントにデザインの判断基準を足して、AIっぽい見た目を減らせる
+[impeccable.style](https://impeccable.style)
+
+② The Component Gallery
+実在のデザインシステムから集めたUIコンポーネントの参考集
+60種類のコンポーネント、2,563の実例
+[component.gallery](https://component.gallery)
+
+③ Unicorn Studio
+ノーコードでWebGLの動きやエフェクトを作れる
+Claude、Cursor、Codexなどのエージェントでも作れる
+[unicorn.studio](https://www.unicorn.studio)
+
+④ Happy Hues
+配色を実際のサイト風の画面で試せる
+パレットを切り替えると画面全体の色が変わる
+[happyhues.co](https://www.happyhues.co)
+
+⑤ Fontpair
+Google Fontsなどのフォントの組み合わせが3,000以上
+自分の文章で見た目を確かめられる
+[fontpair.co](https://fontpair.co)
+
+⑥ Animata
+コピーして使えるアニメーション付きReactコンポーネントが169以上
+無料でオープンソース
+[animata.design](https://animata.design)",Taishi さん（タイムライン）。AI に直接デザインを直させるものから、UI 部品、配色、フォント、動きの参考を探すものまでそろっています。
 2138552745787613558,2026-12-31T17:51:00+09:00,timeline,GithubProjects,https://x.com/GithubProjects/status/2138552745787613558,"An open-source tool that lets an AI coding agent operate real iPhone and Android apps.
 
 Lusor runs real consumer apps on physical phones, using fixed scripts or an AI agent when screens change.
