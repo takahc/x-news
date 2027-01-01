@@ -1,4 +1,165 @@
 id,datetime,source,author,url,text,summary
+2138737888007487986,2027-01-01T07:56:00+09:00,timeline,SpaceXSI,https://x.com/SpaceXSI/status/2138737888007487986,"Grok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering benchmarks and, with a score of 60, is one of the strongest models on Artificial Analysis.
+
+This brings SpaceX into the top three Super Intelligence companies.",SpaceX Super Intelligence（タイムライン）。現在は申し込みページから利用を申請する形です。
+2138493077664969067,2027-01-01T07:56:00+09:00,likes,simplifyinAI,https://x.com/simplifyinAI/status/2138493077664969067,"Stop babysitting AI coding agents. Build a Software Factory instead.
+
+Lauren Tan (@poteto) shared how she manages thousands of AI agents working on a single project.
+
+Her reported numbers from the last week of December:
+
+> 67,223 agents
+> 5,386 commits merged
+> Only 3 rollbacks
+> 952 bug and security fixes
+> 188 commits in the busiest hour
+> Verification time reduced from 22:18 to 2:38
+
+Here's the system behind it, with 15 GitHub repos and 5 copy-paste prompts.
+
+STEP 1. TEACH AGENTS HOW TO MAKE DECISIONS
+
+Most agents repeatedly ask the same questions because they lack context.
+
+Lauren gives them 3 skills to consult before asking for help.
+
+> /design-principles → How to make trade-offs
+> /project-goals → Priorities and success metrics
+> /empirical-research → How to validate ideas
+
+Create your own versions with this prompt:
+
+""Interview me until you can write three one-page skills. Design principles covering trade-offs, defaults and non-negotiables. Project goals covering priorities and measurable outcomes. Empirical research covering how to validate ideas before building. Ask questions instead of guessing.""
+
+Useful repos:
+
+1. pstack → 60 reusable engineering skills
+[github.com/cursor/plugins…](https://github.com/cursor/plugins/tree/main/pstack)
+
+2. How → Understand existing code before changing it
+[github.com/poteto/how](https://github.com/poteto/how)
+
+STEP 2. TURN INSTRUCTIONS INTO AUTOMATED CHECKS
+
+AI agents can overlook written instructions as their context grows.
+
+Move recurring rules into types, linters and automated tests wherever possible.
+
+Copy this prompt:
+
+""Review every rule in our agent instruction files. Identify which ones can be enforced through types, linting or automated tests. Implement those checks and verify them by introducing 5 intentional bugs in an isolated test environment. Show which checks catch them before removing redundant instructions.""
+
+Useful repos:
+
+3. Oxc → Fast linting and code analysis
+[github.com/oxc-project/oxc](https://github.com/oxc-project/oxc)
+
+4. Stryker → Test whether your tests catch bugs
+[github.com/stryker-mutato…](https://github.com/stryker-mutator/stryker-js)
+
+5. Turmoil → Simulate network failures in Rust
+[github.com/tokio-rs/turmo…](https://github.com/tokio-rs/turmoil)
+
+6. TLA+ → Verify complex system behavior
+[github.com/tlaplus/tlaplus](https://github.com/tlaplus/tlaplus)
+
+7. Lean → Mathematically verify critical logic
+[github.com/leanprover/lea…](https://github.com/leanprover/lean4)
+
+Start with Oxc and Stryker. Reserve formal verification for critical systems like payments.
+
+STEP 3. SEPARATE BUILDERS FROM REVIEWERS
+
+Give different agents independent responsibilities.
+
+> 2 builders solve the same task separately
+> 2 reviewers evaluate both solutions anonymously
+> All 4 agents use different models
+> Only reproducible bugs block progress
+> Reviews stop after 2 rounds
+
+Copy this prompt:
+
+""Assign this task to 2 independent builders. Give both solutions anonymously to 2 reviewers using different models. Require reproducible evidence for blocking issues and limit reviews to 2 rounds.""
+
+Useful repos:
+
+8. Noodle → Coordinate teams of AI agents
+[github.com/poteto/noodle](https://github.com/poteto/noodle)
+
+9. Verification Skill Example → Map user interactions
+[github.com/poteto/verific…](https://github.com/poteto/verification-skill-example)
+
+10. Playwright → Test applications like a real user
+[github.com/microsoft/play…](https://github.com/microsoft/playwright)
+
+11. Bombadil → Find bugs through randomized interactions
+[github.com/antithesishq/b…](https://github.com/antithesishq/bombadil)
+
+STEP 4. GIVE ONE AGENT CONTROL OVER MERGING
+
+Despite running 67,223 agents in one week, only one bot could write to the main branch.
+
+Lauren calls it Lander.
+
+> Processes up to 3 changes at once
+> Tests on Linux, macOS and Windows
+> Isolates changes that fail verification
+> Returns broken changes to their builders
+> Merges the remaining verified changes
+
+This reportedly stopped 227 broken changes in one week.
+
+Copy this prompt:
+
+""Act as Lander, the only authorized agent allowed to merge into main. Process up to 3 changes at a time. Test the exact commit across Linux, macOS and Windows. If verification fails, isolate the faulty change, return it to its builder and merge only verified changes.""
+
+Useful repos:
+
+12. Hyperfine → Measure performance improvements
+[github.com/sharkdp/hyperf…](https://github.com/sharkdp/hyperfine)
+
+13. Bors → Automate the merge queue
+[github.com/rust-lang/bors](https://github.com/rust-lang/bors)
+
+STEP 5. MAKE THE SYSTEM IMPROVE EVERY DAY
+
+Every new agent instruction should earn its place.
+
+> Identify a recurring mistake
+> Change one instruction
+> Test both versions on identical tasks
+> Evaluate the results anonymously
+> Keep the change only if it performs better
+
+Copy this prompt:
+
+""Turn today's biggest recurring problem into one skill improvement. Test the original and updated versions on identical tasks using a blind evaluation. Keep the change only if it produces measurably better results.""
+
+Useful repos:
+
+14. Promptfoo → Run automated A/B evaluations
+[github.com/promptfoo/prom…](https://github.com/promptfoo/promptfoo)
+
+15. Brainmaxxing → Preserve lessons across sessions
+[github.com/poteto/brainma…](https://github.com/poteto/brainmaxxing)
+
+The goal is to build a system where agents can make decisions, write code, catch mistakes and improve their workflows with minimal supervision.
+
+The complete Software Factory workflow is illustrated in the 8 slides below. 👇",Simplifying AI さん（いいね）。紹介されているツールは Tan さんが実際に使っていると確認できたものではなく、この投稿が関連ツールとして挙げているものです。
+2138547164016214251,2026-12-31T22:58:00+09:00,timeline,cero_t,https://x.com/cero_t/status/2138547164016214251,"Mac mini を開発サーバにして、Docker もソースコードも Codex も Claude Code も IntelliJ も Mac mini に置いてたんですけど。
+
+1ヶ月弱つかってみて、Mac mini は docker 専用にした方が良かったなという気持ちになりました。",谷本心さん（タイムライン）。Codex や Claude のログインや承認への対応が面倒なことと、メモリをできるだけ Docker に割り当てたいことが主な理由です。
+2138440730368692543,2026-12-31T22:58:00+09:00,timeline,Keyio66,https://x.com/Keyio66/status/2138440730368692543,"自分のMuseにmacOS風のデスクトップ画面を生やせるオープンソース “Muse OS” が最高すぎる。
+
+チャット欄だけで作業するんじゃなくて、ブラウザ上にファイル管理・エディタ・ターミナル・ステータス監視がまとまった専用OSみたいになる👇
+
+・画像をドラッグ＆ドロップするだけで壁紙をすぐ着せ替え
+・仮想スペースのファイルをドラッグでアップロード・プレビュー・ZIP化
+・特に便利なのがメニューバーのカスタム機能で、AIの利用枠リセット通知や作業ステータスを常時表示できる
+
+“気づいたら利用枠を使い切ってた” を防げるのも地味に神。
+オリジナル版とDIYカスタム版のGitHubはリプ欄に置いた👇",Keyi さん（タイムライン）。ファイルのアップロードや編集、画像や PDF のプレビュー、PC リソースの確認ができます。
 2138608095404384615,2026-12-31T21:49:00+09:00,timeline,yaneuraou,https://x.com/yaneuraou/status/2138608095404384615,"2026年将棋AI界隈のまとめ記事をブログに書くはずが、今月12月のことを1/10ほど書いただけで3時間かかりました。(残りは後日少しずつ書きます)
 
 > もはや、人間が邪魔なぐらいだ。人間はAstraにGPUを買い与えて、電気代を支払う仕事だけしていればいい。そんな状況である。

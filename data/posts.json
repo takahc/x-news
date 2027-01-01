@@ -1,5 +1,144 @@
 [
   {
+    "id": "2138737888007487986",
+    "cardId": "r38_1050",
+    "datetime": "2027-01-01T07:56:00+09:00",
+    "postedAt": "2027-01-01T05:43:42+09:00",
+    "source": "timeline",
+    "title": "SpaceX Super Intelligence がコーディング、エンジニアリング、知識労働向けの新モデル Grok 5 をベータ版として発表しました。",
+    "summary": "SpaceX Super Intelligence（タイムライン）。現在は申し込みページから利用を申請する形です。",
+    "tweetId": "2138737888007487986",
+    "tweetIds": [
+      "2138737888007487986"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/SpaceXSI/status/2138737888007487986",
+    "author": {
+      "handle": "SpaceXSI",
+      "name": "SpaceX Super Intelligence"
+    },
+    "via": null,
+    "text": "Grok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering benchmarks and, with a score of 60, is one of the strongest models on Artificial Analysis.\n\nThis brings SpaceX into the top three Super Intelligence companies.",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha5PzX0WMAEsgsD.jpg"
+      }
+    ],
+    "deepDive": "#SpaceX Super Intelligence がコーディング、エンジニアリング、知識労働向けの新モデル Grok 5 をベータ版として発表しました。\nタイムラインから、SpaceX Super Intelligence がコーディング、エンジニアリング、知識労働向けの新モデル Grok 5 をベータ版として発表しました。[公式アカウントの投稿](https://x.com/SpaceXSI/status/2138737888007487986)は 1/1 05:43（日本時間）で、現在は[申し込みページ](https://grok.com/grok-5-beta)から利用を申請する形です。\n\n[公式発表](https://spacexsi.com/news/grok-5)に載っている Artificial Analysis の総合指標では、Grok 5 は60で、前の Grok 4.7 の34から大きく上がりました。同じ表では Claude Opus 5.6 が65、GPT-6.3 Astra が61なので、総合指標ではこの2つを下回っています。Tesla の車両や Optimus のソフトウェア開発を評価する TeslaBench では85.3%、AI による AI 研究を含む FrontierRSI では83.44で、どちらも表の中で最も高い結果です。一方、難問への推論を測る HLE-Diamond は60.2%で、Opus 5.6 の75.9%を下回りました。ターミナル上での作業を評価する Terminal-Bench 4.1 も、Grok 5 が67.7%、Opus 5.6 が73.7%です。\n\n費用については、CodeBench 4.1 の1タスクあたりのコストが Grok 5 ベータ版で4.27ドル、Opus 5.6 で15.62ドルと示されています。API の料金として100万トークンあたり入力2ドル、出力6ドル、キャッシュ済みトークン0.2ドルが掲載されており、ベータ期間中は API が半額になり、利用上限も大幅に引き上げられるそうです。\n\nモデルは1.8兆パラメータのループ型 Transformer で、100兆トークンのデータで学習されました。ループ型は同じ層を繰り返し通して計算する構造です。学習には新しい C++ の基盤が使われ、22万基の NVIDIA GPU で11日間行われました。強化学習の基盤も書き直され、学習を止めずに規模やデータの配合を変更できるようになっています。初期の結果では、Grok Bot では1回のやり取りが約25〜40%速くなり、ユーザーがメッセージを送ってから最初の返答が届くまでの時間は約60%短くなったと発表されています。\n\nLauren Tan さんは、自分のプロジェクトでの非公開の評価をもとに、普段使うモデルと並列で動かすエージェント群の両方を[Grok 5 に切り替えると投稿](https://x.com/poteto/status/2138741377047372157)しました。Tan さんは以前、長らく Claude を中心に使い、数か月前に Gemini 4 Neon へ切り替えていたそうで、Grok を普段使いのモデルにするのは初めてだといいます。Vercel の Guillermo Rauch さんは、Grok 5 にライブラリを使わない WebGL で AI Gateway のトークン分布を[可視化させています](https://x.com/rauchg/status/2138758428969615707)。砂がマウスの下にあるかの判定を GPU 上で行い、砂の落ちる音もリアルタイムに合成しているそうです。\n\nイーロン・マスク氏は、Grok 5 は AI の研究や開発を手助けする能力を抑えていないと[投稿](https://x.com/elonmusk/status/2138751939575746665)しています。これを受けて Rauch さんは、AI が AI 自身を改良していく再帰的自己改善を妨げるのではなく、支援することを明確な目標にした初めてのモデル群だと[評価](https://x.com/rauchg/status/2138769433577611699)しました。公式発表では、深刻な害を防ぐ安全対策は維持し、正当なサイバーセキュリティや機械学習の作業は拒否しないとしています。安全評価の詳細は今後公開するモデルカードで示される予定です。",
+    "followUps": []
+  },
+  {
+    "id": "2138493077664969067",
+    "cardId": "r38_1049",
+    "datetime": "2027-01-01T07:56:00+09:00",
+    "postedAt": "2026-12-31T13:30:55+09:00",
+    "source": "likes",
+    "title": "Simplifying AI さん（@simplifyinAI）が、Lauren Tan さん（@poteto）の AI エージェントによる開発体制を、15個の GitHub リポジトリと合わせて紹介しています。",
+    "summary": "Simplifying AI さん（いいね）。紹介されているツールは Tan さんが実際に使っていると確認できたものではなく、この投稿が関連ツールとして挙げているものです。",
+    "tweetId": "2138493077664969067",
+    "tweetIds": [
+      "2138493077664969067"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/simplifyinAI/status/2138493077664969067",
+    "author": {
+      "handle": "simplifyinAI",
+      "name": "Simplifying AI"
+    },
+    "via": null,
+    "text": "Stop babysitting AI coding agents. Build a Software Factory instead.\n\nLauren Tan (@poteto) shared how she manages thousands of AI agents working on a single project.\n\nHer reported numbers from the last week of December:\n\n> 67,223 agents\n> 5,386 commits merged\n> Only 3 rollbacks\n> 952 bug and security fixes\n> 188 commits in the busiest hour\n> Verification time reduced from 22:18 to 2:38\n\nHere's the system behind it, with 15 GitHub repos and 5 copy-paste prompts.\n\nSTEP 1. TEACH AGENTS HOW TO MAKE DECISIONS\n\nMost agents repeatedly ask the same questions because they lack context.\n\nLauren gives them 3 skills to consult before asking for help.\n\n> /design-principles → How to make trade-offs\n> /project-goals → Priorities and success metrics\n> /empirical-research → How to validate ideas\n\nCreate your own versions with this prompt:\n\n\"Interview me until you can write three one-page skills. Design principles covering trade-offs, defaults and non-negotiables. Project goals covering priorities and measurable outcomes. Empirical research covering how to validate ideas before building. Ask questions instead of guessing.\"\n\nUseful repos:\n\n1. pstack → 60 reusable engineering skills\n[github.com/cursor/plugins…](https://github.com/cursor/plugins/tree/main/pstack)\n\n2. How → Understand existing code before changing it\n[github.com/poteto/how](https://github.com/poteto/how)\n\nSTEP 2. TURN INSTRUCTIONS INTO AUTOMATED CHECKS\n\nAI agents can overlook written instructions as their context grows.\n\nMove recurring rules into types, linters and automated tests wherever possible.\n\nCopy this prompt:\n\n\"Review every rule in our agent instruction files. Identify which ones can be enforced through types, linting or automated tests. Implement those checks and verify them by introducing 5 intentional bugs in an isolated test environment. Show which checks catch them before removing redundant instructions.\"\n\nUseful repos:\n\n3. Oxc → Fast linting and code analysis\n[github.com/oxc-project/oxc](https://github.com/oxc-project/oxc)\n\n4. Stryker → Test whether your tests catch bugs\n[github.com/stryker-mutato…](https://github.com/stryker-mutator/stryker-js)\n\n5. Turmoil → Simulate network failures in Rust\n[github.com/tokio-rs/turmo…](https://github.com/tokio-rs/turmoil)\n\n6. TLA+ → Verify complex system behavior\n[github.com/tlaplus/tlaplus](https://github.com/tlaplus/tlaplus)\n\n7. Lean → Mathematically verify critical logic\n[github.com/leanprover/lea…](https://github.com/leanprover/lean4)\n\nStart with Oxc and Stryker. Reserve formal verification for critical systems like payments.\n\nSTEP 3. SEPARATE BUILDERS FROM REVIEWERS\n\nGive different agents independent responsibilities.\n\n> 2 builders solve the same task separately\n> 2 reviewers evaluate both solutions anonymously\n> All 4 agents use different models\n> Only reproducible bugs block progress\n> Reviews stop after 2 rounds\n\nCopy this prompt:\n\n\"Assign this task to 2 independent builders. Give both solutions anonymously to 2 reviewers using different models. Require reproducible evidence for blocking issues and limit reviews to 2 rounds.\"\n\nUseful repos:\n\n8. Noodle → Coordinate teams of AI agents\n[github.com/poteto/noodle](https://github.com/poteto/noodle)\n\n9. Verification Skill Example → Map user interactions\n[github.com/poteto/verific…](https://github.com/poteto/verification-skill-example)\n\n10. Playwright → Test applications like a real user\n[github.com/microsoft/play…](https://github.com/microsoft/playwright)\n\n11. Bombadil → Find bugs through randomized interactions\n[github.com/antithesishq/b…](https://github.com/antithesishq/bombadil)\n\nSTEP 4. GIVE ONE AGENT CONTROL OVER MERGING\n\nDespite running 67,223 agents in one week, only one bot could write to the main branch.\n\nLauren calls it Lander.\n\n> Processes up to 3 changes at once\n> Tests on Linux, macOS and Windows\n> Isolates changes that fail verification\n> Returns broken changes to their builders\n> Merges the remaining verified changes\n\nThis reportedly stopped 227 broken changes in one week.\n\nCopy this prompt:\n\n\"Act as Lander, the only authorized agent allowed to merge into main. Process up to 3 changes at a time. Test the exact commit across Linux, macOS and Windows. If verification fails, isolate the faulty change, return it to its builder and merge only verified changes.\"\n\nUseful repos:\n\n12. Hyperfine → Measure performance improvements\n[github.com/sharkdp/hyperf…](https://github.com/sharkdp/hyperfine)\n\n13. Bors → Automate the merge queue\n[github.com/rust-lang/bors](https://github.com/rust-lang/bors)\n\nSTEP 5. MAKE THE SYSTEM IMPROVE EVERY DAY\n\nEvery new agent instruction should earn its place.\n\n> Identify a recurring mistake\n> Change one instruction\n> Test both versions on identical tasks\n> Evaluate the results anonymously\n> Keep the change only if it performs better\n\nCopy this prompt:\n\n\"Turn today's biggest recurring problem into one skill improvement. Test the original and updated versions on identical tasks using a blind evaluation. Keep the change only if it produces measurably better results.\"\n\nUseful repos:\n\n14. Promptfoo → Run automated A/B evaluations\n[github.com/promptfoo/prom…](https://github.com/promptfoo/promptfoo)\n\n15. Brainmaxxing → Preserve lessons across sessions\n[github.com/poteto/brainma…](https://github.com/poteto/brainmaxxing)\n\nThe goal is to build a system where agents can make decisions, write code, catch mistakes and improve their workflows with minimal supervision.\n\nThe complete Software Factory workflow is illustrated in the 8 slides below. 👇",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha1z9XjbwAAtFDh.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha1z9aPaYAATKe1.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha1z9XfawAAyUVC.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha1z9XdaAAA7PfT.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha1z9XcaAAAMHXH.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha1z9Xfa4AAAZ4g.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha1z9aPakAA8l2c.png"
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha1z9XhbMAE1YXh.jpg"
+      }
+    ],
+    "deepDive": "#Simplifying AI さん（@simplifyinAI）が、Lauren Tan さん（@poteto）の AI エージェントによる開発体制を、15個の GitHub リポジトリと合わせて紹介しています。\nいいねから、Simplifying AI さん（@simplifyinAI）が、昨日お伝えした Lauren Tan さん（@poteto）の AI エージェントによる開発体制を、15個の GitHub リポジトリと合わせて紹介しています。[投稿](https://x.com/simplifyinAI/status/2138493077664969067)は 12/31 13:30（日本時間）です。5つの手順と数値は昨日の内容と重なっていますが、同じような仕組みを作るためのツールが段階ごとに挙がっています。以下は、Tan さんが実際に使っていると確認できたものではなく、この投稿が関連ツールとして紹介しているものです。\n\n- [Turmoil](https://github.com/tokio-rs/turmoil), Rust で分散システムの通信遅延やネットワークの分断、クラッシュを再現してテストできます。\n- [StrykerJS](https://github.com/stryker-mutator/stryker-js), JavaScript のコードをわざと少しずつ変更し、テストがその違いを検出できるか確かめます。\n- [Bombadil](https://github.com/antithesishq/bombadil), Web とターミナルの画面を自動で操作し、あらかじめ決めた条件が守られているかを検査します。\n- [Hyperfine](https://github.com/sharkdp/hyperfine), コマンドの実行時間を測って比較するツールです。\n- [Bors](https://github.com/rust-lang/bors), Rust プロジェクトで使われているマージキューです。\n- [Promptfoo](https://github.com/promptfoo/promptfoo), プロンプトやエージェントの出力を比較して評価できます。\n- [Noodle](https://github.com/poteto/noodle), Tan さんが公開している、Skill を使って複数のエージェントを協調させる Go 製のツールです。\n- [Brainmaxxing](https://github.com/poteto/brainmaxxing), こちらも Tan さんの公開しているもので、Claude Code が学んだことを Markdown に保存します。作業の終わりに振り返り、たまった記録をもとに Skill の矛盾を探したり、古いメモを整理したりできます。",
+    "followUps": []
+  },
+  {
+    "id": "2138547164016214251",
+    "cardId": "r38_1047",
+    "datetime": "2026-12-31T22:58:00+09:00",
+    "postedAt": "2026-12-31T17:05:50+09:00",
+    "source": "timeline",
+    "title": "谷本心さん（@cero_t）が、開発環境を Mac mini にまとめて1か月弱使った結果、Mac mini は Docker 専用にしたほうがよかったと[投稿](https://x.com/cero_t/status/2138547164016214251)しています。",
+    "summary": "谷本心さん（タイムライン）。Codex や Claude のログインや承認への対応が面倒なことと、メモリをできるだけ Docker に割り当てたいことが主な理由です。",
+    "tweetId": "2138547164016214251",
+    "tweetIds": [
+      "2138547164016214251"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/cero_t/status/2138547164016214251",
+    "author": {
+      "handle": "cero_t",
+      "name": "谷本 心 (Shin Tanimoto)"
+    },
+    "via": null,
+    "text": "Mac mini を開発サーバにして、Docker もソースコードも Codex も Claude Code も IntelliJ も Mac mini に置いてたんですけど。\n\n1ヶ月弱つかってみて、Mac mini は docker 専用にした方が良かったなという気持ちになりました。",
+    "images": [],
+    "deepDive": "#谷本心さん（@cero_t）が、開発環境を Mac mini にまとめて1か月弱使った結果、Mac mini は Docker 専用にしたほうがよかったと[投稿](https://x.com/cero_t/status/2138547164016214251)しています。\nタイムラインから、谷本心さん（@cero_t）が Mac mini に Docker、ソースコード、Codex、Claude Code、IntelliJ をすべて置いて1か月弱使ってみた結果、Mac mini は Docker 専用にしたほうがよかったと[投稿](https://x.com/cero_t/status/2138547164016214251)しています。投稿日時は 12/31 17:05（日本時間）です。[続く投稿](https://x.com/cero_t/status/2138547823327248639)では、主な理由として2点を挙げています。1つは、Codex や Claude がまれにログインや承認を求めてきたときの対応が面倒なこと、もう1つは、Mac mini のメモリをできるだけ Docker に割り当てたいことです。ただ、今から移行するのも手間なので、しばらくは現在の構成で開発を続けるそうです。\n\n編集や AI エージェントを手元の PC に戻す場合、[Docker のコンテキスト](https://docs.docker.com/engine/context/working-with-contexts/)を使えば、手元の Docker クライアントから別のマシン上の Docker に接続先を切り替えられます。谷本さん自身がこの方法を挙げているわけではありませんが、今回の振り返りと同じように作業する場所を分けられる仕組みです。",
+    "followUps": []
+  },
+  {
+    "id": "2138440730368692543",
+    "cardId": "r38_1048",
+    "datetime": "2026-12-31T22:58:00+09:00",
+    "postedAt": "2026-12-31T10:02:55+09:00",
+    "source": "timeline",
+    "title": "Keyi さん（@Keyio66）が、Meta の AI エージェント Muse にブラウザで開けるデスクトップ風の画面を追加する非公式プロジェクト [Muse OS](https://github.com/fuzionix/muse-os) を紹介しています。",
+    "summary": "Keyi さん（タイムライン）。ファイルのアップロードや編集、画像や PDF のプレビュー、PC リソースの確認ができます。",
+    "tweetId": "2138440730368692543",
+    "tweetIds": [
+      "2138440730368692543"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/Keyio66/status/2138440730368692543",
+    "author": {
+      "handle": "Keyio66",
+      "name": "Keyi"
+    },
+    "via": null,
+    "text": "自分のMuseにmacOS風のデスクトップ画面を生やせるオープンソース “Muse OS” が最高すぎる。\n\nチャット欄だけで作業するんじゃなくて、ブラウザ上にファイル管理・エディタ・ターミナル・ステータス監視がまとまった専用OSみたいになる👇\n\n・画像をドラッグ＆ドロップするだけで壁紙をすぐ着せ替え\n・仮想スペースのファイルをドラッグでアップロード・プレビュー・ZIP化\n・特に便利なのがメニューバーのカスタム機能で、AIの利用枠リセット通知や作業ステータスを常時表示できる\n\n“気づいたら利用枠を使い切ってた” を防げるのも地味に神。\nオリジナル版とDIYカスタム版のGitHubはリプ欄に置いた👇",
+    "images": [
+      {
+        "type": "video_preview",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2138150007949901824/img/ZlD2ExS2B-y4epY_.jpg"
+      }
+    ],
+    "deepDive": "#Keyi さん（@Keyio66）が、Meta の AI エージェント Muse にブラウザで開けるデスクトップ風の画面を追加する非公式プロジェクト [Muse OS](https://github.com/fuzionix/muse-os) を紹介しています。\n同じくタイムラインから、Meta の AI エージェント Muse に、ブラウザで開けるデスクトップ風の画面を追加する非公式プロジェクト [Muse OS](https://github.com/fuzionix/muse-os) が紹介されています。[Keyi さん（@Keyio66）の投稿](https://x.com/Keyio66/status/2138440730368692543)は 12/31 10:02（日本時間）です。普段はチャットを通して Muse に頼むファイルのやり取りや確認を、この画面から直接行えるようになります。ドラッグ＆ドロップでのアップロード、Vim のキー操作にも対応した Monaco エディタ、画像や PDF などのプレビュー、ZIP でのダウンロードができ、CPU、メモリ、ストレージの使用量も確認できます。\n\nこのプロジェクトは、インストールできるアプリではなく、構築手順書と仕様書として配布されています。ライセンスは MIT です。手順書を Muse に渡すと、最初に設定について確認したうえで、段階ごとに承認を待ちながら Muse が自分用の画面を作ります。元の作者の報告では、全体の構築に約20分かかり、週間利用枠の5〜10%を使ったと、後述のカスタム版の README に書かれています。参考実装では、実行環境のファイルシステムの半分を保存領域の上限にしています。作者の環境では約150 GiB のうち約75 GiB で、アップロードできるのは1ファイルあたり256 MiB までです。\n\nREADME によると、本物の OS ではなく、SSH やシェル、任意のプログラムの実行機能はありません。ターミナルは 'ls' や 'grep' のような Linux 風の操作ができますが、許可されたコマンドをあらかじめ用意された処理に変換するだけです。書き込み先は専用の仮想ワークスペースに限られ、アップロードしたファイルは実行されません。画面を閉じている間は常駐プロセスも動かず、CPU を消費しない設計です。\n\nmacOS 風の見た目に作り込んだ[カスタム版](https://github.com/shimis-8888/muse-os-dafeiyu)もあります。こちらはメニューバーにビットコインなどの価格を表示し、通知センターで AI 関連の情報やシステムの状態を知らせます。通知センターの AI 関連情報は、追跡している X アカウントの投稿から利用枠のリセットや無料枠のキャンペーンを集めたもので、自分の Muse の利用枠を直接測って警告するものではありません。カスタム版もコードと仕様は MIT ですが、同梱の壁紙やアイコンはその対象外です。",
+    "followUps": []
+  },
+  {
     "id": "2138608095404384615",
     "cardId": "r38_1046",
     "datetime": "2026-12-31T21:49:00+09:00",
