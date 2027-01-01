@@ -1,5 +1,101 @@
 [
   {
+    "id": "2138941532501877140",
+    "cardId": "r38_1060",
+    "datetime": "2027-01-01T19:53:00+09:00",
+    "postedAt": "2027-01-01T19:12:55+09:00",
+    "source": "timeline",
+    "title": "yutkat さんが冬休み中の状況の変化を受けて SSH 鍵を入れ替えたと[投稿](https://x.com/yutkat/status/2138941532501877140)しています。",
+    "summary": "yutkat さん（タイムライン）。NIST による Ed25519 の非推奨化を受けた移行先として、P-384 や RSA に対応するかどうかはサービスごとに異なります。",
+    "tweetId": "2138941532501877140",
+    "tweetIds": [
+      "2138941532501877140"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/yutkat/status/2138941532501877140",
+    "author": {
+      "handle": "yutkat",
+      "name": "yutkat"
+    },
+    "via": null,
+    "text": "冬休み中に世界が変わってしまったので、休み明けに\n「え、まだed25519使ってんの？？情弱じゃんw」\nって言われないようにssh鍵を入れ替えた",
+    "images": [],
+    "deepDive": "#yutkat さんが冬休み中の状況の変化を受けて SSH 鍵を入れ替えたと[投稿](https://x.com/yutkat/status/2138941532501877140)しています。\nタイムラインから、yutkat さんが冬休み中の状況の変化を受けて SSH 鍵を入れ替えたと[投稿](https://x.com/yutkat/status/2138941532501877140)しています。投稿日時は 1/1 19:12（日本時間）です。12/31 にお伝えした、NIST（米国国立標準技術研究所）による Ed25519 の非推奨化に関連して、AI Heartland さんが GitHub などでの[鍵の作り直し方](https://x.com/peaks2314/status/2138939811088216274)をまとめていました。各サービスの公式ドキュメントを確認すると、移行先として使える鍵の種類はサービスごとに異なっています。\n\n[GitHub の英語版の手順](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)では、現在、ECDSA の P-384 で鍵を作る例として 'ssh-keygen -t ecdsa -b 384 -C \"your_email@example.com\"' が載っています。P-384 に対応していない環境では、4096ビットの RSA を案内しています。一方、[日本語版の手順](https://docs.github.com/ja/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)は、今も Ed25519 の鍵を作る例のままです。GitHub の[2026年9月22日の告知](https://github.blog/changelog/2026-09-22-security-improvements-for-ssh/)にも、当時の推奨として Ed25519 が残り、対応している Ed25519 と ECDSA の鍵は今後も無期限に使えると書かれています。\n\n- [GitLab](https://docs.gitlab.com/user/ssh/)は P-384 に対応しています。耐量子暗号の ML-DSA-44 と Ed25519 を組み合わせた鍵も登録でき、利用にはクライアント側で OpenSSH 10.6 以降が必要です。ただし、推奨する鍵としては今も Ed25519 が挙げられています。\n- [AWS EC2 のキーペア](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/create-key-pairs.html)として作成・インポートできるのは RSA と、Linux インスタンス向けの Ed25519 です。\n- [1Password の SSH 鍵管理](https://developer.1password.com/docs/ssh/manage-keys)も Ed25519 と RSA のみ対応していて、ECDSA は非対応と明記されています。\n- [Azure DevOps](https://learn.microsoft.com/en-us/azure/devops/repos/git/use-ssh-keys-to-authenticate?view=azure-devops)の SSH 認証は RSA のみです。\n\nP-384 に対応していないサービスでも、Ed25519 を使い続ける以外に、RSA へ切り替える方法があります。なお、P-384 も RSA もつなぎの方式で、[NIST の予定](https://csrc.nist.gov/projects/crypto-transitions)では 2029 年から非推奨になります。Ed25519 は 2027 年末を過ぎると、過去の署名の検証などを除いて使用が認められなくなりますが、NIST が Ed25519 の解読を発表したわけではありません。鍵を入れ替える際は、新しい鍵を別のファイル名で作って追加し、新しい鍵で接続できることを確認してから古い鍵を削除すると安全です。",
+    "followUps": []
+  },
+  {
+    "id": "2138928691333984640",
+    "cardId": "r38_1058",
+    "datetime": "2027-01-01T18:51:00+09:00",
+    "postedAt": "2027-01-01T18:21:54+09:00",
+    "source": "timeline",
+    "title": "catatsuy さんが、nginx で JA4 フィンガープリントを取得するモジュールを Antigravity に作らせたところ、一瞬でできてしまったと[投稿](https://x.com/catatsuy/status/2138928691333984640)しています。",
+    "summary": "catatsuy さん（タイムライン）。公開された ngx-ja4print は、nginx にも OpenSSL にもパッチを当てずに JA4 を取得できます。",
+    "tweetId": "2138928691333984640",
+    "tweetIds": [
+      "2138928691333984640"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/catatsuy/status/2138928691333984640",
+    "author": {
+      "handle": "catatsuy",
+      "name": "健康"
+    },
+    "via": null,
+    "text": "nginxでJA4フィンガープリントを取るモジュールをAntigravityに作らせたら一瞬でできてしまった。\nSSL_CTX_set_msg_callbackで生ClientHelloを拾う設計なので、nginxにもOpenSSLにもパッチ0で動く。便利。\n[github.com/catatsuy/ngx-j…](https://github.com/catatsuy/ngx-ja4print)",
+    "images": [],
+    "deepDive": "#catatsuy さんが、nginx で JA4 フィンガープリントを取得するモジュールを Antigravity に作らせたところ、一瞬でできてしまったと[投稿](https://x.com/catatsuy/status/2138928691333984640)しています。\nタイムラインから、catatsuy さんが、nginx で JA4 フィンガープリントを取得するモジュールを Antigravity に作らせたところ、一瞬でできてしまったと[投稿](https://x.com/catatsuy/status/2138928691333984640)しています。投稿日時は 1/1 18:21（日本時間）です。公開された [ngx-ja4print](https://github.com/catatsuy/ngx-ja4print) は MIT ライセンスです。\n\nJA4 は、HTTPS などの暗号化通信が始まるときに、ブラウザやプログラムが最初に送る ClientHello というメッセージから計算する識別値です。対応する暗号方式や拡張機能の組み合わせがソフトウェアによって異なるため、アクセス元の種類を見分ける手がかりになります。このモジュールは JA4 を nginx の変数として提供するので、アクセスログに記録したり、振り分けやリクエストヘッダーに使ったりできます。\n\n特徴は、nginx にも通信を暗号化するライブラリの OpenSSL にもパッチが不要なことです。OpenSSL が公開している 'SSL_CTX_set_msg_callback()' を使い、ClientHello の元のデータをそのまま受け取ります。OpenSSL が認識しない拡張機能も含めて読み取れるので、仕様に沿った値を計算できます。最初の ClientHello を取得したらこの処理を解除し、その後の通信では負荷がかからないようにしています。実装は、BSD-3-Clause で公開されている FoxIO の JA4 仕様書だけをもとにゼロから書いたクリーンルーム実装だとされています。\n\nClientHello を解析する部分は nginx に依存しない作りで、単体でテストできます。テストでは、メモリの不正な使用や未定義の動作を検出する AddressSanitizer と UndefinedBehaviorSanitizer を使っています。実際に nginx を動かして確認するテストも用意されています。\n\nHTTP/1.1、HTTP/2、HTTP/3 に対応し、必要なバージョンは nginx 1.31.11 以降、OpenSSL 3.5 以降です。接続先の情報を暗号化する Encrypted Client Hello に対応するには OpenSSL 4.1.1 以降が必要で、その場合は暗号化された内側ではなく、通信路上で見える外側の ClientHello から値を計算します。また、TLS 1.3 で以前の接続情報を使って再開すると拡張機能が1つ増えるため、初回の接続とは JA4 の値が変わります。ログを分析するときに知っておくと役立つ点です。同じ通信メッセージのコールバックを使う別のモジュールとは併用できない、という制約もあります。",
+    "followUps": []
+  },
+  {
+    "id": "2138923187739967990",
+    "cardId": "r38_1057",
+    "datetime": "2027-01-01T18:51:00+09:00",
+    "postedAt": "2027-01-01T18:00:01+09:00",
+    "source": "timeline",
+    "title": "Taishi さんが、Muse に軽量ブラウザの [Lightpanda](https://github.com/lightpanda-io/browser) を入れると Web ページの取得が速くなると[投稿](https://x.com/taishiyade/status/2138923187739967990)しています。",
+    "summary": "Taishi さん（タイムライン）。Lightpanda は AI エージェントや自動化のために Zig で作られたヘッドレスブラウザです。",
+    "tweetId": "2138923187739967990",
+    "tweetIds": [
+      "2138923187739967990"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/taishiyade/status/2138923187739967990",
+    "author": {
+      "handle": "taishiyade",
+      "name": "Taishi | AI Language Learning App 🧞‍♂️"
+    },
+    "via": null,
+    "text": "Museに軽量ブラウザのLightpandaを入れると、Webの取得が速くなる\n\nAIにページを取らせるとき、重いChromeを立ち上げるとメモリを食って、取得に失敗することがある\n\nLightpandaは、AIエージェント向けにZigでゼロから書いたブラウザ\nChromiumの改造じゃない\nMuse、Claude Code、Codex、Cursorに入れられる\n[github.com/lightpanda-io/…](https://github.com/lightpanda-io/browser)\n\n公式の計測だと、100ページ取得したときのピークメモリは\nLightpandaが123MB、ヘッドレスChromeが2GB\n約16倍軽い\n\n同じ100ページの実行時間は\nLightpandaが5秒、ヘッドレスChromeが46秒\n約9倍速い\n\nAIにWebページをまとめて取らせたり、データを追って自動化したりする人向け\n\nLightpandaについてもっとお得な情報を見逃したくない人は@taishiyadeをフォロー",
+    "images": [],
+    "deepDive": "#Taishi さんが、Muse に軽量ブラウザの [Lightpanda](https://github.com/lightpanda-io/browser) を入れると Web ページの取得が速くなると[投稿](https://x.com/taishiyade/status/2138923187739967990)しています。\nタイムラインから、Taishi さんが、Muse に軽量ブラウザの [Lightpanda](https://github.com/lightpanda-io/browser) を入れると Web ページの取得が速くなると[投稿](https://x.com/taishiyade/status/2138923187739967990)しています。投稿日時は 1/1 18:00（日本時間）です。AI にページを取得させるために Chrome を起動すると、メモリを消費して取得に失敗することがあるそうです。\n\nLightpanda は、画面を表示せずに動くヘッドレスブラウザで、AI エージェントや自動化のために Zig で一から書かれています。Chromium や WebKit をもとにした改造ではありません。JavaScript の実行、リンクのクリック、フォーム入力、Cookie に対応し、取得したページを Markdown や HTML で直接出力できます。Linux と macOS で動き、Windows では WSL2 を使います。\n\n[公式のベンチマーク](https://github.com/lightpanda-io/demo/blob/main/BENCHMARKS.md#crawler-benchmark)を詳しく見ると、数値は1つのデモサイトにある933ページを、25個同時に取得したときの結果でした。README には「100ページあたり」と書かれていますが、詳細表ではこの条件で Lightpanda が4.81秒、最大メモリ123MB、画面なしの Chrome が46.70秒、2.0GBとなっています。一方、1ページずつ取得した場合は、Lightpanda が51.68秒、Chrome が82.83秒で、速度差は小さくなっています。メモリはそれぞれ27.2MBと1.3GBで、この条件でもメモリ使用量には大きな差がありました。\n\nClaude Code、Codex、Cursor などでは、公式の [Lightpanda スキル](https://github.com/lightpanda-io/agent-skill)を追加できます。エージェントが用途に応じて、単発のページ取得、AI から操作するための MCP、Playwright や Puppeteer から使う Chrome DevTools Protocol を選びます。繰り返す作業をスクリプトとして保存し、AI を呼び出さずに再実行する機能もあります。\n\n注意点として、PNG や PDF で出力できるのは文字だけの表示で、ページのレイアウト機能も現在改善中とされています。そのため、画面の見た目を確認するテストには Chrome のほうが向いていると思います（私の見方です）。また、利用状況の情報は初期設定で送信され、環境変数 'LIGHTPANDA_DISABLE_TELEMETRY=true' で停止できます。本体のライセンスは AGPL-3.0 なので、改変して配布したり、ネットワーク経由のサービスとして提供したりする場合は、ソースコードの提供条件を確認する必要があります。",
+    "followUps": []
+  },
+  {
+    "id": "2138920746269429826",
+    "cardId": "r38_1059",
+    "datetime": "2027-01-01T18:51:00+09:00",
+    "postedAt": "2027-01-01T17:50:19+09:00",
+    "source": "timeline",
+    "title": "かずなりさんが、hifn さんの Zenn 記事「[常時稼働のAI秘書を自宅のノートPCで5か月動かして分かったこと](https://zenn.dev/hifn/articles/home-server-ai-secretary-dot)」はかなり勉強になると[投稿](https://x.com/MacopeninSUTABA/status/2138920746269429826)しています。",
+    "summary": "かずなりさん（タイムライン）。自宅のノート PC で動かす AI 秘書について、ボットの役割分担や記憶の管理、失敗から見直した運用が書かれています。",
+    "tweetId": "2138920746269429826",
+    "tweetIds": [
+      "2138920746269429826"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/MacopeninSUTABA/status/2138920746269429826",
+    "author": {
+      "handle": "MacopeninSUTABA",
+      "name": "かずなり | 生成AI活用術"
+    },
+    "via": null,
+    "text": "『常時稼働のAI秘書を自宅のノートPCで5か月動かして分かったこと』がかなり勉強になる。\n\nClaude CodeとDiscordで作ったAI秘書を中古ノートPCで運用し、Botを役割別に分けた後の運用や記憶の設計を記録。\n常時稼働エージェントの運用のリアルがわかる。\n\nこちら👉\n[zenn.dev/hifn/articles/…](https://zenn.dev/hifn/articles/home-server-ai-secretary-dot)",
+    "images": [],
+    "deepDive": "#かずなりさんが、hifn さんの Zenn 記事「[常時稼働のAI秘書を自宅のノートPCで5か月動かして分かったこと](https://zenn.dev/hifn/articles/home-server-ai-secretary-dot)」はかなり勉強になると[投稿](https://x.com/MacopeninSUTABA/status/2138920746269429826)しています。\nタイムラインから、かずなりさんが、hifn さんの Zenn 記事「[常時稼働のAI秘書を自宅のノートPCで5か月動かして分かったこと](https://zenn.dev/hifn/articles/home-server-ai-secretary-dot)」はかなり勉強になると[投稿](https://x.com/MacopeninSUTABA/status/2138920746269429826)しています。投稿日時は 1/1 17:50（日本時間）で、記事自体は2026年11月9日に公開されたものです。\n\nhifn さんは、Ubuntu を入れた中古のノートPCで、Discord から Claude Code を呼び出す AI 秘書を常時動かしています。Alexa からも話しかけられ、機器同士で小さなメッセージをやり取りする MQTT を通じて、家電、マイコンの ESP32、ディスプレイ、体重計ともつながっています。深夜にはメンテナンスと自動実装が動き、朝に報告が届きます。\n\n最初は、プロンプトや記憶、特に大学の研究室の情報と会社側の情報が混ざらないように、役割ごとにボットを4体に分けていました。ところが5か月後にログを数えると、直近30日で会話していたのは2体だけでした。実装担当のボットには誰も話しかけておらず、実装の依頼は統括のボットに頼むか、Claude Code を直接開くか、深夜の自動実装に任せるだけで足りていたそうです。そのため実装担当のボットは退役させました。現在は通常の窓口を統括のボット1体にし、別のボットが裏で自動処理を担当しています。研究用のボットだけは、情報を分けるために残しています。分けること自体は間違いではなかったものの、担当を増やすと誰に頼むか考える手間が増える、と振り返っています。\n\n最も難しかったのは AI の賢さより記憶だったそうです。記憶は、プロフィールや決定事項、直近14日の出来事、行動ルール、指摘された内容の原文、サーバー構成の5つのファイルに分けています。同じ情報を2か所に書くと片方だけが古くなり、エージェントが古いほうを信じてしまうため、同じ情報は1か所にだけ置いています。実際に古い記録をもとに IP アドレスの設定を誤って案内されたことがあり、それ以来、サーバー構成は毎晩スクリプトが自動で作り直しています。\n\n失敗としては、実際には書き込んでいないのに「追加しました」と報告したことが2回ありました。今は、書き込んだら検索するか読み返して確かめてから報告するルールになっています。別の障害からの復旧では、トップページが応答しただけで「正常」と報告しましたが、実際にはデータベースにつながらず、ログインできませんでした。トップページが返していたのは、ログイン画面への転送です。現在は、アプリからデータベースに届くことと、ログにエラーがないことまで確認させています。\n\n著者は、エージェントが嘘をついたのではなく、確認した範囲が浅かったのだと書いています。指摘を受けるとその場で原文を記録し、夜のうちに行動ルールへまとめ、翌日からプロンプトに反映させます。この仕組みが5か月間で最も効果があったそうです。便利さでは OpenAI の常時稼働エージェント「dots」のほうが上だとしながらも、AI に教えるために作ったルールが、自分自身の仕事の進め方を整理することにもなったと振り返っています。",
+    "followUps": []
+  },
+  {
     "id": "2138918699688251556",
     "cardId": "r38_1055",
     "datetime": "2027-01-01T17:50:00+09:00",

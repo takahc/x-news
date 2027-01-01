@@ -1,4 +1,37 @@
 id,datetime,source,author,url,text,summary
+2138941532501877140,2027-01-01T19:53:00+09:00,timeline,yutkat,https://x.com/yutkat/status/2138941532501877140,"冬休み中に世界が変わってしまったので、休み明けに
+「え、まだed25519使ってんの？？情弱じゃんw」
+って言われないようにssh鍵を入れ替えた",yutkat さん（タイムライン）。NIST による Ed25519 の非推奨化を受けた移行先として、P-384 や RSA に対応するかどうかはサービスごとに異なります。
+2138928691333984640,2027-01-01T18:51:00+09:00,timeline,catatsuy,https://x.com/catatsuy/status/2138928691333984640,"nginxでJA4フィンガープリントを取るモジュールをAntigravityに作らせたら一瞬でできてしまった。
+SSL_CTX_set_msg_callbackで生ClientHelloを拾う設計なので、nginxにもOpenSSLにもパッチ0で動く。便利。
+[github.com/catatsuy/ngx-j…](https://github.com/catatsuy/ngx-ja4print)",catatsuy さん（タイムライン）。公開された ngx-ja4print は、nginx にも OpenSSL にもパッチを当てずに JA4 を取得できます。
+2138923187739967990,2027-01-01T18:51:00+09:00,timeline,taishiyade,https://x.com/taishiyade/status/2138923187739967990,"Museに軽量ブラウザのLightpandaを入れると、Webの取得が速くなる
+
+AIにページを取らせるとき、重いChromeを立ち上げるとメモリを食って、取得に失敗することがある
+
+Lightpandaは、AIエージェント向けにZigでゼロから書いたブラウザ
+Chromiumの改造じゃない
+Muse、Claude Code、Codex、Cursorに入れられる
+[github.com/lightpanda-io/…](https://github.com/lightpanda-io/browser)
+
+公式の計測だと、100ページ取得したときのピークメモリは
+Lightpandaが123MB、ヘッドレスChromeが2GB
+約16倍軽い
+
+同じ100ページの実行時間は
+Lightpandaが5秒、ヘッドレスChromeが46秒
+約9倍速い
+
+AIにWebページをまとめて取らせたり、データを追って自動化したりする人向け
+
+Lightpandaについてもっとお得な情報を見逃したくない人は@taishiyadeをフォロー",Taishi さん（タイムライン）。Lightpanda は AI エージェントや自動化のために Zig で作られたヘッドレスブラウザです。
+2138920746269429826,2027-01-01T18:51:00+09:00,timeline,MacopeninSUTABA,https://x.com/MacopeninSUTABA/status/2138920746269429826,"『常時稼働のAI秘書を自宅のノートPCで5か月動かして分かったこと』がかなり勉強になる。
+
+Claude CodeとDiscordで作ったAI秘書を中古ノートPCで運用し、Botを役割別に分けた後の運用や記憶の設計を記録。
+常時稼働エージェントの運用のリアルがわかる。
+
+こちら👉
+[zenn.dev/hifn/articles/…](https://zenn.dev/hifn/articles/home-server-ai-secretary-dot)",かずなりさん（タイムライン）。自宅のノート PC で動かす AI 秘書について、ボットの役割分担や記憶の管理、失敗から見直した運用が書かれています。
 2138918699688251556,2027-01-01T17:50:00+09:00,timeline,MacopeninSUTABA,https://x.com/MacopeninSUTABA/status/2138918699688251556,"【⑤ AI駆動開発実践ガイドブック (デジタル庁)】
 
 AIへの入力可否、発注者と受託者の役割分担、品質保証、セキュリティなどを整理。工程別のプロンプト例22例やチェックリスト5種類も収録されており、開発現場でそのまま参考にできる。
