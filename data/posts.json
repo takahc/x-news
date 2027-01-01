@@ -1,5 +1,116 @@
 [
   {
+    "id": "2139142978375463208",
+    "cardId": "r38_1063",
+    "datetime": "2027-01-02T08:51:00+09:00",
+    "postedAt": "2027-01-02T08:33:24+09:00",
+    "source": "timeline",
+    "title": "Lauren Tan さん（@poteto）が、Grok 5 にコードの高速化を頼むときに最近気に入っているプロンプトを[紹介](https://x.com/poteto/status/2139142978375463208)しています。",
+    "summary": "lauren さん（タイムライン）。回避策ではなく根本原因を直し、ハードウェアの限界を意識して改善を繰り返し、計測で速くなった変更だけを残すよう指示する内容です。",
+    "tweetId": "2139142978375463208",
+    "tweetIds": [
+      "2139142978375463208"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/poteto/status/2139142978375463208",
+    "author": {
+      "handle": "poteto",
+      "name": "lauren"
+    },
+    "via": null,
+    "text": "new fav grok 5 perf prompts:\n\nDo the hard, right thing. Reject workarounds, embrace the pain, and fix root causes. Caching, timeouts, limits, caps are a crutch until the code is fast.\n\nPush to the limits of physics. On hot paths and scale, never accept the first working result. Compute hardware limits in bandwidth, cycles, cores, or frame time, iterate hard until near them, and keep only measured gains. Leave cold bugfixes simple.",
+    "images": [],
+    "deepDive": "#Lauren Tan さん（@poteto）が、Grok 5 にコードの高速化を頼むときに最近気に入っているプロンプトを[紹介](https://x.com/poteto/status/2139142978375463208)しています。\nタイムラインから、Lauren Tan さん（@poteto）が、Grok 5 にコードの高速化を頼むときに最近気に入っているプロンプトを[紹介](https://x.com/poteto/status/2139142978375463208)しています。投稿は 1/2 08:33（日本時間）で、原文は次のとおりです。\n\n> Do the hard, right thing. Reject workarounds, embrace the pain, and fix root causes. Caching, timeouts, limits, caps are a crutch until the code is fast.\n>\n> Push to the limits of physics. On hot paths and scale, never accept the first working result. Compute hardware limits in bandwidth, cycles, cores, or frame time, iterate hard until near them, and keep only measured gains. Leave cold bugfixes simple.\n\n難しくても正しい方法を選び、回避策は使わずに根本原因を直すよう指示しています。キャッシュやタイムアウト、処理数の制限で問題を回避するのは、コード自体が速くなるまでの一時的な手段だと位置づけています。頻繁に実行される処理や大規模な処理では、最初に動いた実装で満足せず、メモリなどの転送帯域、CPU のサイクル数、コア数、1 フレームあたりの時間からハードウェアの限界を計算させます。その限界に近づくまで改善を繰り返し、計測で速くなったと確認できた変更だけを残す、という進め方です。\n\n最後の一文だけは例外で、めったに実行されない部分のバグ修正はシンプルなままにしておくよう求めています。最適化する場所を限定しつつ、その場所ではハードウェアの性能を目標値として与える構成なので、ISUCON のようなチューニングにも応用できそうです（私の見方です）。投稿自体には、このプロンプトを使った前後の計測結果は載っていません。\n\n返信欄では、改善を繰り返すことで AI の利用枠を使い切ってしまうのではないかという[懸念](https://x.com/wosiinmo/status/2139146550001737969)も出ています。また、自分のコードが速くなっても接続先のサービスの応答は速くならないので、タイムアウトは残しておくという[意見](https://x.com/kashifmanzer/status/2139146652174745727)がありました。",
+    "followUps": []
+  },
+  {
+    "id": "2139135077560860915",
+    "cardId": "r38_1064",
+    "datetime": "2027-01-02T08:51:00+09:00",
+    "postedAt": "2027-01-02T08:02:00+09:00",
+    "source": "timeline",
+    "title": "かずなりさん（@MacopeninSUTABA）が、estie の営業やカスタマーサクセスの担当者が AI で試作品を作り、顧客と改善してから開発チームに渡している事例の発表スライドを[共有](https://x.com/MacopeninSUTABA/status/2139135077560860915)しました。",
+    "summary": "かずなりさん（タイムライン）。Product Engineering Conference 2026 で、estie のエンジニアとカスタマーサクセス担当が発表した内容です。",
+    "tweetId": "2139135077560860915",
+    "tweetIds": [
+      "2139135077560860915"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/MacopeninSUTABA/status/2139135077560860915",
+    "author": {
+      "handle": "MacopeninSUTABA",
+      "name": "かずなり | 生成AI活用術"
+    },
+    "via": null,
+    "text": "『営業・CSを「開発の当事者」にする』がかなり勉強になる。\n\n少人数チームで複数プロダクトを動かすため、営業・CSが自ら作って顧客にぶつける連携と、Preview環境などの仕組みを紹介。職種を越えた連携を考える組織に参考になる。\n\nこちら👉 [speakerdeck.com/ryuhei0000yama…](https://speakerdeck.com/ryuhei0000yamamoto/eigyou-cs-o-kaihatsu-no-toujisha-ni-suru-shouninzuu-chimu-de-fukusuu-purodakuto-o-ugokasu-dev-ops-renkei-no-houhou)",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha53Ec5bsAA_Vxz.jpg"
+      }
+    ],
+    "deepDive": "#かずなりさん（@MacopeninSUTABA）が、estie の営業やカスタマーサクセスの担当者が AI で試作品を作り、顧客と改善してから開発チームに渡している事例の発表スライドを[共有](https://x.com/MacopeninSUTABA/status/2139135077560860915)しました。\nタイムラインから、不動産データの会社 estie が、営業やカスタマーサクセスの担当者にも AI を使って試作品を作ってもらい、顧客に見せて改善してから開発チームに渡している事例が紹介されています。Product Engineering Conference 2026 での[発表スライド](https://speakerdeck.com/ryuhei0000yamamoto/eigyou-cs-o-kaihatsu-no-toujisha-ni-suru-shouninzuu-chimu-de-fukusuu-purodakuto-o-ugokasu-dev-ops-renkei-no-houhou)を、かずなりさん（@MacopeninSUTABA）が 1/2 08:02（日本時間）に[共有](https://x.com/MacopeninSUTABA/status/2139135077560860915)しました。発表したのは、estie のエンジニアとカスタマーサクセス担当の 2 人です。\n\nある顧客から、今の機能のままでは使い続けるのが難しいと言われた際、カスタマーサクセス担当が「こうなれば使いたい」という要望をもとに AI で画面の試作品を作りました。それを商談で見せたところ、顧客は解約の検討から契約更新の検討に変わったそうです。更新につながった後は顧客と一緒に試作品を改善し、ほぼ実装を残すだけの状態にしてから開発チームに渡しています。反対に開発者も商談に同席したり、商談の議事録や顧客の声を読んだりして、何を作るかを決める段階から関わっています。\n\n「タッグ開発 Night」という社内イベントでは、カスタマーサクセスなどの担当者が開発者と要件を詰めたうえで、自分で Devin に指示を出して機能を実装します。開発者はコードもプロンプトも書かないというルールで、1〜2 時間で動くものを作り、プルリクエストを出します。参加者の気づきとして、コードが書けないことはもはや開発の制約ではなく、難しいのは要件を決めることだったと書かれています。\n\n顧客から届いた要望をそのまま機能にはしない点も共通しています。たとえば「CSV に出力して比較したい」という要望なら、何をしたいのか、今はどう対処しているのか、どれくらいの頻度で起きるのかを尋ねています。スライドの例では、複数の情報を毎回比較する作業に時間がかかっていることが本当の課題だと整理しています。毎週の合同ミーティングでも、最終的な正解ではなく、次に検証する仮説を決めることを目的にしています。\n\n実際に動くものを見て認識を合わせるために、プルリクエストに 'Preview' ラベルを付けると、数分で専用の確認用環境が作られる仕組みを用意しています。環境はプルリクエストを閉じると自動で削除され、コードレビューや顧客へのデモのほか、AI エージェントによる UI の自動検証にも使われています。通常は共通のステージング環境のデータベースにつなぎますが、別のラベルを付けると、変更されたデータだけを複製する方式で専用のデータベースが作られ、テーブル定義の変更も試せます。\n\nさらに、エンジニア以外の社員が AI でアプリを作っても、安全性の面から顧客には出しにくいという問題に対して、'incubation' という試作基盤を整えています。利用者ごとのアクセス制限、顧客ごとのデータ分離、監視などを基盤側で共通に提供することで、作る人が業務知識に集中できるようにしています。発表の最後では、全員にコードを書かせることが目的なのではなく、それぞれの専門性を残したまま、顧客の課題を解決する過程全体に共同で責任を持つことだと説明しています。",
+    "followUps": []
+  },
+  {
+    "id": "2138984766758412527",
+    "cardId": "r38_1062",
+    "datetime": "2027-01-01T22:49:00+09:00",
+    "postedAt": "2027-01-01T22:04:43+09:00",
+    "source": "timeline",
+    "title": "GOROman さんが、Bambu Lab の 3D プリンターの印刷状況を OBS 経由でリアルタイムにライブ配信するシステムができ、Skydive にも対応させたと[投稿](https://x.com/GOROman/status/2138984766758412527)しています。",
+    "summary": "GOROman さん（タイムライン）。元日に 3D プリンターで書き初めをする配信のために作ったようです。",
+    "tweetId": "2138984766758412527",
+    "tweetIds": [
+      "2138984766758412527",
+      "2138978888382554187"
+    ],
+    "quoteTweetId": "2138978888382554187",
+    "url": "https://x.com/GOROman/status/2138984766758412527",
+    "author": {
+      "handle": "GOROman",
+      "name": "NULL=RUN"
+    },
+    "via": null,
+    "text": "Bambu Lab の3Dプリンタのプリント状況をOBS経由でリアルタイムライブ配信するシステムができた。Skydive対応。",
+    "images": [],
+    "deepDive": "#GOROman さんが、Bambu Lab の 3D プリンターの印刷状況を OBS 経由でリアルタイムにライブ配信するシステムができ、Skydive にも対応させたと[投稿](https://x.com/GOROman/status/2138984766758412527)しています。\nタイムラインから、GOROman さんが、Bambu Lab の 3D プリンターの印刷状況を配信ソフトの OBS 経由でリアルタイムにライブ配信するシステムができ、Skydive にも対応させたという[投稿](https://x.com/GOROman/status/2138984766758412527)をしています。投稿日時は 1/1 22:04（日本時間）で、元日に 3D プリンターで書き初めをする[配信](https://x.com/i/broadcasts/2peoOLNdmANqbW)のために作ったようです。\n\n配信中には、視聴者のコメントを自分が声に出して読み上げたところ、Skydive がそれを受けて自動で作業していたそうです。印刷の進捗を音声で読み上げさせたり、進捗に合わせて BGM を変えたり歌わせたりすると面白い、とも書いています。\n\n今後のアイデアとして、視聴者のコメントに沿って AI が 3D モデルを作り、そのまま印刷する参加型の配信を[検討](https://x.com/GOROman/status/2138985987477029067)しています。外部からコメントを受け取り、Claude の 3D 制作機能で作っていくのも面白そうだと[述べています](https://x.com/GOROman/status/2138987129527206192)。こちらの仕組みは、まだ構想の段階です。",
+    "followUps": []
+  },
+  {
+    "id": "2138855677338542421",
+    "cardId": "r38_1061",
+    "datetime": "2027-01-01T22:49:00+09:00",
+    "postedAt": "2027-01-01T13:31:46+09:00",
+    "source": "timeline",
+    "title": "Anthropic が Claude のチャットやプロジェクトのタイトルを、不正検知用の外部サービス Sift に誤って送信していたと[公表](https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider)しました。",
+    "summary": "NIK さん（タイムライン）。Web 版 Claude と Claude Desktop のすべてのプランが対象で、ページの URL も送信されていました。",
+    "tweetId": "2138855677338542421",
+    "tweetIds": [
+      "2138855677338542421"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/ns123abc/status/2138855677338542421",
+    "author": {
+      "handle": "ns123abc",
+      "name": "NIK"
+    },
+    "via": null,
+    "text": "🚨BREAKING: Anthropic finally admits to a 30-month data leak to third-party vendor Sift\n\n>june 2024 to december 2026 ALL PLANS including Pro, Team, and Enterprise\n>leaked chat, project, and artifact titles containing word-for-word prompts\n>leaked mobile location data, page URLs, and device fingerprinting\n\nThe CNAME cloaking is the most deceptive part.\nThey routed the Sift beacons through [s-cdn.anthropic.com](http://s-cdn.anthropic.com) so adblockers and privacy extensions thought it was first-party Anthropic CDN assets.\n\nFor 2.5 years, every time you opened Claude, a beacon containing your plaintext conversation title (which Claude auto-generates from the first prompt, often verbatim code or sensitive PII), account ID, and device signature was shipped to Sift.\n\nEnterprise teams paid for isolation and zero data retention yet audits show no exemption for business customers, while Anthropic's own employee accounts were exempted.\n\nThe legal fallout is going to be immense.",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha695xlXsAAuifs.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha695xlWYAA2HTk.jpg"
+      }
+    ],
+    "deepDive": "#Anthropic が Claude のチャットやプロジェクトのタイトルを、不正検知用の外部サービス Sift に誤って送信していたと[公表](https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider)しました。\nタイムラインから、Anthropic が Claude のチャットやプロジェクトのタイトルを、偽アカウントや不正を検知するための外部サービス Sift に誤って送信していたと[公表](https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider)しました。この件は NIK さん（@ns123abc）の 1/1 13:31（日本時間）の[投稿](https://x.com/ns123abc/status/2138855677338542421)などで広がっています。Web 版 Claude と Claude Desktop では、すべてのプランが対象で、期間は 2024 年 6 月から 2026 年 12 月までです。\n\n送信されたのは、チャット、プロジェクト、Claude が作成する文書やアプリなどのアーティファクトのタイトルです。多くは Claude が自動生成した短い要約ですが、利用者のプロンプトがそのまま引用されている場合や、利用者が自分で書き換えたタイトルの場合もあります。ページの URL も送られており、プロンプトをあらかじめ入力するリンクから開いたときはそのプロンプトが、API の管理画面である Claude Console では検索語や利用状況の絞り込み条件、共有された Playground のリンクに含まれるプロンプトの冒頭が、含まれていた可能性があります。さらに、スマートフォンのアプリに位置情報を許可していた場合、2025 年 9 月から 2026 年 7 月までに公開されたバージョンでは、端末の位置情報が収集された可能性もあります。\n\nClaude Code でも、Web 版は 2026 年 1 月から 5 月、Claude Desktop 内のものは 2026 年 1 月から 12 月まで対象でした。会話全体や、API のリクエストとレスポンスは送信されていません。Claude API、Amazon Bedrock、Google Vertex AI、Microsoft Foundry、ターミナルで使う Claude Code、Claude for Government などからは、タイトルも送信されていなかったとしています。影響を受けた人数は公表されておらず、調査は続いているそうです。\n\nSift は、このタイトルのデータをモデルの学習には使っていないと説明しており、Anthropic と協力して該当データを削除しているところです。Anthropic は、スマートフォンのアプリを 1.260709 以降に更新し、Web 版の開いているタブを再読み込みして、Claude Desktop を再起動するよう求めています。ほかの外部業者に送っているデータも、すべて点検するとしています。開発する側から見ると、タイトルや URL のような付随する情報にも、入力内容そのものが残っていることがあると分かります。外部サービスに利用状況を送る機能を作る際は、こうした情報も確認対象に入れる必要があります（私の見方です）。",
+    "followUps": []
+  },
+  {
     "id": "2138941532501877140",
     "cardId": "r38_1060",
     "datetime": "2027-01-01T19:53:00+09:00",

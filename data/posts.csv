@@ -1,4 +1,29 @@
 id,datetime,source,author,url,text,summary
+2139142978375463208,2027-01-02T08:51:00+09:00,timeline,poteto,https://x.com/poteto/status/2139142978375463208,"new fav grok 5 perf prompts:
+
+Do the hard, right thing. Reject workarounds, embrace the pain, and fix root causes. Caching, timeouts, limits, caps are a crutch until the code is fast.
+
+Push to the limits of physics. On hot paths and scale, never accept the first working result. Compute hardware limits in bandwidth, cycles, cores, or frame time, iterate hard until near them, and keep only measured gains. Leave cold bugfixes simple.",lauren さん（タイムライン）。回避策ではなく根本原因を直し、ハードウェアの限界を意識して改善を繰り返し、計測で速くなった変更だけを残すよう指示する内容です。
+2139135077560860915,2027-01-02T08:51:00+09:00,timeline,MacopeninSUTABA,https://x.com/MacopeninSUTABA/status/2139135077560860915,"『営業・CSを「開発の当事者」にする』がかなり勉強になる。
+
+少人数チームで複数プロダクトを動かすため、営業・CSが自ら作って顧客にぶつける連携と、Preview環境などの仕組みを紹介。職種を越えた連携を考える組織に参考になる。
+
+こちら👉 [speakerdeck.com/ryuhei0000yama…](https://speakerdeck.com/ryuhei0000yamamoto/eigyou-cs-o-kaihatsu-no-toujisha-ni-suru-shouninzuu-chimu-de-fukusuu-purodakuto-o-ugokasu-dev-ops-renkei-no-houhou)",かずなりさん（タイムライン）。Product Engineering Conference 2026 で、estie のエンジニアとカスタマーサクセス担当が発表した内容です。
+2138984766758412527,2027-01-01T22:49:00+09:00,timeline,GOROman,https://x.com/GOROman/status/2138984766758412527,Bambu Lab の3Dプリンタのプリント状況をOBS経由でリアルタイムライブ配信するシステムができた。Skydive対応。,GOROman さん（タイムライン）。元日に 3D プリンターで書き初めをする配信のために作ったようです。
+2138855677338542421,2027-01-01T22:49:00+09:00,timeline,ns123abc,https://x.com/ns123abc/status/2138855677338542421,"🚨BREAKING: Anthropic finally admits to a 30-month data leak to third-party vendor Sift
+
+>june 2024 to december 2026 ALL PLANS including Pro, Team, and Enterprise
+>leaked chat, project, and artifact titles containing word-for-word prompts
+>leaked mobile location data, page URLs, and device fingerprinting
+
+The CNAME cloaking is the most deceptive part.
+They routed the Sift beacons through [s-cdn.anthropic.com](http://s-cdn.anthropic.com) so adblockers and privacy extensions thought it was first-party Anthropic CDN assets.
+
+For 2.5 years, every time you opened Claude, a beacon containing your plaintext conversation title (which Claude auto-generates from the first prompt, often verbatim code or sensitive PII), account ID, and device signature was shipped to Sift.
+
+Enterprise teams paid for isolation and zero data retention yet audits show no exemption for business customers, while Anthropic's own employee accounts were exempted.
+
+The legal fallout is going to be immense.",NIK さん（タイムライン）。Web 版 Claude と Claude Desktop のすべてのプランが対象で、ページの URL も送信されていました。
 2138941532501877140,2027-01-01T19:53:00+09:00,timeline,yutkat,https://x.com/yutkat/status/2138941532501877140,"冬休み中に世界が変わってしまったので、休み明けに
 「え、まだed25519使ってんの？？情弱じゃんw」
 って言われないようにssh鍵を入れ替えた",yutkat さん（タイムライン）。NIST による Ed25519 の非推奨化を受けた移行先として、P-384 や RSA に対応するかどうかはサービスごとに異なります。
