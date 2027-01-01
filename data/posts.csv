@@ -1,4 +1,21 @@
 id,datetime,source,author,url,text,summary
+2138832617990402208,2027-01-01T12:51:00+09:00,timeline,karaage0703,https://x.com/karaage0703/status/2138832617990402208,"【#からあげ帝国放送局 227】AIのためのOS「xangiOS」を作ってみた
+
+AIが使いやすいOSをゼロから考えると、どんな形になるのか。元日に公開したxangiOSと、SUBLEQという1種類の命令から始めた実験について話しました。
+
+配信先は↓
+[karaage-empire-radio.pages.dev](https://karaage-empire-radio.pages.dev/)",からあげさん（タイムライン）。xangiOS は AI が使いやすいコンピューターを目指した研究用のプロトタイプで、AI による変更を形式検証で確かめる試みも紹介されています。
+2138807981647245494,2027-01-01T10:53:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2138807981647245494,"ちょっと遅くないか？削除済みのZapに貼ったAPIキーも、発行元で失効させるまでは使えてしまう。Zapierの不正アクセスで、まず確認したいのはここです。
+
+Zapierの12月31日（米国時間）の発表によると、第三者が従業員アカウントを使って社内分析ツール「Looker」にアクセス。2026年3月30日〜7月27日に、顧客情報とZapの設定を照会していました。照会対象には停止・削除済みのZapの設定も含まれ、氏名、メールアドレス、ハッシュ化されたパスワード、一部のサポートチケットも対象になりました。
+
+Zapierは、WebhooksやCode by Zapier、URLなどに直接入力したAPIキー・トークン・パスワードを、露出した前提で扱うよう案内しています。標準のApp Connectionsに保存した認証情報や、Zapの実行時に処理されたデータへのアクセスを示す証拠は、現時点で確認されていません。同じキーをZapの設定にも直書きしていた場合は、交換対象です。
+
+CSIRTなら、公式のCredential Cleanup Toolで候補を拾いつつ、過去に削除したZapや旧バージョンも運用担当者に確認します。ツールはそこまで検査せず、URLや特殊なヘッダー内のキーも見逃し得ます。該当するキーは発行元で再発行し、稼働中の連携を切り替えたうえで旧キーを失効。接続先の監査ログで身に覚えのないAPI呼び出しも確認します。
+
+自社のSaaS棚卸しでも、「どのサービスと連携しているか」に加えて、「その鍵をどこに置いたか」まで追えるようにしておきたいです。
+
+[help.zapier.com/hc/en-us/artic…](https://help.zapier.com/hc/en-us/articles/51564498263181-Security-Bulletin-December-31-2026-Unauthorized-access-to-internal-analytics-tool#1-use-our-credential-cleanup-tool-to-locate-and-replace-plain-text-credentials)",connect24h さん（タイムライン）。Zap の設定欄に直接入力した API キーやパスワードなどは漏えいしたものとして扱い、発行元で再発行するよう Zapier は求めています。
 2138737888007487986,2027-01-01T07:56:00+09:00,timeline,SpaceXSI,https://x.com/SpaceXSI/status/2138737888007487986,"Grok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering benchmarks and, with a score of 60, is one of the strongest models on Artificial Analysis.
 
 This brings SpaceX into the top three Super Intelligence companies.",SpaceX Super Intelligence（タイムライン）。現在は申し込みページから利用を申請する形です。
