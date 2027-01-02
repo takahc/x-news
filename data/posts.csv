@@ -1,4 +1,41 @@
 id,datetime,source,author,url,text,summary
+2139191554137010306,2027-01-02T11:49:00+09:00,timeline,GOROman,https://x.com/GOROman/status/2139191554137010306,"ポンチ絵からAI製図するのが流行ってるらしいのでやってみました！
+
+Claude Opus 5.6 です！DXFファイルもできたので
+3Dプリントしてみたいと思います！",GOROman さん（タイムライン）。完成した図面は全8枚で、Claude は見直しによって3か所の不備を見つけて修正しました。
+2139173077682442327,2027-01-02T10:53:00+09:00,timeline,MacopeninSUTABA,https://x.com/MacopeninSUTABA/status/2139173077682442327,"「2026年、AIとソフトウェア開発の現在地」正月に読みたい記事。
+
+モデルの性能推移から用途別の使い分け、そしてAIが書いたテストの検証方法まで徹底解説。1年の変化を一気に整理できる決定版。
+
+こちら👉
+[note.com/suthio/n/n1918…](https://note.com/suthio/n/n19184f0b19e5)",かずなりさん（タイムライン）。記事では、AI の性能の変化や複数のモデルによるレビュー、テストの検証方法などが紹介されています。
+2139165276507869341,2027-01-02T10:53:00+09:00,timeline,MacopeninSUTABA,https://x.com/MacopeninSUTABA/status/2139165276507869341,"『で、結局Copilotって仕事減ってるの？』。
+
+調査論文をもとに、Copilotによる時間削減は1日中央値30分で、浮いた時間は既存業務や新しいタスクに回っていたと解説。生成AI導入の効果を考える前に読みたい記事。
+
+こちら👉 [zenn.dev/syoshida07/art…](https://zenn.dev/syoshida07/articles/e4a3ffa881e42b)",かずなりさん（タイムライン）。マーストリヒト大学の研究者らが、大手電子機器メーカー1社を対象に行った自己申告の調査です。
+2138857677157793834,2027-01-02T09:46:00+09:00,likes,0xjackkk,https://x.com/0xjackkk/status/2138857677157793834,"我靠 都2027了 还再死磕 @poteto 十个月前那个老仓库？
+
+那还是 Grok 4.3 时期的 Harness，真别被标题党带偏，把自己的工作流给搞砸了。
+
+Cursor 官方团队真正在持续更新的干货仓库其实在这几个地方：
+
+1. 官方 Cursor Cookbook（上周刚更新）
+[github.com/cursor/cookbook](https://github.com/cursor/cookbook)
+
+2. 真正的 Cursor Software Factory（上周刚更新）
+[github.com/cursor/cookboo…](https://github.com/cursor/cookbook/tree/main/software-factory/agent-readiness)
+
+3. Cursor Plugins（几小时前刚更新）
+[github.com/cursor/plugins](https://github.com/cursor/plugins)
+
+4. harness/pstack（本月更新，已开放让 pstack 跑在 Claude Code 等其他运行时上）
+[github.com/cursor/plugins…](https://github.com/cursor/plugins/tree/main/harness/pstack)
+
+说白了，平时只要盯紧 Cookbook 和 Plugins 这两个仓库的动静就完全够了。
+
+Cursor 团队 9 月之前还挺勤快地写研究博客，最近大概是忙飞了，好久没怎么发新文章了。",贝吉塔Again™さん（いいね）。Cursor Cookbook には、リポジトリをコーディングエージェントに任せる際の妨げを調べる Agent readiness なども含まれています。
+2138854495887204687,2027-01-02T09:46:00+09:00,likes,kipc1594,https://x.com/kipc1594/status/2138854495887204687,LLM とひとつのチャット欄で会話していると議論があっちこっち行くので論点ごとにスレッドにまとめる画面作ってる,かわいいアイコン推進委員会さん（いいね）。このツール gafol では、論点ごとに根拠や選択肢の比較表を確認できます。
 2139142978375463208,2027-01-02T08:51:00+09:00,timeline,poteto,https://x.com/poteto/status/2139142978375463208,"new fav grok 5 perf prompts:
 
 Do the hard, right thing. Reject workarounds, embrace the pain, and fix root causes. Caching, timeouts, limits, caps are a crutch until the code is fast.
