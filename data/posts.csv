@@ -1,4 +1,21 @@
 id,datetime,source,author,url,text,summary
+2139252984030847440,2027-01-02T15:54:00+09:00,timeline,ajis_ka,https://x.com/ajis_ka/status/2139252984030847440,"2026年下期のAI利用まとめ - Memo [aajisaka.hatenablog.com/entry/2027/01/…](https://aajisaka.hatenablog.com/entry/2027/01/02/154443)
+書きました。以前よりポエム度低めです",Akira Ajisaka さん（タイムライン）。仕事では OpenCode にまとめ、レビューやマージまで AI に任せているそうです。
+2139239272884642081,2027-01-02T15:54:00+09:00,timeline,karaage0703,https://x.com/karaage0703/status/2139239272884642081,"xangiOSのアプリ xangios-factory 公開しました
+アプリはAIで仕様から直接生成前提のソースコードのないアプリです。いちおうアセンブリ言語っぽいものは生成物としてつけています
+[github.com/karaage0703/xa…](https://github.com/karaage0703/xangios-factory)",からあげさん（タイムライン）。AI が仕様から直接生成することを前提にしたゲームで、仕様と一緒に検証条件も公開されています。
+2139216693222424579,2027-01-02T13:46:00+09:00,timeline,jujulife7,https://x.com/jujulife7/status/2139216693222424579,"中小企業庁が12/25に公開した「業種別AXスタートガイド」が超有益。全59Pで無料。
+各業種で働く方はもちろん、こういうノウハウを基に中小企業支援/投資に関わるのと非常に面白いのではないだろうか。
+
+飲食、小売、製造、建設、運輸、医療、介護など19業種ごとに、AIを使える業務が6つずつ整理されている。
+・AIに渡すデータ
+・プロンプト例
+・出来上がりのイメージ
+までセットなので、即業務に活かせる。
+[chusho.meti.go.jp/keiei/ax-netwo…](https://www.chusho.meti.go.jp/keiei/ax-network/dl/start_guide.pdf)",じゅじゅさん（タイムライン）。全59ページの無料資料で、19業種について AI を使える業務を6つずつ挙げています。現在は意見募集中の案です。
+2139213646387650979,2027-01-02T13:46:00+09:00,timeline,ShougoMatsu,https://x.com/ShougoMatsu/status/2139213646387650979,"[zenn.dev/shougo/article…](https://zenn.dev/shougo/articles/dtty-terminal)
+
+私が作成した端末dttyの紹介記事です。よろしくお願いします。",暗黒美無王 dark Vim さん（タイムライン）。テキストエディタでの利用に絞ったターミナルで、起動時間やメモリ使用量を減らした工夫が紹介されています。
 2139191554137010306,2027-01-02T11:49:00+09:00,timeline,GOROman,https://x.com/GOROman/status/2139191554137010306,"ポンチ絵からAI製図するのが流行ってるらしいのでやってみました！
 
 Claude Opus 5.6 です！DXFファイルもできたので

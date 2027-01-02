@@ -1,5 +1,118 @@
 [
   {
+    "id": "2139252984030847440",
+    "cardId": "r38_1072",
+    "datetime": "2027-01-02T15:54:00+09:00",
+    "postedAt": "2027-01-02T15:50:31+09:00",
+    "source": "timeline",
+    "title": "Apache Software Foundation のプロジェクト管理委員を務める aajisaka さんが、2026年下期の AI の使い方を仕事とプライベートに分けて[ブログ記事](https://aajisaka.hatenablog.com/entry/2027/01/02/154443)にまとめています。",
+    "summary": "Akira Ajisaka さん（タイムライン）。仕事では OpenCode にまとめ、レビューやマージまで AI に任せているそうです。",
+    "tweetId": "2139252984030847440",
+    "tweetIds": [
+      "2139252984030847440"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/ajis_ka/status/2139252984030847440",
+    "author": {
+      "handle": "ajis_ka",
+      "name": "Akira Ajisaka"
+    },
+    "via": null,
+    "text": "2026年下期のAI利用まとめ - Memo [aajisaka.hatenablog.com/entry/2027/01/…](https://aajisaka.hatenablog.com/entry/2027/01/02/154443)\n書きました。以前よりポエム度低めです",
+    "images": [],
+    "deepDive": "#Apache Software Foundation のプロジェクト管理委員を務める aajisaka さんが、2026年下期の AI の使い方を仕事とプライベートに分けて[ブログ記事](https://aajisaka.hatenablog.com/entry/2027/01/02/154443)にまとめています。\nタイムラインから、Apache Software Foundation のプロジェクト管理委員を務める aajisaka さんが、2026年下期の AI の使い方を仕事とプライベートに分けて[ブログ記事](https://aajisaka.hatenablog.com/entry/2027/01/02/154443)にまとめています。1/2 15:50（日本時間）の[投稿](https://x.com/ajis_ka/status/2139252984030847440)で紹介していました。\n\n仕事では、Codex や Claude Code をツールごとに設定するのが面倒だったため、OpenCode にまとめ、会社で使えるすべてのモデルを切り替えられるようにしたそうです。日本語を書かせる仕事が増えた最近は Gemini 4 がお気に入りだといいます。以前はトークンの消費を抑えるために英語でプロンプトを書いていましたが、どうせ日本語の読み書きもさせているので、日本語に戻しました。\n\n現在は PR や Issue の作成だけでなく、レビューとマージまで AI に任せています。マージだけは手作業で続けていたものの、別の PR を間違えてマージしてしまい、AI に任せることにしたそうです。人間も AI も間違えるが、人間のほうがより間違えるので、はっきり言葉にできている作業はすべて AI に任せたほうがよい、という考えです。まだ言葉にできていないことは、人間の仕事として残っています。\n\nオープンソースソフトウェアの開発は、私用 PC の OpenCode Go に移しました。月額10ドルで、主に DeepSeek V4.1 Flash を使っています。Apache のプロジェクトでは脆弱性への対応が多いのですが、会社で使える欧米の高性能モデルでは安全対策のために拒否されることが多い、と説明しています。会社の情報を誤って公開プロジェクトに持ち込む心配が減ることも利点に挙げています。\n\n冬休みには、家族で使っている Discord 用のボットも作りました。質問するたびにスレッドが作られ、そこで追加の質問もできます。添付ファイルの分析や画像生成に加えて、Google Flights での航空券の料金検索、Google マップやカレンダー、YouTube からの情報取得に対応しています。PC 内の関係ない情報を読まれないよう、ボット用の OpenCode は Docker コンテナに隔離し、普段使いのものと分けています。外出先では OpenCode のモバイルアプリから手元の環境につなぎ、開発やデバッグを続けているそうです。",
+    "followUps": []
+  },
+  {
+    "id": "2139239272884642081",
+    "cardId": "r38_1073",
+    "datetime": "2027-01-02T15:54:00+09:00",
+    "postedAt": "2027-01-02T14:56:02+09:00",
+    "source": "timeline",
+    "title": "からあげさんが、自作 OS「xangiOS」向けのゲーム [xangiOS Factory](https://github.com/karaage0703/xangios-factory) を公開しました。",
+    "summary": "からあげさん（タイムライン）。AI が仕様から直接生成することを前提にしたゲームで、仕様と一緒に検証条件も公開されています。",
+    "tweetId": "2139239272884642081",
+    "tweetIds": [
+      "2139239272884642081"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/karaage0703/status/2139239272884642081",
+    "author": {
+      "handle": "karaage0703",
+      "name": "からあげ"
+    },
+    "via": null,
+    "text": "xangiOSのアプリ xangios-factory 公開しました\nアプリはAIで仕様から直接生成前提のソースコードのないアプリです。いちおうアセンブリ言語っぽいものは生成物としてつけています\n[github.com/karaage0703/xa…](https://github.com/karaage0703/xangios-factory)",
+    "images": [],
+    "deepDive": "#からあげさんが、自作 OS「xangiOS」向けのゲーム [xangiOS Factory](https://github.com/karaage0703/xangios-factory) を公開しました。\nタイムラインから、からあげさんが、1/1 にお伝えした自作 OS「xangiOS」向けのゲーム [xangiOS Factory](https://github.com/karaage0703/xangios-factory) を公開しました。1/2 14:56（日本時間）の[投稿](https://x.com/karaage0703/status/2139239272884642081)では、AI が仕様から直接生成することを前提にした「ソースコードのないアプリ」だと説明しています。リポジトリの中心は[ゲームの仕様](https://github.com/karaage0703/xangios-factory/blob/main/spec/README.md)と検証用のファイルで、AI が生成したアセンブリ言語に近いコードも収録されています。\n\nゲームでは、小さな島に工場を建ててザンギ（鶏の唐揚げ）や弁当を作り、売って島を広げながら、貨物船の進水を目指します。ザンギをそのまま売ると硬貨4枚、ご飯と合わせて弁当にすると10枚です。[リリース](https://github.com/karaage0703/xangios-factory/releases)から HTML ファイルをダウンロードすれば、PC のブラウザーでオフラインでも遊べます。自動保存はないので、閉じる前に保存が必要です。ライセンスは MIT です。\n\n特に興味深いのは、仕様と一緒に[検証条件](https://github.com/karaage0703/xangios-factory/blob/main/formal/README.md)を残している点です。数学的に正しさを証明するための Lean 4 では、設備を建てる際のお金と資材について証明しています。たとえば、硬貨が足りなければ建設されず、硬貨も資材も減らないことや、建設の前後で減る量がちょうど建設費と同じになることを示しています。配布用のプログラムもこのルールと照合していて、港を除く15種類の設備を空き地に初めて建てるときの支払いと配置が対象です。\n\n生産、出荷、進水といったほかの処理は、条件に反する例を探すソルバーの Z3 で検査しています。検査対象は配布用の機械語そのものです。実装を作り直した場合も、ゲームのルールが同じなら検証条件を引き継げます。ただし、プログラムのどの部分やメモリの位置が仕様のどの項目に当たるかを結び付けるファイルは作り直す必要があり、対応関係が正しいかは人が確認すると書かれています。描画や保存の正しさ、あらゆる操作の組み合わせで在庫がマイナスにならないことは、検証の対象外です。\n\nさらに、わざと不具合を入れたプログラムでもテストしています。硬貨が1枚足りなくても支払いを許す版と、建設の途中で終了する版を用意し、それぞれの問題を検出できることを確認しています。",
+    "followUps": []
+  },
+  {
+    "id": "2139216693222424579",
+    "cardId": "r38_1070",
+    "datetime": "2027-01-02T13:46:00+09:00",
+    "postedAt": "2027-01-02T13:26:19+09:00",
+    "source": "timeline",
+    "title": "中小企業庁が 12/25 に公開した[業種別AXスタートガイド](https://www.chusho.meti.go.jp/keiei/ax-network/dl/start_guide.pdf)を、じゅじゅさん（@jujulife7）が[紹介](https://x.com/jujulife7/status/2139216693222424579)しています。",
+    "summary": "じゅじゅさん（タイムライン）。全59ページの無料資料で、19業種について AI を使える業務を6つずつ挙げています。現在は意見募集中の案です。",
+    "tweetId": "2139216693222424579",
+    "tweetIds": [
+      "2139216693222424579"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/jujulife7/status/2139216693222424579",
+    "author": {
+      "handle": "jujulife7",
+      "name": "じゅじゅ"
+    },
+    "via": null,
+    "text": "中小企業庁が12/25に公開した「業種別AXスタートガイド」が超有益。全59Pで無料。\n各業種で働く方はもちろん、こういうノウハウを基に中小企業支援/投資に関わるのと非常に面白いのではないだろうか。\n\n飲食、小売、製造、建設、運輸、医療、介護など19業種ごとに、AIを使える業務が6つずつ整理されている。\n・AIに渡すデータ\n・プロンプト例\n・出来上がりのイメージ\nまでセットなので、即業務に活かせる。\n[chusho.meti.go.jp/keiei/ax-netwo…](https://www.chusho.meti.go.jp/keiei/ax-network/dl/start_guide.pdf)",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HbAGCLEaAAAgkHO.png"
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HbAGHazaAAA7QGd.png"
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HbAGMrMbUAAJh91.png"
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HbAGPKcbAAAs8nX.png"
+      }
+    ],
+    "deepDive": "#中小企業庁が 12/25 に公開した[業種別AXスタートガイド](https://www.chusho.meti.go.jp/keiei/ax-network/dl/start_guide.pdf)を、じゅじゅさん（@jujulife7）が[紹介](https://x.com/jujulife7/status/2139216693222424579)しています。\nタイムラインから、中小企業庁が 12/25 に公開した[業種別AXスタートガイド](https://www.chusho.meti.go.jp/keiei/ax-network/dl/start_guide.pdf)を、じゅじゅさん（@jujulife7）が 1/2 13:26（日本時間）に[紹介](https://x.com/jujulife7/status/2139216693222424579)しています。全59ページの無料資料で、飲食業、小売業、製造業、医療、介護など19業種について、AI を使える業務を6つずつ挙げています。それぞれの業務に、AI に渡すデータ、プロンプト例、期待できる結果がまとまっています。\n\nたとえば中小製造業では、熟練者への聞き取りメモと作業基準を渡し、作業手順に加えて、判断の条件や例外への対応、失敗例も含めた標準手順書を作らせる例があります。美容業の詳細な手順では、カウンセリングのメモを共有先や目的に合わせて整理させるために、「次回の施術担当者が確認しやすいように、要点を3行でまとめてください」といった補足の言い方も紹介されています。\n\nこの資料は、45ページの[中小企業AX実装ガイドライン](https://www.chusho.meti.go.jp/keiei/ax-network/dl/guideline.pdf)の別添です。どちらもまだ意見を募集している段階の案で、受付期間は 2027/1/29 までです。本体では、まず業務全体を書き出し、選んだ業務をマニュアルにして、AI と人で作業を分け、結果を見てマニュアルを直すという4つの手順を示しています。マニュアルには通常の手順だけでなく、判断の基準や例外のときの対応も書き、新人のための資料と AI への指示書を兼ねさせます。AI が間違えた箇所は、これまで言葉にされていなかった知識だと考えて、マニュアルに書き足していくそうです。\n\nAI エージェントについては、権限を閲覧のみから始め、使用前に責任者が承認して台帳に登録するよう勧めています。送信、データの変更や削除、支払い、発注などは、実行前に人が確認して承認するという内容です。巻末近くには社内ルールのひな形も12項目あり、共通の9項目に加えて、社内資料を AI に参照させる場合や、AI エージェント、AI によるプログラミングを使う場合に追加する3項目が用意されています。",
+    "followUps": []
+  },
+  {
+    "id": "2139213646387650979",
+    "cardId": "r38_1071",
+    "datetime": "2027-01-02T13:46:00+09:00",
+    "postedAt": "2027-01-02T13:14:12+09:00",
+    "source": "timeline",
+    "title": "Shougo さんが、自作の Linux 用ターミナル [dtty](https://github.com/Shougo/dtty) について、作った経緯や性能の計測結果をまとめた[Zenn 記事](https://zenn.dev/shougo/articles/dtty-terminal)を公開しました。",
+    "summary": "暗黒美無王 dark Vim さん（タイムライン）。テキストエディタでの利用に絞ったターミナルで、起動時間やメモリ使用量を減らした工夫が紹介されています。",
+    "tweetId": "2139213646387650979",
+    "tweetIds": [
+      "2139213646387650979"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/ShougoMatsu/status/2139213646387650979",
+    "author": {
+      "handle": "ShougoMatsu",
+      "name": "暗黒美無王 dark Vim"
+    },
+    "via": null,
+    "text": "[zenn.dev/shougo/article…](https://zenn.dev/shougo/articles/dtty-terminal)\n\n私が作成した端末dttyの紹介記事です。よろしくお願いします。",
+    "images": [],
+    "deepDive": "#Shougo さんが、自作の Linux 用ターミナル [dtty](https://github.com/Shougo/dtty) について、作った経緯や性能の計測結果をまとめた[Zenn 記事](https://zenn.dev/shougo/articles/dtty-terminal)を公開しました。\nタイムラインから、dein.vim や ddc.vim の作者である Shougo さんが、自作の Linux 用ターミナル [dtty](https://github.com/Shougo/dtty) について、作った経緯や性能の計測結果をまとめた[Zenn 記事](https://zenn.dev/shougo/articles/dtty-terminal)を公開しました。本人が 1/2 13:14（日本時間）に[投稿](https://x.com/ShougoMatsu/status/2139213646387650979)したもので、12/11 にお伝えしたプロジェクトの詳しい開発記録です。\n\nAlacritty は高速でしたが画像を表示できず、画像を表示できる Ghostty は機能が多く、起動にも待たされることが気になっていたそうです。そこで、テキストエディタでの利用に絞ったターミナルを、AI を使えば自作できると考えたとのことです。端末の制御文字を解析する処理は Ghostty のライブラリ 'libghostty-vt' に任せ、自作の Neovim 用 GUI「ng」の部品も再利用しています。最初のコミットから3週間もかからずに、普段使いのターミナルを完全に dtty に置き換えたそうで、GitHub Sponsors の支援を受けて利用している Claude Code がなければ、この期間では作れなかったと書いています。\n\nCore i5-1135G7 のマシンで Wayland を使った計測では、起動してから最初の画面を用意するまでの時間は中央値で 30.3 ミリ秒でした。起動を速くするため、フォントの読み込みを描画機能 OpenGL の初期化と並行して行い、シェーダーもコンパイル済みのものを保存して再利用しています。描画を自前の OpenGL に変えたことで、メモリ使用量は 43.5 MiB から 36.3 MiB に減りました。\n\n入力の遅延については、以前は出力をまとめて描画するために4ミリ秒待っており、その待ち時間がキー入力の表示にも影響していました。キー入力の直後だけは待たずに描画するよう変更しています。一方で、一部の描画準備を速くしても、通常の dtty では大量の出力を処理する速さや起動時間は誤差の範囲しか変わらなかったことも、そのまま記事に書かれています。大量の出力では、端末の入力内容を解析する処理が全体の速さをほぼ決めていたためです。\n\n12/11 の紹介以降に追加された実験的な機能として、Linux のテキストコンソール上で直接動く 'dtty-kms' もあります。さらに、'-session' を付けて起動すると、ウィンドウを閉じても裏でプログラムが動き続け、別のウィンドウやテキストコンソールから同じ画面に戻れます。",
+    "followUps": []
+  },
+  {
     "id": "2139191554137010306",
     "cardId": "r38_1069",
     "datetime": "2027-01-02T11:49:00+09:00",
