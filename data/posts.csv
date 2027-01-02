@@ -1,4 +1,120 @@
 id,datetime,source,author,url,text,summary
+2139335863813456166,2027-01-02T21:56:00+09:00,timeline,tks,https://x.com/tks/status/2139335863813456166,"AIエージェントに全権限を渡して、好きなだけ仕事をさせたい。
+データ流出や突然の課金におびえず、AIに自由に試行錯誤させる開発環境を作ってみた。登録方法も含めて紹介。
+
+ModelScopeの国際版なら、
+・8コア、28GBのLinuxサーバが無料
+・メアドですぐ登録、クレカ不要 [x.com/i/article/2139…](https://x.com/i/article/2139330586393354240)",高須正和さん（タイムライン）。ModelScope の国際版で Qwen Code を動かしていますが、無料 API は非商用の試用向けで、紹介記事には招待リンクが含まれています。
+2139332429462818901,2027-01-02T21:56:00+09:00,timeline,riku720720,https://x.com/riku720720/status/2139332429462818901,"なぜかCursorの使ってないアカウントから5ヶ月間ずっとお金が引き落とされ続けていて、アカウントログインしてもフリープランと表示されてて解約のしようがなかったんだけど、
+
+Museに毎日返金メール送らせるようにしたら15日目でようやく返金されたw","Rikuo さん（タイムライン）。5か月間引き落とされていた料金は全5件、合計16,393円が返金されたと報告されています。"
+2139330621302517943,2027-01-02T21:56:00+09:00,timeline,GithubProjects,https://x.com/GithubProjects/status/2139330621302517943,"Omnigent is an open-source layer that lets you supervise Claude Code, Codex, Cursor and others from your terminal, browser or phone.
+
+Explore it here:
+[osp.fyi/omnigent](https://osp.fyi/omnigent)",GitHub Projects Community（タイムライン）。Claude Code、Codex、Cursor、GitHub Copilot などに対応したアルファ版です。
+2139327437154771326,2027-01-02T20:53:00+09:00,timeline,hikalium,https://x.com/hikalium/status/2139327437154771326,"DeepSeek-V4.1-Flash-1214-GGUF UD-Q4_K_XL（重み数748B, 4bit量子化、重みサイズ507GB）をなんとか28tok/sくらいでぶん回す環境が新居に整ってきた（RTX PRO 6000 Blackwell Max-Q(VRAM ~96G) + Xeon Platinum 8352Y(32C64T)x2 + 256GiB DDR4 DRAM + ~2TB Optane DCPMM (BPS)）",hikalium さん（タイムライン）。96GBの RTX PRO 6000 Blackwell や約2TBの Optane DCPMM などを使っています。
+2139309872915341797,2027-01-02T19:52:00+09:00,timeline,riku720720,https://x.com/riku720720/status/2139309872915341797,"友達がYC受かってて熱い
+
+普通VMって、メモリとかスペックが固定されるし、使ってない間もずっと一定のコストがかかるよねって言う常識をぶっ壊す、AIエージェント特化のVM貸出サービス",Rikuo さん（タイムライン）。Claude Code と Codex を導入済みの Ubuntu 仮想マシンを何週間も動かせます。
+2138989478501142863,2027-01-02T19:52:00+09:00,likes,GDNGKK,https://x.com/GDNGKK/status/2138989478501142863,八方塞がりやないか。,強貪月光さん（いいね）。引用元はイーロン・マスク氏が Optimus を2万ドルで売りたがっているという内容ですが、これは以前から語られている長期的な目標です。
+2138977952222323065,2027-01-02T19:52:00+09:00,likes,ringo,https://x.com/ringo/status/2138977952222323065,"娘がプログラミング始めたが
+自分でコードを書きたいと言う。
+そこでskydiveにペアプログラミング役に徹するように指示したら、
+素晴らしい働きをする事が分かった。
+現時点で最強のプログラミング教育環境だわ。。",中嶋 謙互さん（いいね）。娘さんはゲームを作ることを楽しんでいるそうですが、Skydive が考える数秒間を待つのは難しいとも書いています。
+2138947279629480330,2027-01-02T19:52:00+09:00,likes,Flanchan_508ESY,https://x.com/Flanchan_508ESY/status/2138947279629480330,"App Storeを見てたら、また謎のカーナビアプリを見つけてしまった件
+
+3Dビューやハイウェイモード、車線案内が無いなど惜しい点もあるけど、Googleマップよりは情報量が多いし、昔ながらのカーナビが好きな人には良いかも？
+iPhone DuoならSplit Viewでも違和感なし
+[apps.apple.com/jp/app/5%E3%83…](https://apps.apple.com/jp/app/5%E3%83%8A%E3%83%93/id6846903916)",仏蘭どーるさん（いいね）。交差点名を地図上に大きく表示するのが特徴で、広告や会員登録はないとされています。
+2138905332546220290,2027-01-02T19:52:00+09:00,likes,xulijian1994,https://x.com/xulijian1994/status/2138905332546220290,"这绝对是 2026 年最有节目效果的一场直播 😂
+
+xQc 跨年直播连麦土豆姐，现场使用 Grok 5 开发游戏，两个人一个敢教，一个敢喊 ，全程节目效果拉满
+
+🔹开局直接召唤 1000 个智能体
+🔹把烟花绑在房子上，复刻飞屋环游记
+🔹嫌 150 人太少，直接挑战 500 人同服
+🔹服务器内存爆了，游戏崩了
+🔹土豆姐现场教学土豆式提示词，让 AI 把效率提高 100 倍
+🔹xQc 当场咆哮，1000 台机器全部给我调起来！！",Kxians さん（いいね）。多数の参加者が訪れたゲームのサーバーが停止した後、xQc さんは効率を上げるよう AI に指示しています。
+2139285875221787025,2027-01-02T18:52:00+09:00,timeline,karaage0703,https://x.com/karaage0703/status/2139285875221787025,ブログ書きました > AIネイティブなOSを再定義して「xangiOS」を作ってみた - karaage. [からあげ] [karaage.hatenadiary.jp/entry/2027/01/…](https://karaage.hatenadiary.jp/entry/2027/01/01/230051),からあげさん（タイムライン）。CPU の命令から AI と考えるようになった経緯や、AI に独自言語を学習させた実験が紹介されています。
+2139285578885607495,2027-01-02T18:52:00+09:00,timeline,taishiyade,https://x.com/taishiyade/status/2139285578885607495,"Museに入れるべきOpenAI公式スキル12選
+
+OpenAIが無料のSkillsを12個オープンソースにしてる
+Museに入れるとできることがかなり増える
+
+① skill-creator
+足りない能力をその場で作って、専用のスキルにできる
+[github.com/openai/skills](https://github.com/openai/skills)
+
+② game-studio
+企画、2D/3D、シーン、テストまでまとめて、遊べるウェブゲームを作れる
+[github.com/openai/plugins](https://github.com/openai/plugins)
+
+③ imagegen
+カバー、ポスター、イラスト、商品画像を生成も編集もできる
+[github.com/openai/skills](https://github.com/openai/skills)
+
+④ hatch-pet
+アイコンやキャラ画像を、いろんな動きをするペットのスプライトにできる
+[github.com/openai/skills](https://github.com/openai/skills)
+
+⑤ playwright
+ボタンを押す、フォームを埋める、情報を取るなど、ブラウザ操作を任せられる
+[github.com/openai/skills](https://github.com/openai/skills)
+
+⑥ chatgpt-apps
+ChatGPTの中で動くアプリを作れる
+[github.com/openai/skills](https://github.com/openai/skills)
+
+⑦ jupyter-notebook
+データ分析、グラフ作成、分析ノートの作成までできる
+[github.com/openai/skills](https://github.com/openai/skills)
+
+⑧ define-goal
+フォロワーを増やす、稼ぐ、副業みたいなぼんやりした目標を、実行できるタスクに分けてくれる
+[github.com/openai/skills](https://github.com/openai/skills)
+
+⑨ security-best-practices
+コードの脆弱性を探して、直し方を出してくれる
+[github.com/openai/skills](https://github.com/openai/skills)
+
+⑩ security-threat-model
+プロジェクトが攻撃されそうな弱いところを先に洗い出してくれる
+[github.com/openai/skills](https://github.com/openai/skills)
+
+⑪ openai-docs
+公式ドキュメントを優先して調べるので、でたらめが減る
+[github.com/openai/skills](https://github.com/openai/skills)
+
+⑫ screenshot
+画面、ウィンドウ、指定した範囲を撮れる
+画面の問題を探すときに使える
+[github.com/openai/skills](https://github.com/openai/skills)
+
+楽な使い方
+この内容をMuseに渡して、次の指示を足す
+
+「上のOpenAI公式スキル12個を深く調べて、安全性と互換性を確認して、Codex前提の部分は自分のツールに合わせて、必要なものだけ入れて、テストして確認して」
+
+Museのスキルについてもっとお得な情報を見逃したくない人は@taishiyadeをフォロー",Taishi さん（タイムライン）。紹介されたスキルはもともと Codex 向けで、Muse への外部スキルの追加は公式サポートの対象ではありません。
+2139273997678452841,2027-01-02T17:58:00+09:00,timeline,GithubProjects,https://x.com/GithubProjects/status/2139273997678452841,"Your agent's spend cap and tool rules don't have to wait for the next deploy.
+
+Traccia is an open-source Python SDK that checks each LLM and tool call before it runs and blocks the ones that overspend, loop or break policy.",GitHub Projects Community（タイムライン）。予算を超えそうな呼び出しを止めたり、ツールの呼び出し回数を制限したりできます。
+2139272654100070876,2027-01-02T17:58:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2139272654100070876,"Claude Codeに高速化を頼む人は、先に改善案を10個出させると損をすることがある。
+遅い処理を6か所仕込んだ約60行のNode.jsプログラムで、Opus 5.6とSonnet 5.6が各方式を3回ずつ、計12回実行。
+両モデルとも「遅いので速くして。出力は変えないで」の最低の高速化倍率が、CPUプロファイルを渡して10案から選ばせた方の最高倍率を上回った。
+気になるのは、10案出させた全6回で正規表現の生成と文字列の連結が残った点。
+一番重い処理を直した瞬間、直す前につけた優先順位はもう古い。
+
+[qiita.com/matt_cheegyuu/…](https://qiita.com/matt_cheegyuu/items/d861713ae719f45f3bdf)",connect24h さん（タイムライン）。試したのは小さな1本のプログラムだけで、この結果が大規模なコードや本番サーバーにも当てはまるとは限らないとしています。
+2139272481571791114,2027-01-02T17:58:00+09:00,timeline,connect24h,https://x.com/connect24h/status/2139272481571791114,"Claude Codeに修正を任せる人は、テストが落ちた順番まで追う価値がある。
+筆者の集計で、修正前にテストの失敗を確認したのはpstackありで15回中14回、なしで15回中1回。追加課題ではプロンプトも変えているので、差のすべてをpstackの効果とは言い切れない。
+面白いのは、Expensifyの1課題で生成したテストに同じ5種類のバグを仕込んで各3回試すと、検出数がありで5/15、なしで9/15に逆転したこと。
+テストを先に書く手順を守れても、肝心のバグを拾えるかは別問題だ。
+直近の修正PRで、追加したテストを修正前のコードに対して走らせてみる。
+
+[blog.lai.so/pstack/](https://blog.lai.so/pstack/)",connect24h さん（タイムライン）。一方で、仕込んだバグを検出できた数は pstack なしのテストのほうが多かったとされています。
 2139252984030847440,2027-01-02T15:54:00+09:00,timeline,ajis_ka,https://x.com/ajis_ka/status/2139252984030847440,"2026年下期のAI利用まとめ - Memo [aajisaka.hatenablog.com/entry/2027/01/…](https://aajisaka.hatenablog.com/entry/2027/01/02/154443)
 書きました。以前よりポエム度低めです",Akira Ajisaka さん（タイムライン）。仕事では OpenCode にまとめ、レビューやマージまで AI に任せているそうです。
 2139239272884642081,2027-01-02T15:54:00+09:00,timeline,karaage0703,https://x.com/karaage0703/status/2139239272884642081,"xangiOSのアプリ xangios-factory 公開しました

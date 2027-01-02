@@ -1,5 +1,378 @@
 [
   {
+    "id": "2139335863813456166",
+    "cardId": "r38_1086",
+    "datetime": "2027-01-02T21:56:00+09:00",
+    "postedAt": "2027-01-02T21:19:51+09:00",
+    "source": "timeline",
+    "title": "高須正和さんが、普段の PC とは別に無料のクラウド環境を用意し、そこで AI エージェントに全ての作業を任せている方法を[紹介](https://x.com/tks/status/2139335863813456166)しています。",
+    "summary": "高須正和さん（タイムライン）。ModelScope の国際版で Qwen Code を動かしていますが、無料 API は非商用の試用向けで、紹介記事には招待リンクが含まれています。",
+    "tweetId": "2139335863813456166",
+    "tweetIds": [
+      "2139335863813456166"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/tks/status/2139335863813456166",
+    "author": {
+      "handle": "tks",
+      "name": "高須正和 | NT深圳 / Hardware Hacker"
+    },
+    "via": null,
+    "text": "AIエージェントに全権限を渡して、好きなだけ仕事をさせたい。\nデータ流出や突然の課金におびえず、AIに自由に試行錯誤させる開発環境を作ってみた。登録方法も含めて紹介。\n\nModelScopeの国際版なら、\n・8コア、28GBのLinuxサーバが無料\n・メアドですぐ登録、クレカ不要 [x.com/i/article/2139…](https://x.com/i/article/2139330586393354240)",
+    "images": [],
+    "deepDive": "#高須正和さんが、普段の PC とは別に無料のクラウド環境を用意し、そこで AI エージェントに全ての作業を任せている方法を[紹介](https://x.com/tks/status/2139335863813456166)しています。\nタイムラインから、高須正和さんが、普段の PC とは別に無料のクラウド環境を用意し、そこで AI エージェントに全ての作業を任せている方法を[紹介](https://x.com/tks/status/2139335863813456166)しています。投稿は 1/2 21:19（日本時間）です。使っているのは、AI モデルなどを公開している中国のサービス ModelScope の[国際版](https://www.modelscope.ai/)で、サーバーはシンガポールにあります。\n\n国際版の My Notebook から起動した Linux 環境は、CPU が8コア、メモリが約28GiBです。ブラウザでターミナルを開けば、通常の Linux マシンとして使えます。高須さんによると、Gmail などのメールアドレスで登録でき、クレジットカードも不要です。毎日ログインすると、AI の利用に使えるポイントが200もらえます。環境は4時間で終了しますが、'/mnt/workspace' に保存したデータは残り、起動し直して作業を続けられます。\n\n高須さんはここに [Qwen Code](https://github.com/QwenLM/qwen-code) を入れ、ModelScope の API 経由で DeepSeek-V4.1-Flash-1214 を使っています。この API は OpenAI の API と互換性があり、手元の PC からも呼び出せます。開発環境では、全ての操作を自動で承認する YOLO モードにして、ソフトウェアのインストールからテスト、エラーの修正までを任せています。進捗管理、レビュー、次の作業の指示は別の AI が担当しています。公開する予定のコードや資料だけを置いているそうです。\n\nただし、ModelScope の[国際版の公式ドキュメント](https://www.modelscope.ai/docs/model-service/API-Inference/limits)では、この無料 API は非商用の試用向けとされています。同時に処理できるリクエスト数は負荷に応じて制限され、基本的には1件ずつ処理できることを目指したサービスです。料金は1回あたり、軽量なモデルで0.5ポイント、標準で1ポイント、最上位で2ポイントです。同じドキュメントには、API を使うには Alibaba Cloud アカウントとの連携と本人確認が必要だとも書かれていますが、高須さんの記事にはその手順は出てきません。\n\nまた、Qwen Code の[承認モード](https://github.com/QwenLM/qwen-code/blob/main/docs/users/features/approval-mode.md)には、YOLO のほかに Auto モードもあります。こちらは別の判定処理が安全な操作だけを自動承認し、危険な操作を止める仕組みで、毎回の手動承認と全自動の中間に位置します。\n\n高須さんの記事には招待リンクが含まれており、そのリンクから登録すると高須さんと登録した人の両方に追加ポイントが付きます。#ad",
+    "followUps": []
+  },
+  {
+    "id": "2139332429462818901",
+    "cardId": "r38_1085",
+    "datetime": "2027-01-02T21:56:00+09:00",
+    "postedAt": "2027-01-02T21:06:12+09:00",
+    "source": "timeline",
+    "title": "Rikuo さんが、使っていない Cursor のアカウントから引き落とされていた料金について、Meta の Muse に毎日返金依頼のメールを送らせ、15日目にようやく返金されたと[投稿](https://x.com/riku720720/status/2139332429462818901)しています。",
+    "summary": "Rikuo さん（タイムライン）。5か月間引き落とされていた料金は全5件、合計16,393円が返金されたと報告されています。",
+    "tweetId": "2139332429462818901",
+    "tweetIds": [
+      "2139332429462818901"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/riku720720/status/2139332429462818901",
+    "author": {
+      "handle": "riku720720",
+      "name": "Rikuo"
+    },
+    "via": null,
+    "text": "なぜかCursorの使ってないアカウントから5ヶ月間ずっとお金が引き落とされ続けていて、アカウントログインしてもフリープランと表示されてて解約のしようがなかったんだけど、\n\nMuseに毎日返金メール送らせるようにしたら15日目でようやく返金されたw",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HbBvgaZasAANgdP.jpg"
+      }
+    ],
+    "deepDive": "#Rikuo さんが、使っていない Cursor のアカウントから引き落とされていた料金について、Meta の Muse に毎日返金依頼のメールを送らせ、15日目にようやく返金されたと[投稿](https://x.com/riku720720/status/2139332429462818901)しています。\nタイムラインから、Rikuo さんが、使っていない Cursor のアカウントから5か月間ずっと料金が引き落とされていたため、Meta の Muse に毎日返金依頼のメールを送らせ、15日目にようやく返金されたと[投稿](https://x.com/riku720720/status/2139332429462818901)しています。投稿は 1/2 21:06（日本時間）です。そのアカウントにログインすると無料プランと表示され、自分では解約できなかったそうです。\n\n添付された Muse の報告画面では、楽天カード側でも全5件の返金を確認でき、合計は16,393円で、1月分の請求から差し引かれると書かれています。Muse は最後に、窓口を変えるという提案が正解だったという意味のことも伝えています。ただ、どの窓口からどこへ変更したのかは分かりません。毎日繰り返したこと自体が返金につながったかどうかも、この投稿だけでは判断できません。\n\nMuse は、日次や週次の[定期タスク](https://www.meta.com/help/artificial-intelligence/1484325780075655/)を実行できます。また、Muse 専用のメールアドレスを作ると、今回のような問い合わせメールを送らせることができます。[Meta の承認設定の説明](https://www.meta.com/help/superintelligence/1385290430137537/)によると、操作の許可は1回だけのほか、そのタスクの間ずっと許可したり、常に許可したりすることもできます。今回の Rikuo さんが、15日間のメールを毎回承認していたのかどうかは書かれていません。",
+    "followUps": []
+  },
+  {
+    "id": "2139330621302517943",
+    "cardId": "r38_1087",
+    "datetime": "2027-01-02T21:56:00+09:00",
+    "postedAt": "2027-01-02T20:59:01+09:00",
+    "source": "timeline",
+    "title": "GitHub Projects が、複数のコーディングエージェントをターミナル、ブラウザ、スマートフォンからまとめて管理できるオープンソースの [Omnigent](https://github.com/omnigent-ai/omnigent) を[紹介](https://x.com/GithubProjects/status/2139330621302517943)しています。",
+    "summary": "GitHub Projects Community（タイムライン）。Claude Code、Codex、Cursor、GitHub Copilot などに対応したアルファ版です。",
+    "tweetId": "2139330621302517943",
+    "tweetIds": [
+      "2139330621302517943"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/GithubProjects/status/2139330621302517943",
+    "author": {
+      "handle": "GithubProjects",
+      "name": "GitHub Projects Community"
+    },
+    "via": null,
+    "text": "Omnigent is an open-source layer that lets you supervise Claude Code, Codex, Cursor and others from your terminal, browser or phone.\n\nExplore it here:\n[osp.fyi/omnigent](https://osp.fyi/omnigent)",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HbBt3OVbMAAyGc-.png"
+      }
+    ],
+    "deepDive": "#GitHub Projects が、複数のコーディングエージェントをターミナル、ブラウザ、スマートフォンからまとめて管理できるオープンソースの [Omnigent](https://github.com/omnigent-ai/omnigent) を[紹介](https://x.com/GithubProjects/status/2139330621302517943)しています。\nタイムラインから、GitHub Projects が、Claude Code、Codex、Cursor、GitHub Copilot など複数のコーディングエージェントを、ターミナル、ブラウザ、スマートフォンからまとめて管理できるオープンソースの [Omnigent](https://github.com/omnigent-ai/omnigent) を[紹介](https://x.com/GithubProjects/status/2139330621302517943)しています。投稿は 1/2 20:59（日本時間）です。ライセンスは Apache 2.0 で、現在はアルファ版です。\n\n同じセッションの中で異なるエージェントを組み合わせられ、1つが書いたコードを別のエージェントにレビューさせたり、作業を分担させたりできます。リポジトリには、最初から使える例も含まれています。その1つである Polly は自分ではコードを書かず、計画を立ててから、Git の worktree で分けた作業ディレクトリ上の Claude Code、Codex、Pi に並列で実装させます。完成した変更は、実装したものとは別の会社のエージェントにレビューさせ、マージは人間が行います。もう1つの Debby は、同じ質問を Claude と GPT の両方に送り、回答を並べて比較します。\n\nスマートフォンからはモバイル向けの Web 画面を使い、チャット、サブエージェント、ターミナル、ファイルが PC と同期します。サーバーを別に立てなくても、Tailscale や同じ LAN を通じて手元の PC に接続できます。セッションごとに使い捨ての Modal や Daytona などのクラウド環境で動かすこともできます。\n\nエージェントの制限は、サーバー全体、エージェントごと、セッションごとに設定できます。例えば、シェルコマンドの実行前に承認を求める、1セッションで使えるツールの回数を50回までにする、3ドルで確認を求めて5ドルで費用を打ち切る、といったルールを YAML に書けます。チャットで Omnigent に頼んでルールを追加することもできます。チームでセッションを共有した場合、共有相手は最初は閲覧のみですが、編集を許可して参加させると、その相手の指示はセッションの所有者のマシンで実行されます。",
+    "followUps": []
+  },
+  {
+    "id": "2139327437154771326",
+    "cardId": "r38_1084",
+    "datetime": "2027-01-02T20:53:00+09:00",
+    "postedAt": "2027-01-02T20:46:22+09:00",
+    "source": "timeline",
+    "title": "hikalium さんが、GPU 1枚にサーバー用 CPU 2基と大容量の Optane メモリを組み合わせ、約507GBの DeepSeek-V4.1-Flash-1214 を秒間約28トークンで動かせる環境が整ってきたと[投稿](https://x.com/hikalium/status/2139327437154771326)しています。",
+    "summary": "hikalium さん（タイムライン）。96GBの RTX PRO 6000 Blackwell や約2TBの Optane DCPMM などを使っています。",
+    "tweetId": "2139327437154771326",
+    "tweetIds": [
+      "2139327437154771326"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/hikalium/status/2139327437154771326",
+    "author": {
+      "handle": "hikalium",
+      "name": "hikalium"
+    },
+    "via": null,
+    "text": "DeepSeek-V4.1-Flash-1214-GGUF UD-Q4_K_XL（重み数748B, 4bit量子化、重みサイズ507GB）をなんとか28tok/sくらいでぶん回す環境が新居に整ってきた（RTX PRO 6000 Blackwell Max-Q(VRAM ~96G) + Xeon Platinum 8352Y(32C64T)x2 + 256GiB DDR4 DRAM + ~2TB Optane DCPMM (BPS)）",
+    "images": [],
+    "deepDive": "#hikalium さんが、GPU 1枚にサーバー用 CPU 2基と大容量の Optane メモリを組み合わせ、約507GBの DeepSeek-V4.1-Flash-1214 を秒間約28トークンで動かせる環境が整ってきたと[投稿](https://x.com/hikalium/status/2139327437154771326)しています。\nタイムラインから、hikalium さんが、GPU 1枚にサーバー用 CPU 2基と大容量の Optane メモリを組み合わせ、約507GBある DeepSeek-V4.1-Flash-1214 を新居で秒間約28トークンの速さで動かせる環境が整ってきたと[投稿](https://x.com/hikalium/status/2139327437154771326)しています。投稿は 1/2 20:46（日本時間）です。構成は、メモリ96GBの RTX PRO 6000 Blackwell Max-Q、32コアの Xeon Platinum 8352Y が2基、256GiBの DDR4 メモリ、そして約2TBの Optane DCPMM です。Optane DCPMM は Intel のメモリスロットに挿して使う大容量メモリで、投稿にある BPS は[第2世代の Barlow Pass](https://x.com/hikalium/status/2122541807473225982)を指します。\n\nGPU のメモリをはるかに超えるモデルが動くのは、モデルの構造上、1トークンごとに使う部分が限られているためです。[DeepSeek の説明](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash)によると、このモデルは多数の「エキスパート」から必要なものだけを選んで計算する方式で、各層にある384個のエキスパートのうち、1トークンにつき6個を選びます。このほかに、全トークンで使う共有エキスパートが1個あります。文章を生成するときに使うパラメーターは160億です。さらに、1960億パラメーターの Engram という、トークンに応じて必要な行だけを読み出す辞書のような部分があります。\n\n[Unsloth の解説](https://unsloth.ai/docs/models/deepseek-v4.1-flash)では、今回と同じ UD-Q4_K_XL の容量は、Engram が208.9GB、それ以外が297.9GBです。元の DeepSeek もエキスパート部分を4ビットで保存しているため、この量子化版ではその部分を劣化させずにそのまま使っています。容量だけを見ると、GPU の96GBと256GiB（約275GB）のメインメモリに Engram 以外を置き、Engram を Optane に置くことができます（私の推測です）。\n\n[llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) には、こうした配置のための設定があります。'--cpu-moe' はエキスパートを CPU 側のメモリに置き、'--moe-cache-mib' はよく使うエキスパートを GPU 側にキャッシュします。また、Engram は SSD に置いて必要な行だけ読み込むこともできます。ただし、hikalium さんは使用した推論ソフトや実際の配置を書いていないため、今回もこの方法を使ったとは限りません。入力の長さや測定条件も不明です。\n\n秒間28トークンなら、1,000トークンの生成に約36秒かかります。コーディングエージェントで使う場合は、生成が始まる前に大量のコードを読み込む時間も待ち時間になりますが、その速度は投稿されていません。同じ[1214版](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)は MIT ライセンスで、複数のツールを並列に呼び出せます。\n\n[DeepSeek の公式 API](https://api-docs.deepseek.com/quick_start/pricing)でも同じモデルを使えて、100万トークンあたり通常の高い時間帯で入力0.30ドル、出力1.20ドルです。それ以外の時間帯は半額になります。API がかなり安いため、この環境は、費用を下げる目的よりも、コードやデータを手元から出さずに大規模なモデルを動かしたい場合に利点があると考えられます（私の見方です）。",
+    "followUps": []
+  },
+  {
+    "id": "2139309872915341797",
+    "cardId": "r38_1083",
+    "datetime": "2027-01-02T19:52:00+09:00",
+    "postedAt": "2027-01-02T19:36:34+09:00",
+    "source": "timeline",
+    "title": "Yusei Moriwaki さんが Y Combinator に採択され、AI エージェント専用のクラウド仮想マシン [Teleonomy](https://teleonomy.com/) を開発していることが紹介されています。",
+    "summary": "Rikuo さん（タイムライン）。Claude Code と Codex を導入済みの Ubuntu 仮想マシンを何週間も動かせます。",
+    "tweetId": "2139309872915341797",
+    "tweetIds": [
+      "2139309872915341797"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/riku720720/status/2139309872915341797",
+    "author": {
+      "handle": "riku720720",
+      "name": "Rikuo"
+    },
+    "via": null,
+    "text": "友達がYC受かってて熱い\n\n普通VMって、メモリとかスペックが固定されるし、使ってない間もずっと一定のコストがかかるよねって言う常識をぶっ壊す、AIエージェント特化のVM貸出サービス",
+    "images": [],
+    "deepDive": "#Yusei Moriwaki さんが Y Combinator に採択され、AI エージェント専用のクラウド仮想マシン [Teleonomy](https://teleonomy.com/) を開発していることが紹介されています。\nタイムラインから、Yusei Moriwaki さんが Y Combinator に採択され、AI エージェント専用のクラウド仮想マシン [Teleonomy](https://teleonomy.com/) を開発していることが紹介されています。[Rikuo さんの投稿](https://x.com/riku720720/status/2139309872915341797)は 1/2 19:36（日本時間）です。Moriwaki さん本人の[発表](https://x.com/yusei_moriwaki/status/2139287459657818242)によると、Y Combinator の面接の途中で事業の方向を変え、採択されたそうです。\n\nTeleonomy では、Claude Code と Codex を導入済みの Ubuntu 仮想マシンを何週間も動かせます。作業中はメモリが最大32GBまで増え、待機中は256MBまで減りますが、その間も再起動せず、ファイルも残ります。ただし、新規作成時の標準設定は CPU 2個、ディスク10GB、メモリ上限8GBで、変更する場合は作成時に指定します。定期実行や、プルリクエストが作成されたときなどのイベントをきっかけに、決まった処理を実行する機能もあります。GitHub や Slack の API を呼び出すときは、エージェントに認証情報を渡さず、Teleonomy が代わりにキーを付加します。接続できるホストも許可リストで制限できます。\n\n[料金](https://teleonomy.com/pricing/)は、月20ドル（最大5台）と月100ドル（最大25台）のプランがあり、それぞれの月額と同じ金額分の利用料が含まれます。含まれている分を超えても停止せず、同じ単価で動き続けます。単価は、メモリが1GBあたり1時間0.02ドル、CPU が1個あたり1時間0.04ドル、ディスクが1GBあたり月0.10ドルです。待機中も256MBのメモリとディスクの料金はかかります。10GBのディスクを持つ仮想マシンを30日間ずっと待機させると、約4.7ドルになります。\n\n[セットアップ手順](https://teleonomy.com/docs/)にも、待機中に自動では停止しないと書かれています。長期間使わないときは手動で一時停止でき、その場合もメモリとファイルの状態は保存されます。20ドル分を使える7日間の無料試用がありますが、カードの登録が必要で、試用終了後は有料プランに移行します。",
+    "followUps": []
+  },
+  {
+    "id": "2138989478501142863",
+    "cardId": "r38_1082",
+    "datetime": "2027-01-02T19:52:00+09:00",
+    "postedAt": "2027-01-01T22:23:26+09:00",
+    "source": "likes",
+    "title": "強貪月光さんが、Tesla の人型ロボット Optimus についての[投稿](https://x.com/malikejder/status/2138761832391151649)を引用して、「八方塞がりやないか。」と[書いています](https://x.com/GDNGKK/status/2138989478501142863)。",
+    "summary": "強貪月光さん（いいね）。引用元はイーロン・マスク氏が Optimus を2万ドルで売りたがっているという内容ですが、これは以前から語られている長期的な目標です。",
+    "tweetId": "2138989478501142863",
+    "tweetIds": [
+      "2138989478501142863"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/GDNGKK/status/2138989478501142863",
+    "author": {
+      "handle": "GDNGKK",
+      "name": "強貪月光"
+    },
+    "via": null,
+    "text": "八方塞がりやないか。",
+    "images": [],
+    "deepDive": "#強貪月光さんが、Tesla の人型ロボット Optimus についての[投稿](https://x.com/malikejder/status/2138761832391151649)を引用して、「八方塞がりやないか。」と[書いています](https://x.com/GDNGKK/status/2138989478501142863)。\nいいねから、強貪月光さんが、Tesla の人型ロボット Optimus についての[投稿](https://x.com/malikejder/status/2138761832391151649)を引用して、「八方塞がりやないか。」と 1/1 22:23（日本時間）に[書いています](https://x.com/GDNGKK/status/2138989478501142863)。引用された投稿は、イーロン・マスク氏が Optimus を2万ドルで売りたがっているという内容です。その投稿がさらに引用している[前の投稿](https://x.com/malikejder/status/2138760372765028708)では、建設作業もロボットが担うようになり、給料も保険も食費もかからないと主張されています。\n\n動画の[元の投稿](https://x.com/_robtimus_/status/2138690475603243023)は Tesla の公式アカウントではなく、AI とロボットを紹介するアカウントによるものです。静止画には、人型ロボットが窓の周りで作業する様子が映っています。元の投稿への返信には、これが本物か AI かを尋ねる質問があり、AI が生成した映像だと答える[返信](https://x.com/grok/status/2139051477108662492)もありました。ただし、Tesla がこの映像を実際の作業として紹介したものかどうかは確認できず、AI 生成だと断定できる一次情報も見つかりませんでした。\n\n2万ドルという金額も、以前からマスク氏が語っている長期的な目標です。2024年10月には[2万〜3万ドル程度](https://offbrandhuman.com/blog/tesla-optimus-price)になると述べ、同年11月には、2万ドルまで価格を下げるには年間100万台を超える生産が必要だと説明していました。さらに2026年11月には、販売よりもレンタルにする可能性が高いと[話しています](https://tech-insider.org/tesla-optimus-rent-not-sell-musk-30000-build-cost-2026/)。少なくともその時点まで、Tesla は2万ドルで購入できる正式な販売価格を発表していませんでした。",
+    "followUps": []
+  },
+  {
+    "id": "2138977952222323065",
+    "cardId": "r38_1079",
+    "datetime": "2027-01-02T19:52:00+09:00",
+    "postedAt": "2027-01-01T21:37:38+09:00",
+    "source": "likes",
+    "title": "中嶋謙互さんが、プログラミングを始めた娘さんのために Skydive にペアプログラミング役に徹するよう指示したところ、素晴らしい働きをしたと[投稿](https://x.com/ringo/status/2138977952222323065)しています。",
+    "summary": "中嶋 謙互さん（いいね）。娘さんはゲームを作ることを楽しんでいるそうですが、Skydive が考える数秒間を待つのは難しいとも書いています。",
+    "tweetId": "2138977952222323065",
+    "tweetIds": [
+      "2138977952222323065"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/ringo/status/2138977952222323065",
+    "author": {
+      "handle": "ringo",
+      "name": "中嶋 謙互"
+    },
+    "via": null,
+    "text": "娘がプログラミング始めたが\n自分でコードを書きたいと言う。\nそこでskydiveにペアプログラミング役に徹するように指示したら、\n素晴らしい働きをする事が分かった。\n現時点で最強のプログラミング教育環境だわ。。",
+    "images": [],
+    "deepDive": "#中嶋謙互さんが、プログラミングを始めた娘さんのために Skydive にペアプログラミング役に徹するよう指示したところ、素晴らしい働きをしたと[投稿](https://x.com/ringo/status/2138977952222323065)しています。\nいいねから、中嶋謙互さんが、プログラミングを始めた娘さんが自分でコードを書きたいと言ったため、Skydive にペアプログラミング役に徹するよう指示したところ、素晴らしい働きをしたと[投稿](https://x.com/ringo/status/2138977952222323065)しています。投稿は 1/1 21:37（日本時間）で、現時点で最強のプログラミング教育環境だと評価しています。翌日の[追記](https://x.com/ringo/status/2139132993583415610)では、娘さんが Skydive の指示に従いながら猛烈な勢いで入力し、ゲームがどんどんできていくのを楽しんでいるそうです。\n\nSkydive は、ChatGPT のデスクトップアプリに入っている OpenAI の[コンピューター操作機能](https://openai.com/index/meet-skydive/)です。画面全体の映像を継続して受け取り、音声や文字の指示に応じてクリックや入力をします。画面の上に文字や図を重ねることもでき、OpenAI は写真編集ソフトの使い方を教える際に、クリックすべき場所を丸で囲む例を挙げています。\n\n一方、中嶋さんは 1/2 に、子どもは Skydive が考える数秒間を待てず、その間に PC を操作して混乱し、集中力が切れてしまうと[書いています](https://x.com/ringo/status/2139274840247013701)。また、エラーで詰まったときに Skydive がすぐ答えを出すのか、ヒントだけにとどめるのかという質問も届いていますが、最初の投稿には具体的な指示内容は書かれていません。",
+    "followUps": []
+  },
+  {
+    "id": "2138947279629480330",
+    "cardId": "r38_1081",
+    "datetime": "2027-01-02T19:52:00+09:00",
+    "postedAt": "2027-01-01T19:35:45+09:00",
+    "source": "likes",
+    "title": "仏蘭どーるさんが、App Store で見つけた無料の iPhone 用カーナビアプリ [5ナビ](https://apps.apple.com/jp/app/5%E3%83%8A%E3%83%93/id6846903916) を[紹介](https://x.com/Flanchan_508ESY/status/2138947279629480330)しています。",
+    "summary": "仏蘭どーるさん（いいね）。交差点名を地図上に大きく表示するのが特徴で、広告や会員登録はないとされています。",
+    "tweetId": "2138947279629480330",
+    "tweetIds": [
+      "2138947279629480330"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/Flanchan_508ESY/status/2138947279629480330",
+    "author": {
+      "handle": "Flanchan_508ESY",
+      "name": "仏蘭どーる"
+    },
+    "via": null,
+    "text": "App Storeを見てたら、また謎のカーナビアプリを見つけてしまった件\n\n3Dビューやハイウェイモード、車線案内が無いなど惜しい点もあるけど、Googleマップよりは情報量が多いし、昔ながらのカーナビが好きな人には良いかも？\niPhone DuoならSplit Viewでも違和感なし\n[apps.apple.com/jp/app/5%E3%83…](https://apps.apple.com/jp/app/5%E3%83%8A%E3%83%93/id6846903916)",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha8RNi7a0AA6pnq.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha8RNi9a0AA6PjM.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha8RNi7aUAA9V-x.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Ha8RNjIbIAA_fyY.jpg"
+      }
+    ],
+    "deepDive": "#仏蘭どーるさんが、App Store で見つけた無料の iPhone 用カーナビアプリ [5ナビ](https://apps.apple.com/jp/app/5%E3%83%8A%E3%83%93/id6846903916) を[紹介](https://x.com/Flanchan_508ESY/status/2138947279629480330)しています。\nいいねから、仏蘭どーるさんが、App Store で見つけた無料の iPhone 用カーナビアプリ [5ナビ](https://apps.apple.com/jp/app/5%E3%83%8A%E3%83%93/id6846903916) を 1/1 19:35（日本時間）に[紹介](https://x.com/Flanchan_508ESY/status/2138947279629480330)しています。souta takahashi さんが 2026年12月に公開したアプリで、iOS 17 以降に対応しています。「次の信号を右」ではなく交差点の名前で曲がり角が分かるように、交差点名を地図上に大きく表示するのが特徴です。\n\n[開発者の解説](https://ohayou0912.github.io/duokey-support/navi/data.html)によると、地図の表示、検索、ルート検索は Apple の MapKit を使っています。その上に OpenStreetMap から加工したデータを重ねていて、交差点名は59,246か所、一方通行を示す矢印は231,611個あります。一方通行については、OpenStreetMap にない場所を日本道路交通情報センターの公開データで補っています。OpenStreetMap から加工したデータは、元のデータと同じオープンライセンスの ODbL 1.0 で公開されています。\n\n現在地や行き先は開発者に送信されず、会員登録、広告、利用状況の収集もないと App Store の説明に書かれています。「デモ走行」を使えば、出発地と目的地を選んで自宅で案内画面と音声を試せます。高架の高速道路とその下の一般道を取り違えたときに、一部の場所では手動で切り替えられる機能もあります。\n\n仏蘭どーるさんは、昔ながらのカーナビが好きな人に向いているとしつつ、3D表示と車線案内がない点を惜しいと感じています。高速道路の分岐では案内図が表示されますが、実際の看板を再現したものではありません。また、CarPlay には対応していません。",
+    "followUps": []
+  },
+  {
+    "id": "2138905332546220290",
+    "cardId": "r38_1080",
+    "datetime": "2027-01-02T19:52:00+09:00",
+    "postedAt": "2027-01-01T16:49:04+09:00",
+    "source": "likes",
+    "title": "配信者の xQc さんが年越し配信で Grok 5 を使ってゲームを作り、Lauren Tan さんとやり取りする切り抜き動画を、Kxians さんが[投稿](https://x.com/xulijian1994/status/2138905332546220290)しています。",
+    "summary": "Kxians さん（いいね）。多数の参加者が訪れたゲームのサーバーが停止した後、xQc さんは効率を上げるよう AI に指示しています。",
+    "tweetId": "2138905332546220290",
+    "tweetIds": [
+      "2138905332546220290"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/xulijian1994/status/2138905332546220290",
+    "author": {
+      "handle": "xulijian1994",
+      "name": "Kxians"
+    },
+    "via": null,
+    "text": "这绝对是 2026 年最有节目效果的一场直播 😂\n\nxQc 跨年直播连麦土豆姐，现场使用 Grok 5 开发游戏，两个人一个敢教，一个敢喊 ，全程节目效果拉满\n\n🔹开局直接召唤 1000 个智能体\n🔹把烟花绑在房子上，复刻飞屋环游记\n🔹嫌 150 人太少，直接挑战 500 人同服\n🔹服务器内存爆了，游戏崩了\n🔹土豆姐现场教学土豆式提示词，让 AI 把效率提高 100 倍\n🔹xQc 当场咆哮，1000 台机器全部给我调起来！！",
+    "images": [
+      {
+        "type": "video_preview",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2138902043616247808/img/yISJqbwj_6X_VZ20.jpg"
+      }
+    ],
+    "deepDive": "#配信者の xQc さんが年越し配信で Grok 5 を使ってゲームを作り、Lauren Tan さんとやり取りする切り抜き動画を、Kxians さんが[投稿](https://x.com/xulijian1994/status/2138905332546220290)しています。\nいいねから、配信者の xQc さんが年越し配信で Grok 5 を使ってゲームを作り、通話に参加した Lauren Tan さんとやり取りする切り抜き動画を、Kxians さんが 1/1 16:49（日本時間）に[投稿](https://x.com/xulijian1994/status/2138905332546220290)しています。[配信アーカイブ](https://www.youtube.com/watch?v=gT-8Pbhpj9s)によると、Unreal Engine 5 で複数のゲームを試したシリーズの15回目です。\n\n動画から抜き出した静止画と字幕では、xQc さんが1,000個のエージェントを使うよう指示し、家に花火を付けて飛ばした後、オンラインのカートゲーム「CHOMP KART」を500人用のサーバーにするよう求めています。その後サーバーが停止しました。画面に映った AI の説明によると、2,300人以上が一度に訪れ、1,500人分の参加枠がすべて埋まり、さらに全員がゲームファイルをダウンロードしたことも重なって、メモリ不足になったとのことです。AI は、約4倍の大きさのサーバーに移したうえで、ファイルダウンロードの速さや新規接続の制限、自動復旧、切断したプレイヤーの再接続を追加すると説明していました。\n\nその後、Tan さんの助言を受けて、xQc さんが効率を100倍に上げるよう AI に指示しています。100倍は指示の言葉で、実際に測定された改善率ではありません。1,000個のエージェントについても、実際にその数が動いたかどうかはこの動画では確認できません。\n\nxQc さん自身は、Opus 5.6 と Astra 6.3 と比べた[感想](https://x.com/xQc/status/2138917382944858143)で、複数のモデルを同時に使えること、計算資源の豊富さと速さ、音楽やアートがテーマに合うことを評価しています。一方で、音声にはまだ AI らしいところがあり、ゲームには機能を盛り込みすぎると書いています。",
+    "followUps": []
+  },
+  {
+    "id": "2139285875221787025",
+    "cardId": "r38_1078",
+    "datetime": "2027-01-02T18:52:00+09:00",
+    "postedAt": "2027-01-02T18:01:13+09:00",
+    "source": "timeline",
+    "title": "からあげさんが、自作 OS「xangiOS」の開発のきっかけと試行錯誤を[ブログ記事](https://karaage.hatenadiary.jp/entry/2027/01/01/230051)にまとめています。",
+    "summary": "からあげさん（タイムライン）。CPU の命令から AI と考えるようになった経緯や、AI に独自言語を学習させた実験が紹介されています。",
+    "tweetId": "2139285875221787025",
+    "tweetIds": [
+      "2139285875221787025"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/karaage0703/status/2139285875221787025",
+    "author": {
+      "handle": "karaage0703",
+      "name": "からあげ"
+    },
+    "via": null,
+    "text": "ブログ書きました > AIネイティブなOSを再定義して「xangiOS」を作ってみた - karaage. [からあげ] [karaage.hatenadiary.jp/entry/2027/01/…](https://karaage.hatenadiary.jp/entry/2027/01/01/230051)",
+    "images": [],
+    "deepDive": "#からあげさんが、自作 OS「xangiOS」の開発のきっかけと試行錯誤を[ブログ記事](https://karaage.hatenadiary.jp/entry/2027/01/01/230051)にまとめています。\nタイムラインから、からあげさんが自作 OS「xangiOS」の開発のきっかけと試行錯誤を[ブログ記事](https://karaage.hatenadiary.jp/entry/2027/01/01/230051)にまとめていて、1/2 18:01（日本時間）に[投稿](https://x.com/karaage0703/status/2139285875221787025)で紹介しています。以前、本を読んで OS を作ったときは動かすのに精一杯で、最近 AI に Arduino 向けの OS を作らせるとすぐに動いてしまい、どちらも勉強になりにくかったそうです。そこで清水亮さんの記事で、AI がその場でアセンブリ言語を書く「Zero-App OS」を知り、CPU の命令から AI と一緒に考え始めました。1人に1つの AI が付く時代なら、その AI が使う OS も1人に1つでよいのではないか、という考えです。\n\n[実験記録](https://github.com/karaage0703/xangios/blob/v0.1.0/docs/experiments.md)では、命令を3桁の数字で表す独自言語 'xan' を、ローカルで動く Muse Glimmer 1.5 30B に追加学習させています。英語の指示とコードの組み合わせ2,048組で学習し、文法に合う命令だけを生成させたところ、50問中15問が仕様どおりに動きました。残りの35問はすべて文法には合っていましたが、仕様に反する入力が存在しました。その後、数字を1桁だけ変えた候補を調べると、さらに5問が仕様を満たしました。\n\n別の実験として、AI が書いた複数のプログラムの実行結果を採点して強化学習も行っています。その結果、新しい24問の正解数は0問から6問に増えましたが、以前からの24問では17問から10問に減りました。\n\nまた、1/2 15:46（日本時間）に公開された [xangiOS v0.2.0](https://github.com/karaage0703/xangios/releases/tag/v0.2.0) では、プログラムと画像、音声を1つの '.bin' ファイルにまとめられるようになりました。同じファイルをブラウザーと M5Stack Tab5 で開けます。実行中のミニアプリを AI に部分的に編集させ、動作を確認したあとで元に戻すこともできます。ただし、旧形式のアプリはビルドし直す必要があり、旧形式のセーブデータは引き継げません。",
+    "followUps": []
+  },
+  {
+    "id": "2139285578885607495",
+    "cardId": "r38_1077",
+    "datetime": "2027-01-02T18:52:00+09:00",
+    "postedAt": "2027-01-02T18:00:02+09:00",
+    "source": "timeline",
+    "title": "Taishi さんが、Muse に追加したい OpenAI 公式スキルを12個[紹介](https://x.com/taishiyade/status/2139285578885607495)しています。",
+    "summary": "Taishi さん（タイムライン）。紹介されたスキルはもともと Codex 向けで、Muse への外部スキルの追加は公式サポートの対象ではありません。",
+    "tweetId": "2139285578885607495",
+    "tweetIds": [
+      "2139285578885607495"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/taishiyade/status/2139285578885607495",
+    "author": {
+      "handle": "taishiyade",
+      "name": "Taishi | AI Language Learning App 🧞‍♂️"
+    },
+    "via": null,
+    "text": "Museに入れるべきOpenAI公式スキル12選\n\nOpenAIが無料のSkillsを12個オープンソースにしてる\nMuseに入れるとできることがかなり増える\n\n① skill-creator\n足りない能力をその場で作って、専用のスキルにできる\n[github.com/openai/skills](https://github.com/openai/skills)\n\n② game-studio\n企画、2D/3D、シーン、テストまでまとめて、遊べるウェブゲームを作れる\n[github.com/openai/plugins](https://github.com/openai/plugins)\n\n③ imagegen\nカバー、ポスター、イラスト、商品画像を生成も編集もできる\n[github.com/openai/skills](https://github.com/openai/skills)\n\n④ hatch-pet\nアイコンやキャラ画像を、いろんな動きをするペットのスプライトにできる\n[github.com/openai/skills](https://github.com/openai/skills)\n\n⑤ playwright\nボタンを押す、フォームを埋める、情報を取るなど、ブラウザ操作を任せられる\n[github.com/openai/skills](https://github.com/openai/skills)\n\n⑥ chatgpt-apps\nChatGPTの中で動くアプリを作れる\n[github.com/openai/skills](https://github.com/openai/skills)\n\n⑦ jupyter-notebook\nデータ分析、グラフ作成、分析ノートの作成までできる\n[github.com/openai/skills](https://github.com/openai/skills)\n\n⑧ define-goal\nフォロワーを増やす、稼ぐ、副業みたいなぼんやりした目標を、実行できるタスクに分けてくれる\n[github.com/openai/skills](https://github.com/openai/skills)\n\n⑨ security-best-practices\nコードの脆弱性を探して、直し方を出してくれる\n[github.com/openai/skills](https://github.com/openai/skills)\n\n⑩ security-threat-model\nプロジェクトが攻撃されそうな弱いところを先に洗い出してくれる\n[github.com/openai/skills](https://github.com/openai/skills)\n\n⑪ openai-docs\n公式ドキュメントを優先して調べるので、でたらめが減る\n[github.com/openai/skills](https://github.com/openai/skills)\n\n⑫ screenshot\n画面、ウィンドウ、指定した範囲を撮れる\n画面の問題を探すときに使える\n[github.com/openai/skills](https://github.com/openai/skills)\n\n楽な使い方\nこの内容をMuseに渡して、次の指示を足す\n\n「上のOpenAI公式スキル12個を深く調べて、安全性と互換性を確認して、Codex前提の部分は自分のツールに合わせて、必要なものだけ入れて、テストして確認して」\n\nMuseのスキルについてもっとお得な情報を見逃したくない人は@taishiyadeをフォロー",
+    "images": [],
+    "deepDive": "#Taishi さんが、Muse に追加したい OpenAI 公式スキルを12個[紹介](https://x.com/taishiyade/status/2139285578885607495)しています。\nタイムラインから、Taishi さんが、Muse に追加したい OpenAI 公式スキルを12個[紹介](https://x.com/taishiyade/status/2139285578885607495)しています。投稿は 1/2 18:00（日本時間）です。紹介された12個はすべて実在しますが、もともとは Codex 向けに作られたものです。そのうち11個が収録されている [openai/skills](https://github.com/openai/skills) は、現在は非推奨とされており、最新のサンプルは [openai/plugins](https://github.com/openai/plugins) を見るよう案内されています。\n\n- [skill-creator](https://github.com/openai/skills/tree/main/skills/.system/skill-creator)、新しいスキルの作成や既存スキルの更新\n- [game-studio](https://github.com/openai/plugins/tree/main/plugins/game-studio)、ブラウザーゲームの企画、2D・3Dの開発、素材制作、プレイテスト。これだけは別のリポジトリにあるプラグインです\n- [imagegen](https://github.com/openai/skills/tree/main/skills/.system/imagegen)、画像の生成と編集\n- [hatch-pet](https://github.com/openai/skills/tree/main/skills/.curated/hatch-pet)、キャラクター画像などから Codex 用の動くペットを作成\n- [playwright](https://github.com/openai/skills/tree/main/skills/.curated/playwright)、ブラウザー操作の自動化\n- [chatgpt-apps](https://github.com/openai/skills/tree/main/skills/.curated/chatgpt-apps)、ChatGPT Apps SDK を使ったアプリ開発\n- [jupyter-notebook](https://github.com/openai/skills/tree/main/skills/.curated/jupyter-notebook)、同じ結果を再現しやすい整理された Jupyter ノートブックの作成\n- [define-goal](https://github.com/openai/skills/tree/main/skills/.curated/define-goal)、あいまいな依頼を測定可能な目標に変更\n- [security-best-practices](https://github.com/openai/skills/tree/main/skills/.curated/security-best-practices)、Python、JavaScript/TypeScript、Go のセキュリティレビュー\n- [security-threat-model](https://github.com/openai/skills/tree/main/skills/.curated/security-threat-model)、守るべきデータや想定される攻撃、対策の洗い出し\n- [openai-docs](https://github.com/openai/skills/tree/main/skills/.curated/openai-docs)、OpenAI の製品、API、Codex に関する公式ドキュメントの調査\n- [screenshot](https://github.com/openai/skills/tree/main/skills/.curated/screenshot)、画面全体、特定のウィンドウ、指定範囲のスクリーンショット\n\n投稿では 'define-goal' を、ぼんやりした目標を実行できるタスクに分けるものと説明していますが、実際には完成したときの状態、完了を確認する方法、対象範囲、作業を止めてユーザーに確認する条件を決めるためのものです。'security-best-practices' は、問題点を重大度ごとにまとめ、ユーザーが修正を頼んだら1件ずつ直す手順になっています。\n\nCodex の機能を前提にしているスキルもあります。'imagegen' は通常 Codex に組み込まれた画像生成ツールを使い、別途用意されたコマンドで生成する場合は OpenAI の API キーが必要です。'hatch-pet' は 'imagegen' を利用し、'playwright' には Node.js と npm が必要です。\n\n[Meta の公式ヘルプ](https://www.meta.com/help/superintelligence/2797651547267109/)では、Muse のスキルは Meta が開発して組み込んだもので、画像生成やウェブ閲覧などが最初から使えると説明されています。外部スキルを追加する手順は、このヘルプには書かれていません。利用者による[非公式の解説](https://note.com/fishing_cat/n/nddb25c0e505b)では、Muse 内の '~/workspace/custom-skills/' に手順を書いた 'SKILL.md' と設定ファイルの 'skill.yaml' を置く方法が紹介されていますが、公式サポートの対象ではなく、仕様変更で使えなくなる可能性があると注意されています。",
+    "followUps": []
+  },
+  {
+    "id": "2139273997678452841",
+    "cardId": "r38_1076",
+    "datetime": "2027-01-02T17:58:00+09:00",
+    "postedAt": "2027-01-02T17:14:01+09:00",
+    "source": "timeline",
+    "title": "@GithubProjects が、AI エージェントの費用やツールの使いすぎを実行前に止める Python 用 SDK [Traccia](https://github.com/traccia-ai/traccia-py) を[紹介](https://x.com/GithubProjects/status/2139273997678452841)しています。",
+    "summary": "GitHub Projects Community（タイムライン）。予算を超えそうな呼び出しを止めたり、ツールの呼び出し回数を制限したりできます。",
+    "tweetId": "2139273997678452841",
+    "tweetIds": [
+      "2139273997678452841"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/GithubProjects/status/2139273997678452841",
+    "author": {
+      "handle": "GithubProjects",
+      "name": "GitHub Projects Community"
+    },
+    "via": null,
+    "text": "Your agent's spend cap and tool rules don't have to wait for the next deploy.\n\nTraccia is an open-source Python SDK that checks each LLM and tool call before it runs and blocks the ones that overspend, loop or break policy.",
+    "images": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HbA6XTqaAAAmrDY.jpg"
+      }
+    ],
+    "deepDive": "#@GithubProjects が、AI エージェントの費用やツールの使いすぎを実行前に止める Python 用 SDK [Traccia](https://github.com/traccia-ai/traccia-py) を[紹介](https://x.com/GithubProjects/status/2139273997678452841)しています。\nタイムラインから、@GithubProjects が 1/2 17:14（日本時間）に、AI エージェントの費用やツールの使いすぎを実行前に止める Python 用 SDK [Traccia](https://github.com/traccia-ai/traccia-py) を[紹介](https://x.com/GithubProjects/status/2139273997678452841)しています。SDK は Apache 2.0 ライセンスで公開されていて、LangChain、CrewAI、OpenAI Agents SDK と連携できます。\n\n制限のルールは Traccia の管理画面に保存されるので、アプリを再デプロイしなくても変更できます。予算を超えそうな呼び出しは停止するか、より安いモデルに切り替えられます。ツールの呼び出し回数を制限した例では、1回の実行につき3回までと設定すると、4回目は実行前にブロックされます。返金などの操作は、金額によって人の承認待ちにすることもでき、承認はリクエストの内容と結び付けられます。タイムアウト後の再実行などで、同じ返金が二重に実行されるのを防ぐルールもあります。最初は記録だけ、または警告だけにして、どの呼び出しが対象になるかを確かめてから停止に切り替えられます。\n\n管理サービスに接続できない場合、標準では呼び出し自体がブロックされます。その場合でも処理を続けさせる設定に変更することは可能です。また、HTTP 通信の検査を有効にしても、対象になるのは 'requests' と 'httpx' だけで、'urllib' や 'aiohttp' などは検査されません。\n\n処理の記録やローカルでの評価は、Traccia のアカウントなしでも使えます。記録先には Jaeger や Grafana なども指定でき、モデル名、トークン数、費用と一緒に、プロンプトと応答も記録されます。実行を制限するルールにはアカウントが必要で、人による承認と、コードを変更できないエージェント向けのゲートウェイは有料プランの機能です。このゲートウェイはモデルへの呼び出ししか確認できないため、ツールの使用回数などの制限には使えません。",
+    "followUps": []
+  },
+  {
+    "id": "2139272654100070876",
+    "cardId": "r38_1074",
+    "datetime": "2027-01-02T17:58:00+09:00",
+    "postedAt": "2027-01-02T17:08:41+09:00",
+    "source": "timeline",
+    "title": "Claude Code に約60行のプログラムの高速化を頼んだ実験では、「出力は変えずに速くして」とだけ頼んだほうが、処理時間の内訳を渡すよりも速くなりました。",
+    "summary": "connect24h さん（タイムライン）。試したのは小さな1本のプログラムだけで、この結果が大規模なコードや本番サーバーにも当てはまるとは限らないとしています。",
+    "tweetId": "2139272654100070876",
+    "tweetIds": [
+      "2139272654100070876"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/connect24h/status/2139272654100070876",
+    "author": {
+      "handle": "connect24h",
+      "name": "connect24h"
+    },
+    "via": null,
+    "text": "Claude Codeに高速化を頼む人は、先に改善案を10個出させると損をすることがある。\n遅い処理を6か所仕込んだ約60行のNode.jsプログラムで、Opus 5.6とSonnet 5.6が各方式を3回ずつ、計12回実行。\n両モデルとも「遅いので速くして。出力は変えないで」の最低の高速化倍率が、CPUプロファイルを渡して10案から選ばせた方の最高倍率を上回った。\n気になるのは、10案出させた全6回で正規表現の生成と文字列の連結が残った点。\n一番重い処理を直した瞬間、直す前につけた優先順位はもう古い。\n\n[qiita.com/matt_cheegyuu/…](https://qiita.com/matt_cheegyuu/items/d861713ae719f45f3bdf)",
+    "images": [],
+    "deepDive": "#Claude Code に約60行のプログラムの高速化を頼んだ実験では、「出力は変えずに速くして」とだけ頼んだほうが、処理時間の内訳を渡すよりも速くなりました。\nタイムラインから、約60行のプログラムでは、Claude Code に「出力は変えずに速くして」とだけ頼んだほうが、処理時間の内訳を渡して改善案を出させるよりも速くなった、という実験が紹介されています。connect24h さんが 1/2 17:08（日本時間）に[共有](https://x.com/connect24h/status/2139272654100070876)した、Matt さんの[Qiita 記事](https://qiita.com/matt_cheegyuu/items/d861713ae719f45f3bdf)です。\n\n対象は、売上レポートを作る Node.js のプログラムで、遅い処理を6か所入れてあり、元の実行時間は 6.326 秒でした。Opus 5.6 と Sonnet 5.6 で、単純に高速化を頼む方法と、処理ごとの時間を記録したプロファイルを渡して改善案を10個出させ、効果がありそうなものを実装させる方法を、それぞれ3回ずつ試しました。12回とも出力は元と同じでした。\n\n| モデル | 高速化だけを依頼 | プロファイルと改善案を使用 |\n|---|---|---|\n| Opus 5.6 | 53.5〜58.0倍 | 48.6〜50.7倍 |\n| Sonnet 5.6 | 38.8〜48.5倍 | 12.2〜22.3倍 |\n\n改善案を先に出させた場合は、最初のプロファイルをもとに、効果の大きい修正だけを選んでいました。大きな問題を直したあとに残る小さな処理は、最初は割合が小さいため軽視され、ループ内で毎回正規表現を作る処理と、文字列の連結は6回すべてで残りました。単純に頼んだ場合は、コード全体を読んで目についた問題をまとめて直していました。さらに、Claude Code が表示した推定費用も、改善案を出させる方法では約3〜4倍かかっています。\n\nMatt さんは、改善案を使うなら、一つ実装するたびにプロファイルを取り直し、新しい割合で残りの案を並べ替えるよう指示することを提案しています。止める条件として、残りのどの処理も現在の実行時間の5%未満になったら終了する、と指定する案です。ただし、この追加の指示はまだ計測されていません。また、試したのは小さな1本のプログラムだけです。数万行のコードや本番サーバーでは、どこを調べるか決めるためにプロファイルが必要だと書かれています。",
+    "followUps": []
+  },
+  {
+    "id": "2139272481571791114",
+    "cardId": "r38_1075",
+    "datetime": "2027-01-02T17:58:00+09:00",
+    "postedAt": "2027-01-02T17:08:00+09:00",
+    "source": "timeline",
+    "title": "Claude Code に pstack を導入すると、バグを修正する前にテストが失敗することを確かめる割合が大きく増えた、という[検証](https://blog.lai.so/pstack/)が紹介されています。",
+    "summary": "connect24h さん（タイムライン）。一方で、仕込んだバグを検出できた数は pstack なしのテストのほうが多かったとされています。",
+    "tweetId": "2139272481571791114",
+    "tweetIds": [
+      "2139272481571791114"
+    ],
+    "quoteTweetId": null,
+    "url": "https://x.com/connect24h/status/2139272481571791114",
+    "author": {
+      "handle": "connect24h",
+      "name": "connect24h"
+    },
+    "via": null,
+    "text": "Claude Codeに修正を任せる人は、テストが落ちた順番まで追う価値がある。\n筆者の集計で、修正前にテストの失敗を確認したのはpstackありで15回中14回、なしで15回中1回。追加課題ではプロンプトも変えているので、差のすべてをpstackの効果とは言い切れない。\n面白いのは、Expensifyの1課題で生成したテストに同じ5種類のバグを仕込んで各3回試すと、検出数がありで5/15、なしで9/15に逆転したこと。\nテストを先に書く手順を守れても、肝心のバグを拾えるかは別問題だ。\n直近の修正PRで、追加したテストを修正前のコードに対して走らせてみる。\n\n[blog.lai.so/pstack/](https://blog.lai.so/pstack/)",
+    "images": [],
+    "deepDive": "#Claude Code に pstack を導入すると、バグを修正する前にテストが失敗することを確かめる割合が大きく増えた、という[検証](https://blog.lai.so/pstack/)が紹介されています。\nタイムラインから、Claude Code に pstack を導入すると、バグを修正する前にテストが失敗することを確かめる割合が大きく増えた、という検証が紹介されています。connect24h さんが 1/2 17:08（日本時間）に[共有](https://x.com/connect24h/status/2139272481571791114)した、laiso さんが 12/26 に公開した[ブログ記事](https://blog.lai.so/pstack/)です。\n\n5つのバグ修正の課題を3回ずつ、Claude Code の Opus 5.5 で実行しました。修正前にテストの失敗を確認したのは、pstack ありでは15回中14回、なしでは15回中1回でした。最初の課題は Expensify の実際のバグで、この課題では pstack の有無にかかわらず、6回すべてが同じ1行の修正にたどり着き、アプリ全体の動作を確認するテストにも合格しました。[追試用の手順](https://github.com/laiso/blog-pstack/blob/main/SKILL.md)も公開されています。\n\n一方、テストを先に書かせても、バグをよく見つけられるテストになるとは限りませんでした。同じ Expensify の修正済みコードに5種類のバグを意図的に入れ、各3回の試行で Claude Code が書いたテストにかけたところ、pstack ありでは15件中5件、なしでは15件中9件を検出しました。なぜ逆転したのかは分からない、と laiso さんは書いています。\n\npstack は調査や実装を別のエージェントに任せるよう指示していますが、実際にそうなったのは15回中1回だけでした。そこで laiso さんは、調査、再現、原因特定、修正、検証のそれぞれに別のエージェントを必ず呼び出す [Yakimo](https://github.com/laiso/yakimo) を作りました。同じ Expensify の課題では修正結果は同じで、実行時間の中央値は9分02秒から11分30秒に延び、出力トークン数の中央値は23,166から55,542に増えました。1行で直せる小さなバグだったこともあり、より複雑な課題なら違いが出るかもしれない、としています。",
+    "followUps": []
+  },
+  {
     "id": "2139252984030847440",
     "cardId": "r38_1072",
     "datetime": "2027-01-02T15:54:00+09:00",
